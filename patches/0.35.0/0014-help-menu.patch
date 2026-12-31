@@ -1,0 +1,91 @@
+dcss-ru: русское меню справки
+diff --git a/crawl-ref/source/command.cc b/crawl-ref/source/command.cc
+--- a/crawl-ref/source/command.cc
++++ b/crawl-ref/source/command.cc
+@@ -795,8 +795,84 @@
+     fs.show();
+ }
+ 
+-static void _add_formatted_help_menu(column_composer &cols)
+-{
++struct _ru_help_columns
++{
++    column_composer &cols;
++    void add_formatted(int ncol, const string &text, bool separator = true)
++    {
++        if (!ru::hook_active())
++        {
++            cols.add_formatted(ncol, text, separator);
++            return;
++        }
++        static const char *const translations[][2] = {
++        {"obtain more information on a certain", "чтобы узнать подробнее"},
++        {"Press one of the following keys to", "Нажми одну из следующих клавиш,"},
++        {"List of Character Backgrounds", "Список классов персонажа"},
++        {"Macros, Options, Performance", "Макросы, настройки, скорость"},
++        {"Licence, Contact, History", "Лицензия, контакты, история"},
++        {"List of Character Species", "Список видов персонажа"},
++        {"List of Keys and Commands", "Клавиши и команды"},
++        {"aspect of Dungeon Crawl.", "о нужной стороне Dungeon Crawl."},
++        {"Browse character notes", "Просмотр заметок о персонаже"},
++        {"Browse character dump", "Просмотр описания персонажа"},
++        {"Exploring the Dungeon", "Исследование подземелья"},
++        {"Experience and Skills", "Опыт и навыки"},
++        {"Attributes and Stats", "Характеристики"},
++        {"Dungeon sprint modes", "Режимы спринта"},
++        {"Version information", "Сведения о версии"},
++        {"Display diagnostics", "Диагностика"},
++        {"Dungeon Crawl Help", "Справка Dungeon Crawl"},
++        {"Table of aptitudes", "Таблица склонностей"},
++        {"Lookup description", "Поиск описания"},
++        {"Table of contents", "Оглавление"},
++        {"List of commands", "Список команд"},
++        {"Quickstart Guide", "Быстрый старт"},
++        {"Manual Contents", "Содержание руководства"},
++        {"Starting Screen", "Начальный экран"},
++        {"Tiles key help", "Управление в графическом режиме"},
++        {"List of Skills", "Список навыков"},
++        {"Options help", "Справка по настройкам"},
++        {"Spellcasting", "Колдовство"},
++        {"Inscriptions", "Надписи на предметах"},
++        {"Macros help", "Справка по макросам"},
++        {"This screen", "Этот экран"},
++        {"Philosophy", "Философия игры"},
++        {"Targeting", "Выбор цели"},
++        {"Mutations", "Мутации"},
++        {"Overview", "Обзор"},
++        {"Monsters", "Монстры"},
++        {"Religion", "Религия"},
++        {"Items", "Предметы"},
++        {"FAQ", "Частые вопросы"},
++        };
++        vector<string> lines=split_string("\n", text, false, true);
++        string out;
++        for (size_t i=0; i<lines.size(); ++i)
++        {
++            string line=lines[i];
++            for (const auto &t : translations)
++            {
++                const string en=t[0];
++                const size_t at=line.rfind(en);
++                if (at==string::npos || at+en.size()!=line.substr(0,line.find("</darkgrey>")).size())
++                    continue;
++                // Только целая подпись: начало строки или после тега/двоеточия.
++                string before=line.substr(0,at);
++                if (!before.empty() && before.back()!='>' && before.back()!=' ')
++                    continue;
++                line.replace(at,en.size(),t[1]);
++                break;
++            }
++            out += (i ? "\n" : "") + line;
++        }
++        cols.add_formatted(ncol,out,separator);
++    }
++};
++
++static void _add_formatted_help_menu(column_composer &original_cols)
++{
++    _ru_help_columns cols{original_cols};
+     cols.add_formatted(
+         0,
+         "<h>Dungeon Crawl Help\n"

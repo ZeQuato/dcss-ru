@@ -304,3 +304,11 @@ Dungeon Crawl Help
 
 Справка Dungeon Crawl
 %%%%
+Change background
+
+Сменить класс
+%%%%
+Pick species first
+
+Сначала выбрать вид
+%%%%
