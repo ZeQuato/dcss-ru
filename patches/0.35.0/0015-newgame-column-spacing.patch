@@ -1,0 +1,13 @@
+dcss-ru: отступ между колонками в меню создания персонажа
+diff --git a/crawl-ref/source/newgame.cc b/crawl-ref/source/newgame.cc
+--- a/crawl-ref/source/newgame.cc
++++ b/crawl-ref/source/newgame.cc
+@@ -1300,6 +1300,8 @@
+         text += " - ";
+         text += item_name;
+         label->set_text(formatted_string(text, fg));
++        if (ru::hook_active())
++            label->set_margin_for_sdl(0, 12, 0, 0);
+ 
+         string desc = unwrap_desc(getGameStartDescription(item_name));
+         trim_string(desc);
