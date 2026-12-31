@@ -1,0 +1,42 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/po
+%%%%
+You pick up {0}.
+
+Ты подбираешь {0:acc}.
+%%%%
+You pick up {0} and begin studying.
+
+Ты подбираешь {0:acc} и садишься за чтение.
+%%%%
+You see here {0}.
+
+Здесь {0:verb:лежит|лежат} {0:nom}.
+%%%%
+Things that are here:
+
+Здесь лежит:
+%%%%
+There are no items here.
+
+Здесь нет предметов.
+%%%%
+You don't have {0}.
+
+У тебя нет {0:gen}.
+%%%%
+Found {0}.
+
+Найдено: {0:nom}.
+%%%%
+Found a staircase leading out of the dungeon.
+
+Найдена лестница, ведущая из подземелья.
+%%%%
+There is an open door here.
+
+Здесь открытая дверь.
+%%%%
+As you open the door, it creaks loudly!
+
+Дверь открывается с громким скрипом!
+%%%%

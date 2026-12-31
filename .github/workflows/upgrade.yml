@@ -1,0 +1,40 @@
+name: upgrade
+# Раз в сутки ищем новую СТАБИЛЬНУЮ версию DCSS. Trunk не проверяется.
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y gettext
+      - id: find
+        run: |
+          v="$(python3 tools/check_upstream.py --lock upstream.lock --download dist/new)"
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+      - if: steps.find.outputs.version != ''
+        env: {NEW: "${{ steps.find.outputs.version }}"}
+        run: |
+          bash scripts/fetch-upstream.sh
+          old="$(sed -n 's/^version=//p' upstream.lock)"
+          python3 tools/upgrade.py --from "$old" --to "$NEW" \
+            --from-dir upstream --to-dir dist/new --src translations/ru \
+            --patches patches --out "reports/upgrade-$NEW.md" || test $? -eq 2
+          title="Перенос на DCSS $NEW"
+          if [ "$(gh issue list --state all --search "in:title \"$title\"" --json number --jq length)" = 0 ]; then
+            head -c 60000 "reports/upgrade-$NEW.md" > dist/issue.md
+            gh issue create --title "$title" --body-file dist/issue.md
+          fi
+      - if: steps.find.outputs.version != ''
+        uses: actions/upload-artifact@v4
+        with: {name: upgrade-report, path: reports/upgrade-*.md}

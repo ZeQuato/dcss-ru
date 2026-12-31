@@ -1,0 +1,7 @@
+# Единственный источник истины о базовой версии. Формат: ключ=значение.
+version=0.35.0
+tag=0.35.0
+commit=c5371359e89cfeca8e81a352f17019da98ac79e1
+tarball_url=https://github.com/crawl/crawl/releases/download/0.35.0/stone_soup-0.35.0.tar.xz
+tarball_sha256=a1583900c885dc81bd43d50e71a51a341e27a776807314ebac666abea00f718f
+ru_revision=1

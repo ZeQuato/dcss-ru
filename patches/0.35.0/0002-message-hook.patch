@@ -1,0 +1,69 @@
+dcss-ru: перевод сообщений при показе, буфер и сохранение остаются английскими
+
+diff --git a/crawl-ref/source/message.cc b/crawl-ref/source/message.cc
+index fbd2ff1..f4d0c26 100644
+--- a/crawl-ref/source/message.cc
++++ b/crawl-ref/source/message.cc
+@@ -24,6 +24,7 @@
+ #include "notes.h"
+ #include "output.h"
+ #include "religion.h"
++#include "ru_hooks.h"
+ #include "scroller.h"
+ #include "sound.h"
+ #include "state.h"
+@@ -227,6 +228,14 @@ struct message_line
+         return text;
+     }
+ 
++    /// dcss-ru: full_text() for the screen. The buffer, the save file, dumps
++    /// and all matching logic keep using the English full_text().
++    string display_text() const
++    {
++        return ru::hook_message(full_text(), channel == MSGCH_ERROR
++                                             || channel == MSGCH_DIAGNOSTICS);
++    }
++
+     string pure_text_with_repeats() const
+     {
+         return formatted_string::parse_string(full_text()).tostring();
+@@ -725,10 +734,10 @@ public:
+                     more_str += "or click ";
+                 more_str += "to continue. You can later reread messages with "
+                             "Ctrl-P.";
+-                cprintf(more_str.c_str());
++                cprintf("%s", ru::hook_message(more_str, false).c_str());
+             }
+             else
+-                cprintf("--more--");
++                cprintf("%s", ru::hook_message("--more--", false).c_str());
+ 
+             readkey_more(user);
+         }
+@@ -822,7 +831,7 @@ public:
+         unwind_bool dontsend(send_ignore_one, true);
+ #endif
+         if (crawl_state.io_inited && crawl_state.game_started)
+-            msgwin.add_item(msg.full_text(), p, _temporary);
++            msgwin.add_item(msg.display_text(), p, _temporary);
+     }
+ 
+     void roll_back()
+@@ -882,7 +891,7 @@ public:
+         unwind_bool dontsend(send_ignore_one, true);
+ #endif
+         for (int i = 0; i < msgs_to_print; i++)
+-            msgwin.add_item(msgs[i - msgs_to_print].full_text(), prefix_type::none, false);
++            msgwin.add_item(msgs[i - msgs_to_print].display_text(), prefix_type::none, false);
+     }
+ 
+     void clear()
+@@ -2265,7 +2274,7 @@ static void _replay_messages_core(formatted_scroller &hist)
+     for (int i = 0; i < msgs.size(); ++i)
+         if (channel_message_history(msgs[i].channel))
+         {
+-            string text = msgs[i].full_text();
++            string text = msgs[i].display_text();
+             if (!text.size())
+                 continue;
+             linebreak_string(text, cgetsize(GOTO_CRT).x - 1);

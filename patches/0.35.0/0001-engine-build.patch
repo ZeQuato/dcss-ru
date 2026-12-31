@@ -1,0 +1,78 @@
+dcss-ru: файлы движка в Makefile.obj и MSVC, установка dat/strings
+
+diff --git a/crawl-ref/source/MSVC/crawl.vcxproj b/crawl-ref/source/MSVC/crawl.vcxproj
+index 7136e59..07dfa93 100644
+--- a/crawl-ref/source/MSVC/crawl.vcxproj
++++ b/crawl-ref/source/MSVC/crawl.vcxproj
+@@ -476,6 +476,12 @@ python.exe util/gen-all.py</Command>
+     <ClCompile Include="..\menu.cc" />
+     <ClCompile Include="..\message-stream.cc" />
+     <ClCompile Include="..\message.cc" />
++    <ClCompile Include="..\ru_catalog.cc" />
++    <ClCompile Include="..\ru_grammar.cc" />
++    <ClCompile Include="..\ru_hooks.cc" />
++    <ClCompile Include="..\ru_items.cc" />
++    <ClCompile Include="..\ru_l10n.cc" />
++    <ClCompile Include="..\ru_text.cc" />
+     <ClCompile Include="..\misc.cc" />
+     <ClCompile Include="..\mon-abil.cc" />
+     <ClCompile Include="..\mon-act.cc" />
+diff --git a/crawl-ref/source/MSVC/crawl.vcxproj.filters b/crawl-ref/source/MSVC/crawl.vcxproj.filters
+index 6015099..b4645bf 100644
+--- a/crawl-ref/source/MSVC/crawl.vcxproj.filters
++++ b/crawl-ref/source/MSVC/crawl.vcxproj.filters
+@@ -594,6 +594,24 @@
+     <ClCompile Include="..\message.cc">
+       <Filter>cc</Filter>
+     </ClCompile>
++    <ClCompile Include="..\ru_catalog.cc">
++      <Filter>cc</Filter>
++    </ClCompile>
++    <ClCompile Include="..\ru_grammar.cc">
++      <Filter>cc</Filter>
++    </ClCompile>
++    <ClCompile Include="..\ru_hooks.cc">
++      <Filter>cc</Filter>
++    </ClCompile>
++    <ClCompile Include="..\ru_items.cc">
++      <Filter>cc</Filter>
++    </ClCompile>
++    <ClCompile Include="..\ru_l10n.cc">
++      <Filter>cc</Filter>
++    </ClCompile>
++    <ClCompile Include="..\ru_text.cc">
++      <Filter>cc</Filter>
++    </ClCompile>
+     <ClCompile Include="..\menu.cc">
+       <Filter>cc</Filter>
+     </ClCompile>
+diff --git a/crawl-ref/source/Makefile b/crawl-ref/source/Makefile
+index 0b341fe..f9f38ea 100644
+--- a/crawl-ref/source/Makefile
++++ b/crawl-ref/source/Makefile
+@@ -1596,6 +1596,8 @@ endif
+ 	for LANG in $(LANGUAGES); \
+ 		do $(COPY) dat/descript/$$LANG/*.txt $(datadir_fp)/dat/descript/$$LANG; \
+ 	done
++	mkdir -p $(datadir_fp)/dat/strings
++	$(COPY_R) dat/strings/* $(datadir_fp)/dat/strings/
+ 	mkdir -p $(datadir_fp)/dat/dist_bones
+ 	$(COPY) dat/dist_bones/* $(datadir_fp)/dat/dist_bones/
+ 	$(COPY) ../docs/*.txt $(datadir_fp)/docs/
+diff --git a/crawl-ref/source/Makefile.obj b/crawl-ref/source/Makefile.obj
+index 3ff0cae..09fd5d1 100644
+--- a/crawl-ref/source/Makefile.obj
++++ b/crawl-ref/source/Makefile.obj
+@@ -206,6 +206,12 @@ random-var.o \
+ ranged-attack.o \
+ ray.o \
+ religion.o \
++ru_catalog.o \
++ru_grammar.o \
++ru_hooks.o \
++ru_items.o \
++ru_l10n.o \
++ru_text.o \
+ scroller.o \
+ shopping.o \
+ shout.o \

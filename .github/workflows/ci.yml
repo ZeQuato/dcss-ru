@@ -1,0 +1,109 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  data-and-engine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y g++ make gettext
+      - run: bash scripts/fetch-upstream.sh
+      - run: python3 tools/build_catalogs.py --src translations/ru --check
+      - run: python3 tools/validate.py --src translations/ru --upstream upstream
+      - run: python3 -m unittest discover -s tools/tests -v
+      - run: make -C engine test
+      - run: python3 tools/coverage.py --src translations/ru --upstream upstream --out reports/coverage.md
+      - uses: actions/upload-artifact@v4
+        with: {name: coverage, path: reports/coverage.md}
+
+  linux:
+    runs-on: ubuntu-latest
+    # ASSUMPTION: Debian 12 (GLIBC 2.36) как минимальная система Linux.
+    container: debian:12
+    strategy:
+      fail-fast: false
+      matrix: {mode: [console, tiles]}
+    steps:
+      - run: |
+          apt-get update
+          apt-get install -y git curl xz-utils ca-certificates build-essential pkg-config \
+            libncursesw5-dev bison flex libsqlite3-dev libz-dev python3 python3-yaml \
+            python-is-python3 libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev \
+            libfreetype6-dev libpng-dev
+      - uses: actions/checkout@v4
+      - run: bash scripts/fetch-upstream.sh
+      - run: bash scripts/build-linux.sh ${{ matrix.mode }}
+      - if: matrix.mode == 'console'
+        run: python3 scripts/smoke.py dist/tree-linux-console/crawl-ref/source/crawl
+      - run: bash scripts/package.sh linux ${{ matrix.mode }} dist/tree-linux-${{ matrix.mode }}
+      - uses: actions/upload-artifact@v4
+        with: {name: "game-linux-${{ matrix.mode }}", path: dist/release/*.zip}
+
+  # UNVERIFIED: сборки Windows и macOS не запускались. Убрать continue-on-error,
+  # когда станут зелёными (docs/ROADMAP.md, R8 и R9).
+  windows:
+    runs-on: windows-latest
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix: {mode: [console, tiles]}
+    defaults: {run: {shell: "msys2 {0}"}}
+    steps:
+      - run: git config --global core.autocrlf false
+        shell: bash
+      - uses: actions/checkout@v4
+      - uses: msys2/setup-msys2@v2
+        with:
+          msystem: MINGW64
+          install: >-
+            git make bison flex perl python python-yaml curl
+            mingw-w64-x86_64-gcc mingw-w64-x86_64-pkgconf
+      - run: bash scripts/fetch-upstream.sh
+      - run: bash scripts/build-windows.sh ${{ matrix.mode }}
+      - run: bash scripts/package.sh windows ${{ matrix.mode }} dist/tree-windows-${{ matrix.mode }}
+      - uses: actions/upload-artifact@v4
+        with: {name: "game-windows-${{ matrix.mode }}", path: dist/release/*.zip}
+
+  macos:
+    runs-on: macos-latest
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix: {mode: [console, tiles]}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --break-system-packages pyyaml
+      - run: bash scripts/fetch-upstream.sh
+      - run: bash scripts/build-macos.sh ${{ matrix.mode }}
+      - run: bash scripts/package.sh macos ${{ matrix.mode }} dist/tree-macos-${{ matrix.mode }}
+      - uses: actions/upload-artifact@v4
+        with: {name: "game-macos-${{ matrix.mode }}", path: dist/release/*.zip}
+
+  launcher:
+    strategy:
+      fail-fast: false
+      matrix: {os: [ubuntu-latest, windows-latest, macos-latest]}
+    runs-on: ${{ matrix.os }}
+    defaults: {run: {working-directory: launcher, shell: bash}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with: {go-version: stable, cache: false}
+      - if: runner.os == 'Linux'
+        run: >-
+          sudo apt-get update && sudo apt-get install -y libgl-dev libegl-dev libx11-dev
+          libxcursor-dev libxrandr-dev libxinerama-dev libxi-dev libxxf86vm-dev
+          libxkbcommon-dev libwayland-dev
+      # Нужен, пока в репозитории нет go.sum (docs/ROADMAP.md, R1).
+      - run: go mod tidy
+      - run: go vet ./...
+      - run: go test ./...
+      - run: mkdir -p ../dist && go build -o ../dist/ ./cmd/dcss-ru ./cmd/dcss-ru-cli
+      - uses: actions/upload-artifact@v4
+        with: {name: "launcher-${{ runner.os }}", path: dist/dcss-ru*}

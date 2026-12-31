@@ -1,0 +1,34 @@
+{
+  "0.35.0": {
+    "linux-tiles": {
+      "url": "https://github.com/crawl/crawl/releases/download/0.35.0/dcss-0.35.0-linux-tiles.compat.x86_64.AppImage",
+      "sha256": "cea76c2a830cfdd9f3532c2a8b0a7f8fffae6061f6f1333d1edc54863712a9b1",
+      "size": 33855992
+    },
+    "linux-console": {
+      "url": "https://github.com/crawl/crawl/releases/download/0.35.0/dcss-0.35.0-linux-console.compat.x86_64.AppImage",
+      "sha256": "8dccd51f870ec1a21585b52a75d4396b15972a883499784e68202ce1991cbc63",
+      "size": 11549176
+    },
+    "windows-tiles": {
+      "url": "https://github.com/crawl/crawl/releases/download/0.35.0/dcss-0.35.0-win32-tiles.zip",
+      "sha256": "48972645ffefe69b3f891177c78d233eafb2b21ab66f24b96b80492d9f85fd96",
+      "size": 27388378
+    },
+    "windows-console": {
+      "url": "https://github.com/crawl/crawl/releases/download/0.35.0/dcss-0.35.0-win32-console.zip",
+      "sha256": "9da6b9e6f3c9390136e0144c2a70b0fee1857b03f96987e5761f4100eedc4f77",
+      "size": 10655439
+    },
+    "macos-tiles": {
+      "url": "https://github.com/crawl/crawl/releases/download/0.35.0/dcss-0.35.0-macos-tiles-universal.zip",
+      "sha256": "55f5d405f0e0981e265f17a274196243cb86346a158e81887d86ac02f8a71512",
+      "size": 39611639
+    },
+    "macos-console": {
+      "url": "https://github.com/crawl/crawl/releases/download/0.35.0/dcss-0.35.0-macos-console-universal.zip",
+      "sha256": "c03334159a62211ae9366d31a8c6eae1a9f18293f195a9f393f39cd3f069a856",
+      "size": 27833809
+    }
+  }
+}

@@ -1,0 +1,57 @@
+# ASSUMPTION: переводы имён предварительные, утверждает редактор глоссария.
+en	en_plural	gender	animacy	decl	category	note
+orc		m	anim	орк:m	монстр
+jackal		m	anim	шакал:m	монстр
+kobold		m	anim	кобольд:m	монстр
+goblin		m	anim	гоблин:m	монстр
+hobgoblin		m	anim	хобгоблин:m	монстр
+gnoll		m	anim	гнолл:m	монстр
+ogre		m	anim	огр:m	монстр
+troll		m	anim	тролль:m	монстр
+rat		f	anim	крыса:f	монстр
+quokka		f	anim	квокка/квокк:f	монстр
+bat		f	anim	=летучая мышь|летучей мыши|летучей мыши|летучую мышь|летучей мышью|летучей мыши|летучие мыши|летучих мышей|летучим мышам|летучих мышей|летучими мышами|летучих мышах	монстр
+harpy		f	anim	гарпия:f	монстр
+adder		f	anim	гадюка:f	монстр
+giant cockroach		m	anim	гигантский:a таракан:m	монстр
+endoplasm		f	inan	эндоплазма:f	монстр
+slime creature		m	anim	слизень/слизн:m	монстр	слизень/слизн: ь даёт мягкий тип
+tentacled monstrosity		n	inan	=щупальцевое чудовище|щупальцевого чудовища|щупальцевому чудовищу|щупальцевое чудовище|щупальцевым чудовищем|щупальцевом чудовище|щупальцевые чудовища|щупальцевых чудовищ|щупальцевым чудовищам|щупальцевых чудовищ|щупальцевыми чудовищами|щупальцевых чудовищах	монстр	вин. мн. одушевлённый, поэтому формы явные
+Sigmund	-	m	anim	Зигмунд:m	уникальный	написание как в upstream ru
+Jessica	-	f	anim	Джессика:f	уникальный
+the Royal Jelly	-	n	inan	=Королевское желе|Королевского желе|Королевскому желе|Королевское желе|Королевским желе|Королевском желе|-|-|-|-|-|-	уникальный	артикль входит в имя
+something	-	m	anim	=кто-то|кого-то|кому-то|кого-то|кем-то|ком-то|-|-|-|-|-|-	местоимение	невидимый противник
+you	-	you	anim	=ты|тебя|тебе|тебя|тобой|тебе|-|-|-|-|-|-	местоимение	согласование по роду запрещено
+scroll		m	inan	свиток/свитк:m	предмет
+potion		n	inan	зелье/зелий:n	предмет
+wand		m	inan	жезл:m	предмет
+ring		n	inan	кольцо/колец:n	предмет
+amulet		m	inan	амулет:m	предмет
+book		f	inan	книга:f	предмет
+staff	staves	m	inan	посох:m	предмет
+dagger		m	inan	кинжал:m	оружие
+short sword		m	inan	короткий:a меч:m!	оружие
+long sword		m	inan	длинный:a меч:m!	оружие
+great sword		m	inan	двуручный:a меч:m!	оружие
+hand axe		m	inan	топорик:m	оружие
+war axe		m	inan	боевой:a топор:m	оружие
+mace		f	inan	булава:f	оружие
+club		f	inan	дубина:f	оружие
+spear		n	inan	копьё/копий:n!	оружие
+shortbow		m	inan	короткий:a лук:m	оружие
+sling		f	inan	праща:f!	оружие
+arrow		f	inan	стрела:f	снаряд
+stone		m	inan	камень/камн:m	снаряд	род. мн. камней
+dart		m	inan	дротик:m	снаряд
+robe		f	inan	мантия:f	броня
+leather armour		m	inan	кожаный:a доспех:m	броня
+ring mail		f	inan	кольчуга:f	броня
+plate armour		m	inan	латный:a доспех:m	броня
+buckler		m	inan	баклер:m	броня
+pair of boots	pairs of boots	f	inan	пара:f сапог	броня
+helmet		m	inan	шлем:m	броня
+gold piece		f	inan	золотой:a монета:f	предмет
+ball python		m	anim	королевский:a питон:m	монстр
+rapier		f	inan	рапира:f	оружие
+scale mail		m	inan	чешуйчатый:a доспех:m	броня
+cloak		m	inan	плащ:m!	броня

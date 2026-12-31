@@ -1,0 +1,265 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: dcss-ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+
+#. src: You %s %s%s%s%s%s%s
+#: crawl-ref/source/melee-attack.cc:3765
+msgctxt "messages/combat"
+msgid "You hit {0}."
+msgstr "Ты бьёшь {0:acc}."
+
+#. src: You %s %s%s%s%s%s%s
+#: crawl-ref/source/melee-attack.cc:3765
+msgctxt "messages/combat"
+msgid "You punch {0}."
+msgstr "Ты бьёшь кулаком {0:acc}."
+
+#. src: %s %s %s%s%s
+#: crawl-ref/source/melee-attack.cc:2828
+msgctxt "messages/combat"
+msgid "You kick {0}."
+msgstr "Ты пинаешь {0:acc}."
+
+#. src: You %s %s%s%s%s%s%s
+#: crawl-ref/source/melee-attack.cc:3765
+msgctxt "messages/combat"
+msgid "You slash {0}."
+msgstr "Ты рубишь {0:acc}."
+
+#. src: You%s miss %s%s.
+#: crawl-ref/source/melee-attack.cc:2840
+msgctxt "messages/combat"
+msgid "You miss {0}."
+msgstr "Ты промахиваешься по {0:dat}."
+
+#. src: %s %s%s %s%s%s%s%s
+#: crawl-ref/source/melee-attack.cc:3745
+msgctxt "messages/combat"
+msgid "{0} hits you."
+msgstr "{0:nom} {0:verb:бьёт|бьют} тебя."
+
+#. src: %s %s%s %s%s%s%s%s
+#: crawl-ref/source/melee-attack.cc:3745
+msgctxt "messages/combat"
+msgid "{0} hits {1}."
+msgstr "{0:nom} {0:verb:бьёт|бьют} {1:acc}."
+
+#. src: %s %s%s %s%s%s%s%s
+#: crawl-ref/source/melee-attack.cc:3745
+msgctxt "messages/combat"
+msgid "{0} bites you."
+msgstr "{0:nom} {0:verb:кусает|кусают} тебя."
+
+#. src: %s%s misses %s.
+#: crawl-ref/source/melee-attack.cc:374
+msgctxt "messages/combat"
+msgid "{0} misses you."
+msgstr "{0:nom} {0:verb:промахивается|промахиваются} по тебе."
+
+#. src: manual
+msgctxt "messages/combat"
+msgid "{0}'s {1} hits you."
+msgstr "В тебя {1:verb:попадает|попадают} {1:nom} {0:gen}."
+
+#. src:  dies!
+#: crawl-ref/source/mon-death.cc:3122
+msgctxt "messages/combat"
+msgid "{0} dies!"
+msgstr "{0:nom} {0:verb:умирает|умирают}!"
+
+#. src:  is destroyed!
+#: crawl-ref/source/mon-death.cc:3121
+msgctxt "messages/combat"
+msgid "{0} is destroyed!"
+msgstr "{0:nom} {0:adj:уничтожен|уничтожена|уничтожено|уничтожены}!"
+
+#. src:  is blown up!
+#: crawl-ref/source/mon-death.cc:3120
+msgctxt "messages/combat"
+msgid "{0} is blown up!"
+msgstr "{0:nom} {0:adj:взорван|взорвана|взорвано|взорваны}!"
+
+#. src: manual
+msgctxt "messages/combat"
+msgid "You kill {0}!"
+msgstr "{0:nom} {0:adj:убит|убита|убито|убиты}!"
+
+#. src: You die...
+#: crawl-ref/source/message.cc:2054
+msgctxt "messages/combat"
+msgid "You die..."
+msgstr "Ты умираешь..."
+
+#. src: You%s miss %s%s.
+#: crawl-ref/source/melee-attack.cc:2840
+msgctxt "messages/combat"
+msgid "You barely miss {0}."
+msgstr "Ты едва промахиваешься по {0:dat}."
+
+#. src: You%s miss %s%s.
+#: crawl-ref/source/melee-attack.cc:2840
+msgctxt "messages/combat"
+msgid "You closely miss {0}."
+msgstr "Ты чуть-чуть промахиваешься по {0:dat}."
+
+#. src: %s %s %s%s%s
+#: crawl-ref/source/melee-attack.cc:2828
+msgctxt "messages/combat"
+msgid "You headbutt {0}."
+msgstr "Ты бодаешь {0:acc}."
+
+#. src: %s%s misses %s.
+#: crawl-ref/source/melee-attack.cc:374
+msgctxt "messages/combat"
+msgid "{0} barely misses you."
+msgstr "{0:nom} едва {0:verb:промахивается|промахиваются} по тебе."
+
+#. src: %s%s misses %s.
+#: crawl-ref/source/melee-attack.cc:374
+msgctxt "messages/combat"
+msgid "{0} closely misses you."
+msgstr "{0:nom} чуть-чуть {0:verb:промахивается|промахиваются} по тебе."
+
+#. src: misslog
+msgctxt "messages/combat"
+msgid "{0} bites you but does no damage."
+msgstr "{0:nom} {0:verb:кусает|кусают} тебя, но не наносит урона."
+
+#. src: misslog
+msgctxt "messages/combat"
+msgid "You block {0}'s attack."
+msgstr "Ты блокируешь атаку {0:gen}."
+
+#. src: You furiously retaliate!
+#: crawl-ref/source/melee-attack.cc:412
+msgctxt "messages/combat"
+msgid "You furiously retaliate!"
+msgstr "Ты яростно бьёшь в ответ!"
+
+#. src: misslog
+msgctxt "messages/combat"
+msgid "{0} is heavily wounded."
+msgstr "{0:nom} тяжело {0:adj:ранен|ранена|ранено|ранены}."
+
+#. src: misslog
+msgctxt "messages/combat"
+msgid "You encounter {0}."
+msgstr "Тебе встречается {0:nom}."
+
+#. src: misslog
+msgctxt "messages/combat"
+msgid "{0} is nearby!"
+msgstr "Рядом {0:nom}!"
+
+#. src: misslog
+msgctxt "messages/combat"
+msgid "{0} shouts!"
+msgstr "{0:nom} {0:verb:кричит|кричат}!"
+
+#. src: misslog
+msgctxt "messages/combat"
+msgid "{0} hisses angrily."
+msgstr "{0:nom} злобно {0:verb:шипит|шипят}."
+
+#. src: misslog
+msgctxt "messages/combat"
+msgid "No target in view!"
+msgstr "Целей не видно!"
+
+#. src: manual
+msgctxt "messages/items"
+msgid "You pick up {0}."
+msgstr "Ты подбираешь {0:acc}."
+
+#. src: You pick up %s and begin studying.
+#: crawl-ref/source/items.cc:1873
+msgctxt "messages/items"
+msgid "You pick up {0} and begin studying."
+msgstr "Ты подбираешь {0:acc} и садишься за чтение."
+
+#. src: You see here %s.
+#: crawl-ref/source/items.cc:2640
+msgctxt "messages/items"
+msgid "You see here {0}."
+msgstr "Здесь {0:verb:лежит|лежат} {0:nom}."
+
+#. src: Things that are here:
+#: crawl-ref/source/items.cc:936
+msgctxt "messages/items"
+msgid "Things that are here:"
+msgstr "Здесь лежит:"
+
+#. src: There are no items here.
+#: crawl-ref/source/items.cc:1456
+msgctxt "messages/items"
+msgid "There are no items here."
+msgstr "Здесь нет предметов."
+
+#. src: manual
+msgctxt "messages/items"
+msgid "You don't have {0}."
+msgstr "У тебя нет {0:gen}."
+
+#. src: misslog
+msgctxt "messages/items"
+msgid "Found {0}."
+msgstr "Найдено: {0:nom}."
+
+#. src: misslog
+msgctxt "messages/items"
+msgid "Found a staircase leading out of the dungeon."
+msgstr "Найдена лестница, ведущая из подземелья."
+
+#. src: misslog
+msgctxt "messages/items"
+msgid "There is an open door here."
+msgstr "Здесь открытая дверь."
+
+#. src: misslog
+msgctxt "messages/items"
+msgid "As you open the door, it creaks loudly!"
+msgstr "Дверь открывается с громким скрипом!"
+
+#. src: You feel yourself slow down.
+#: crawl-ref/source/player.cc:5252
+msgctxt "messages/status"
+msgid "You feel yourself slow down."
+msgstr "Ты чувствуешь, что замедляешься."
+
+#. src: manual
+msgctxt "messages/status"
+msgid "You now have {0:num} gold pieces (gained {1:num})."
+msgstr "Теперь у тебя {0} {0:plur:золотая монета|золотые монеты|золотых монет} (+{1})."
+
+#. src: --more--
+#: crawl-ref/source/message.cc:730
+msgctxt "messages/system"
+msgid "--more--"
+msgstr "--дальше--"
+
+#. src: manual
+#: crawl-ref/source/message.cc:723
+msgctxt "messages/system"
+msgid "--more-- Press Space to continue. You can later reread messages with Ctrl-P."
+msgstr "--дальше-- Нажми пробел. Перечитать сообщения можно по Ctrl-P."
+
+#. src: manual
+#: crawl-ref/source/message.cc:723
+msgctxt "messages/system"
+msgid "--more-- Press Space or click to continue. You can later reread messages with Ctrl-P."
+msgstr "--дальше-- Нажми пробел или щёлкни. Перечитать сообщения можно по Ctrl-P."
+
+#. src: Unknown command.
+#: crawl-ref/source/main.cc:2515
+msgctxt "messages/system"
+msgid "Unknown command."
+msgstr "Неизвестная команда."
+
+#. src: misslog
+msgctxt "messages/system"
+msgid "Save game and exit?"
+msgstr "Сохранить игру и выйти?"

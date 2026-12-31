@@ -1,0 +1,30 @@
+kind	en	ru	note
+adj	your	=твой|твоего|твоему|*|твоим|твоём;твоя|твоей|твоей|твою|твоей|твоей;твоё|твоего|твоему|твоё|твоим|твоём;твои|твоих|твоим|*|твоими|твоих	обращение на ты
+adj	its	его:0	
+adj	his	его:0	
+adj	her	её:0	
+adj	their	их:0	
+adj	orcish	орочий:p	как в upstream ru
+adj	elven	эльфийский:a	
+adj	dwarven	дворфский:a	
+adj	cursed	проклятый:a	
+adj	unidentified	неопознанный:a	
+suffix	flaming	пламени	бренд
+suffix	freezing	мороза	бренд
+suffix	draining	иссушения	бренд
+suffix	venom	яда	бренд
+suffix	speed	скорости	бренд
+suffix	protection	защиты	бренд, кольцо
+suffix	identify	идентификации	свиток
+suffix	teleportation	телепортации	свиток
+suffix	blinking	мерцания	свиток
+suffix	enchant armour	зачарования брони	свиток
+suffix	curing	лечения	зелье
+suffix	heal wounds	исцеления ран	зелье
+suffix	might	мощи	зелье
+suffix	flame	огня	жезл
+note	(worn)	(надето)	
+note	(weapon)	(в руке)	
+note	(in hand)	(в руке)	
+note	(quivered)	(наготове)	
+adj	green	зелёный:a	зелье без названия

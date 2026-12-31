@@ -1,0 +1,61 @@
+# Фразы из раздела 8.2 контекста и свои пограничные случаи.
+# Колонки: английский, ожидаемый русский, что проверяет.
+# Одинаковые колонки = ожидается английский оригинал.
+You hit the orc.	Ты бьёшь орка.	винительный одушевлённого
+You hit the orc!	Ты бьёшь орка!	хвост !
+You hit the jackal.	Ты бьёшь шакала.	винительный м.р.
+You hit the kobold!!	Ты бьёшь кобольда!!	хвост !!
+You miss the orc.	Ты промахиваешься по орку.	дательный
+The orc hits you.	Орк бьёт тебя.	именительный
+The orc hits you!!	Орк бьёт тебя!!	хвост
+The orc dies!	Орк умирает!	настоящее время
+The orc is destroyed!	Орк уничтожен!	причастие м.р.
+The harpy is destroyed!	Гарпия уничтожена!	причастие ж.р.
+The slime creature is destroyed!	Слизень уничтожен!	род русского имени
+You die...	Ты умираешь...	многоточие
+You pick up a scroll of identify.	Ты подбираешь свиток идентификации.	неодушевлённый
+You pick up 3 scrolls of identify.	Ты подбираешь 3 свитка идентификации.	2-4
+You pick up 5 scrolls of identify.	Ты подбираешь 5 свитков идентификации.	5+
+You pick up 21 scrolls of identify.	Ты подбираешь 21 свиток идентификации.	21
+You pick up 11 scrolls of identify.	Ты подбираешь 11 свитков идентификации.	11-14
+You see here a +2 long sword of flaming.	Здесь лежит длинный меч пламени +2.	порядок частей
+You see here an orcish plate armour.	Здесь лежит орочий латный доспех.	прилагательное
+The orc's arrow hits you.	В тебя попадает стрела орка.	владелец в родительном
+You feel yourself slow down.	Ты чувствуешь, что замедляешься.	без рода игрока
+You hit the orc. The orc hits you.	Ты бьёшь орка. Орк бьёт тебя.	склейка пробелом
+<lightgrey>You hit the orc.</lightgrey>	<lightgrey>Ты бьёшь орка.</lightgrey>	теги
+You hit the orc x2	Ты бьёшь орка x2	повтор
+# Реальный вид из буфера: ведущий тег без закрывающего, разделители full_text()
+<lightgrey>You hit the orc.<lightgrey> </lightgrey><lightred>The orc hits you!	<lightgrey>Ты бьёшь орка.<lightgrey> </lightgrey><lightred>Орк бьёт тебя!	склейка из буфера
+<lightgrey>You hit the orc. x2<lightgrey>; </lightgrey><red>The orc dies!	<lightgrey>Ты бьёшь орка. x2<lightgrey>; </lightgrey><red>Орк умирает!	повтор и точка с запятой
+<lightgrey>You hit the orc.<lightgrey> </lightgrey>Zork blorks.	<lightgrey>Ты бьёшь орка.<lightgrey> </lightgrey>Zork blorks.	непереведённая частица не портит соседнюю
+<lightgrey>You hit the <red>orc<lightgrey>.	<lightgrey>Ты бьёшь <red>орка<lightgrey>.	тег внутри захвата
+Sigmund hits you.	Зигмунд бьёт тебя.	имя собственное
+You hit Sigmund!	Ты бьёшь Зигмунда!	имя собственное, винительный
+Jessica is destroyed!	Джессика уничтожена!	уникальный ж.р.
+The Royal Jelly is destroyed!	Королевское желе уничтожено!	артикль в имени, ср.р.
+Something hits you.	Кто-то бьёт тебя.	невидимый противник
+You hit something.	Ты бьёшь кого-то.	невидимый противник, винительный
+The orcs hit you.	The orcs hit you.	нет шаблона: оригинал
+3 orcs is destroyed!	3 орка уничтожены!	множественное согласование
+You hit 3 orcs.	Ты бьёшь 3 орков.	одушевлённые 2-4 в винительном
+You see here 2 daggers.	Здесь лежат 2 кинжала.	глагол во множественном
+You see here 5 orcish daggers.	Здесь лежат 5 орочьих кинжалов.	прилагательное после числа
+You see here 2 orcish daggers.	Здесь лежат 2 орочьих кинжала.	прилагательное после 2-4
+You don't have a potion of curing.	У тебя нет зелья лечения.	родительный при отрицании
+You pick up your orcish plate armour.	Ты подбираешь твой орочий латный доспех.	притяжательное
+You hit your harpy.	Ты бьёшь твою гарпию.	притяжательное ж.р. винительный
+You see here a long sword {my sword}.	Здесь лежит длинный меч {my sword}.	надпись игрока не трогаем
+You hit the frobnicator.	You hit the frobnicator.	неизвестное имя: вся фраза английская
+You hit the orc. Zork blorks.	You hit the orc. Zork blorks.	смешанный русский и английский не собираем
+You kill you!	You kill you!	согласование по роду игрока запрещено
+A +2 long sword of flaming.	Длинный меч пламени +2.	строка целиком имя
+You now have 22 gold pieces (gained 1).	Теперь у тебя 22 золотые монеты (+1).	plur от числа
+# Снято из лога DCSS_RU_LOG настоящей игры 0.35.0 (console)
+You hit the ball python.	Ты бьёшь королевского питона.	реальный лог: прилагательное, винительный
+You closely miss the ball python.	Ты чуть-чуть промахиваешься по королевскому питону.	реальный лог
+The ball python is heavily wounded.	Королевский питон тяжело ранен.	реальный лог
+You block the ball python's attack.	Ты блокируешь атаку королевского питона.	реальный лог: родительный
+You kill the ball python!	Королевский питон убит!	реальный лог: нейтральный род игрока
+Found <lightblue>a green potion<lightgrey>.	Найдено: <lightblue>зелёное зелье<lightgrey>.	реальный лог: тег внутри
+You see here <darkgrey>a hobgoblin corpse<lightgrey>.	You see here <darkgrey>a hobgoblin corpse<lightgrey>.	реальный лог: трупы ещё не разбираются

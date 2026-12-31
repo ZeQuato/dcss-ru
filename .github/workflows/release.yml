@@ -1,0 +1,49 @@
+name: release
+# Тег вида 0.35.0-ru1. Публикует черновик, человек проверяет и открывает его.
+on:
+  push:
+    tags: ["*-ru*"]
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    container: debian:12
+    env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+    steps:
+      - run: |
+          apt-get update
+          apt-get install -y git curl xz-utils ca-certificates build-essential pkg-config gh \
+            libncursesw5-dev bison flex libsqlite3-dev libz-dev python3 python3-yaml \
+            python-is-python3 libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev \
+            libfreetype6-dev libpng-dev
+      - uses: actions/checkout@v4
+      - name: Тег совпадает с upstream.lock
+        run: |
+          . scripts/common.sh
+          test "$GITHUB_REF_NAME" = "$(lock version)-ru$(lock ru_revision)"
+        shell: bash
+      - run: bash scripts/fetch-upstream.sh
+      - run: python3 tools/validate.py --src translations/ru --upstream upstream
+      - run: |
+          for mode in console tiles; do
+            bash scripts/build-linux.sh "$mode"
+            bash scripts/package.sh linux "$mode" "dist/tree-linux-$mode"
+          done
+        shell: bash
+      - run: python3 scripts/smoke.py dist/tree-linux-console/crawl-ref/source/crawl
+      # TODO(team): забрать zip Windows и macOS и бинарники лаунчера из
+      # соответствующих заданий, когда R8, R9 и R12 будут готовы.
+      - name: История версий из прошлого манифеста
+        run: |
+          mkdir -p dist
+          if gh release download --pattern manifest.json --output dist/previous.json; then
+            echo "DCSS_RU_PREVIOUS_MANIFEST=$PWD/dist/previous.json" >> "$GITHUB_ENV"
+          fi
+        shell: bash
+      - run: bash scripts/release.sh
+      - run: gh release create "$GITHUB_REF_NAME" --draft --title "$GITHUB_REF_NAME" --notes-file docs/RELEASE_NOTES.md dist/release/*
+        shell: bash

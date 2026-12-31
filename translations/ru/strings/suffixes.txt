@@ -1,0 +1,58 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/grammar
+%%%%
+flaming
+
+пламени
+%%%%
+freezing
+
+мороза
+%%%%
+draining
+
+иссушения
+%%%%
+venom
+
+яда
+%%%%
+speed
+
+скорости
+%%%%
+protection
+
+защиты
+%%%%
+identify
+
+идентификации
+%%%%
+teleportation
+
+телепортации
+%%%%
+blinking
+
+мерцания
+%%%%
+enchant armour
+
+зачарования брони
+%%%%
+curing
+
+лечения
+%%%%
+heal wounds
+
+исцеления ран
+%%%%
+might
+
+мощи
+%%%%
+flame
+
+огня
+%%%%

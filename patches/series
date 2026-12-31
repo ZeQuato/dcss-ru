@@ -1,0 +1,7 @@
+# Порядок применения; каталог версии берётся из upstream.lock
+0001-engine-build.patch
+0002-message-hook.patch
+0003-ui-text-hook.patch
+0004-menu-hook.patch
+0005-status-hook.patch
+0006-default-language.patch

@@ -1,0 +1,10 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/po
+%%%%
+You feel yourself slow down.
+
+Ты чувствуешь, что замедляешься.
+%%%%
+You now have {0:num} gold pieces (gained {1:num}).
+
+Теперь у тебя {0} {0:plur:золотая монета|золотые монеты|золотых монет} (+{1}).
+%%%%

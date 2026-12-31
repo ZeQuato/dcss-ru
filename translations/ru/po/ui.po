@@ -1,0 +1,104 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: dcss-ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+
+#. src: Health:
+#: crawl-ref/source/output.cc:982
+msgctxt "ui/status"
+msgid "Health:"
+msgstr "Жизнь:"
+
+#. src: HP:
+#: crawl-ref/source/output.cc:982
+msgctxt "ui/status"
+msgid "HP:"
+msgstr "ОЗ:"
+
+#. src: Magic:
+#: crawl-ref/source/output.cc:916
+msgctxt "ui/status"
+msgid "Magic:"
+msgstr "Магия:"
+
+#. src: MP:
+#: crawl-ref/source/output.cc:916
+msgctxt "ui/status"
+msgid "MP:"
+msgstr "ОМ:"
+
+#. src: Place:
+#: crawl-ref/source/output.cc:1652
+msgctxt "ui/status"
+msgid "Place:"
+msgstr "Место:"
+
+#. src: Noise:
+#: crawl-ref/source/output.cc:777
+msgctxt "ui/status"
+msgid "Noise:"
+msgstr "Шум:"
+
+#. src: XL:
+#: crawl-ref/source/output.cc:1600
+msgctxt "ui/status"
+msgid "XL:"
+msgstr "УР:"
+
+#. src: Next:
+#: crawl-ref/source/output.cc:1611
+msgctxt "ui/status"
+msgid "Next:"
+msgstr "След:"
+
+#. src: Time:
+#: crawl-ref/source/output.cc:1699
+msgctxt "ui/status"
+msgid "Time:"
+msgstr "Время"
+
+#. src: Turn:
+#: crawl-ref/source/output.cc:1699
+msgctxt "ui/status"
+msgid "Turn:"
+msgstr "Ход:"
+
+#. src: Gold:
+#: crawl-ref/source/output.cc:872
+msgctxt "ui/status"
+msgid "Gold:"
+msgstr "Злт:"
+
+#. src: manual
+msgctxt "ui/menu"
+msgid "Inventory"
+msgstr "Инвентарь"
+
+#. src: manual
+msgctxt "ui/menu"
+msgid "Hand Weapons"
+msgstr "Оружие"
+
+#. src: manual
+msgctxt "ui/menu"
+msgid "Armour"
+msgstr "Броня"
+
+#. src: manual
+msgctxt "ui/menu"
+msgid "Scrolls"
+msgstr "Свитки"
+
+#. src: manual
+msgctxt "ui/menu"
+msgid "Potions"
+msgstr "Зелья"
+
+#. src: manual
+msgctxt "ui/menu"
+msgid "Help"
+msgstr "Помощь"
+

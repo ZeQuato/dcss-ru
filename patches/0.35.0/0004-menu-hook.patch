@@ -1,0 +1,60 @@
+dcss-ru: перевод пунктов меню, ширина колонок в символах, поиск на двух языках
+
+diff --git a/crawl-ref/source/menu.cc b/crawl-ref/source/menu.cc
+index f45e94f..a00aeb4 100644
+--- a/crawl-ref/source/menu.cc
++++ b/crawl-ref/source/menu.cc
+@@ -27,6 +27,7 @@
+ #include "options.h"
+ #include "player.h"
+ #include "player-save-info.h"
++#include "ru_hooks.h"
+ #include "state.h"
+ #include "stringutil.h"
+ #ifdef USE_TILE
+@@ -348,7 +349,7 @@ void UIMenu::update_item(int index)
+     ASSERT(index < static_cast<int>(m_menu->items.size()));
+     const MenuEntry *me = m_menu->items[index];
+     int colour = m_menu->item_colour(me);
+-    string text = me->get_text();
++    string text = ru::hook_menu_entry(me->get_text());
+ 
+     item_info.resize(m_menu->items.size());
+ 
+@@ -600,7 +601,7 @@ void UIMenu::_render()
+         if (m_menu->get_flags() & MF_ALLOW_FORMATTING)
+         {
+             formatted_string s = formatted_string::parse_string(
+-                me->get_text(), col);
++                ru::hook_menu_entry(me->get_text()), col);
+             // headings always occupy full width
+             if (item_info[i].heading)
+                 s.chop(m_region.width).display();
+@@ -609,7 +610,7 @@ void UIMenu::_render()
+         }
+         else
+         {
+-            string text = me->get_text();
++            string text = ru::hook_menu_entry(me->get_text());
+             // headings always occupy full width
+             if (item_info[i].heading)
+                 text = chop_string(text, m_region.width);
+@@ -781,7 +782,7 @@ int UIMenuPopup::_calc_columns(int mw) const
+     for (size_t i = 0; i < m_menu->items.size(); ++i)
+     {
+         max_entry_text = max(max_entry_text,
+-                static_cast<int>(m_menu->items[i]->get_text().size())
++                strwidth(ru::hook_menu_entry(m_menu->items[i]->get_text()))
+                 + m_menu->m_ui.menu->pad_right);
+     }
+ #endif
+@@ -1612,7 +1613,8 @@ bool Menu::filter_with_regex(const char *re)
+     for (unsigned int i = 0; i < items.size(); ++i)
+     {
+         if (items[i]->level == MEL_ITEM
+-            && tpat.matches(items[i]->get_text()))
++            && (tpat.matches(items[i]->get_text())
++                || tpat.matches(ru::hook_menu_entry(items[i]->get_text()))))
+         {
+             select_index(i);
+             if (flags & MF_SINGLESELECT)

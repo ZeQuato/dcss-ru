@@ -1,0 +1,11 @@
+format 1
+messages messages-combat.txt
+messages messages-items.txt
+messages messages-status.txt
+messages messages-system.txt
+ui ui-menu.txt
+ui ui-status.txt
+nouns nouns.txt
+adjectives adjectives.txt
+suffixes suffixes.txt
+notes notes.txt

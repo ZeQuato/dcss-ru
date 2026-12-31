@@ -1,0 +1,7 @@
+/upstream/
+/dist/
+/reference/
+/engine/build/
+/reports/upgrade-*.md
+__pycache__/
+*.partial

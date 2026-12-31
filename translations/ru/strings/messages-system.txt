@@ -1,0 +1,22 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/po
+%%%%
+--more--
+
+--дальше--
+%%%%
+--more-- Press Space to continue. You can later reread messages with Ctrl-P.
+
+--дальше-- Нажми пробел. Перечитать сообщения можно по Ctrl-P.
+%%%%
+--more-- Press Space or click to continue. You can later reread messages with Ctrl-P.
+
+--дальше-- Нажми пробел или щёлкни. Перечитать сообщения можно по Ctrl-P.
+%%%%
+Unknown command.
+
+Неизвестная команда.
+%%%%
+Save game and exit?
+
+Сохранить игру и выйти?
+%%%%

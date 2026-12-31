@@ -1,0 +1,25 @@
+dcss-ru: перевод текста виджетов ui::Text (описания, справка, меню, смерть)
+
+diff --git a/crawl-ref/source/ui.cc b/crawl-ref/source/ui.cc
+index b36683d..f6cccd2 100644
+--- a/crawl-ref/source/ui.cc
++++ b/crawl-ref/source/ui.cc
+@@ -13,6 +13,7 @@
+ #include "ui.h"
+ #include "cio.h"
+ #include "macro.h"
++#include "ru_hooks.h"
+ #include "state.h"
+ #include "tileweb.h"
+ #include "unicode.h"
+@@ -631,8 +632,9 @@ Text::Text()
+ #endif
+ }
+ 
+-void Text::set_text(const formatted_string &fs)
++void Text::set_text(const formatted_string &english)
+ {
++    const formatted_string fs = ru::hook_ui(english);
+     if (fs == m_text)
+         return;
+     m_text.clear();

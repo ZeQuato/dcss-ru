@@ -1,0 +1,26 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/po
+%%%%
+Inventory
+
+Инвентарь
+%%%%
+Hand Weapons
+
+Оружие
+%%%%
+Armour
+
+Броня
+%%%%
+Scrolls
+
+Свитки
+%%%%
+Potions
+
+Зелья
+%%%%
+Help
+
+Помощь
+%%%%

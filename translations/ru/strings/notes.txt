@@ -1,0 +1,18 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/grammar
+%%%%
+(worn)
+
+(надето)
+%%%%
+(weapon)
+
+(в руке)
+%%%%
+(in hand)
+
+(в руке)
+%%%%
+(quivered)
+
+(наготове)
+%%%%
