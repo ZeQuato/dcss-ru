@@ -732,3 +732,79 @@ You feel stable again.
 
 {0:nom} громогласно ревёт!
 %%%%
+{0} shouts in stereo!
+
+{0:nom} кричит в два голоса!
+%%%%
+{0} gives a hideous shriek!
+
+{0:nom} издаёт жуткий визг!
+%%%%
+{0} bleats!
+
+{0:nom} блеет!
+%%%%
+{0} trumpets!
+
+{0:nom} трубит!
+%%%%
+{0} screeches!
+
+{0:nom} пронзительно кричит!
+%%%%
+{0} buzzes angrily.
+
+{0:nom} злобно жужжит.
+%%%%
+{0} gives a chilling moan.
+
+{0:nom} издаёт леденящий стон.
+%%%%
+{0} gurgles horribly!
+
+{0:nom} жутко булькает!
+%%%%
+{0} gives a loud, deep croak!
+
+{0:nom} громко квакает!
+%%%%
+{0} growls angrily.
+
+{0:nom} злобно рычит.
+%%%%
+{0} squeals angrily.
+
+{0:nom} злобно визжит.
+%%%%
+{0} roars deafeningly!
+
+{0:nom} оглушительно ревёт!
+%%%%
+{0} squeaks loudly.
+
+{0:nom} громко пищит.
+%%%%
+{0} caws.
+
+{0:nom} каркает.
+%%%%
+{0} laughs maniacally.
+
+{0:nom} безумно хохочет.
+%%%%
+{0} turns its malevolent gaze towards you.
+
+{0:nom} обращает к тебе свой злобный взгляд.
+%%%%
+{0} turns his malevolent gaze towards you.
+
+{0:nom} обращает к тебе свой злобный взгляд.
+%%%%
+{0} turns her malevolent gaze towards you.
+
+{0:nom} обращает к тебе свой злобный взгляд.
+%%%%
+{0} turns their malevolent gaze towards you.
+
+{0:nom} обращает к тебе свой злобный взгляд.
+%%%%

@@ -6760,6 +6760,22 @@ msgid "This projectile's minimum attack delay ({0}) is reached at skill level {1
 msgstr "Минимальная задержка атаки этого снаряда ({0:raw}) достигается на {1:raw} уровне навыка."
 
 msgctxt "ui/menu"
+msgid "Your skill: {0}; use (s) to set {1} as a target for {2}."
+msgstr "Твой навык: {0:raw}; нажми (s), чтобы задать цель {1:raw} для «{2:tr}»."
+
+msgctxt "ui/menu"
+msgid "Your (base) skill: {0}; use (s) to set {1} as a target for {2}."
+msgstr "Твой (баз.) навык: {0:raw}; нажми (s), чтобы задать цель {1:raw} для «{2:tr}»."
+
+msgctxt "ui/menu"
+msgid "Your skill: {0}; use <white>(s)</white> to set {1} as a target for {2}."
+msgstr "Твой навык: {0:raw}; нажми <white>(s)</white>, чтобы задать цель {1:raw} для «{2:tr}»."
+
+msgctxt "ui/menu"
+msgid "Your (base) skill: {0}; use <white>(s)</white> to set {1} as a target for {2}."
+msgstr "Твой (баз.) навык: {0:raw}; нажми <white>(s)</white>, чтобы задать цель {1:raw} для «{2:tr}»."
+
+msgctxt "ui/menu"
 msgid "Your skill: {0}"
 msgstr "Твой навык: {0:raw}"
 
@@ -7468,10 +7484,6 @@ msgid "Armour (select all with [)"
 msgstr "Броня (выбрать всё: [)"
 
 msgctxt "ui/describe"
-msgid "Your skill: {0}; use (s) to set {1} as a target for {2}."
-msgstr "Твой навык: {0:raw}; нажми (s), чтобы задать цель {1:raw} для «{2:tr}»."
-
-msgctxt "ui/describe"
 msgid "Damage rating: {0} (Base {1} x {2}% (Str) x {3}% (Skill))."
 msgstr "Рейтинг урона: {0:raw} (база {1:raw} x {2:raw}% (Сил) x {3:raw}% (Навык))."
 
@@ -7724,18 +7736,6 @@ msgid "Dungeon ({0}/{1})"
 msgstr "Подземелье ({0:raw}/{1:raw})"
 
 msgctxt "ui/describe"
-msgid "Your (base) skill: {0}; use (s) to set {1} as a target for {2}."
-msgstr "Твой (баз.) навык: {0:raw}; нажми (s), чтобы задать цель {1:raw} для «{2:raw}»."
-
-msgctxt "ui/describe"
-msgid "Your skill: {0}; use <white>(s)</white> to set {1} as a target for {2}."
-msgstr "Твой навык: {0:raw}; нажми <white>(s)</white>, чтобы задать цель {1:raw} для «{2:raw}»."
-
-msgctxt "ui/describe"
-msgid "Your (base) skill: {0}; use <white>(s)</white> to set {1} as a target for {2}."
-msgstr "Твой (баз.) навык: {0:raw}; нажми <white>(s)</white>, чтобы задать цель {1:raw} для «{2:raw}»."
-
-msgctxt "ui/describe"
 msgid "Wearing a shield would reduce your attack speed with this weapon."
 msgstr "Щит замедлит скорость атаки этим оружием."
 
@@ -7873,11 +7873,11 @@ msgstr "Твоя скрытность уменьшится."
 
 msgctxt "ui/describe"
 msgid "It falls into the '{0}' category."
-msgstr "Относится к категории «{0:raw}»."
+msgstr "Относится к категории «{0:tr}»."
 
 msgctxt "ui/describe"
 msgid "This weapon falls into the '{0}' category."
-msgstr "Это оружие относится к категории «{0:raw}»."
+msgstr "Это оружие относится к категории «{0:tr}»."
 
 msgctxt "ui/describe"
 msgid "It is a one-handed weapon."
@@ -8538,3 +8538,55 @@ msgstr "Стрелковое оружие (перейти: ))"
 msgctxt "ui/menu"
 msgid "Magical Staves (go to first with |)"
 msgstr "Магические посохи (перейти: |)"
+
+msgctxt "ui/menu"
+msgid "Press: ? - help, Q - select action"
+msgstr "Нажми: ? - справка, Q - выбрать действие"
+
+msgctxt "ui/menu"
+msgid "Shift-Dir - straight line"
+msgstr "Shift-Напр. - прямая линия"
+
+msgctxt "ui/menu"
+msgid "Press: ? - help, v - describe, . - travel"
+msgstr "Нажми: ? - справка, v - описание, . - путь"
+
+msgctxt "ui/menu"
+msgid "Talismans     (go to first with %)"
+msgstr "Талисманы     (перейти: %)"
+
+msgctxt "ui/menu"
+msgid "Talismans     (go to first with *)"
+msgstr "Талисманы     (перейти: *)"
+
+msgctxt "ui/describe"
+msgid "Your skills are insufficient to deal any additional fire damage using this staff."
+msgstr "Твоих навыков недостаточно, чтобы наносить доп. урон огнём этим посохом."
+
+msgctxt "ui/describe"
+msgid "Your skills are insufficient to deal any additional cold damage using this staff."
+msgstr "Твоих навыков недостаточно, чтобы наносить доп. урон холодом этим посохом."
+
+msgctxt "ui/describe"
+msgid "Your skills are insufficient to deal any additional poison damage using this staff."
+msgstr "Твоих навыков недостаточно, чтобы наносить доп. урон ядом этим посохом."
+
+msgctxt "ui/describe"
+msgid "Your skills are insufficient to deal any additional negative energy damage using this staff."
+msgstr "Твоих навыков недостаточно, чтобы наносить доп. урон негативной энергией этим посохом."
+
+msgctxt "ui/describe"
+msgid "Your skills are insufficient to deal any additional electrical damage using this staff."
+msgstr "Твоих навыков недостаточно, чтобы наносить доп. урон электричеством этим посохом."
+
+msgctxt "ui/describe"
+msgid "Your skills are insufficient to deal any additional earth damage using this staff."
+msgstr "Твоих навыков недостаточно, чтобы наносить доп. урон землёй этим посохом."
+
+msgctxt "ui/describe"
+msgid "Your skills are insufficient to deal any additional conjuration damage using this staff."
+msgstr "Твоих навыков недостаточно, чтобы наносить доп. урон этим посохом."
+
+msgctxt "ui/describe"
+msgid "Your skills are insufficient to deal any additional alchemy damage using this staff."
+msgstr "Твоих навыков недостаточно, чтобы наносить доп. урон алхимией этим посохом."

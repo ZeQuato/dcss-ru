@@ -2482,3 +2482,79 @@ msgstr "Твоя набожность растёт."
 msgctxt "messages/gods"
 msgid "You feel less pious."
 msgstr "Твоя набожность падает."
+
+msgctxt "messages/combat"
+msgid "{0} shouts in stereo!"
+msgstr "{0:nom} кричит в два голоса!"
+
+msgctxt "messages/combat"
+msgid "{0} gives a hideous shriek!"
+msgstr "{0:nom} издаёт жуткий визг!"
+
+msgctxt "messages/combat"
+msgid "{0} bleats!"
+msgstr "{0:nom} блеет!"
+
+msgctxt "messages/combat"
+msgid "{0} trumpets!"
+msgstr "{0:nom} трубит!"
+
+msgctxt "messages/combat"
+msgid "{0} screeches!"
+msgstr "{0:nom} пронзительно кричит!"
+
+msgctxt "messages/combat"
+msgid "{0} buzzes angrily."
+msgstr "{0:nom} злобно жужжит."
+
+msgctxt "messages/combat"
+msgid "{0} gives a chilling moan."
+msgstr "{0:nom} издаёт леденящий стон."
+
+msgctxt "messages/combat"
+msgid "{0} gurgles horribly!"
+msgstr "{0:nom} жутко булькает!"
+
+msgctxt "messages/combat"
+msgid "{0} gives a loud, deep croak!"
+msgstr "{0:nom} громко квакает!"
+
+msgctxt "messages/combat"
+msgid "{0} growls angrily."
+msgstr "{0:nom} злобно рычит."
+
+msgctxt "messages/combat"
+msgid "{0} squeals angrily."
+msgstr "{0:nom} злобно визжит."
+
+msgctxt "messages/combat"
+msgid "{0} roars deafeningly!"
+msgstr "{0:nom} оглушительно ревёт!"
+
+msgctxt "messages/combat"
+msgid "{0} squeaks loudly."
+msgstr "{0:nom} громко пищит."
+
+msgctxt "messages/combat"
+msgid "{0} caws."
+msgstr "{0:nom} каркает."
+
+msgctxt "messages/combat"
+msgid "{0} laughs maniacally."
+msgstr "{0:nom} безумно хохочет."
+
+msgctxt "messages/combat"
+msgid "{0} turns its malevolent gaze towards you."
+msgstr "{0:nom} обращает к тебе свой злобный взгляд."
+
+msgctxt "messages/combat"
+msgid "{0} turns his malevolent gaze towards you."
+msgstr "{0:nom} обращает к тебе свой злобный взгляд."
+
+msgctxt "messages/combat"
+msgid "{0} turns her malevolent gaze towards you."
+msgstr "{0:nom} обращает к тебе свой злобный взгляд."
+
+msgctxt "messages/combat"
+msgid "{0} turns their malevolent gaze towards you."
+msgstr "{0:nom} обращает к тебе свой злобный взгляд."

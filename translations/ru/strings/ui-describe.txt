@@ -8,10 +8,6 @@ Current attack delay: {0}.
 
 Текущая задержка атаки: {0:raw}.
 %%%%
-Your skill: {0}; use (s) to set {1} as a target for {2}.
-
-Твой навык: {0:raw}; нажми (s), чтобы задать цель {1:raw} для «{2:tr}».
-%%%%
 Damage rating: {0} (Base {1} x {2}% (Str) x {3}% (Skill)).
 
 Рейтинг урона: {0:raw} (база {1:raw} x {2:raw}% (Сил) x {3:raw}% (Навык)).
@@ -51,18 +47,6 @@ HPRegen
 MPRegen
 
 РегМП
-%%%%
-Your (base) skill: {0}; use (s) to set {1} as a target for {2}.
-
-Твой (баз.) навык: {0:raw}; нажми (s), чтобы задать цель {1:raw} для «{2:raw}».
-%%%%
-Your skill: {0}; use <white>(s)</white> to set {1} as a target for {2}.
-
-Твой навык: {0:raw}; нажми <white>(s)</white>, чтобы задать цель {1:raw} для «{2:raw}».
-%%%%
-Your (base) skill: {0}; use <white>(s)</white> to set {1} as a target for {2}.
-
-Твой (баз.) навык: {0:raw}; нажми <white>(s)</white>, чтобы задать цель {1:raw} для «{2:raw}».
 %%%%
 Wearing a shield would reduce your attack speed with this weapon.
 
@@ -202,11 +186,11 @@ Your stealth would decrease.
 %%%%
 It falls into the '{0}' category.
 
-Относится к категории «{0:raw}».
+Относится к категории «{0:tr}».
 %%%%
 This weapon falls into the '{0}' category.
 
-Это оружие относится к категории «{0:raw}».
+Это оружие относится к категории «{0:tr}».
 %%%%
 It is a one-handed weapon.
 
@@ -567,4 +551,36 @@ It is extremely resistant to {0}.
 It is very resistant to {0}.
 
 Высокое сопротивление: {0:raw}.
+%%%%
+Your skills are insufficient to deal any additional fire damage using this staff.
+
+Твоих навыков недостаточно, чтобы наносить доп. урон огнём этим посохом.
+%%%%
+Your skills are insufficient to deal any additional cold damage using this staff.
+
+Твоих навыков недостаточно, чтобы наносить доп. урон холодом этим посохом.
+%%%%
+Your skills are insufficient to deal any additional poison damage using this staff.
+
+Твоих навыков недостаточно, чтобы наносить доп. урон ядом этим посохом.
+%%%%
+Your skills are insufficient to deal any additional negative energy damage using this staff.
+
+Твоих навыков недостаточно, чтобы наносить доп. урон негативной энергией этим посохом.
+%%%%
+Your skills are insufficient to deal any additional electrical damage using this staff.
+
+Твоих навыков недостаточно, чтобы наносить доп. урон электричеством этим посохом.
+%%%%
+Your skills are insufficient to deal any additional earth damage using this staff.
+
+Твоих навыков недостаточно, чтобы наносить доп. урон землёй этим посохом.
+%%%%
+Your skills are insufficient to deal any additional conjuration damage using this staff.
+
+Твоих навыков недостаточно, чтобы наносить доп. урон этим посохом.
+%%%%
+Your skills are insufficient to deal any additional alchemy damage using this staff.
+
+Твоих навыков недостаточно, чтобы наносить доп. урон алхимией этим посохом.
 %%%%

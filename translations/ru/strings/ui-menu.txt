@@ -2808,6 +2808,22 @@ This projectile's minimum attack delay ({0}) is reached at skill level {1}.
 
 Минимальная задержка атаки этого снаряда ({0:raw}) достигается на {1:raw} уровне навыка.
 %%%%
+Your skill: {0}; use (s) to set {1} as a target for {2}.
+
+Твой навык: {0:raw}; нажми (s), чтобы задать цель {1:raw} для «{2:tr}».
+%%%%
+Your (base) skill: {0}; use (s) to set {1} as a target for {2}.
+
+Твой (баз.) навык: {0:raw}; нажми (s), чтобы задать цель {1:raw} для «{2:tr}».
+%%%%
+Your skill: {0}; use <white>(s)</white> to set {1} as a target for {2}.
+
+Твой навык: {0:raw}; нажми <white>(s)</white>, чтобы задать цель {1:raw} для «{2:tr}».
+%%%%
+Your (base) skill: {0}; use <white>(s)</white> to set {1} as a target for {2}.
+
+Твой (баз.) навык: {0:raw}; нажми <white>(s)</white>, чтобы задать цель {1:raw} для «{2:tr}».
+%%%%
 Your skill: {0}
 
 Твой навык: {0:raw}
@@ -4019,4 +4035,24 @@ Ranged Weapons (go to first with ))
 Magical Staves (go to first with |)
 
 Магические посохи (перейти: |)
+%%%%
+Press: ? - help, Q - select action
+
+Нажми: ? - справка, Q - выбрать действие
+%%%%
+Shift-Dir - straight line
+
+Shift-Напр. - прямая линия
+%%%%
+Press: ? - help, v - describe, . - travel
+
+Нажми: ? - справка, v - описание, . - путь
+%%%%
+Talismans     (go to first with %)
+
+Талисманы     (перейти: %)
+%%%%
+Talismans     (go to first with *)
+
+Талисманы     (перейти: *)
 %%%%
