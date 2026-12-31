@@ -131,3 +131,17 @@ sort /tmp/miss.log | cut -f1,2 | uniq -c
 | `release.yml` | тег `*-ru*` | сборка, smoke, черновик релиза |
 
 UNVERIFIED: сами workflow на GitHub не запускались, проверен только синтаксис YAML и команды, которые они вызывают на Linux.
+
+### Эталонные партии (golden-тесты)
+
+Проверка регрессий на фиксированных сидах и сценариях (console 80x24, `language=ru` и `language=en`):
+
+```bash
+python3 scripts/golden.py dist/tree-linux-console/crawl-ref/source/crawl
+```
+
+Обновление эталонов в `tests/golden/` выполняется только явным флагом `--update` после проверки diff:
+
+```bash
+python3 scripts/golden.py dist/tree-linux-console/crawl-ref/source/crawl --update
+```

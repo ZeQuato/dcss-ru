@@ -41,6 +41,8 @@ jobs:
       - run: bash scripts/build-linux.sh ${{ matrix.mode }}
       - if: matrix.mode == 'console'
         run: python3 scripts/smoke.py dist/tree-linux-console/crawl-ref/source/crawl
+      - if: matrix.mode == 'console'
+        run: python3 scripts/golden.py dist/tree-linux-console/crawl-ref/source/crawl
       - run: bash scripts/package.sh linux ${{ matrix.mode }} dist/tree-linux-${{ matrix.mode }}
       - uses: actions/upload-artifact@v4
         with: {name: "game-linux-${{ matrix.mode }}", path: dist/release/*.zip}
