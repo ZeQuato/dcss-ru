@@ -59,3 +59,6 @@ You block the ball python's attack.	Ты блокируешь атаку кор�
 You kill the ball python!	Королевский питон убит!	реальный лог: нейтральный род игрока
 Found <lightblue>a green potion<lightgrey>.	Найдено: <lightblue>зелёное зелье<lightgrey>.	реальный лог: тег внутри
 You see here <darkgrey>a hobgoblin corpse<lightgrey>.	You see here <darkgrey>a hobgoblin corpse<lightgrey>.	реальный лог: трупы ещё не разбираются
+message	You see here <darkgrey>a ball python corpse<lightgrey>.	Здесь лежит <darkgrey>труп королевского питона<lightgrey>.
+message	You see here a <darkgrey>kobold</darkgrey> corpse.	Здесь лежит <darkgrey>труп кобольда</darkgrey>.
+message	You pick up <darkgrey>an orc corpse<lightgrey>.	Ты подбираешь <darkgrey>труп орка<lightgrey>.

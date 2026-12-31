@@ -111,6 +111,15 @@ static void test_translator()
 
     // Приоритет более специфичного шаблона.
     CHECK_EQ(t.message("You hit the orc hard."), string("Ты сильно бьёшь орка."));
+    // Инлайн-теги цвета внутри захватов {0}: падеж и согласование работают, теги на месте.
+    CHECK_EQ(t.message("You hit the <red>orc</red>."),
+             string("Ты бьёшь <red>орка</red>."));
+    CHECK_EQ(t.message("You hit <darkgrey>the orc<lightgrey>."),
+             string("Ты бьёшь <darkgrey>орка<lightgrey>."));
+    CHECK_EQ(t.message("You hit 2 <red>orcs</red>."),
+             string("Ты бьёшь <red>2 орков</red>."));
+    CHECK_EQ(t.message("<red>The moon</red> attacked."),
+             string("<red>Луна</red> напала."));
     CHECK_EQ(t.message("Orcs attacked."), string("Орки напали."));
     CHECK_EQ(t.message("The moon attacked."), string("Луна напала."));
     // Согласование по роду с "you" запрещено.

@@ -101,14 +101,41 @@ bool Translator::Impl::render(Domain d, const Template& t, const Captures& caps,
             continue;
         }
 
-        // "the <red>orc</red>": артикль снаружи тега мешал бы его сохранить.
-        const size_t sp = cap.find(' ');
-        const std::string head = ascii_lower(cap.substr(0, sp));
-        const bool article = sp != std::string::npos
-                             && tag_length(cap, sp + 1)
-                             && (head == "the" || head == "a" || head == "an");
+        // Сохраняем крайние или внутренние цветовые теги внутри {N}:
+        // "<darkgrey>a ball python corpse<lightgrey>", "the <red>orc</red>",
+        // "a <darkgrey>kobold</darkgrey> corpse", "2 <blue>potions</blue>".
         std::string lead, core, tail;
-        peel_tags(article ? cap.substr(sp + 1) : cap, lead, core, tail);
+        peel_tags(cap, lead, core, tail);
+        if (lead.empty())
+        {
+            size_t first_at = std::string::npos, first_len = 0;
+            size_t last_at = std::string::npos, last_len = 0;
+            for (size_t k = 0; k < core.size();)
+            {
+                if (const size_t tl = tag_length(core, k))
+                {
+                    if (first_at == std::string::npos)
+                    {
+                        first_at = k;
+                        first_len = tl;
+                    }
+                    else
+                    {
+                        last_at = k;
+                        last_len = tl;
+                    }
+                    k += tl;
+                }
+                else
+                    ++k;
+            }
+            if (first_at != std::string::npos)
+            {
+                lead = core.substr(first_at, first_len);
+                if (tail.empty() && last_at != std::string::npos)
+                    tail = core.substr(last_at, last_len);
+            }
+        }
         NounPhrase np;
         if (!items.parse(core, np))
             return false;
@@ -398,138 +425,3 @@ std::string Translator::message(const std::string& english) const
                 {
                     at = found;
                     joiner = JOINERS[j];
-                }
-            }
-            if (at == std::string::npos)
-            {
-                out += m->fragment(Domain::Message, english.substr(from));
-                break;
-            }
-            out += m->fragment(Domain::Message,
-                               english.substr(from, at - from)) + joiner;
-            from = at + joiner.size();
-        }
-        return out;
-    });
-}
-
-std::string Translator::ui(const std::string& english) const
-{
-    return m->cached('u', english, [&]()
-    {
-        if (english.find('\n') == std::string::npos)
-            return m->fragment(Domain::Ui, english);
-        // Сначала весь текст целиком, затем построчно.
-        std::string lead, core, tail, out;
-        peel_tags(english, lead, core, tail);
-        bool matched = false;
-        if (m->lookup(Domain::Ui, core, out, matched, 0))
-            return lead + out + tail;
-        out.clear();
-        const std::vector<std::string> lines = split(english, '\n');
-        for (size_t i = 0; i < lines.size(); ++i)
-            out += (i ? "\n" : "") + m->fragment(Domain::Ui, lines[i]);
-        return out;
-    });
-}
-
-std::string Translator::menu_entry(const std::string& english) const
-{
-    // " a - ", " a + ", " a # " после необязательных тегов.
-    size_t at = 0;
-    while (const size_t n = tag_length(english, at))
-        at += n;
-    if (at + 5 < english.size() && english[at] == ' '
-        && english[at + 1] != ' ' && english[at + 2] == ' '
-        && english[at + 4] == ' ')
-    {
-        return english.substr(0, at + 5) + ui(english.substr(at + 5));
-    }
-    return ui(english);
-}
-
-std::string Translator::caption(const std::string& english) const
-{
-    const std::string key = trim(english);
-    std::string out;
-    bool matched = false;
-    if (!m->lookup(Domain::Ui, key, out, matched, 0))
-    {
-        m->miss(Domain::Ui, "nokey", key);
-        return english;
-    }
-    const int want = text_width(english), got = text_width(out);
-    if (got > want)
-    {
-        m->miss(Domain::Ui, "toowide", key);
-        return english;
-    }
-    return out + std::string(want - got, ' ');
-}
-
-std::string Translator::noun(const std::string& english, Case c,
-                             bool plural) const
-{
-    NounPhrase np;
-    if (!m->items.parse(english, np))
-        return "";
-    np.plural = np.plural || plural;
-    return np.form(c);
-}
-
-std::string Translator::item_name(const std::string& english) const
-{
-    const std::string r = noun(english, Case::Nom, false);
-    return r.empty() ? english : r;
-}
-
-// ---------------------------------------------------------------------------
-
-static bool g_active = false;
-
-static Translator& _global()
-{
-    static Translator t;
-    return t;
-}
-
-bool init_from_dir(const std::string& dir)
-{
-    if (const char* log = std::getenv("DCSS_RU_LOG"))
-        _global().set_miss_log(log);
-    return _global().load_dir(dir);
-}
-
-void set_active(bool on) { g_active = on; }
-bool active() { return g_active; }
-
-std::string translate_message(const std::string& s)
-{
-    return g_active ? _global().message(s) : s;
-}
-
-std::string translate_ui(const std::string& s)
-{
-    return g_active ? _global().ui(s) : s;
-}
-
-std::string translate_menu_entry(const std::string& s)
-{
-    return g_active ? _global().menu_entry(s) : s;
-}
-
-std::string translate_caption(const std::string& s)
-{
-    return g_active ? _global().caption(s) : s;
-}
-
-std::string translate_item_name(const std::string& s)
-{
-    return g_active ? _global().item_name(s) : s;
-}
-
-std::string noun_form(const std::string& s, Case c, bool plural)
-{
-    return _global().noun(s, c, plural);
-}
-}

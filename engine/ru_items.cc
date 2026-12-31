@@ -174,6 +174,37 @@ bool ItemNamer::_parse_core(const std::string& text, NounPhrase& out,
         return true;
     }
 
+    // 8. Трупы и скелеты: "a ball python corpse" -> "труп королевского питона".
+    static const struct { const char* suf; const char* base; bool pl; } body_parts[] = {
+        { " corpse", "corpse", false },
+        { " corpses", "corpse", true },
+        { " skeleton", "skeleton", false },
+        { " skeletons", "skeleton", true },
+    };
+    for (int i = 0; i < 4; ++i)
+    {
+        const std::string suf(body_parts[i].suf);
+        if (ends_with(low, suf) && text.size() > suf.size())
+        {
+            bool dummy_pl = false;
+            const Noun* base = m_nouns.find(body_parts[i].base, dummy_pl);
+            NounPhrase mon;
+            if (base && _parse(text.substr(0, text.size() - suf.size()),
+                               mon, depth + 1)
+                && mon.noun.gender != Gender::Player)
+            {
+                const std::string gen = mon.form(Case::Gen);
+                if (!gen.empty())
+                {
+                    out.noun = *base;
+                    out.plural = body_parts[i].pl;
+                    out.suffix = " " + gen + out.suffix;
+                    return true;
+                }
+            }
+        }
+    }
+
     // TODO(team): производные монстры ("orc zombie", "spectral orc"), трупы,
     // руны, именованные артефакты и числа словами ("two scrolls").
     return false;
