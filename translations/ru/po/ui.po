@@ -540,7 +540,7 @@ msgstr "Полубог"
 
 msgctxt "ui/menu"
 msgid "Demonspawn"
-msgstr "Отродье демона"
+msgstr "Полудемон"
 
 msgctxt "ui/menu"
 msgid "Djinni"
@@ -548,7 +548,7 @@ msgstr "Джинн"
 
 msgctxt "ui/menu"
 msgid "Draconian"
-msgstr "Драконианец"
+msgstr "Драконид"
 
 msgctxt "ui/menu"
 msgid "Felid"
@@ -600,7 +600,7 @@ msgstr "Нага"
 
 msgctxt "ui/menu"
 msgid "Octopode"
-msgstr "Осьминог"
+msgstr "Октопод"
 
 msgctxt "ui/menu"
 msgid "Oni"
@@ -1116,7 +1116,7 @@ msgstr "Украшения"
 
 msgctxt "ui/menu"
 msgid "Wands"
-msgstr "Палочки"
+msgstr "Жезлы"
 
 msgctxt "ui/menu"
 msgid "Evocables"

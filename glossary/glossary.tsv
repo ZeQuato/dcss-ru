@@ -26,9 +26,9 @@ Barachi	Барахим	вид	как в upstream ru
 Coglin	Коглин	вид	как в upstream ru
 Deep Elf	Глубинный эльф	вид	
 Demigod	Полубог	вид	как в upstream ru
-Demonspawn	Отродье демона	вид	в upstream Демоническое Отродье, сокращено для меню
+Demonspawn	Полудемон	вид	утверждено Максимсом 31.12
 Djinni	Джинн	вид	как в upstream ru
-Draconian	Драконианец	вид	как в upstream ru
+Draconian	Драконид	вид	утверждено Максимсом 31.12; в upstream species ru Драконианцы
 Felid	Кошка	вид	как в upstream ru
 Formicid	Формицид	вид	как в upstream ru
 Gale Centaur	Штормовой кентавр	вид	как в upstream ru
@@ -40,7 +40,7 @@ Minotaur	Минотавр	вид	как в upstream ru
 Mountain Dwarf	Горный дварф	вид	как в upstream ru
 Mummy	Мумия	вид	как в upstream ru
 Naga	Нага	вид	как в upstream ru
-Octopode	Осьминог	вид	вариант: Октопод
+Octopode	Октопод	вид	утверждено Максимсом 31.12
 Oni	Они	вид	несклоняемое
 Poltergeist	Полтергейст	вид	
 Revenant	Ревант	вид	как в upstream ru
@@ -96,7 +96,7 @@ Hexes	Наговоры	навык	как в upstream ru
 Invocations	Воззвание	навык	как в upstream ru
 Evocations	Магия вещей	навык	сокращено для колонки 15 знаков
 Translocations	Пространство	навык	сокращено для колонки 15 знаков
-wand	жезл	предмет	в upstream также палочка; выбран жезл
+wand	жезл	предмет	утверждено Максимсом 31.12; в upstream ru также палочка
 talisman	талисман	предмет	
 scroll	свиток	предмет	
 potion	зелье	предмет	
@@ -105,3 +105,4 @@ amulet	амулет	предмет
 buckler	баклер	броня	
 kite shield	каплевидный щит	броня	
 tower shield	башенный щит	броня	
+Blink	Скачок	заклинание	утверждено Максимсом 31.12; «Ты совершаешь скачок!»
