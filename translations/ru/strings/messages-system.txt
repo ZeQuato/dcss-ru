@@ -84,10 +84,6 @@ You climb upwards.
 
 Ты поднимаешься вверх.
 %%%%
-You fall into a shaft!
-
-Ты проваливаешься в шахту!
-%%%%
 Done exploring.
 
 Уровень исследован.
@@ -304,23 +300,11 @@ You have escaped!
 
 Тебе удалось выбраться из Подземелья!
 %%%%
-You have escaped with the Orb!
-
-Победа! Тебе удалось выбраться со Сферой Зота!
-%%%%
-You have won!
-
-Победа!
-%%%%
-Rest in Peace...
-
-Покойся с миром...
-%%%%
 You enter the Abyss!
 
 Ты попадаешь в Бездну!
 %%%%
-You enter Pandemonium!
+You enter the halls of Pandemonium!
 
 Ты попадаешь в Пандемониум!
 %%%%
@@ -352,17 +336,9 @@ You can't go down here!
 
 Здесь нельзя спуститься!
 %%%%
-You cannot ascend from here.
+You fall into a shaft and drop {0} floors!
 
-Отсюда нельзя подняться.
-%%%%
-You cannot descend from here.
-
-Отсюда нельзя спуститься.
-%%%%
-You fall through a shaft!
-
-Ты проваливаешься в шахту!
+Ты проваливаешься в шахту и падаешь на {0:raw} этажа ниже!
 %%%%
 You hear a deep rumble.
 
@@ -376,75 +352,47 @@ The portal closes; {0} is severed.
 
 Портал закрывается; {0:nom} отрезан.
 %%%%
-You sense the presence of a nearby portal.
-
-Поблизости ощущается портал.
-%%%%
-A distant portal begins to fade.
-
-Далёкий портал начинает угасать.
-%%%%
-A distant portal vanishes!
-
-Далёкий портал исчезает!
-%%%%
-You feel a ghostly presence.
-
-Ты чувствуешь присутствие призрака.
-%%%%
-There is no door there.
+There isn't anything that you can open there!
 
 Там нет двери.
 %%%%
-You can't close that door.
+There isn't anything that you can close there!
 
 Эту дверь нельзя закрыть.
 %%%%
-You can't open that door.
+The door is shut tight!
 
 Эту дверь нельзя открыть.
 %%%%
-The door is sealed shut!
+That door is sealed shut!
 
 Дверь намертво запечатана!
-%%%%
-You break the seal on the runed door.
-
-Ты снимаешь печать с рунической двери.
 %%%%
 You trigger {0}!
 
 Срабатывает {0:nom}!
 %%%%
-You step onto a teleport trap!
+You enter a teleport trap!
 
 Ты наступаешь на ловушку телепортации!
 %%%%
-You step onto an alarm trap!
-
-Срабатывает сигнальная ловушка!
-%%%%
-You step onto a Zot trap!
+You enter the Zot trap.
 
 Срабатывает ловушка Зота!
 %%%%
-You step onto a dispersal trap!
+You enter a dispersal trap!
 
 Срабатывает ловушка рассеивания!
 %%%%
-You step onto a net trap!
+You trigger a net trap.
 
 Ты попадаешь в сеть-ловушку!
 %%%%
-You step onto a web!
-
-Ты влипаешь в паутину!
-%%%%
-You break free from the web.
+You struggle to detach yourself from the web.
 
 Тебе удаётся вырваться из паутины.
 %%%%
-You break free from the net.
+You struggle against the net.
 
 Тебе удаётся выбраться из сети.
 %%%%
@@ -452,23 +400,427 @@ You are caught in a web!
 
 Ты в паутине!
 %%%%
-You are caught in a net!
+Something launches a net on you.
 
 Ты в сети!
 %%%%
-Could not explore.
-
-Не удалось продолжить исследование.
-%%%%
-Nothing to explore here.
-
-Здесь нечего исследовать.
-%%%%
-You have reached experience level {0}!
+You are now level {0}!
 
 Достигнут {0:raw} уровень опыта!
 %%%%
 Continue anyway?
 
 Всё равно продолжить?
+%%%%
+You are sucked into a shaft and drop {0} floors!
+
+Тебя засасывает в шахту, и ты падаешь на {0:raw} этажа ниже!
+%%%%
+The shaft crumbles and collapses.
+
+Шахта осыпается и обваливается.
+%%%%
+You set off the alarm!
+
+Ты поднимаешь тревогу!
+%%%%
+You become entangled in the net!
+
+Ты запутываешься в сети!
+%%%%
+Welcome to Hell!\nPlease enjoy your stay.
+
+Добро пожаловать в Ад!\nПриятного пребывания.
+%%%%
+An ancient malice corrodes your equipment.
+
+Древняя злоба разъедает твоё снаряжение.
+%%%%
+Your scrolls appear blurry in the acrid smoke.
+
+В едком дыму твои свитки расплываются перед глазами.
+%%%%
+Your potions freeze solid in the terrible cold.
+
+В ужасном холоде твои зелья замерзают насквозь.
+%%%%
+This decaying realm drains your will.
+
+Это гниющее царство истощает твою волю.
+%%%%
+Welcome to the Realm of Zot!
+
+Добро пожаловать во Владения Зота!
+%%%%
+You land on top of a ziggurat so tall you cannot make out the ground.
+
+Ты оказываешься на вершине зиккурата, такого высокого, что земли не видно.
+%%%%
+You enter a labyrinth!
+
+Ты входишь в лабиринт!
+%%%%
+You enter an inter-dimensional bazaar!
+
+Ты входишь на межпространственный базар!
+%%%%
+You enter a treasure trove!
+
+Ты входишь в сокровищницу!
+%%%%
+You enter a sewer!
+
+Ты входишь в канализацию!
+%%%%
+You enter an ossuary!
+
+Ты входишь в оссуарий!
+%%%%
+You enter a bailey!
+
+Ты входишь в бейли!
+%%%%
+You enter a gauntlet!
+
+Ты входишь в гаунтлет!
+%%%%
+You enter an ice cave!
+
+Ты входишь в ледяную пещеру!
+%%%%
+You enter a volcano!
+
+Ты входишь в вулкан!
+%%%%
+You enter a wizard's laboratory!
+
+Ты входишь в лабораторию волшебника!
+%%%%
+You enter a great desolation of salt!
+
+Ты входишь в великую соляную пустошь!
+%%%%
+You enter Okawaru's Arena!
+
+Ты входишь на Арену Окавару!
+%%%%
+You are dragged down into the Crucible of Flesh!
+
+Тебя затягивает вниз, в Горнило Плоти!
+%%%%
+You enter an ornate necropolis!
+
+Ты входишь в богато украшенный некрополь!
+%%%%
+You enter the Vaults' gutter gulch!
+
+Ты входишь в сточную канаву Хранилищ!
+%%%%
+You are whisked away to a strange place.
+
+Тебя уносит в странное место.
+%%%%
+Welcome to {0}!
+
+Добро пожаловать: {0:nom}!
+%%%%
+Now all you have to do is get back out of the dungeon!
+
+Теперь тебе остаётся только выбраться из Подземелья!
+%%%%
+Zot can harm you no longer.
+
+Зот больше не может тебе навредить.
+%%%%
+Escaped with the Orb
+
+Выбрался со Сферой Зота
+%%%%
+Got out of the dungeon alive
+
+Выбрался из Подземелья живым
+%%%%
+You hear the roar of battle.
+
+Ты слышишь гул битвы.
+%%%%
+There is an entrance to a bailey on this level. Hurry and find it before the portal closes forever!
+
+На этом этаже есть вход в бейли. Поспеши найти его, пока портал не закрылся навсегда!
+%%%%
+Hurry and find it before the portal closes forever!
+
+Поспеши найти его, пока портал не закрылся навсегда!
+%%%%
+The portal closes with a thud.
+
+Портал закрывается с глухим стуком.
+%%%%
+{0} has been lowered almost to the ground.
+
+{0:nom} почти опущен до земли.
+%%%%
+You hear a distant snort.
+
+Ты слышишь далёкое фырканье.
+%%%%
+Hark! There is a gateway to a gauntlet on this level. Find the entrance quickly before the gate is sealed!
+
+Слушай! На этом этаже есть врата в гаунтлет. Скорее найди вход, пока врата не запечатаны!
+%%%%
+After a thunderous strike, the drumbeats cease.
+
+После громового удара барабанный бой стихает.
+%%%%
+You hear the hiss of flowing sand.
+
+Ты слышишь шипение сыплющегося песка.
+%%%%
+There is an entrance to an ossuary on this level. Hurry and find it before the portal is buried!
+
+На этом этаже есть вход в оссуарий. Поспеши найти его, пока портал не засыпало!
+%%%%
+The hiss of flowing sand is almost imperceptible now.
+
+Шипение сыплющегося песка теперь почти неслышно.
+%%%%
+The hiss of flowing sand is gone.
+
+Шипение сыплющегося песка стихло.
+%%%%
+You hear the solemn chanting of funerary rites.
+
+Ты слышишь торжественное пение погребальных обрядов.
+%%%%
+There is an entrance to the Necropolis on this level. Hurry and find it before the portal closes!
+
+На этом этаже есть вход в Некрополь. Поспеши найти его, пока портал не закрылся!
+%%%%
+The funeral rites reach a fever pitch!
+
+Погребальные обряды достигают исступления!
+%%%%
+The funeral rites fall silent, and the phantasmal passage disappears!
+
+Погребальные обряды смолкают, и призрачный проход исчезает!
+%%%%
+You hear the sound of rushing water.
+
+Ты слышишь шум бегущей воды.
+%%%%
+There is an entrance to a sewer on this level. Hurry and find it before the portal rusts away!
+
+На этом этаже есть вход в канализацию. Поспеши найти его, пока портал не проржавел!
+%%%%
+You hear the drain falling apart.
+
+Ты слышишь, как сток разваливается.
+%%%%
+The drain falls to bits.
+
+Сток рассыпается.
+%%%%
+You hear coins being counted.
+
+Ты слышишь звон пересчитываемых монет.
+%%%%
+An interdimensional caravan has stopped on this level and set up a bazaar. Hurry and find its entrance before they move on!
+
+На этом этаже остановился межпространственный караван и разбил базар. Поспеши найти вход, пока они не ушли дальше!
+%%%%
+You hear the last, dying notes of the bell.
+
+Ты слышишь последние, замирающие звуки колокола.
+%%%%
+The gate to the bazaar disappears!
+
+Врата базара исчезают!
+%%%%
+You hear a distant wind.
+
+Ты слышишь далёкий ветер.
+%%%%
+There is a portal to the Desolation of Salt on this level. Hurry and find it before the gateway collapses!
+
+На этом этаже есть портал в Соляную пустошь. Поспеши найти его, пока врата не обрушились!
+%%%%
+The wind is rapidly growing quiet.
+
+Ветер быстро стихает.
+%%%%
+The gateway collapses.
+
+Врата обрушиваются.
+%%%%
+You feel an oppressive heat about you.
+
+Тебя окружает гнетущий жар.
+%%%%
+There is an entrance to a volcano on this level. Hurry and find it before the entrance collapses!
+
+На этом этаже есть вход в вулкан. Поспеши найти его, пока вход не обрушился!
+%%%%
+The sound of falling rocks suddenly begins to subside.
+
+Грохот падающих камней внезапно начинает стихать.
+%%%%
+There is a deep roar from within the tunnel. Moments later, a river of lava pours forth, sealing it permanently.
+
+Из глубины туннеля доносится глухой рёв. Через мгновение оттуда вырывается река лавы и навсегда запечатывает его.
+%%%%
+You hear the crackle of arcane power.
+
+Ты слышишь треск тайной силы.
+%%%%
+There is an entrance to a wizard's laboratory on this level! Hurry and find it before the portal closes forever!
+
+На этом этаже есть вход в лабораторию волшебника! Поспеши найти его, пока портал не закрылся навсегда!
+%%%%
+The crackle of the magical portal is almost imperceptible now.
+
+Треск магического портала теперь почти неслышен.
+%%%%
+The flow of magic halts.
+
+Поток магии иссякает.
+%%%%
+You hear the sound of rushing sludge.
+
+Ты слышишь шум бегущей жижи.
+%%%%
+There is an entrance to a gutter gulch on this level. Hurry and find it before the portal rusts away!
+
+На этом этаже есть вход в сточную канаву. Поспеши найти его, пока портал не проржавел!
+%%%%
+The mutagenic drain falls to bits.
+
+Мутагенный сток рассыпается.
+%%%%
+You feel a wave of frost pass over you.
+
+Тебя окатывает волна мороза.
+%%%%
+There is an entrance to an ice cave on this level. Hurry and find it before the portal melts!
+
+На этом этаже есть вход в ледяную пещеру. Поспеши найти его, пока портал не растаял!
+%%%%
+The crackling of melting ice is subsiding rapidly.
+
+Треск тающего льда быстро стихает.
+%%%%
+The archway melts and disappears.
+
+Арка тает и исчезает.
+%%%%
+The walls and floor vibrate strangely for a moment.
+
+Стены и пол на мгновение странно вибрируют.
+%%%%
+{0} disappears!
+
+{0:nom} исчезает!
+%%%%
+{0} vanishes just as you enter it!
+
+{0:nom} исчезает как раз в тот момент, когда ты входишь!
+%%%%
+You hear the {0}creaking of {1}.
+
+Слышен {0:raw}скрип {1:raw}.
+%%%%
+You hear the {0}hiss of {1}.
+
+Слышно {0:raw}шипение {1:raw}.
+%%%%
+You hear the {0}tolling of {1}.
+
+Слышен {0:raw}звон {1:raw}.
+%%%%
+You hear the {0}whistling of {1}.
+
+Слышен {0:raw}свист {1:raw}.
+%%%%
+You hear the {0}rusting of {1}.
+
+Слышно, как {0:raw}ржавеет {1:raw}.
+%%%%
+You hear the {0}rumble of {1}.
+
+Слышен {0:raw}грохот {1:raw}.
+%%%%
+You hear the {0}beating of {1}.
+
+Слышен {0:raw}бой {1:raw}.
+%%%%
+You hear the {0}crackle of {1}.
+
+Слышен {0:raw}треск {1:raw}.
+%%%%
+You hear the {0}crackling of {1}.
+
+Слышен {0:raw}треск {1:raw}.
+%%%%
+You hear the creaking of {0}.
+
+Слышен скрип {0:raw}.
+%%%%
+You hear the hiss of {0}.
+
+Слышно шипение {0:raw}.
+%%%%
+You hear the tolling of {0}.
+
+Слышен звон {0:raw}.
+%%%%
+You hear the whistling of {0}.
+
+Слышен свист {0:raw}.
+%%%%
+You hear the rusting of {0}.
+
+Слышно, как ржавеет {0:raw}.
+%%%%
+You hear the rumble of {0}.
+
+Слышен грохот {0:raw}.
+%%%%
+You hear the beating of {0}.
+
+Слышен бой {0:raw}.
+%%%%
+You hear the crackle of {0}.
+
+Слышен треск {0:raw}.
+%%%%
+You hear the crackling of {0}.
+
+Слышен треск {0:raw}.
+%%%%
+You hear the lone wailing of {0}.
+
+Слышен одинокий плач {0:raw}.
+%%%%
+You hear the small ensemble of {0}.
+
+Слышен небольшой ансамбль {0:raw}.
+%%%%
+You hear the gathering chorus of {0}.
+
+Слышен собирающийся хор {0:raw}.
+%%%%
+You hear the rising multitudes of {0}.
+
+Слышны нарастающие толпы {0:raw}.
+%%%%
+You hear the full choir of {0}.
+
+Слышен полный хор {0:raw}.
+%%%%
+You fall into a shaft and drop {0} floor!
+
+Ты проваливаешься в шахту и падаешь на {0:raw} этаж ниже!
+%%%%
+You are sucked into a shaft and drop {0} floor!
+
+Тебя засасывает в шахту, и ты падаешь на {0:raw} этаж ниже!
 %%%%

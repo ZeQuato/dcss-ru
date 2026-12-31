@@ -304,18 +304,6 @@ You feel a momentary urge to oink.
 
 На миг тебе хочется хрюкнуть.
 %%%%
-You feel your muscles stiffening.
-
-Твои мышцы каменеют.
-%%%%
-Your vision clears.
-
-Зрение проясняется.
-%%%%
-You feel yourself return to normal speed.
-
-Твоя скорость возвращается в норму.
-%%%%
 You feel less vulnerable to poison.
 
 Уязвимость к яду проходит.
@@ -323,12 +311,4 @@ You feel less vulnerable to poison.
 You feel your strength returning.
 
 Сила возвращается к тебе.
-%%%%
-You feel your intelligence returning.
-
-Интеллект возвращается к тебе.
-%%%%
-You feel your dexterity returning.
-
-Ловкость возвращается к тебе.
 %%%%

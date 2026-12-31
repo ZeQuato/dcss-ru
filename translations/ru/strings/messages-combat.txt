@@ -648,10 +648,6 @@ You feel stable again.
 
 {0:nom} немного исцеляется.
 %%%%
-{0} is completely healed.
-
-{0:nom} полностью исцеляется.
-%%%%
 {0} falls asleep!
 
 {0:nom} засыпает!
@@ -676,57 +672,13 @@ You feel stable again.
 
 {0:nom} светится опасно ярко!
 %%%%
-{0} is confused!
-
-{0:nom} в замешательстве!
-%%%%
-{0} is poisoned!
-
-{0:nom} отравлен!
-%%%%
-{0} is more poisoned!
-
-{0:nom} получает новую дозу яда!
-%%%%
-{0} is paralysed!
-
-{0:nom} парализован!
-%%%%
-{0} is petrified!
-
-{0:nom} обращается в камень!
-%%%%
-{0} is blinded!
-
-{0:nom} ослеплён!
-%%%%
-{0} turns to flee!
-
-{0:nom} обращается в бегство!
-%%%%
 {0} goes berserk!
 
 {0:nom} впадает в ярость берсерка!
 %%%%
-{0} blinks!
-
-{0:nom} совершает скачок!
-%%%%
-{0} hisses!
-
-{0:nom} шипит!
-%%%%
 {0} howls!
 
 {0:nom} воет!
-%%%%
-{0} laughs!
-
-{0:nom} смеётся!
-%%%%
-{0} cackles!
-
-{0:nom} хихикает!
 %%%%
 {0} bellows!
 
@@ -807,4 +759,24 @@ You feel stable again.
 {0} turns their malevolent gaze towards you.
 
 {0:nom} обращает к тебе свой злобный взгляд.
+%%%%
+{0} appears confused.
+
+{0:nom} выглядит растерянно.
+%%%%
+{0} becomes paralysed!
+
+{0:nom} оказывается парализован!
+%%%%
+{0} is paralysed.
+
+{0:nom} парализован.
+%%%%
+{0} begins to petrify.
+
+{0:nom} начинает каменеть.
+%%%%
+{0} is blinded.
+
+{0:nom} ослеплён.
 %%%%

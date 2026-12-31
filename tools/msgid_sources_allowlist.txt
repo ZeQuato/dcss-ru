@@ -1,0 +1,892 @@
+# msgid, которые собираются в коде из кусков и потому не лежат в исходниках целиком.
+# Формат: файл<TAB>msgid. Новые ключи сюда не добавлять без проверки по исходникам.
+messages	You punch {0}.
+messages	You kick {0}.
+messages	You slash {0}.
+messages	You miss {0}.
+messages	{0} hits you.
+messages	{0} bites you.
+messages	{0}'s {1} hits you.
+messages	You barely miss {0}.
+messages	You closely miss {0}.
+messages	You headbutt {0}.
+messages	{0} barely misses you.
+messages	{0} closely misses you.
+messages	{0} bites you but does no damage.
+messages	You block {0}'s attack.
+messages	{0} is heavily wounded.
+messages	{0} is nearby!
+messages	You pick up {0} and begin studying.
+messages	Found a staircase leading out of the dungeon.
+messages	There is an open door here.
+messages	As you open the door, it creaks loudly!
+messages	You now have {0:num} gold pieces (gained {1:num}).
+messages	--more-- Press Space to continue. You can later reread messages with Ctrl-P.
+messages	--more-- Press Space or click to continue. You can later reread messages with Ctrl-P.
+messages	You hit {0} but do no damage.
+messages	You headbutt {0} but do no damage.
+messages	{0} hits you but does no damage.
+messages	{0} hits you with {1}.
+messages	{0} hits you with {1} but does no damage.
+messages	{0} misses you with {1}.
+messages	{0} completely misses you.
+messages	You completely miss {0}.
+messages	You impale {0}.
+messages	You stab {0}.
+messages	You pierce {0}.
+messages	You poke {0}.
+messages	You slice {0}.
+messages	You cleave {0}.
+messages	You bash {0}.
+messages	You bludgeon {0}.
+messages	You maul {0}.
+messages	You claw {0}.
+messages	You whip {0}.
+messages	You bite {0}.
+messages	You shoot {0}.
+messages	{0} claws you.
+messages	{0} claws you but does no damage.
+messages	{0} stings you.
+messages	{0} stings you but does no damage.
+messages	{0} kicks you.
+messages	{0} punches you.
+messages	{0} constricts you!
+messages	The helpless {0} fails to defend itself.
+messages	There are monsters nearby!
+messages	{0} wakes up.
+messages	{0} flees!
+messages	{0} is lightly wounded.
+messages	{0} is moderately wounded.
+messages	{0} is severely wounded.
+messages	{0} is almost dead.
+messages	You dodge {0}'s attack.
+messages	You cannot see any targets!
+messages	You hear a distant roar!
+messages	You now have {0} gold pieces.
+messages	You throw {0}.
+messages	You quaff {0}.
+messages	You read {0}.
+messages	You put on {0}.
+messages	You remove {0}.
+messages	You take off {0}.
+messages	You unwield {0}.
+messages	Nothing to pick up.
+messages	You see here {0} corpse.
+messages	You pick up a parchment of {0} and begin reading...
+messages	You add the spell {0} to your library.
+messages	You feel poisoned.
+messages	You feel stronger.
+messages	You feel clever.
+messages	You feel agile.
+messages	You have reached level {0}!
+messages	Your {0} skill increases to level {1}!
+messages	Welcome, {0}.
+messages	Game seed: {0} (custom seed)
+messages	Press <white>?<lightgrey> for a list of commands and other information.
+messages	You open the door.
+messages	You close the door.
+messages	You open the gate.
+messages	You close the gate.
+messages	There is an open gate here.
+messages	There is a closed door here.
+messages	Found a stone staircase leading down.
+messages	Found a stone staircase leading up.
+messages	There is a stone staircase leading down here.
+messages	There is a stone staircase leading up here.
+messages	There is a stone staircase leading out of the dungeon here.
+messages	You climb downwards.
+messages	You climb upwards.
+messages	Partly explored, can't reach some places.
+messages	That's a wall.
+messages	You cannot move there.
+messages	Your headbutt misses {0}.
+messages	Your headbutt hits {0}.
+messages	Your kick misses {0}.
+messages	Your tentacle spike misses {0}.
+messages	Your peck misses {0}.
+messages	Your tail-slap misses {0}.
+messages	Your sting misses {0}.
+messages	Your touch misses {0}.
+messages	Your punch misses {0}.
+messages	Your bite misses {0}.
+messages	Your pseudopods misses {0}.
+messages	Your pseudopods miss {0}.
+messages	Your tentacle-slap misses {0}.
+messages	Your maw misses {0}.
+messages	Your blade misses {0}.
+messages	Your cloak misses {0}.
+messages	Your stinger misses {0}.
+messages	You peck {0}.
+messages	You peck {0} but do no damage.
+messages	You tail-slap {0}.
+messages	You tail-slap {0} but do no damage.
+messages	You sting {0}.
+messages	You sting {0} but do no damage.
+messages	You tentacle-slap {0}.
+messages	You tentacle-slap {0} but do no damage.
+messages	You kick {0} but do no damage.
+messages	You punch {0} but do no damage.
+messages	You bite {0} but do no damage.
+messages	You touch {0}.
+messages	You touch {0} but do no damage.
+messages	You gore {0}.
+messages	You gore {0} but do no damage.
+messages	You slap {0}.
+messages	You slap {0} but do no damage.
+messages	You constrict {0}.
+messages	You constrict {0}!
+messages	You grab {0} with your tentacles!
+messages	You slash {0} but do no damage.
+messages	You impale {0} but do no damage.
+messages	You pierce {0} but do no damage.
+messages	You crush {0} but do no damage.
+messages	You bash {0} but do no damage.
+messages	You claw {0} but do no damage.
+messages	{0} growls!
+messages	{0} buzzes.
+messages	{0} squeaks.
+messages	{0} is confused.
+messages	{0} is slowed.
+messages	{0} is hasted.
+messages	a scroll labelled {0}
+messages	Found two stairs.
+messages	Found three stairs.
+messages	Found an escape hatch in the floor.
+messages	There is an escape hatch in the floor here.
+messages	Found an escape hatch in the ceiling.
+messages	There is an escape hatch in the ceiling here.
+messages	Found a runed door.
+messages	There is a runed door here.
+messages	Found an altar of {0}.
+messages	There is an altar of {0} here.
+messages	You can't see any susceptible monsters within range! (Use <white>Z<lightgrey> to cast anyway.)
+messages	You don't have enough magic to cast that spell.
+messages	You cannot cast spells while berserk!
+messages	You cannot cast spells while silenced!
+messages	You miscast {0}.
+messages	Your spell fizzles.
+messages	You conjure some foxfire!
+messages	Your foxfire dissipates.
+messages	{0} burns {1} but does no damage.
+messages	{0} freezes {1} but does no damage.
+messages	You blink!
+messages	You teleport!
+messages	You feel stable again.
+messages	{0} vanishes in a puff of smoke!
+messages	You feel the power of Trog in you as your rage grows.
+messages	{0} is very pleased with you.
+messages	{0} is most pleased with you.
+messages	{0} is disappointed with you.
+messages	{0} is angry with you!
+messages	{0} has a gift for you!
+messages	You have gained a level of piety!
+messages	You have lost a level of piety.
+messages	You are now a worshipper of {0}.
+messages	You have abandoned {0}!
+messages	{0} forgives you.
+messages	You pray to {0}.
+messages	You are not currently worshipping any god.
+messages	You feel brilliant!
+messages	You feel a little less brilliant now.
+messages	You float gracefully upwards.
+messages	You feel confused!
+messages	You can move again.
+messages	You turn to stone!
+messages	You can see again.
+messages	A profound silence falls around you.
+messages	You can hear again.
+messages	You feel your flesh regenerating.
+messages	You are corroded!
+messages	You feel drained.
+messages	You feel less drained.
+messages	You feel contaminated with residual magic.
+messages	You feel less contaminated.
+messages	You feel more protected.
+messages	You feel sick.
+messages	You feel healthier.
+messages	You feel very weak.
+messages	You feel less weak.
+messages	You don't have enough magic to cast this spell.
+messages	You cannot cast spells while in this form!
+messages	Your spell misfires!
+messages	You feel a surge of power!
+messages	You feel a wild surge of power!
+messages	You add the spells {0} to your library.
+messages	You freeze {0}!
+messages	You freeze {0}!!
+messages	{0} disappears in a puff of smoke!
+messages	The magic dart hits {0}.
+messages	The magic dart hits {0}!
+messages	The magic dart misses {0}.
+messages	The fireball engulfs {0}!
+messages	The fireball engulfs {0}.
+messages	The bolt of lightning hits {0}.
+messages	The bolt of lightning hits {0}!
+messages	The bolt of fire hits {0}.
+messages	The bolt of fire hits {0}!
+messages	The bolt of cold hits {0}.
+messages	The bolt of cold hits {0}!
+messages	The stone arrow hits {0}.
+messages	The stone arrow hits {0}!
+messages	The dart of poison hits {0}.
+messages	The dart of poison hits {0}!
+messages	The zap of electricity hits {0}.
+messages	The zap of electricity hits {0}!
+messages	The searing ray hits {0}.
+messages	The searing ray hits {0}!
+messages	The mystic blast hits {0}.
+messages	The mystic blast hits {0}!
+messages	The {0} misses you.
+messages	You conjure two foxfires.
+messages	You conjure a foxfire.
+messages	You feel your movement speed up.
+messages	A frosty film forms on your skin.
+messages	Welcome, {0}!
+messages	You pray at the altar of {0}.
+messages	You kneel at the altar of {0}.
+messages	You bow before the altar of {0}.
+messages	{0} accepts your worship!
+messages	{0} appreciates your sacrifice.
+messages	{0} is enraged!
+messages	{0} booms: "You will pay for your transgression!"
+messages	You feel the wrath of {0} upon you!
+messages	{0} has forgiven you.
+messages	There is a gift from {0} here.
+messages	You feel guilty.
+messages	You feel yourself calms down.
+messages	You feel Trog's hand upon you.
+messages	You feel more heroic!
+messages	Your heroism fades.
+messages	You feel more nimble!
+messages	Your finesse fades.
+messages	Casting: {0} ({1}; {2:num}% risk of failure)
+messages	Aiming: {0} ({1} risk of failure)
+messages	You feel heavily drained.
+messages	You feel slightly drained.
+messages	As you read {0}, it crumbles to dust.
+messages	Found {0} and {1}.
+messages	Found {0}, {1} and {2}.
+messages	Aiming: {0} ({1}; {2} risk of failure)
+messages	Casting: {0} ({1}; {2} risk of failure)
+messages	Casting: {0} ({1} risk of failure)
+messages	You pick up the {0} rune and feel its power.
+messages	You enter {0}!
+messages	You fall into a shaft and drop {0} floors!
+messages	The portal closes; {0} is severed.
+messages	You trigger {0}!
+messages	You are now level {0}!
+messages	You have identified the last potion.
+messages	You have identified the last scroll.
+messages	You have identified the last ring.
+messages	You have identified the last amulet.
+messages	You have identified the last wand.
+messages	You have identified the last {0}.
+messages	You finish wielding {0}.
+messages	You start putting on your {0}.
+messages	You finish putting on {0}.
+messages	You start removing your {0}.
+messages	You finish removing {0}.
+messages	You stop putting on your {0}.
+messages	You stop removing your {0}.
+messages	You feel very agile all of a sudden.
+messages	You feel agile all of a sudden.
+messages	You feel very buoyant.
+messages	You feel more buoyant.
+messages	You pick up {0} and begin reading...
+messages	You have {0} gold pieces.
+messages	{0} turns its malevolent gaze towards you.
+messages	{0} turns his malevolent gaze towards you.
+messages	{0} turns her malevolent gaze towards you.
+messages	{0} turns their malevolent gaze towards you.
+messages	You are sucked into a shaft and drop {0} floors!
+messages	You start wielding your {0}.
+messages	You stop wielding your {0}.
+messages	You finish unwielding {0}.
+messages	You start unwielding your {0}.
+messages	{0} has been lowered almost to the ground.
+messages	{0} vanishes just as you enter it!
+messages	You hear the {0}creaking of {1}.
+messages	You hear the {0}hiss of {1}.
+messages	You hear the {0}tolling of {1}.
+messages	You hear the {0}whistling of {1}.
+messages	You hear the {0}rusting of {1}.
+messages	You hear the {0}rumble of {1}.
+messages	You hear the {0}beating of {1}.
+messages	You hear the {0}crackle of {1}.
+messages	You hear the {0}crackling of {1}.
+messages	You hear the tolling of {0}.
+messages	You hear the whistling of {0}.
+messages	You hear the rusting of {0}.
+messages	You hear the rumble of {0}.
+messages	You hear the beating of {0}.
+messages	You hear the crackling of {0}.
+messages	You hear the lone wailing of {0}.
+messages	You hear the small ensemble of {0}.
+messages	You hear the gathering chorus of {0}.
+messages	You hear the rising multitudes of {0}.
+messages	You hear the full choir of {0}.
+messages	You fall into a shaft and drop {0} floor!
+messages	You are sucked into a shaft and drop {0} floor!
+ui	Fire: {0}
+ui	Evoke: {0}
+ui	Paws
+ui	Orcish Mines:{0}
+ui	Elven Halls:{0}
+ui	Spider Nest:{0}
+ui	Slime Pits:{0}
+ui	Realm of Zot:{0}
+ui	Gehenna:{0}
+ui	Cocytus:{0}
+ui	Tartarus:{0}
+ui	Ziggurat:{0}
+ui	Wind Mage
+ui	Swordsman
+ui	Axeman
+ui	Spearman
+ui	Striker
+ui	Intermediate
+ui	Welcome, {0}. Please select your species.
+ui	Welcome, {0}.<yellow> Please select your species.
+ui	Welcome, {0}.<yellow> Please select your background.
+ui	Welcome, {0}. Please select your background.
+ui	Welcome, {0}.
+ui	Please select your species.
+ui	Please select your background.
+ui	Random species
+ui	Random background
+ui	Pick background first
+ui	Change species
+ui	({0} apt)
+ui	Select the skills you want to train.
+ui	Evocables
+ui	Wield which item?
+ui	Drop which items?
+ui	Quaff which potion?
+ui	Read which scroll?
+ui	[?] describe selected
+ui	[!] equip|wield|wear
+ui	[tab] equip|unequip
+ui	(go to first with ))
+ui	(go to first with [)
+ui	(go to first with ?)
+ui	(go to first with !)
+ui	[<yellow>?</yellow>] Help
+ui	[<yellow>/</yellow>] <white>auto</white>|<darkgrey>manual</darkgrey> mode
+ui	[<yellow>/</yellow>] <darkgrey>auto</darkgrey>|<white>manual</white> mode
+ui	[<yellow>*</yellow>] <white>useful</white>|<darkgrey>all</darkgrey> skills
+ui	[<yellow>*</yellow>] <darkgrey>useful</darkgrey>|<white>all</white> skills
+ui	[<yellow>_</yellow>] <white>enhanced</white>|<darkgrey>base</darkgrey> level
+ui	[<yellow>_</yellow>] <darkgrey>enhanced</darkgrey>|<white>base</darkgrey> level
+ui	[<yellow>!</yellow>] <white>training</white>|<darkgrey>cost</darkgrey>|<darkgrey>targets
+ui	Skills enhanced by cross-training are in <green>green</green>.
+ui	Hand Weapons   (go to first with <w>)</w><blue>)
+ui	Armour         (go to first with <w>[</w><blue>)
+ui	Gear: {0} gear slots    (Left/Right/Tab to switch category)
+ui	Picks a random species.
+ui	Picks a random background.
+ui	Lets you pick your background first.
+ui	Lets you change your species choice.
+ui	Your spells (cast)
+ui	Your spells (describe)
+ui	Your spells (memorise)
+ui	Your spells (forget)
+ui	Your spells (quiver)
+ui	Your spells (imbue)
+ui	Select a spell to describe
+ui	Select a spell to memorise
+ui	Select a spell to forget
+ui	Select a spell to quiver
+ui	Spells (Cast)
+ui	Spells (Memorise)
+ui	Spells (Describe)
+ui	Spells (Hide)
+ui	Spells (Imbue)
+ui	Spells (Show)
+ui	{0:num} spell levels left
+ui	{0:num} spell level left
+ui	You are a worshipper of {0}.
+ui	Piety*
+ui	Piety**
+ui	Piety***
+ui	Piety****
+ui	Piety*****
+ui	{0:num} MP, Piety
+ui	{0:num} MP, Piety*
+ui	{0:num} MP, Piety**
+ui	{0:num} MP, Piety***
+ui	{0:num} MP, Piety****
+ui	{0:num} MP, Piety*****
+ui	{0:num} MP, Drain
+ui	{0:num} MP, Piety*, Drain
+ui	{0:num} MP, Piety**, Drain
+ui	{0:num} MP, Piety***, Drain
+ui	{0:num} MP, Exhaustion
+ui	{0:num} HP, Piety*
+ui	{0:num} HP, Piety**
+ui	{0:num} HP, Piety***
+ui	{0:num} MP, {1:num} HP
+ui	{0:num} MP, {1:num} HP, Piety*
+ui	{0:num} MP, {1:num} HP, Piety**
+ui	{0:num} MP, Torchlight
+ui	Piety*, Torchlight
+ui	Piety**, Torchlight
+ui	Piety*, Exhaustion
+ui	Piety**, Exhaustion
+ui	Piety***, Exhaustion
+ui	Miscasting this spell causes magic contamination.
+ui	Piety--
+ui	Piety---
+ui	Piety----
+ui	Piety-----
+ui	{0:num} MP, Piety-
+ui	{0:num} MP, Piety--
+ui	{0:num} MP, Piety---
+ui	{0:num} MP, Piety----
+ui	{0:num} MP, Piety-----
+ui	{0:num} MP, Piety-, Drain
+ui	{0:num} MP, Piety--, Drain
+ui	{0:num} MP, Piety---, Drain
+ui	{0:num} HP, Piety-
+ui	{0:num} HP, Piety--
+ui	{0:num} HP, Piety---
+ui	{0:num} MP, {1:num} HP, Piety-
+ui	{0:num} MP, {1:num} HP, Piety--
+ui	Piety-, Exhaustion
+ui	Piety--, Exhaustion
+ui	Piety---, Exhaustion
+ui	Piety-, Torchlight
+ui	Piety--, Torchlight
+ui	You can go berserk at will.
+ui	You can call upon Trog for regeneration and willpower.
+ui	You can call in reinforcements.
+ui	You can gain great but temporary skills.
+ui	You can speed up your combat.
+ui	You can enter into single combat with a foe.
+ui	You can unleash Makhleb's destructive might.
+ui	You can summon an infernal servant of Makhleb.
+ui	You can call upon Sif Muna for magical energy.
+ui	You can freely open your mind to new spells.
+ui	You can call upon Sif Muna to cast any spell from your library.
+ui	You can recite Zin's Axioms of Law.
+ui	You can call upon Zin for vitalisation.
+ui	You can call upon Zin to imprison the lawless.
+ui	You can call upon Zin to create a sanctuary.
+ui	You can donate money to Zin.
+ui	You can call upon the Shining One for a divine shield.
+ui	You can channel blasts of cleansing flame.
+ui	You can summon a divine warrior.
+ui	You can bring forth the wretched and dying.
+ui	You can invoke the sign of ruin.
+ui	You can light the black torch and reap souls in Yredelemnul's name.
+ui	You can recall your undead harvest.
+ui	You can hurl gouts of umbral torchlight.
+ui	You can bind living souls.
+ui	You can engulf your surroundings in Yredelemnul's grip.
+ui	You can choose one out of three cards.
+ui	You can deal four cards at a time.
+ui	You can stack five cards from your decks.
+ui	You can purify yourself.
+ui	You can attempt to pacify hostile creatures.
+ui	You can provide healing for yourself.
+ui	You can comfort your suffering allies.
+ui	You can call upon Elyvilon for divine vigour.
+ui	You can depart the Abyss.
+ui	You can banish your foes.
+ui	You can corrupt the fabric of space.
+ui	You can gate yourself to the Abyss.
+ui	You can smite your foes.
+ui	You can recall your apostles.
+ui	You can rally a vengeful horde.
+ui	You can call acidic ooze from nearby walls.
+ui	You can turn your foes to slime.
+ui	You can encircle yourself with summoned briar patches.
+ui	You can grow a ballistomycete.
+ui	You can transform dungeon walls and trees into plant allies.
+ui	You can grow an oklob plant.
+ui	You can bend time to slow others.
+ui	You can warp the flow of time around you.
+ui	You can inflict damage on those overly hasty.
+ui	You can step out of the flow of time.
+ui	You can mislead enemies by swapping places with your shadow.
+ui	You can unleash an enemy's spells as if they were a marionette.
+ui	You can surround yourself with impenetrable night.
+ui	You can purchase blessings with gold.
+ui	You can fund merchants seeking to open stores in the dungeon.
+ui	You can bribe branches to halt enemies' attacks and recruit allies.
+ui	You can call upon nature to destroy your foes.
+ui	You can give life to nearby clouds.
+ui	You can call upon nature's wrath in a wide area around you.
+ui	You can heal your body and restore your magic.
+ui	You can gather your power into a mighty leap.
+ui	You can wreak a terrible wrath on your foes.
+ui	You can stomp with the beat.
+ui	You can pass through a line of other dancers.
+ui	You can merge with and destroy a victim.
+ui	You can recall your ancestor.
+ui	You can remember your ancestor's identity.
+ui	You can swap creatures with your ancestor.
+ui	You can heal and protect your ancestor.
+ui	You can perform airborne attacks.
+ui	You can briefly move at supernatural speeds.
+ui	You can summon a storm of heavenly clouds to empower your attacks.
+ui	This spell would have no effect right now because you can't see any hostile targets that would be affected.
+ui	This spell would have no effect right now because you can't cast spells right now.
+ui	the Fighter
+ui	the Slayer
+ui	the Cutter
+ui	the Slicer
+ui	the Swashbuckler
+ui	the Cutthroat
+ui	the Politician
+ui	the Slasher
+ui	the Carver
+ui	the Fencer
+ui	the Swordmaster
+ui	the Chopper
+ui	the Cleaver
+ui	the Severer
+ui	the Axe Maniac
+ui	the Cudgeller
+ui	the Basher
+ui	the Bludgeoner
+ui	the Shatterer
+ui	the Skullcrusher
+ui	the Poker
+ui	the Spear-Bearer
+ui	the Impaler
+ui	the Phalangite
+ui	the Twirler
+ui	the Cruncher
+ui	the Stickfighter
+ui	the Pulveriser
+ui	the Chief of Staff
+ui	the Shooter
+ui	the Skirmisher
+ui	the Crack Shot
+ui	the Chucker
+ui	the Thrower
+ui	the Deadly Accurate
+ui	the Hawkeye
+ui	the Covered
+ui	the Protected
+ui	the Impregnable
+ui	the Invulnerable
+ui	the Ducker
+ui	the Nimble
+ui	the Spry
+ui	the Acrobat
+ui	the Intangible
+ui	the Covert
+ui	the Imperceptible
+ui	the Ninja
+ui	the Shield-Bearer
+ui	the Blocker
+ui	the Peltast
+ui	the Hoplite
+ui	the Ruffian
+ui	the Grappler
+ui	the Brawler
+ui	the Wrestler
+ui	the Insei
+ui	the Martial Artist
+ui	the Black Belt
+ui	the Sensei
+ui	the Grand Master
+ui	the Scratcher
+ui	the Gouger
+ui	the Ripper
+ui	the Eviscerator
+ui	the Sabretooth
+ui	the Thaumaturge
+ui	the Eclecticist
+ui	the Sorcerer
+ui	the Archmage
+ui	the Conjurer
+ui	the Devastator
+ui	the Ruinous
+ui	the Annihilator
+ui	the Vexing
+ui	the Bewitcher
+ui	the Maledictor
+ui	the Spellbinder
+ui	the Caller
+ui	the Summoner
+ui	the Convoker
+ui	the Worldbinder
+ui	the Planerender
+ui	the Grave Robber
+ui	the Reanimator
+ui	the Necromancer
+ui	the Thanatomancer
+ui	the Grasshopper
+ui	the Blinker
+ui	the Portalist
+ui	the Fabricator
+ui	the Siegecrafter
+ui	the Architect of Ages
+ui	the Firebug
+ui	the Scorcher
+ui	the Pyromancer
+ui	the Infernalist
+ui	the Chiller
+ui	the Frost Mage
+ui	the Gelid
+ui	the Cryomancer
+ui	the Englaciator
+ui	the Gusty
+ui	the Zephyrmancer
+ui	the Stormcaller
+ui	the Meteorologist
+ui	the Digger
+ui	the Geomancer
+ui	the Earth Mage
+ui	the Metallomancer
+ui	the Petrodigitator
+ui	the Apothecary
+ui	the Toxicologist
+ui	the Hermetic
+ui	the Quintessent
+ui	the Unbeliever
+ui	the Agnostic
+ui	the Dissident
+ui	the Heretic
+ui	the Apostate
+ui	the Prestidigitator
+ui	the Fetichist
+ui	the Evocator
+ui	the Ex Machina
+ui	the Changeling
+ui	the Metamorph
+ui	the Talismancer
+ui	the Protean
+ui	Corr ({0})
+ui	Shield ({0})
+ui	Flay ({0})
+ui	Lupine
+ui	Inkwell
+ui	With your current stats and equipment, training {0} to {1} would reduce your failure rate to {2}. This would take about {3} XLs.
+ui	With your current stats and equipment, training {0} to {1} would reduce your failure rate to {2}. This would take less than 0.1 XLs.
+ui	You can sustain at most one creature summoned by this spell.
+ui	You can sustain at most {0} creatures summoned by this spell.
+ui	You aren't experienced enough to cast this spell.
+ui	You aren't experienced enough to memorise this spell.
+ui	Base accuracy: {0}  Base damage: {1}  Base attack delay: {2}
+ui	Your skill: {0}; use (s) to set {1} as a target for {2}.
+ui	Your (base) skill: {0}; use (s) to set {1} as a target for {2}.
+ui	Your skill: {0}; use <white>(s)</white> to set {1} as a target for {2}.
+ui	Your (base) skill: {0}; use <white>(s)</white> to set {1} as a target for {2}.
+ui	Your skill: {0}
+ui	At 100% training you would reach {0} in about {1} XLs.
+ui	At 100% training you would reach {0} in less than 0.1 XLs.
+ui	It cannot be enchanted.
+ui	If you take off this armour:
+ui	If you put on this armour:
+ui	If you wear this armour:
+ui	Your EV would remain unchanged.
+ui	Your EV would change from {0} to {1}.
+ui	Your AC would change from {0} to {1}.
+ui	Your SH would change from {0} to {1}.
+ui	Menu/colouring prefixes: {0}
+ui	Stash search prefixes: {0}
+ui	(t)ake off, (d)rop, (=)adjust, or (i)nscribe.
+ui	(u)nwield, (d)rop, (=)adjust, (s)kill target, or (i)nscribe.
+ui	(w)ield, (d)rop, (=)adjust, or (i)nscribe.
+ui	(w)ield, (d)rop, (=)adjust, (s)kill target, or (i)nscribe.
+ui	(W)ear, (d)rop, (=)adjust, or (i)nscribe.
+ui	(q)uaff, (d)rop, (=)adjust, or (i)nscribe.
+ui	(r)ead, (d)rop, (=)adjust, or (i)nscribe.
+ui	(e)voke, (d)rop, (=)adjust, or (i)nscribe.
+ui	(P)ut on, (d)rop, (=)adjust, or (i)nscribe.
+ui	(R)emove, (d)rop, (=)adjust, or (i)nscribe.
+ui	(f)ire, (Q)uiver, (d)rop, (=)adjust, or (i)nscribe.
+ui	(e)quip, (d)rop, (=)adjust, or (i)nscribe.
+ui	(e)quip, (d)rop, (=)adjust, (s)kill target, or (i)nscribe.
+ui	(u)nequip, (d)rop, (=)adjust, or (i)nscribe.
+ui	Identify which item? (\ to view known items)
+ui	Take off which item?
+ui	Quaff which item?
+ui	Drop which item?
+ui	Fire/use which item?
+ui	Unarmed (current attack)
+ui	- - Unarmed (current attack)
+ui	[!] equip|wield|wear  [tab] equip|unequip
+ui	[!] training|cost|targets
+ui	Scrolls       (select first with ?)
+ui	Potions       (select first with !)
+ui	Hand Weapons  (select first with ))
+ui	Armour        (select first with [)
+ui	Jewellery     (select first with =)
+ui	Wands         (select first with /)
+ui	Magical Staves (select first with |)
+ui	Talismans     (select first with %)
+ui	Evocables     (select first with }})
+ui	Missiles      (select first with ()
+ui	%: no passive effects
+ui	@: no status effects
+ui	(no boots)
+ui	(no amulet)
+ui	(no offhand)
+ui	(no gloves)
+ui	(no cloak)
+ui	(no helmet)
+ui	(no armour)
+ui	(no ring)
+ui	(no weapon)
+ui	MPRegen {0}/turn
+ui	HPRegen {0}/turn
+ui	[L-Click] Wield ({0})
+ui	[L-Click] Unwield ({0})
+ui	[L-Click] Wear ({0})
+ui	[L-Click] Take off ({0})
+ui	[L-Click] Put on ({0})
+ui	[L-Click] Remove ({0})
+ui	[L-Click] Quaff ({0})
+ui	[L-Click] Read ({0})
+ui	[L-Click] Evoke ({0})
+ui	[L-Click] Drop ({0})
+ui	[L-Click] Fire ({0})
+ui	[L-Click] Quiver ({0})
+ui	[L-Click] Equip ({0})
+ui	[L-Click] Unequip ({0})
+ui	[<w>?</w>] describe selected
+ui	At current training ({0}%) you reach {1} in about {2} XLs.
+ui	Current attack delay: {0}.
+ui	[!] equip|wield|wear [tab] equip|unequip
+ui	Armour        (select all with [)
+ui	Weapons       (select all with ))
+ui	Missiles      (select all with ()
+ui	Jewellery     (select all with =)
+ui	Wands         (select all with /)
+ui	Scrolls       (select all with ?)
+ui	Potions       (select all with !)
+ui	Talismans     (select all with *)
+ui	Books         (select all with :)
+ui	Staves        (select all with |)
+ui	Evocables     (select all with }})
+ui	Armour (select all with [)
+ui	Damage rating: {0} (Base {1} x {2}% (Str) x {3}% (Skill)).
+ui	Your {0} slightly slows your attacks with this weapon.
+ui	Drop what? (Left/Right/Tab to switch category) {0}/{1} gear slots (_ for help)
+ui	Hand Weapons   (select all with ))
+ui	Armour         (select all with [)
+ui	Missiles       (select all with ()
+ui	Jewellery      (select all with =)
+ui	Wands          (select all with /)
+ui	Scrolls        (select all with ?)
+ui	Potions        (select all with !)
+ui	Talismans      (select all with *)
+ui	Books          (select all with :)
+ui	Staves         (select all with |)
+ui	Evocables      (select all with }})
+ui	(no barding)
+ui	(weapon unavailable)
+ui	(offhand unavailable)
+ui	(body armour unavailable)
+ui	(cloak unavailable)
+ui	(helmet unavailable)
+ui	(gloves unavailable)
+ui	(boots unavailable)
+ui	(amulet unavailable)
+ui	(ring unavailable)
+ui	(barding unavailable)
+ui	[offhand occupied]
+ui	[helmet occupied]
+ui	[gloves occupied]
+ui	[boots occupied]
+ui	Branches: (press G to reach them and ?/b for more information)
+ui	Altars: (press _ to reach them and ?/g for information about gods)
+ui	Shops: (press $ to reach them - yellow denotes antique shop)
+ui	Dungeon ({0}/{1})
+ui	Wearing a shield would reduce your attack speed with this weapon.
+ui	If you switch to wielding this staff:
+ui	If you switch to wielding this weapon:
+ui	If you switch to wearing this armour:
+ui	If you switch to wearing this shield:
+ui	If you switch to wearing this amulet:
+ui	If you switch to wearing this orb:
+ui	If you take off this shield:
+ui	If you unwield this weapon:
+ui	If you unwield this staff:
+ui	Your attack delay would increase by {0} ({1} -> {2}).
+ui	Your attack delay would decrease by {0} ({1} -> {2}).
+ui	Your attack delay would remain unchanged.
+ui	Your AC would increase by {0} ({1} -> {2}).
+ui	Your AC would decrease by {0} ({1} -> {2}).
+ui	Your EV would increase by {0} ({1} -> {2}).
+ui	Your EV would decrease by {0} ({1} -> {2}).
+ui	Your SH would increase by {0} ({1} -> {2}).
+ui	Your SH would decrease by {0} ({1} -> {2}).
+ui	It falls into the '{0}' category.
+ui	This weapon falls into the '{0}' category.
+ui	It is a one-handed weapon.
+ui	It is a two-handed weapon.
+ui	It hits all enemies adjacent to the wielder, dealing less damage to those not targeted.
+ui	You found it on level {0} of {1}.
+ui	You found it in {0}.
+ui	You bought it in a shop on level {0} of {1}.
+ui	{0} gifted it to you {1}.
+ui	You acquired it on level {0} of {1}.
+ui	It increases the power of your {0} spells.
+ui	It greatly protects you from fire.
+ui	It renders you almost immune to fire.
+ui	It makes you vulnerable to fire.
+ui	It greatly protects you from cold.
+ui	It renders you almost immune to cold.
+ui	It makes you vulnerable to cold.
+ui	It protects you from negative energy.
+ui	It greatly protects you from negative energy.
+ui	It increases your willpower.
+ui	It greatly increases your willpower.
+ui	It decreases your willpower.
+ui	It makes you more stealthy.
+ui	It makes you much more stealthy.
+ui	It makes you less stealthy.
+ui	It is immune to {0}.
+ui	It is very resistant to {0}.
+ui	O/C    : Open/Close door
+ui	[Up|Down] select  [Esc] exit
+ui	[Up|Down] select [Esc] exit
+ui	[<w>!</w>] equip|wield|wear  [<w>tab</w>] equip|unequip
+ui	[<w>!</w>] equip|wield|wear [<w>tab</w>] equip|unequip
+ui	Armour (go to first with [)
+ui	Missiles (go to first with ()
+ui	Jewellery (go to first with =)
+ui	Wands (go to first with /)
+ui	Scrolls (go to first with ?)
+ui	Potions (go to first with !)
+ui	Books (go to first with :)
+ui	Hand Weapons (go to first with ))
+ui	Ranged Weapons (go to first with ))
+ui	Magical Staves (go to first with |)
+ui	Press: ? - help, Q - select action
+ui	Talismans     (go to first with %)
+ui	Talismans     (go to first with *)
+ui	Your skills are insufficient to deal any additional fire damage using this staff.
+ui	Your skills are insufficient to deal any additional cold damage using this staff.
+ui	Your skills are insufficient to deal any additional poison damage using this staff.
+ui	Your skills are insufficient to deal any additional pain damage using this staff.
+ui	Your skills are insufficient to deal any additional elec damage using this staff.
+ui	Your skills are insufficient to deal any additional earth damage using this staff.
+ui	Your skills are insufficient to deal any additional energy damage using this staff.
+ui	If you take off this amulet:
+ui	If you remove this ring:
+ui	Your AC would remain unchanged.
+ui	Your SH would remain unchanged.
+ui	(no body armour)
+ui-newgame	Picks a random recommended background based on your current species choice.
+ui-newgame	Picks a random recommended species based on your current background choice.
+ui-newgame	Lets you change your background choice.
+ui-newgame	Lets you pick your species first.
+ui-newgame	Hello, welcome to Dungeon Crawl Stone Soup {0}!
+ui-newgame	You have a choice of lessons:
+ui-newgame	You have a choice of maps:
+ui-newgame	[ctrl-p]</white> view rc file information and log (<red>Errors during initialization!</red>)
+ui-newgame	Dungeon Crawl Help: Manual
+ui-newgame	Dungeon Crawl Help: Aptitudes
+ui-newgame	Dungeon Crawl Help: Quickstart
+ui-newgame	Dungeon Crawl Help: Macros
+ui-newgame	Dungeon Crawl Help: Options
+ui-newgame	Dungeon Crawl Help: Tiles
+ui-newgame	Dungeon Crawl Help: Key help
+ui-newgame	Change background
+ui-newgame	Pick species first

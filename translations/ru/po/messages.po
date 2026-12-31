@@ -613,10 +613,6 @@ msgid "You climb upwards."
 msgstr "Ты поднимаешься вверх."
 
 msgctxt "messages/system"
-msgid "You fall into a shaft!"
-msgstr "Ты проваливаешься в шахту!"
-
-msgctxt "messages/system"
 msgid "Done exploring."
 msgstr "Уровень исследован."
 
@@ -1812,7 +1808,6 @@ msgctxt "messages/magic"
 msgid "extremely dangerous"
 msgstr "крайне опасно"
 
-
 msgctxt "messages/magic"
 msgid "mildly dangerous"
 msgstr "слегка опасно"
@@ -1893,11 +1888,9 @@ msgctxt "messages/magic"
 msgid "Aiming: {0} ({1}; {2} risk of failure)"
 msgstr "Прицел: {0:tr} ({1:tr}; риск срыва {2:raw})"
 
-
 msgctxt "messages/magic"
 msgid "Casting: {0} ({1}; {2} risk of failure)"
 msgstr "Чтение: {0:tr} ({1:tr}; риск срыва {2:raw})"
-
 
 msgctxt "messages/magic"
 msgid "Casting: {0} ({1} risk of failure)"
@@ -1932,23 +1925,11 @@ msgid "You have escaped!"
 msgstr "Тебе удалось выбраться из Подземелья!"
 
 msgctxt "messages/system"
-msgid "You have escaped with the Orb!"
-msgstr "Победа! Тебе удалось выбраться со Сферой Зота!"
-
-msgctxt "messages/system"
-msgid "You have won!"
-msgstr "Победа!"
-
-msgctxt "messages/system"
-msgid "Rest in Peace..."
-msgstr "Покойся с миром..."
-
-msgctxt "messages/system"
 msgid "You enter the Abyss!"
 msgstr "Ты попадаешь в Бездну!"
 
 msgctxt "messages/system"
-msgid "You enter Pandemonium!"
+msgid "You enter the halls of Pandemonium!"
 msgstr "Ты попадаешь в Пандемониум!"
 
 msgctxt "messages/system"
@@ -1980,16 +1961,8 @@ msgid "You can't go down here!"
 msgstr "Здесь нельзя спуститься!"
 
 msgctxt "messages/system"
-msgid "You cannot ascend from here."
-msgstr "Отсюда нельзя подняться."
-
-msgctxt "messages/system"
-msgid "You cannot descend from here."
-msgstr "Отсюда нельзя спуститься."
-
-msgctxt "messages/system"
-msgid "You fall through a shaft!"
-msgstr "Ты проваливаешься в шахту!"
+msgid "You fall into a shaft and drop {0} floors!"
+msgstr "Ты проваливаешься в шахту и падаешь на {0:raw} этажа ниже!"
 
 msgctxt "messages/system"
 msgid "You hear a deep rumble."
@@ -2004,75 +1977,47 @@ msgid "The portal closes; {0} is severed."
 msgstr "Портал закрывается; {0:nom} отрезан."
 
 msgctxt "messages/system"
-msgid "You sense the presence of a nearby portal."
-msgstr "Поблизости ощущается портал."
-
-msgctxt "messages/system"
-msgid "A distant portal begins to fade."
-msgstr "Далёкий портал начинает угасать."
-
-msgctxt "messages/system"
-msgid "A distant portal vanishes!"
-msgstr "Далёкий портал исчезает!"
-
-msgctxt "messages/system"
-msgid "You feel a ghostly presence."
-msgstr "Ты чувствуешь присутствие призрака."
-
-msgctxt "messages/system"
-msgid "There is no door there."
+msgid "There isn't anything that you can open there!"
 msgstr "Там нет двери."
 
 msgctxt "messages/system"
-msgid "You can't close that door."
+msgid "There isn't anything that you can close there!"
 msgstr "Эту дверь нельзя закрыть."
 
 msgctxt "messages/system"
-msgid "You can't open that door."
+msgid "The door is shut tight!"
 msgstr "Эту дверь нельзя открыть."
 
 msgctxt "messages/system"
-msgid "The door is sealed shut!"
+msgid "That door is sealed shut!"
 msgstr "Дверь намертво запечатана!"
-
-msgctxt "messages/system"
-msgid "You break the seal on the runed door."
-msgstr "Ты снимаешь печать с рунической двери."
 
 msgctxt "messages/system"
 msgid "You trigger {0}!"
 msgstr "Срабатывает {0:nom}!"
 
 msgctxt "messages/system"
-msgid "You step onto a teleport trap!"
+msgid "You enter a teleport trap!"
 msgstr "Ты наступаешь на ловушку телепортации!"
 
 msgctxt "messages/system"
-msgid "You step onto an alarm trap!"
-msgstr "Срабатывает сигнальная ловушка!"
-
-msgctxt "messages/system"
-msgid "You step onto a Zot trap!"
+msgid "You enter the Zot trap."
 msgstr "Срабатывает ловушка Зота!"
 
 msgctxt "messages/system"
-msgid "You step onto a dispersal trap!"
+msgid "You enter a dispersal trap!"
 msgstr "Срабатывает ловушка рассеивания!"
 
 msgctxt "messages/system"
-msgid "You step onto a net trap!"
+msgid "You trigger a net trap."
 msgstr "Ты попадаешь в сеть-ловушку!"
 
 msgctxt "messages/system"
-msgid "You step onto a web!"
-msgstr "Ты влипаешь в паутину!"
-
-msgctxt "messages/system"
-msgid "You break free from the web."
+msgid "You struggle to detach yourself from the web."
 msgstr "Тебе удаётся вырваться из паутины."
 
 msgctxt "messages/system"
-msgid "You break free from the net."
+msgid "You struggle against the net."
 msgstr "Тебе удаётся выбраться из сети."
 
 msgctxt "messages/system"
@@ -2080,19 +2025,11 @@ msgid "You are caught in a web!"
 msgstr "Ты в паутине!"
 
 msgctxt "messages/system"
-msgid "You are caught in a net!"
+msgid "Something launches a net on you."
 msgstr "Ты в сети!"
 
 msgctxt "messages/system"
-msgid "Could not explore."
-msgstr "Не удалось продолжить исследование."
-
-msgctxt "messages/system"
-msgid "Nothing to explore here."
-msgstr "Здесь нечего исследовать."
-
-msgctxt "messages/system"
-msgid "You have reached experience level {0}!"
+msgid "You are now level {0}!"
 msgstr "Достигнут {0:raw} уровень опыта!"
 
 msgctxt "messages/system"
@@ -2136,7 +2073,7 @@ msgid "You aren't carrying any wands."
 msgstr "У тебя нет жезлов."
 
 msgctxt "messages/items"
-msgid "You aren't carrying any evocables."
+msgid "You aren't carrying any items that you can evoke."
 msgstr "У тебя нет активируемых предметов."
 
 msgctxt "messages/items"
@@ -2144,11 +2081,11 @@ msgid "You aren't carrying any weapons."
 msgstr "У тебя нет оружия."
 
 msgctxt "messages/items"
-msgid "You aren't carrying any armour."
+msgid "You aren't carrying any wearable armour."
 msgstr "У тебя нет брони."
 
 msgctxt "messages/items"
-msgid "You aren't carrying any jewellery."
+msgid "You aren't carrying any pieces of jewellery."
 msgstr "У тебя нет бижутерии."
 
 msgctxt "messages/items"
@@ -2156,27 +2093,23 @@ msgid "You aren't carrying anything."
 msgstr "Твой инвентарь пуст."
 
 msgctxt "messages/items"
-msgid "You aren't carrying any items that can be equipped."
+msgid "You aren't carrying anything that can be equipped."
 msgstr "У тебя нет предметов, которые можно надеть."
 
 msgctxt "messages/items"
-msgid "You aren't wearing any armour."
+msgid "You aren't wearing any pieces of armour."
 msgstr "На тебе нет брони."
 
 msgctxt "messages/items"
-msgid "You aren't wearing any jewellery."
+msgid "You aren't wearing any rings, amulets, or talismans."
 msgstr "На тебе нет бижутерии."
 
 msgctxt "messages/items"
-msgid "You aren't wielding anything."
-msgstr "У тебя ничего нет в руках."
-
-msgctxt "messages/items"
-msgid "You wield {0}."
+msgid "You finish wielding {0}."
 msgstr "Ты берёшь в руки {0:acc}."
 
 msgctxt "messages/items"
-msgid "You start putting on {0}."
+msgid "You start putting on your {0}."
 msgstr "Ты начинаешь надевать {0:acc}."
 
 msgctxt "messages/items"
@@ -2184,19 +2117,19 @@ msgid "You finish putting on {0}."
 msgstr "Ты надеваешь {0:acc}."
 
 msgctxt "messages/items"
-msgid "You start taking off {0}."
+msgid "You start removing your {0}."
 msgstr "Ты начинаешь снимать {0:acc}."
 
 msgctxt "messages/items"
-msgid "You finish taking off {0}."
+msgid "You finish removing {0}."
 msgstr "Ты снимаешь {0:acc}."
 
 msgctxt "messages/items"
-msgid "You stop putting on {0}."
+msgid "You stop putting on your {0}."
 msgstr "Ты перестаёшь надевать {0:acc}."
 
 msgctxt "messages/items"
-msgid "You stop taking off {0}."
+msgid "You stop removing your {0}."
 msgstr "Ты перестаёшь снимать {0:acc}."
 
 msgctxt "messages/items"
@@ -2204,16 +2137,8 @@ msgid "You feel a rush of knowledge."
 msgstr "Тебя охватывает прилив знаний."
 
 msgctxt "messages/items"
-msgid "You feel your health recovering."
-msgstr "Твоё здоровье восстанавливается."
-
-msgctxt "messages/items"
-msgid "You feel your magical power returning."
+msgid "You feel your power returning."
 msgstr "Твоя мана возвращается."
-
-msgctxt "messages/items"
-msgid "Magic surges through your body!"
-msgstr "Магия наполняет твоё тело!"
 
 msgctxt "messages/items"
 msgid "You feel very mighty all of a sudden."
@@ -2226,10 +2151,6 @@ msgstr "Тебя внезапно охватывает удивительная 
 msgctxt "messages/items"
 msgid "You feel agile all of a sudden."
 msgstr "Тебя внезапно охватывает ловкость."
-
-msgctxt "messages/items"
-msgid "You feel a surge of divine vigour."
-msgstr "Тебя наполняет божественная стойкость."
 
 msgctxt "messages/items"
 msgid "Your surroundings suddenly seem different."
@@ -2288,10 +2209,6 @@ msgid "{0} is healed somewhat."
 msgstr "{0:nom} немного исцеляется."
 
 msgctxt "messages/combat"
-msgid "{0} is completely healed."
-msgstr "{0:nom} полностью исцеляется."
-
-msgctxt "messages/combat"
 msgid "{0} falls asleep!"
 msgstr "{0:nom} засыпает!"
 
@@ -2316,56 +2233,12 @@ msgid "{0} glows dangerously bright."
 msgstr "{0:nom} светится опасно ярко!"
 
 msgctxt "messages/combat"
-msgid "{0} is confused!"
-msgstr "{0:nom} в замешательстве!"
-
-msgctxt "messages/combat"
-msgid "{0} is poisoned!"
-msgstr "{0:nom} отравлен!"
-
-msgctxt "messages/combat"
-msgid "{0} is more poisoned!"
-msgstr "{0:nom} получает новую дозу яда!"
-
-msgctxt "messages/combat"
-msgid "{0} is paralysed!"
-msgstr "{0:nom} парализован!"
-
-msgctxt "messages/combat"
-msgid "{0} is petrified!"
-msgstr "{0:nom} обращается в камень!"
-
-msgctxt "messages/combat"
-msgid "{0} is blinded!"
-msgstr "{0:nom} ослеплён!"
-
-msgctxt "messages/combat"
-msgid "{0} turns to flee!"
-msgstr "{0:nom} обращается в бегство!"
-
-msgctxt "messages/combat"
 msgid "{0} goes berserk!"
 msgstr "{0:nom} впадает в ярость берсерка!"
 
 msgctxt "messages/combat"
-msgid "{0} blinks!"
-msgstr "{0:nom} совершает скачок!"
-
-msgctxt "messages/combat"
-msgid "{0} hisses!"
-msgstr "{0:nom} шипит!"
-
-msgctxt "messages/combat"
 msgid "{0} howls!"
 msgstr "{0:nom} воет!"
-
-msgctxt "messages/combat"
-msgid "{0} laughs!"
-msgstr "{0:nom} смеётся!"
-
-msgctxt "messages/combat"
-msgid "{0} cackles!"
-msgstr "{0:nom} хихикает!"
 
 msgctxt "messages/combat"
 msgid "{0} bellows!"
@@ -2448,36 +2321,12 @@ msgid "You feel a momentary urge to oink."
 msgstr "На миг тебе хочется хрюкнуть."
 
 msgctxt "messages/status"
-msgid "You feel your muscles stiffening."
-msgstr "Твои мышцы каменеют."
-
-msgctxt "messages/status"
-msgid "Your vision clears."
-msgstr "Зрение проясняется."
-
-msgctxt "messages/status"
-msgid "You feel yourself return to normal speed."
-msgstr "Твоя скорость возвращается в норму."
-
-msgctxt "messages/status"
 msgid "You feel less vulnerable to poison."
 msgstr "Уязвимость к яду проходит."
 
 msgctxt "messages/status"
 msgid "You feel your strength returning."
 msgstr "Сила возвращается к тебе."
-
-msgctxt "messages/status"
-msgid "You feel your intelligence returning."
-msgstr "Интеллект возвращается к тебе."
-
-msgctxt "messages/status"
-msgid "You feel your dexterity returning."
-msgstr "Ловкость возвращается к тебе."
-
-msgctxt "messages/gods"
-msgid "You feel more pious."
-msgstr "Твоя набожность растёт."
 
 msgctxt "messages/gods"
 msgid "You feel less pious."
@@ -2558,3 +2407,451 @@ msgstr "{0:nom} обращает к тебе свой злобный взгля�
 msgctxt "messages/combat"
 msgid "{0} turns their malevolent gaze towards you."
 msgstr "{0:nom} обращает к тебе свой злобный взгляд."
+
+msgctxt "messages/system"
+msgid "You are sucked into a shaft and drop {0} floors!"
+msgstr "Тебя засасывает в шахту, и ты падаешь на {0:raw} этажа ниже!"
+
+msgctxt "messages/system"
+msgid "The shaft crumbles and collapses."
+msgstr "Шахта осыпается и обваливается."
+
+msgctxt "messages/system"
+msgid "You set off the alarm!"
+msgstr "Ты поднимаешь тревогу!"
+
+msgctxt "messages/system"
+msgid "You become entangled in the net!"
+msgstr "Ты запутываешься в сети!"
+
+msgctxt "messages/combat"
+msgid "{0} appears confused."
+msgstr "{0:nom} выглядит растерянно."
+
+msgctxt "messages/combat"
+msgid "{0} becomes paralysed!"
+msgstr "{0:nom} оказывается парализован!"
+
+msgctxt "messages/combat"
+msgid "{0} is paralysed."
+msgstr "{0:nom} парализован."
+
+msgctxt "messages/combat"
+msgid "{0} begins to petrify."
+msgstr "{0:nom} начинает каменеть."
+
+msgctxt "messages/combat"
+msgid "{0} is blinded."
+msgstr "{0:nom} ослеплён."
+
+msgctxt "messages/items"
+msgid "You start wielding your {0}."
+msgstr "Ты начинаешь брать в руки {0:acc}."
+
+msgctxt "messages/items"
+msgid "You stop wielding your {0}."
+msgstr "Ты перестаёшь брать в руки {0:acc}."
+
+msgctxt "messages/items"
+msgid "You finish unwielding {0}."
+msgstr "Ты убираешь {0:acc}."
+
+msgctxt "messages/items"
+msgid "You start unwielding your {0}."
+msgstr "Ты начинаешь убирать {0:acc}."
+
+msgctxt "messages/system"
+msgid "Welcome to Hell!\nPlease enjoy your stay."
+msgstr "Добро пожаловать в Ад!\nПриятного пребывания."
+
+msgctxt "messages/system"
+msgid "An ancient malice corrodes your equipment."
+msgstr "Древняя злоба разъедает твоё снаряжение."
+
+msgctxt "messages/system"
+msgid "Your scrolls appear blurry in the acrid smoke."
+msgstr "В едком дыму твои свитки расплываются перед глазами."
+
+msgctxt "messages/system"
+msgid "Your potions freeze solid in the terrible cold."
+msgstr "В ужасном холоде твои зелья замерзают насквозь."
+
+msgctxt "messages/system"
+msgid "This decaying realm drains your will."
+msgstr "Это гниющее царство истощает твою волю."
+
+msgctxt "messages/system"
+msgid "Welcome to the Realm of Zot!"
+msgstr "Добро пожаловать во Владения Зота!"
+
+msgctxt "messages/system"
+msgid "You land on top of a ziggurat so tall you cannot make out the ground."
+msgstr "Ты оказываешься на вершине зиккурата, такого высокого, что земли не видно."
+
+msgctxt "messages/system"
+msgid "You enter a labyrinth!"
+msgstr "Ты входишь в лабиринт!"
+
+msgctxt "messages/system"
+msgid "You enter an inter-dimensional bazaar!"
+msgstr "Ты входишь на межпространственный базар!"
+
+msgctxt "messages/system"
+msgid "You enter a treasure trove!"
+msgstr "Ты входишь в сокровищницу!"
+
+msgctxt "messages/system"
+msgid "You enter a sewer!"
+msgstr "Ты входишь в канализацию!"
+
+msgctxt "messages/system"
+msgid "You enter an ossuary!"
+msgstr "Ты входишь в оссуарий!"
+
+msgctxt "messages/system"
+msgid "You enter a bailey!"
+msgstr "Ты входишь в бейли!"
+
+msgctxt "messages/system"
+msgid "You enter a gauntlet!"
+msgstr "Ты входишь в гаунтлет!"
+
+msgctxt "messages/system"
+msgid "You enter an ice cave!"
+msgstr "Ты входишь в ледяную пещеру!"
+
+msgctxt "messages/system"
+msgid "You enter a volcano!"
+msgstr "Ты входишь в вулкан!"
+
+msgctxt "messages/system"
+msgid "You enter a wizard's laboratory!"
+msgstr "Ты входишь в лабораторию волшебника!"
+
+msgctxt "messages/system"
+msgid "You enter a great desolation of salt!"
+msgstr "Ты входишь в великую соляную пустошь!"
+
+msgctxt "messages/system"
+msgid "You enter Okawaru's Arena!"
+msgstr "Ты входишь на Арену Окавару!"
+
+msgctxt "messages/system"
+msgid "You are dragged down into the Crucible of Flesh!"
+msgstr "Тебя затягивает вниз, в Горнило Плоти!"
+
+msgctxt "messages/system"
+msgid "You enter an ornate necropolis!"
+msgstr "Ты входишь в богато украшенный некрополь!"
+
+msgctxt "messages/system"
+msgid "You enter the Vaults' gutter gulch!"
+msgstr "Ты входишь в сточную канаву Хранилищ!"
+
+msgctxt "messages/system"
+msgid "You are whisked away to a strange place."
+msgstr "Тебя уносит в странное место."
+
+msgctxt "messages/system"
+msgid "Welcome to {0}!"
+msgstr "Добро пожаловать: {0:nom}!"
+
+msgctxt "messages/system"
+msgid "Now all you have to do is get back out of the dungeon!"
+msgstr "Теперь тебе остаётся только выбраться из Подземелья!"
+
+msgctxt "messages/system"
+msgid "Zot can harm you no longer."
+msgstr "Зот больше не может тебе навредить."
+
+msgctxt "messages/system"
+msgid "Escaped with the Orb"
+msgstr "Выбрался со Сферой Зота"
+
+msgctxt "messages/system"
+msgid "Got out of the dungeon alive"
+msgstr "Выбрался из Подземелья живым"
+
+msgctxt "messages/system"
+msgid "You hear the roar of battle."
+msgstr "Ты слышишь гул битвы."
+
+msgctxt "messages/system"
+msgid "There is an entrance to a bailey on this level. Hurry and find it before the portal closes forever!"
+msgstr "На этом этаже есть вход в бейли. Поспеши найти его, пока портал не закрылся навсегда!"
+
+msgctxt "messages/system"
+msgid "Hurry and find it before the portal closes forever!"
+msgstr "Поспеши найти его, пока портал не закрылся навсегда!"
+
+msgctxt "messages/system"
+msgid "The portal closes with a thud."
+msgstr "Портал закрывается с глухим стуком."
+
+msgctxt "messages/system"
+msgid "{0} has been lowered almost to the ground."
+msgstr "{0:nom} почти опущен до земли."
+
+msgctxt "messages/system"
+msgid "You hear a distant snort."
+msgstr "Ты слышишь далёкое фырканье."
+
+msgctxt "messages/system"
+msgid "Hark! There is a gateway to a gauntlet on this level. Find the entrance quickly before the gate is sealed!"
+msgstr "Слушай! На этом этаже есть врата в гаунтлет. Скорее найди вход, пока врата не запечатаны!"
+
+msgctxt "messages/system"
+msgid "After a thunderous strike, the drumbeats cease."
+msgstr "После громового удара барабанный бой стихает."
+
+msgctxt "messages/system"
+msgid "You hear the hiss of flowing sand."
+msgstr "Ты слышишь шипение сыплющегося песка."
+
+msgctxt "messages/system"
+msgid "There is an entrance to an ossuary on this level. Hurry and find it before the portal is buried!"
+msgstr "На этом этаже есть вход в оссуарий. Поспеши найти его, пока портал не засыпало!"
+
+msgctxt "messages/system"
+msgid "The hiss of flowing sand is almost imperceptible now."
+msgstr "Шипение сыплющегося песка теперь почти неслышно."
+
+msgctxt "messages/system"
+msgid "The hiss of flowing sand is gone."
+msgstr "Шипение сыплющегося песка стихло."
+
+msgctxt "messages/system"
+msgid "You hear the solemn chanting of funerary rites."
+msgstr "Ты слышишь торжественное пение погребальных обрядов."
+
+msgctxt "messages/system"
+msgid "There is an entrance to the Necropolis on this level. Hurry and find it before the portal closes!"
+msgstr "На этом этаже есть вход в Некрополь. Поспеши найти его, пока портал не закрылся!"
+
+msgctxt "messages/system"
+msgid "The funeral rites reach a fever pitch!"
+msgstr "Погребальные обряды достигают исступления!"
+
+msgctxt "messages/system"
+msgid "The funeral rites fall silent, and the phantasmal passage disappears!"
+msgstr "Погребальные обряды смолкают, и призрачный проход исчезает!"
+
+msgctxt "messages/system"
+msgid "You hear the sound of rushing water."
+msgstr "Ты слышишь шум бегущей воды."
+
+msgctxt "messages/system"
+msgid "There is an entrance to a sewer on this level. Hurry and find it before the portal rusts away!"
+msgstr "На этом этаже есть вход в канализацию. Поспеши найти его, пока портал не проржавел!"
+
+msgctxt "messages/system"
+msgid "You hear the drain falling apart."
+msgstr "Ты слышишь, как сток разваливается."
+
+msgctxt "messages/system"
+msgid "The drain falls to bits."
+msgstr "Сток рассыпается."
+
+msgctxt "messages/system"
+msgid "You hear coins being counted."
+msgstr "Ты слышишь звон пересчитываемых монет."
+
+msgctxt "messages/system"
+msgid "An interdimensional caravan has stopped on this level and set up a bazaar. Hurry and find its entrance before they move on!"
+msgstr "На этом этаже остановился межпространственный караван и разбил базар. Поспеши найти вход, пока они не ушли дальше!"
+
+msgctxt "messages/system"
+msgid "You hear the last, dying notes of the bell."
+msgstr "Ты слышишь последние, замирающие звуки колокола."
+
+msgctxt "messages/system"
+msgid "The gate to the bazaar disappears!"
+msgstr "Врата базара исчезают!"
+
+msgctxt "messages/system"
+msgid "You hear a distant wind."
+msgstr "Ты слышишь далёкий ветер."
+
+msgctxt "messages/system"
+msgid "There is a portal to the Desolation of Salt on this level. Hurry and find it before the gateway collapses!"
+msgstr "На этом этаже есть портал в Соляную пустошь. Поспеши найти его, пока врата не обрушились!"
+
+msgctxt "messages/system"
+msgid "The wind is rapidly growing quiet."
+msgstr "Ветер быстро стихает."
+
+msgctxt "messages/system"
+msgid "The gateway collapses."
+msgstr "Врата обрушиваются."
+
+msgctxt "messages/system"
+msgid "You feel an oppressive heat about you."
+msgstr "Тебя окружает гнетущий жар."
+
+msgctxt "messages/system"
+msgid "There is an entrance to a volcano on this level. Hurry and find it before the entrance collapses!"
+msgstr "На этом этаже есть вход в вулкан. Поспеши найти его, пока вход не обрушился!"
+
+msgctxt "messages/system"
+msgid "The sound of falling rocks suddenly begins to subside."
+msgstr "Грохот падающих камней внезапно начинает стихать."
+
+msgctxt "messages/system"
+msgid "There is a deep roar from within the tunnel. Moments later, a river of lava pours forth, sealing it permanently."
+msgstr "Из глубины туннеля доносится глухой рёв. Через мгновение оттуда вырывается река лавы и навсегда запечатывает его."
+
+msgctxt "messages/system"
+msgid "You hear the crackle of arcane power."
+msgstr "Ты слышишь треск тайной силы."
+
+msgctxt "messages/system"
+msgid "There is an entrance to a wizard's laboratory on this level! Hurry and find it before the portal closes forever!"
+msgstr "На этом этаже есть вход в лабораторию волшебника! Поспеши найти его, пока портал не закрылся навсегда!"
+
+msgctxt "messages/system"
+msgid "The crackle of the magical portal is almost imperceptible now."
+msgstr "Треск магического портала теперь почти неслышен."
+
+msgctxt "messages/system"
+msgid "The flow of magic halts."
+msgstr "Поток магии иссякает."
+
+msgctxt "messages/system"
+msgid "You hear the sound of rushing sludge."
+msgstr "Ты слышишь шум бегущей жижи."
+
+msgctxt "messages/system"
+msgid "There is an entrance to a gutter gulch on this level. Hurry and find it before the portal rusts away!"
+msgstr "На этом этаже есть вход в сточную канаву. Поспеши найти его, пока портал не проржавел!"
+
+msgctxt "messages/system"
+msgid "The mutagenic drain falls to bits."
+msgstr "Мутагенный сток рассыпается."
+
+msgctxt "messages/system"
+msgid "You feel a wave of frost pass over you."
+msgstr "Тебя окатывает волна мороза."
+
+msgctxt "messages/system"
+msgid "There is an entrance to an ice cave on this level. Hurry and find it before the portal melts!"
+msgstr "На этом этаже есть вход в ледяную пещеру. Поспеши найти его, пока портал не растаял!"
+
+msgctxt "messages/system"
+msgid "The crackling of melting ice is subsiding rapidly."
+msgstr "Треск тающего льда быстро стихает."
+
+msgctxt "messages/system"
+msgid "The archway melts and disappears."
+msgstr "Арка тает и исчезает."
+
+msgctxt "messages/system"
+msgid "The walls and floor vibrate strangely for a moment."
+msgstr "Стены и пол на мгновение странно вибрируют."
+
+msgctxt "messages/system"
+msgid "{0} disappears!"
+msgstr "{0:nom} исчезает!"
+
+msgctxt "messages/system"
+msgid "{0} vanishes just as you enter it!"
+msgstr "{0:nom} исчезает как раз в тот момент, когда ты входишь!"
+
+msgctxt "messages/system"
+msgid "You hear the {0}creaking of {1}."
+msgstr "Слышен {0:raw}скрип {1:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the {0}hiss of {1}."
+msgstr "Слышно {0:raw}шипение {1:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the {0}tolling of {1}."
+msgstr "Слышен {0:raw}звон {1:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the {0}whistling of {1}."
+msgstr "Слышен {0:raw}свист {1:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the {0}rusting of {1}."
+msgstr "Слышно, как {0:raw}ржавеет {1:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the {0}rumble of {1}."
+msgstr "Слышен {0:raw}грохот {1:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the {0}beating of {1}."
+msgstr "Слышен {0:raw}бой {1:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the {0}crackle of {1}."
+msgstr "Слышен {0:raw}треск {1:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the {0}crackling of {1}."
+msgstr "Слышен {0:raw}треск {1:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the creaking of {0}."
+msgstr "Слышен скрип {0:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the hiss of {0}."
+msgstr "Слышно шипение {0:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the tolling of {0}."
+msgstr "Слышен звон {0:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the whistling of {0}."
+msgstr "Слышен свист {0:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the rusting of {0}."
+msgstr "Слышно, как ржавеет {0:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the rumble of {0}."
+msgstr "Слышен грохот {0:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the beating of {0}."
+msgstr "Слышен бой {0:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the crackle of {0}."
+msgstr "Слышен треск {0:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the crackling of {0}."
+msgstr "Слышен треск {0:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the lone wailing of {0}."
+msgstr "Слышен одинокий плач {0:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the small ensemble of {0}."
+msgstr "Слышен небольшой ансамбль {0:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the gathering chorus of {0}."
+msgstr "Слышен собирающийся хор {0:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the rising multitudes of {0}."
+msgstr "Слышны нарастающие толпы {0:raw}."
+
+msgctxt "messages/system"
+msgid "You hear the full choir of {0}."
+msgstr "Слышен полный хор {0:raw}."
+
+msgctxt "messages/system"
+msgid "You fall into a shaft and drop {0} floor!"
+msgstr "Ты проваливаешься в шахту и падаешь на {0:raw} этаж ниже!"
+
+msgctxt "messages/system"
+msgid "You are sucked into a shaft and drop {0} floor!"
+msgstr "Тебя засасывает в шахту, и ты падаешь на {0:raw} этаж ниже!"

@@ -52,10 +52,6 @@ Wearing a shield would reduce your attack speed with this weapon.
 
 Щит замедлит скорость атаки этим оружием.
 %%%%
-Wearing a shield does not reduce your attack speed with this weapon.
-
-Щит не замедляет скорость атаки этим оружием.
-%%%%
 Your skills are insufficient to deal any additional {0} damage using this staff.
 
 Твоих навыков недостаточно для дополнительного урона ({0:raw}) этим посохом.
@@ -80,57 +76,17 @@ If you switch to wearing this shield:
 
 Если надеть этот щит:
 %%%%
-If you switch to wearing this cloak:
-
-Если надеть этот плащ:
-%%%%
-If you switch to wearing this helmet:
-
-Если надеть этот шлем:
-%%%%
-If you switch to wearing this hat:
-
-Если надеть эту шляпу:
-%%%%
-If you switch to wearing this pair of gloves:
-
-Если надеть эти перчатки:
-%%%%
-If you switch to wearing this pair of boots:
-
-Если надеть эти сапоги:
-%%%%
-If you switch to wearing this ring:
-
-Если надеть это кольцо:
-%%%%
 If you switch to wearing this amulet:
 
 Если надеть этот амулет:
-%%%%
-If you switch to wearing this talisman:
-
-Если надеть этот талисман:
 %%%%
 If you switch to wearing this orb:
 
 Если взять эту сферу:
 %%%%
-If you remove this armour:
-
-Если снять эту броню:
-%%%%
-If you remove this shield:
+If you take off this shield:
 
 Если снять этот щит:
-%%%%
-If you remove this ring:
-
-Если снять это кольцо:
-%%%%
-If you remove this amulet:
-
-Если снять этот амулет:
 %%%%
 If you unwield this weapon:
 
@@ -148,9 +104,9 @@ Your attack delay would decrease by {0} ({1} -> {2}).
 
 Задержка атаки уменьшится на {0:raw} ({1:raw} -> {2:raw}).
 %%%%
-Your attack delay would not change ({0}).
+Your attack delay would remain unchanged.
 
-Задержка атаки не изменится ({0:raw}).
+Задержка атаки не изменится.
 %%%%
 Your AC would increase by {0} ({1} -> {2}).
 
@@ -176,14 +132,6 @@ Your SH would decrease by {0} ({1} -> {2}).
 
 Твой SH уменьшится на {0:raw} ({1:raw} -> {2:raw}).
 %%%%
-Your stealth would increase.
-
-Твоя скрытность вырастет.
-%%%%
-Your stealth would decrease.
-
-Твоя скрытность уменьшится.
-%%%%
 It falls into the '{0}' category.
 
 Относится к категории «{0:tr}».
@@ -204,10 +152,6 @@ It hits all enemies adjacent to the wielder, dealing less damage to those not ta
 
 Бьёт всех врагов вокруг владельца, нанося меньший урон нецелевым.
 %%%%
-It can be used to attack enemies up to two tiles away.
-
-Позволяет бить врагов на расстоянии до двух клеток.
-%%%%
 You found it on level {0} of {1}.
 
 Найдено на {0:raw} этаже ({1:raw}).
@@ -220,13 +164,13 @@ You bought it in a shop on level {0} of {1}.
 
 Куплено в лавке на {0:raw} этаже ({1:raw}).
 %%%%
-You started the game with it.
+Original Equipment
 
 Было у тебя с начала игры.
 %%%%
-It was a gift from {0}.
+{0} gifted it to you {1}.
 
-Дар божества: {0:raw}.
+{0:raw} дарует тебе это {1:raw}.
 %%%%
 You acquired it on level {0} of {1}.
 
@@ -400,10 +344,6 @@ It greatly protects you from negative energy.
 
 Сильно защищает от негативной энергии (rN++).
 %%%%
-It renders you immune to negative energy.
-
-Даёт невосприимчивость к негативной энергии (rN+++).
-%%%%
 It increases your willpower.
 
 Повышает твою Волю (Will+).
@@ -524,10 +464,6 @@ Dangerous
 
 Грозный
 %%%%
-Extremely dangerous
-
-Смерт.!
-%%%%
 Chance to defeat your Will: {0}%
 
 Шанс пробить твою Волю: {0:raw}%
@@ -536,17 +472,9 @@ It is immune to {0}.
 
 Невосприимчивость: {0:raw}.
 %%%%
-It resists {0}.
+It is resistant to {0}.
 
 Сопротивление: {0:raw}.
-%%%%
-It is vulnerable to {0}.
-
-Уязвимость: {0:raw}.
-%%%%
-It is extremely resistant to {0}.
-
-Крайне высокое сопротивление: {0:raw}.
 %%%%
 It is very resistant to {0}.
 
@@ -564,11 +492,11 @@ Your skills are insufficient to deal any additional poison damage using this sta
 
 Твоих навыков недостаточно, чтобы наносить доп. урон ядом этим посохом.
 %%%%
-Your skills are insufficient to deal any additional negative energy damage using this staff.
+Your skills are insufficient to deal any additional pain damage using this staff.
 
 Твоих навыков недостаточно, чтобы наносить доп. урон негативной энергией этим посохом.
 %%%%
-Your skills are insufficient to deal any additional electrical damage using this staff.
+Your skills are insufficient to deal any additional elec damage using this staff.
 
 Твоих навыков недостаточно, чтобы наносить доп. урон электричеством этим посохом.
 %%%%
@@ -576,11 +504,31 @@ Your skills are insufficient to deal any additional earth damage using this staf
 
 Твоих навыков недостаточно, чтобы наносить доп. урон землёй этим посохом.
 %%%%
-Your skills are insufficient to deal any additional conjuration damage using this staff.
+Your skills are insufficient to deal any additional energy damage using this staff.
 
 Твоих навыков недостаточно, чтобы наносить доп. урон этим посохом.
 %%%%
-Your skills are insufficient to deal any additional alchemy damage using this staff.
+If you were wearing this ring:
 
-Твоих навыков недостаточно, чтобы наносить доп. урон алхимией этим посохом.
+Если бы на тебе было это кольцо:
+%%%%
+If you transformed using this talisman:
+
+Если перевоплотиться с помощью этого талисмана:
+%%%%
+If you take off this amulet:
+
+Если снять этот амулет:
+%%%%
+If you remove this ring:
+
+Если снять это кольцо:
+%%%%
+Your AC would remain unchanged.
+
+Твой AC не изменится.
+%%%%
+Your SH would remain unchanged.
+
+Твой SH не изменится.
 %%%%

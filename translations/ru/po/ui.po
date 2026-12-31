@@ -4994,7 +4994,6 @@ msgctxt "ui/gods"
 msgid "You can memorise {0}."
 msgstr "Ты можешь запомнить заклинание: {0:tr}."
 
-
 msgctxt "ui/spells"
 msgid "This spell would have no effect right now because you can't see any hostile targets that would be affected."
 msgstr "Сейчас это заклинание ничего не даст: ты не видишь врагов, на которых оно подействует."
@@ -7576,10 +7575,6 @@ msgid "MPRegen"
 msgstr "РегМП"
 
 msgctxt "ui/menu"
-msgid "Hooves"
-msgstr "Копыта"
-
-msgctxt "ui/menu"
 msgid "no weapon"
 msgstr "без оружия"
 
@@ -7592,22 +7587,6 @@ msgid "no body armour"
 msgstr "без доспеха"
 
 msgctxt "ui/menu"
-msgid "no cloak"
-msgstr "без плаща"
-
-msgctxt "ui/menu"
-msgid "no helmet"
-msgstr "без шлема"
-
-msgctxt "ui/menu"
-msgid "no gloves"
-msgstr "без перчаток"
-
-msgctxt "ui/menu"
-msgid "no boots"
-msgstr "без сапог"
-
-msgctxt "ui/menu"
 msgid "no amulet"
 msgstr "без амулета"
 
@@ -7616,7 +7595,7 @@ msgid "no ring"
 msgstr "без кольца"
 
 msgctxt "ui/menu"
-msgid "no barding"
+msgid "(no barding)"
 msgstr "без попоны"
 
 msgctxt "ui/menu"
@@ -7628,59 +7607,59 @@ msgid "no talisman"
 msgstr "без талисмана"
 
 msgctxt "ui/menu"
-msgid "weapon unavailable"
+msgid "(weapon unavailable)"
 msgstr "оружие недоступно"
 
 msgctxt "ui/menu"
-msgid "offhand unavailable"
+msgid "(offhand unavailable)"
 msgstr "левая рука недоступна"
 
 msgctxt "ui/menu"
-msgid "body armour unavailable"
+msgid "(body armour unavailable)"
 msgstr "доспех недоступен"
 
 msgctxt "ui/menu"
-msgid "cloak unavailable"
+msgid "(cloak unavailable)"
 msgstr "плащ недоступен"
 
 msgctxt "ui/menu"
-msgid "helmet unavailable"
+msgid "(helmet unavailable)"
 msgstr "шлем недоступен"
 
 msgctxt "ui/menu"
-msgid "gloves unavailable"
+msgid "(gloves unavailable)"
 msgstr "перчатки недоступны"
 
 msgctxt "ui/menu"
-msgid "boots unavailable"
+msgid "(boots unavailable)"
 msgstr "сапоги недоступны"
 
 msgctxt "ui/menu"
-msgid "amulet unavailable"
+msgid "(amulet unavailable)"
 msgstr "амулет недоступен"
 
 msgctxt "ui/menu"
-msgid "ring unavailable"
+msgid "(ring unavailable)"
 msgstr "кольцо недоступно"
 
 msgctxt "ui/menu"
-msgid "barding unavailable"
+msgid "(barding unavailable)"
 msgstr "попона недоступна"
 
 msgctxt "ui/menu"
-msgid "offhand occupied"
+msgid "[offhand occupied]"
 msgstr "левая рука занята"
 
 msgctxt "ui/menu"
-msgid "helmet occupied"
+msgid "[helmet occupied]"
 msgstr "шлем занят"
 
 msgctxt "ui/menu"
-msgid "gloves occupied"
+msgid "[gloves occupied]"
 msgstr "перчатки заняты"
 
 msgctxt "ui/menu"
-msgid "boots occupied"
+msgid "[boots occupied]"
 msgstr "сапоги заняты"
 
 msgctxt "ui/menu"
@@ -7724,12 +7703,8 @@ msgid "Altars: (press _ to reach them and ?/g for information about gods)"
 msgstr "Алтари: (_ - перейти, ?/g - справка о богах)"
 
 msgctxt "ui/menu"
-msgid "Shops: (press Ctrl-F to search them)"
+msgid "Shops: (press $ to reach them - yellow denotes antique shop)"
 msgstr "Лавки: (Ctrl-F - поиск по лавкам)"
-
-msgctxt "ui/menu"
-msgid "Portals: (press G to reach them)"
-msgstr "Порталы: (G - перейти)"
 
 msgctxt "ui/menu"
 msgid "Dungeon ({0}/{1})"
@@ -7738,10 +7713,6 @@ msgstr "Подземелье ({0:raw}/{1:raw})"
 msgctxt "ui/describe"
 msgid "Wearing a shield would reduce your attack speed with this weapon."
 msgstr "Щит замедлит скорость атаки этим оружием."
-
-msgctxt "ui/describe"
-msgid "Wearing a shield does not reduce your attack speed with this weapon."
-msgstr "Щит не замедляет скорость атаки этим оружием."
 
 msgctxt "ui/describe"
 msgid "Your skills are insufficient to deal any additional {0} damage using this staff."
@@ -7768,56 +7739,16 @@ msgid "If you switch to wearing this shield:"
 msgstr "Если надеть этот щит:"
 
 msgctxt "ui/describe"
-msgid "If you switch to wearing this cloak:"
-msgstr "Если надеть этот плащ:"
-
-msgctxt "ui/describe"
-msgid "If you switch to wearing this helmet:"
-msgstr "Если надеть этот шлем:"
-
-msgctxt "ui/describe"
-msgid "If you switch to wearing this hat:"
-msgstr "Если надеть эту шляпу:"
-
-msgctxt "ui/describe"
-msgid "If you switch to wearing this pair of gloves:"
-msgstr "Если надеть эти перчатки:"
-
-msgctxt "ui/describe"
-msgid "If you switch to wearing this pair of boots:"
-msgstr "Если надеть эти сапоги:"
-
-msgctxt "ui/describe"
-msgid "If you switch to wearing this ring:"
-msgstr "Если надеть это кольцо:"
-
-msgctxt "ui/describe"
 msgid "If you switch to wearing this amulet:"
 msgstr "Если надеть этот амулет:"
-
-msgctxt "ui/describe"
-msgid "If you switch to wearing this talisman:"
-msgstr "Если надеть этот талисман:"
 
 msgctxt "ui/describe"
 msgid "If you switch to wearing this orb:"
 msgstr "Если взять эту сферу:"
 
 msgctxt "ui/describe"
-msgid "If you remove this armour:"
-msgstr "Если снять эту броню:"
-
-msgctxt "ui/describe"
-msgid "If you remove this shield:"
+msgid "If you take off this shield:"
 msgstr "Если снять этот щит:"
-
-msgctxt "ui/describe"
-msgid "If you remove this ring:"
-msgstr "Если снять это кольцо:"
-
-msgctxt "ui/describe"
-msgid "If you remove this amulet:"
-msgstr "Если снять этот амулет:"
 
 msgctxt "ui/describe"
 msgid "If you unwield this weapon:"
@@ -7836,8 +7767,8 @@ msgid "Your attack delay would decrease by {0} ({1} -> {2})."
 msgstr "Задержка атаки уменьшится на {0:raw} ({1:raw} -> {2:raw})."
 
 msgctxt "ui/describe"
-msgid "Your attack delay would not change ({0})."
-msgstr "Задержка атаки не изменится ({0:raw})."
+msgid "Your attack delay would remain unchanged."
+msgstr "Задержка атаки не изменится."
 
 msgctxt "ui/describe"
 msgid "Your AC would increase by {0} ({1} -> {2})."
@@ -7864,14 +7795,6 @@ msgid "Your SH would decrease by {0} ({1} -> {2})."
 msgstr "Твой SH уменьшится на {0:raw} ({1:raw} -> {2:raw})."
 
 msgctxt "ui/describe"
-msgid "Your stealth would increase."
-msgstr "Твоя скрытность вырастет."
-
-msgctxt "ui/describe"
-msgid "Your stealth would decrease."
-msgstr "Твоя скрытность уменьшится."
-
-msgctxt "ui/describe"
 msgid "It falls into the '{0}' category."
 msgstr "Относится к категории «{0:tr}»."
 
@@ -7892,10 +7815,6 @@ msgid "It hits all enemies adjacent to the wielder, dealing less damage to those
 msgstr "Бьёт всех врагов вокруг владельца, нанося меньший урон нецелевым."
 
 msgctxt "ui/describe"
-msgid "It can be used to attack enemies up to two tiles away."
-msgstr "Позволяет бить врагов на расстоянии до двух клеток."
-
-msgctxt "ui/describe"
 msgid "You found it on level {0} of {1}."
 msgstr "Найдено на {0:raw} этаже ({1:raw})."
 
@@ -7908,12 +7827,12 @@ msgid "You bought it in a shop on level {0} of {1}."
 msgstr "Куплено в лавке на {0:raw} этаже ({1:raw})."
 
 msgctxt "ui/describe"
-msgid "You started the game with it."
+msgid "Original Equipment"
 msgstr "Было у тебя с начала игры."
 
 msgctxt "ui/describe"
-msgid "It was a gift from {0}."
-msgstr "Дар божества: {0:raw}."
+msgid "{0} gifted it to you {1}."
+msgstr "{0:raw} дарует тебе это {1:raw}."
 
 msgctxt "ui/describe"
 msgid "You acquired it on level {0} of {1}."
@@ -8088,10 +8007,6 @@ msgid "It greatly protects you from negative energy."
 msgstr "Сильно защищает от негативной энергии (rN++)."
 
 msgctxt "ui/describe"
-msgid "It renders you immune to negative energy."
-msgstr "Даёт невосприимчивость к негативной энергии (rN+++)."
-
-msgctxt "ui/describe"
 msgid "It increases your willpower."
 msgstr "Повышает твою Волю (Will+)."
 
@@ -8212,10 +8127,6 @@ msgid "Dangerous"
 msgstr "Грозный"
 
 msgctxt "ui/describe"
-msgid "Extremely dangerous"
-msgstr "Смерт.!"
-
-msgctxt "ui/describe"
 msgid "Chance to defeat your Will: {0}%"
 msgstr "Шанс пробить твою Волю: {0:raw}%"
 
@@ -8224,16 +8135,8 @@ msgid "It is immune to {0}."
 msgstr "Невосприимчивость: {0:raw}."
 
 msgctxt "ui/describe"
-msgid "It resists {0}."
+msgid "It is resistant to {0}."
 msgstr "Сопротивление: {0:raw}."
-
-msgctxt "ui/describe"
-msgid "It is vulnerable to {0}."
-msgstr "Уязвимость: {0:raw}."
-
-msgctxt "ui/describe"
-msgid "It is extremely resistant to {0}."
-msgstr "Крайне высокое сопротивление: {0:raw}."
 
 msgctxt "ui/describe"
 msgid "It is very resistant to {0}."
@@ -8364,10 +8267,6 @@ msgid "O/C    : Open/Close door"
 msgstr "O/C    : открыть/закрыть дверь"
 
 msgctxt "ui/menu"
-msgid "&lt;/&gt;    : use staircase"
-msgstr "&lt;/&gt;    : использовать лестницу"
-
-msgctxt "ui/menu"
 msgid "</>    : use staircase"
 msgstr "</>    : использовать лестницу"
 
@@ -8468,10 +8367,6 @@ msgid "reassign inventory/spell letters"
 msgstr "переназначить буквы предметов/заклинаний"
 
 msgctxt "ui/menu"
-msgid "Talismans (go to first with %)"
-msgstr "Талисманы (перейти: %)"
-
-msgctxt "ui/menu"
 msgid "[Up|Down] select  [Esc] exit"
 msgstr "[Вверх|Вниз] выбор  [Esc] выход"
 
@@ -8490,10 +8385,6 @@ msgstr "[<w>!</w>] снарядить|взять|надеть [<w>tab</w>] на�
 msgctxt "ui/menu"
 msgid "Armour (go to first with [)"
 msgstr "Броня (перейти: [)"
-
-msgctxt "ui/menu"
-msgid "Weapons (go to first with ))"
-msgstr "Оружие (перейти: ))"
 
 msgctxt "ui/menu"
 msgid "Missiles (go to first with ()"
@@ -8518,14 +8409,6 @@ msgstr "Зелья (перейти: !)"
 msgctxt "ui/menu"
 msgid "Books (go to first with :)"
 msgstr "Книги (перейти: :)"
-
-msgctxt "ui/menu"
-msgid "Staves (go to first with |)"
-msgstr "Посохи (перейти: |)"
-
-msgctxt "ui/menu"
-msgid "Evocables (go to first with }})"
-msgstr "Активируемое (перейти: }})"
 
 msgctxt "ui/menu"
 msgid "Hand Weapons (go to first with ))"
@@ -8572,11 +8455,11 @@ msgid "Your skills are insufficient to deal any additional poison damage using t
 msgstr "Твоих навыков недостаточно, чтобы наносить доп. урон ядом этим посохом."
 
 msgctxt "ui/describe"
-msgid "Your skills are insufficient to deal any additional negative energy damage using this staff."
+msgid "Your skills are insufficient to deal any additional pain damage using this staff."
 msgstr "Твоих навыков недостаточно, чтобы наносить доп. урон негативной энергией этим посохом."
 
 msgctxt "ui/describe"
-msgid "Your skills are insufficient to deal any additional electrical damage using this staff."
+msgid "Your skills are insufficient to deal any additional elec damage using this staff."
 msgstr "Твоих навыков недостаточно, чтобы наносить доп. урон электричеством этим посохом."
 
 msgctxt "ui/describe"
@@ -8584,9 +8467,45 @@ msgid "Your skills are insufficient to deal any additional earth damage using th
 msgstr "Твоих навыков недостаточно, чтобы наносить доп. урон землёй этим посохом."
 
 msgctxt "ui/describe"
-msgid "Your skills are insufficient to deal any additional conjuration damage using this staff."
+msgid "Your skills are insufficient to deal any additional energy damage using this staff."
 msgstr "Твоих навыков недостаточно, чтобы наносить доп. урон этим посохом."
 
 msgctxt "ui/describe"
-msgid "Your skills are insufficient to deal any additional alchemy damage using this staff."
-msgstr "Твоих навыков недостаточно, чтобы наносить доп. урон алхимией этим посохом."
+msgid "If you were wearing this ring:"
+msgstr "Если бы на тебе было это кольцо:"
+
+msgctxt "ui/describe"
+msgid "If you transformed using this talisman:"
+msgstr "Если перевоплотиться с помощью этого талисмана:"
+
+msgctxt "ui/describe"
+msgid "If you take off this amulet:"
+msgstr "Если снять этот амулет:"
+
+msgctxt "ui/describe"
+msgid "If you remove this ring:"
+msgstr "Если снять это кольцо:"
+
+msgctxt "ui/describe"
+msgid "Your AC would remain unchanged."
+msgstr "Твой AC не изменится."
+
+msgctxt "ui/describe"
+msgid "Your SH would remain unchanged."
+msgstr "Твой SH не изменится."
+
+msgctxt "ui/menu"
+msgid "(no body armour)"
+msgstr "(без доспеха)"
+
+msgctxt "ui/menu"
+msgid "Goodbye, {0}."
+msgstr "Прощай, {0:raw}."
+
+msgctxt "ui/menu"
+msgid "You can find your morgue file in the '{0}' directory."
+msgstr "Файл морга лежит в каталоге «{0:raw}»."
+
+msgctxt "ui/menu"
+msgid "Best Crawlers - {0}"
+msgstr "Лучшие исследователи - {0:raw}"

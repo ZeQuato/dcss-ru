@@ -339,3 +339,312 @@ __LAUGH speaking
 
 безумно хохоча
 %%%%
+%%%%
+__SHOUT seen
+
+SOUND:@The_monster@ shouts!
+%%%%
+__BARK seen
+
+SOUND:@The_monster@ barks!
+%%%%
+__HOWL seen
+
+SOUND:@The_monster@ howls!
+%%%%
+__TWO_SHOUTS seen
+
+SOUND:@The_monster@ shouts in stereo!
+%%%%
+__ROAR seen
+
+SOUND:@The_monster@ roars!
+%%%%
+__SCREAM seen
+
+SOUND:@The_monster@ gives a hideous shriek!
+%%%%
+__BELLOW seen
+
+SOUND:@The_monster@ bellows!
+%%%%
+__BLEAT seen
+
+SOUND:@The_monster@ bleats!
+%%%%
+__TRUMPET seen
+
+SOUND:@The_monster@ trumpets!
+%%%%
+__SCREECH seen
+
+SOUND:@The_monster@ screeches!
+%%%%
+__BUZZ seen
+
+SOUND:@The_monster@ buzzes angrily.
+%%%%
+__MOAN seen
+
+SOUND:@The_monster@ gives a chilling moan.
+%%%%
+__GURGLE seen
+
+SOUND:@The_monster@ gurgles horribly!
+%%%%
+__CROAK seen
+
+SOUND:@The_monster@ gives a loud, deep croak!
+
+SOUND:@The_monster@ croaks.
+%%%%
+__GROWL seen
+
+SOUND:@The_monster@ growls angrily.
+%%%%
+__HISS seen
+
+SOUND:@The_monster@ hisses angrily.
+%%%%
+__SKITTER seen
+
+SOUND:@The_monster_possessive@ many legs skitter.
+%%%%
+__FAINT_SKITTER seen
+
+SOUND:@The_monster_possessive@ many legs skitter faintly.
+%%%%
+__CHERUB seen
+
+SOUND:@The_monster_possessive@ eagle head screeches!
+
+SOUND:@The_monster_possessive@ lion head roars!
+
+SOUND:@The_monster_possessive@ ox head lows!
+
+SOUND:@The_monster_possessive@ human head shouts!
+%%%%
+__SQUEAL seen
+
+SOUND:@The_monster@ squeals angrily.
+%%%%
+__LOUD_ROAR seen
+
+SOUND:@The_monster@ roars deafeningly!
+%%%%
+__RUSTLE seen
+
+SOUND:@The_monster_possessive@ pages rustle loudly.
+%%%%
+__SQUEAK seen
+
+SOUND:@The_monster@ squeaks loudly.
+%%%%
+__CAW seen
+
+SOUND:@The_monster@ caws.
+%%%%
+__LAUGH seen
+
+SOUND:@The_monster@ laughs maniacally.
+%%%%
+player ghost
+
+VISUAL:@The_monster@ turns @possessive@ malevolent gaze towards you.
+%%%%
+Fighter player ghost
+
+@player ghost@
+%%%%
+Hedge Wizard player ghost
+
+@player ghost@
+%%%%
+Gladiator player ghost
+
+@player ghost@
+%%%%
+Necromancer player ghost
+
+@player ghost@
+%%%%
+Brigand player ghost
+
+@player ghost@
+%%%%
+Berserker player ghost
+
+@player ghost@
+%%%%
+Hunter player ghost
+
+@player ghost@
+%%%%
+Conjurer player ghost
+
+@player ghost@
+%%%%
+Enchanter player ghost
+
+@player ghost@
+%%%%
+Fire Elementalist player ghost
+
+@player ghost@
+%%%%
+Ice Elementalist player ghost
+
+@player ghost@
+%%%%
+Summoner player ghost
+
+@player ghost@
+%%%%
+Air Elementalist player ghost
+
+@player ghost@
+%%%%
+Earth Elementalist player ghost
+
+@player ghost@
+%%%%
+Alchemist player ghost
+
+@player ghost@
+%%%%
+Chaos Knight player ghost
+
+@player ghost@
+%%%%
+Shapeshifter player ghost
+
+@player ghost@
+%%%%
+Monk player ghost
+
+@player ghost@
+%%%%
+Warper player ghost
+
+@player ghost@
+%%%%
+Wanderer player ghost
+
+@player ghost@
+%%%%
+'&'
+
+@__DEMON_TAUNT@
+%%%%
+'cap-G'
+
+VISUAL:@The_monster@ turns @possessive@ gaze towards you.
+%%%%
+'cap-J'
+
+VISUAL:@The_monster@ quivers.
+%%%%
+giant slug
+
+VISUAL:@The_monster@ поворачивает к тебе свои глазные стебельки.
+%%%%
+ballistomycete spore
+
+VISUAL:@The_monster@ шевелит ризоидами.
+%%%%
+glowing orange brain
+
+VISUAL:@The_monster@ обращает на тебя своё внимание.
+%%%%
+imp
+
+@__SHOUT@
+
+SOUND:@The_monster@ @says@, "@imp_taunt@"
+%%%%
+moth of wrath
+
+VISUAL:@The_monster@ ощетинивается от ярости, заметив тебя.
+%%%%
+iron imp
+
+@imp@
+%%%%
+shadow imp
+
+@imp@
+%%%%
+white imp
+
+@imp@
+%%%%
+Polyphemus
+
+SOUND:@The_monster@ кричит: «В атаку, питомцы мои! В атаку!»
+%%%%
+_riddle_adj_
+
+озадачивающую
+
+блестящую
+
+w:20
+умную
+
+запутанную
+
+w:20
+хитроумную
+
+невозможную
+
+изобретательную
+
+мастерскую
+
+умопомрачительную
+
+недоумённую
+
+досадную
+%%%%
+_riddle_fail_acknowledged_
+
+, но @subjective@ не обращает внимания.
+
+, но @subjective@ не впечатлён.
+
+, но @subjective@ фыркает.
+%%%%
+_riddle_fail_general_
+
+, но @subjective@ игнорирует тебя.
+
+, но @subjective@ не понимает.
+
+, но @subjective@ делает вид, что не замечает.
+
+, но @subjective@ игнорирует тебя.
+
+w:40
+@_riddle_fail_acknowledged_@
+%%%%
+_riddle_prefix_
+
+Ты загадываешь @the_monster@ @_riddle_adj_@ загадку
+
+Ты задаёшь @the_monster@ @_riddle_adj_@ загадку
+
+Ты бросаешь @the_monster@ вызов @_riddle_adj_@ загадкой
+%%%%
+Sphinx riddle success
+
+@_riddle_prefix_@.
+%%%%
+Sphinx riddle failure
+
+@_riddle_prefix_@@_riddle_fail_general_@
+%%%%
+Sphinx riddle failure acknowledged
+
+@_riddle_prefix_@@_riddle_fail_acknowledged_@

@@ -3576,10 +3576,6 @@ Evocables      (select all with }})
 
 Активируемое   (выбрать всё: }})
 %%%%
-Hooves
-
-Копыта
-%%%%
 no weapon
 
 без оружия
@@ -3592,22 +3588,6 @@ no body armour
 
 без доспеха
 %%%%
-no cloak
-
-без плаща
-%%%%
-no helmet
-
-без шлема
-%%%%
-no gloves
-
-без перчаток
-%%%%
-no boots
-
-без сапог
-%%%%
 no amulet
 
 без амулета
@@ -3616,7 +3596,7 @@ no ring
 
 без кольца
 %%%%
-no barding
+(no barding)
 
 без попоны
 %%%%
@@ -3628,59 +3608,59 @@ no talisman
 
 без талисмана
 %%%%
-weapon unavailable
+(weapon unavailable)
 
 оружие недоступно
 %%%%
-offhand unavailable
+(offhand unavailable)
 
 левая рука недоступна
 %%%%
-body armour unavailable
+(body armour unavailable)
 
 доспех недоступен
 %%%%
-cloak unavailable
+(cloak unavailable)
 
 плащ недоступен
 %%%%
-helmet unavailable
+(helmet unavailable)
 
 шлем недоступен
 %%%%
-gloves unavailable
+(gloves unavailable)
 
 перчатки недоступны
 %%%%
-boots unavailable
+(boots unavailable)
 
 сапоги недоступны
 %%%%
-amulet unavailable
+(amulet unavailable)
 
 амулет недоступен
 %%%%
-ring unavailable
+(ring unavailable)
 
 кольцо недоступно
 %%%%
-barding unavailable
+(barding unavailable)
 
 попона недоступна
 %%%%
-offhand occupied
+[offhand occupied]
 
 левая рука занята
 %%%%
-helmet occupied
+[helmet occupied]
 
 шлем занят
 %%%%
-gloves occupied
+[gloves occupied]
 
 перчатки заняты
 %%%%
-boots occupied
+[boots occupied]
 
 сапоги заняты
 %%%%
@@ -3724,13 +3704,9 @@ Altars: (press _ to reach them and ?/g for information about gods)
 
 Алтари: (_ - перейти, ?/g - справка о богах)
 %%%%
-Shops: (press Ctrl-F to search them)
+Shops: (press $ to reach them - yellow denotes antique shop)
 
 Лавки: (Ctrl-F - поиск по лавкам)
-%%%%
-Portals: (press G to reach them)
-
-Порталы: (G - перейти)
 %%%%
 Dungeon ({0}/{1})
 
@@ -3860,10 +3836,6 @@ O/C    : Open/Close door
 
 O/C    : открыть/закрыть дверь
 %%%%
-&lt;/&gt;    : use staircase
-
-&lt;/&gt;    : использовать лестницу
-%%%%
 </>    : use staircase
 
 </>    : использовать лестницу
@@ -3964,10 +3936,6 @@ reassign inventory/spell letters
 
 переназначить буквы предметов/заклинаний
 %%%%
-Talismans (go to first with %)
-
-Талисманы (перейти: %)
-%%%%
 [Up|Down] select  [Esc] exit
 
 [Вверх|Вниз] выбор  [Esc] выход
@@ -3987,10 +3955,6 @@ Talismans (go to first with %)
 Armour (go to first with [)
 
 Броня (перейти: [)
-%%%%
-Weapons (go to first with ))
-
-Оружие (перейти: ))
 %%%%
 Missiles (go to first with ()
 
@@ -4015,14 +3979,6 @@ Potions (go to first with !)
 Books (go to first with :)
 
 Книги (перейти: :)
-%%%%
-Staves (go to first with |)
-
-Посохи (перейти: |)
-%%%%
-Evocables (go to first with }})
-
-Активируемое (перейти: }})
 %%%%
 Hand Weapons (go to first with ))
 
@@ -4055,4 +4011,20 @@ Talismans     (go to first with %)
 Talismans     (go to first with *)
 
 Талисманы     (перейти: *)
+%%%%
+(no body armour)
+
+(без доспеха)
+%%%%
+Goodbye, {0}.
+
+Прощай, {0:raw}.
+%%%%
+You can find your morgue file in the '{0}' directory.
+
+Файл морга лежит в каталоге «{0:raw}».
+%%%%
+Best Crawlers - {0}
+
+Лучшие исследователи - {0:raw}
 %%%%

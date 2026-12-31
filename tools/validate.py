@@ -350,6 +350,71 @@ def check_newgame(src, upstream=None):
     return errs
 
 
+
+def check_msgid_sources(src, upstream):
+    """Каждый msgid должен встречаться в исходниках 0.35.0 или быть в списке сборных строк."""
+    if upstream is None:
+        return []
+    root = upstream / "crawl-ref" / "source"
+    parts = []
+    for f in root.rglob("*"):
+        if f.is_file() and "contrib" not in f.parts and f.suffix in (".cc", ".h", ".lua", ".des", ".txt"):
+            parts.append(f.read_text(errors="replace"))
+    blob = "\n".join(parts)
+    blob = blob.replace('\\"', '"').replace("\\n", "\n").replace("\\'", "'")
+    blob = re.sub(r'"\s*(?:\.\.\s*)?\n?\s*"', "", blob)
+    blob = re.sub(r"'\s*\.\.\s*\n?\s*'", "", blob)
+
+    def norm(s):
+        s = re.sub(r"<[^>]+>", "", s)
+        s = re.sub(r"\{\d+(?::[^}]*)?\}", "{*}", s)
+        s = re.sub(r"%[-+ #0]*\d*(?:\.\d+)?(?:l|z)?[sdifux]", "{*}", s)
+        s = re.sub(r"@[A-Za-z0-9_ '\-]+@", "{*}", s)
+        return s
+
+    blobn = norm(blob)
+    allow = set()
+    ap = pathlib.Path(__file__).with_name("msgid_sources_allowlist.txt")
+    if ap.exists():
+        for line in ap.read_text(encoding="utf-8").splitlines():
+            if not line or line.startswith("#") or "\t" not in line:
+                continue
+            fn, mid = line.split("\t", 1)
+            allow.add((fn, mid.replace("\\n", "\n")))
+
+    def live(k):
+        pat = norm(k).strip()
+        if not pat:
+            return True
+        if "{*}" not in pat:
+            return pat in blobn or pat in blob
+        pos = 0
+        start = None
+        for c in pat.split("{*}"):
+            if not c:
+                continue
+            at = blobn.find(c, pos)
+            if at < 0:
+                return False
+            if start is None:
+                start = at
+            pos = at + len(c)
+            if start is not None and pos - start > 400:
+                return False
+        return True
+
+    errs = []
+    for f in sorted((src / "po").glob("*.po")):
+        for e in po.load(f):
+            if not e.msgid or e.obsolete:
+                continue
+            if (f.stem, e.msgid) in allow:
+                continue
+            if not live(e.msgid):
+                errs.append(f"{f.name}: msgid не найден в исходниках 0.35.0: {e.msgid!r}")
+    return errs
+
+
 def validate(src, upstream=None):
     errs = []
     for f in sorted(src.rglob("*")):
@@ -367,6 +432,7 @@ def validate(src, upstream=None):
     except ValueError as x:
         errs.append(str(x))
     errs += check_noun_gender(src)
+    errs += check_msgid_sources(src, upstream)
     errs += check_newgame(src, upstream)
     english = extract.textdb_keys(upstream) if upstream else None
     for sub in ("descript", "database"):
