@@ -162,12 +162,39 @@ def write_dir(files, dst):
         (dst / name).write_text(text, encoding="utf-8", newline="\n")
 
 
+def apply_descript_replace(src, dat):
+    """Точечные замены терминов в upstream ru-описаниях, без копии всего текста."""
+    table = src / "descript-replace.tsv"
+    if not table.is_file():
+        return
+    if not (dat / "descript" / "ru").is_dir():
+        return
+    lines = table.read_text(encoding="utf-8").splitlines()
+    if not lines or lines[0] != "file	old	new":
+        raise ValueError("descript-replace.tsv: заголовок должен быть file, old, new")
+    for n, line in enumerate(lines[1:], 2):
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split("	")
+        if len(parts) != 3:
+            raise ValueError(f"descript-replace.tsv:{n}: нужно 3 колонки")
+        name, old, new = parts
+        path = dat / "descript" / "ru" / name
+        if not path.is_file():
+            raise ValueError(f"descript-replace.tsv:{n}: нет файла {name}")
+        text = path.read_text(encoding="utf-8")
+        if old not in text:
+            raise ValueError(f"descript-replace.tsv:{n}: фрагмент не найден в {name}: {old!r}")
+        path.write_text(text.replace(old, new), encoding="utf-8", newline="\n")
+
+
 def overlay(src, dat):
     """Описания и базы: наши файлы поверх upstream."""
     for sub in ("descript", "database"):
         for f in sorted((src / sub).glob("*.txt")) if (src / sub).is_dir() else []:
             (dat / sub / "ru").mkdir(parents=True, exist_ok=True)
             shutil.copyfile(f, dat / sub / "ru" / f.name)
+    apply_descript_replace(src, dat)
 
 
 def main(argv=None):
