@@ -890,3 +890,23 @@ ui-newgame	Dungeon Crawl Help: Tiles
 ui-newgame	Dungeon Crawl Help: Key help
 ui-newgame	Change background
 ui-newgame	Pick species first
+# Слоты экипировки: output.cc собирает "no " + slot, slot + " unavailable", slot + " occupied", скобки снаружи хука.
+ui	no cloak
+ui	no helmet
+ui	no gloves
+ui	no boots
+ui	no barding
+ui	weapon unavailable
+ui	offhand unavailable
+ui	body armour unavailable
+ui	cloak unavailable
+ui	helmet unavailable
+ui	gloves unavailable
+ui	boots unavailable
+ui	amulet unavailable
+ui	ring unavailable
+ui	barding unavailable
+ui	offhand occupied
+ui	helmet occupied
+ui	gloves occupied
+ui	boots occupied

@@ -68,6 +68,7 @@ struct Translator::Impl
     bool god_fragment(const std::string& text, std::string& result) const;
     bool newgame_fragment(const std::string& text, std::string& result) const;
     std::string fragment_extended(Domain d, const std::string& text) const;
+    std::string decline_leading_english_name(const std::string& text) const;
     template <typename F>
     std::string cached(char tag, const std::string& s, F f) const;
 };
@@ -1097,6 +1098,41 @@ bool Translator::load_dir(const std::string& dir)
     });
 }
 
+
+// Реплика из русской базы: английское имя монстра в начале, дальше русский текст.
+// Склоняем самое длинное начало, которое словарь узнаёт как имя.
+std::string Translator::Impl::decline_leading_english_name(const std::string& text) const
+{
+    if (!has_cyrillic(text) || !has_ascii_letter(text))
+        return text;
+    size_t best = std::string::npos;
+    std::string best_ru;
+    for (size_t i = 1; i < text.size(); ++i)
+    {
+        if (text[i] != ' ')
+            continue;
+        const std::string prefix = text.substr(0, i);
+        if (has_cyrillic(prefix) || !has_ascii_letter(prefix))
+            continue;
+        const std::string rest = text.substr(i);
+        if (!has_cyrillic(rest))
+            continue;
+        NounPhrase np;
+        if (!items.parse(prefix, np) || np.noun.gender == Gender::Player)
+            continue;
+        std::string form = np.form(Case::Nom);
+        if (form.empty())
+            continue;
+        if (first_letter_upper(strip_tags(prefix)))
+            form = capitalise(form);
+        best = i;
+        best_ru = form;
+    }
+    if (best == std::string::npos)
+        return text;
+    return best_ru + text.substr(best);
+}
+
 std::string Translator::message(const std::string& english) const
 {
     return m->cached('m', english, [&]()
@@ -1125,7 +1161,7 @@ std::string Translator::message(const std::string& english) const
                                english.substr(from, at - from)) + joiner;
             from = at + joiner.size();
         }
-        return out;
+        return m->decline_leading_english_name(out);
     });
 }
 

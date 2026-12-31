@@ -7047,42 +7047,6 @@ msgid "@: no status effects"
 msgstr "@: нет активных эффектов"
 
 msgctxt "ui/menu"
-msgid "(no boots)"
-msgstr "(без сапог)"
-
-msgctxt "ui/menu"
-msgid "(no amulet)"
-msgstr "(без амулета)"
-
-msgctxt "ui/menu"
-msgid "(no offhand)"
-msgstr "(вторая рука пуста)"
-
-msgctxt "ui/menu"
-msgid "(no gloves)"
-msgstr "(без перчаток)"
-
-msgctxt "ui/menu"
-msgid "(no cloak)"
-msgstr "(без плаща)"
-
-msgctxt "ui/menu"
-msgid "(no helmet)"
-msgstr "(без шлема)"
-
-msgctxt "ui/menu"
-msgid "(no armour)"
-msgstr "(без брони)"
-
-msgctxt "ui/menu"
-msgid "(no ring)"
-msgstr "(без кольца)"
-
-msgctxt "ui/menu"
-msgid "(no weapon)"
-msgstr "(без оружия)"
-
-msgctxt "ui/menu"
 msgid "MPRegen {0}/turn"
 msgstr "Рег. ОМ {0:raw}/ход"
 
@@ -7573,94 +7537,6 @@ msgstr "РегХП"
 msgctxt "ui/describe"
 msgid "MPRegen"
 msgstr "РегМП"
-
-msgctxt "ui/menu"
-msgid "no weapon"
-msgstr "без оружия"
-
-msgctxt "ui/menu"
-msgid "no offhand"
-msgstr "левая рука пуста"
-
-msgctxt "ui/menu"
-msgid "no body armour"
-msgstr "без доспеха"
-
-msgctxt "ui/menu"
-msgid "no amulet"
-msgstr "без амулета"
-
-msgctxt "ui/menu"
-msgid "no ring"
-msgstr "без кольца"
-
-msgctxt "ui/menu"
-msgid "(no barding)"
-msgstr "без попоны"
-
-msgctxt "ui/menu"
-msgid "no gizmo"
-msgstr "без устройства"
-
-msgctxt "ui/menu"
-msgid "no talisman"
-msgstr "без талисмана"
-
-msgctxt "ui/menu"
-msgid "(weapon unavailable)"
-msgstr "оружие недоступно"
-
-msgctxt "ui/menu"
-msgid "(offhand unavailable)"
-msgstr "левая рука недоступна"
-
-msgctxt "ui/menu"
-msgid "(body armour unavailable)"
-msgstr "доспех недоступен"
-
-msgctxt "ui/menu"
-msgid "(cloak unavailable)"
-msgstr "плащ недоступен"
-
-msgctxt "ui/menu"
-msgid "(helmet unavailable)"
-msgstr "шлем недоступен"
-
-msgctxt "ui/menu"
-msgid "(gloves unavailable)"
-msgstr "перчатки недоступны"
-
-msgctxt "ui/menu"
-msgid "(boots unavailable)"
-msgstr "сапоги недоступны"
-
-msgctxt "ui/menu"
-msgid "(amulet unavailable)"
-msgstr "амулет недоступен"
-
-msgctxt "ui/menu"
-msgid "(ring unavailable)"
-msgstr "кольцо недоступно"
-
-msgctxt "ui/menu"
-msgid "(barding unavailable)"
-msgstr "попона недоступна"
-
-msgctxt "ui/menu"
-msgid "[offhand occupied]"
-msgstr "левая рука занята"
-
-msgctxt "ui/menu"
-msgid "[helmet occupied]"
-msgstr "шлем занят"
-
-msgctxt "ui/menu"
-msgid "[gloves occupied]"
-msgstr "перчатки заняты"
-
-msgctxt "ui/menu"
-msgid "[boots occupied]"
-msgstr "сапоги заняты"
 
 msgctxt "ui/menu"
 msgid "Innate Abilities, Weirdness & Mutations"
@@ -8495,10 +8371,6 @@ msgid "Your SH would remain unchanged."
 msgstr "Твой SH не изменится."
 
 msgctxt "ui/menu"
-msgid "(no body armour)"
-msgstr "(без доспеха)"
-
-msgctxt "ui/menu"
 msgid "Goodbye, {0}."
 msgstr "Прощай, {0:raw}."
 
@@ -8509,3 +8381,143 @@ msgstr "Файл морга лежит в каталоге «{0:raw}»."
 msgctxt "ui/menu"
 msgid "Best Crawlers - {0}"
 msgstr "Лучшие исследователи - {0:raw}"
+
+msgctxt "ui/menu"
+msgid "(no boots)"
+msgstr "(без сапог)"
+
+msgctxt "ui/menu"
+msgid "(no amulet)"
+msgstr "(без амулета)"
+
+msgctxt "ui/menu"
+msgid "(no offhand)"
+msgstr "(вторая рука пуста)"
+
+msgctxt "ui/menu"
+msgid "(no gloves)"
+msgstr "(без перчаток)"
+
+msgctxt "ui/menu"
+msgid "(no cloak)"
+msgstr "(без плаща)"
+
+msgctxt "ui/menu"
+msgid "(no helmet)"
+msgstr "(без шлема)"
+
+msgctxt "ui/menu"
+msgid "(no armour)"
+msgstr "(без брони)"
+
+msgctxt "ui/menu"
+msgid "(no ring)"
+msgstr "(без кольца)"
+
+msgctxt "ui/menu"
+msgid "(no weapon)"
+msgstr "(без оружия)"
+
+msgctxt "ui/menu"
+msgid "no weapon"
+msgstr "без оружия"
+
+msgctxt "ui/menu"
+msgid "no offhand"
+msgstr "левая рука пуста"
+
+msgctxt "ui/menu"
+msgid "no body armour"
+msgstr "без доспеха"
+
+msgctxt "ui/menu"
+msgid "no cloak"
+msgstr "без плаща"
+
+msgctxt "ui/menu"
+msgid "no helmet"
+msgstr "без шлема"
+
+msgctxt "ui/menu"
+msgid "no gloves"
+msgstr "без перчаток"
+
+msgctxt "ui/menu"
+msgid "no boots"
+msgstr "без сапог"
+
+msgctxt "ui/menu"
+msgid "no amulet"
+msgstr "без амулета"
+
+msgctxt "ui/menu"
+msgid "no ring"
+msgstr "без кольца"
+
+msgctxt "ui/menu"
+msgid "no barding"
+msgstr "без попоны"
+
+msgctxt "ui/menu"
+msgid "no gizmo"
+msgstr "без устройства"
+
+msgctxt "ui/menu"
+msgid "no talisman"
+msgstr "без талисмана"
+
+msgctxt "ui/menu"
+msgid "weapon unavailable"
+msgstr "оружие недоступно"
+
+msgctxt "ui/menu"
+msgid "offhand unavailable"
+msgstr "левая рука недоступна"
+
+msgctxt "ui/menu"
+msgid "body armour unavailable"
+msgstr "доспех недоступен"
+
+msgctxt "ui/menu"
+msgid "cloak unavailable"
+msgstr "плащ недоступен"
+
+msgctxt "ui/menu"
+msgid "helmet unavailable"
+msgstr "шлем недоступен"
+
+msgctxt "ui/menu"
+msgid "gloves unavailable"
+msgstr "перчатки недоступны"
+
+msgctxt "ui/menu"
+msgid "boots unavailable"
+msgstr "сапоги недоступны"
+
+msgctxt "ui/menu"
+msgid "amulet unavailable"
+msgstr "амулет недоступен"
+
+msgctxt "ui/menu"
+msgid "ring unavailable"
+msgstr "кольцо недоступно"
+
+msgctxt "ui/menu"
+msgid "barding unavailable"
+msgstr "попона недоступна"
+
+msgctxt "ui/menu"
+msgid "offhand occupied"
+msgstr "левая рука занята"
+
+msgctxt "ui/menu"
+msgid "helmet occupied"
+msgstr "шлем занят"
+
+msgctxt "ui/menu"
+msgid "gloves occupied"
+msgstr "перчатки заняты"
+
+msgctxt "ui/menu"
+msgid "boots occupied"
+msgstr "сапоги заняты"

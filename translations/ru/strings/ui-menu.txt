@@ -3096,42 +3096,6 @@ Missiles      (select first with ()
 
 @: нет активных эффектов
 %%%%
-(no boots)
-
-(без сапог)
-%%%%
-(no amulet)
-
-(без амулета)
-%%%%
-(no offhand)
-
-(вторая рука пуста)
-%%%%
-(no gloves)
-
-(без перчаток)
-%%%%
-(no cloak)
-
-(без плаща)
-%%%%
-(no helmet)
-
-(без шлема)
-%%%%
-(no armour)
-
-(без брони)
-%%%%
-(no ring)
-
-(без кольца)
-%%%%
-(no weapon)
-
-(без оружия)
-%%%%
 MPRegen {0}/turn
 
 Рег. ОМ {0:raw}/ход
@@ -3576,94 +3540,6 @@ Evocables      (select all with }})
 
 Активируемое   (выбрать всё: }})
 %%%%
-no weapon
-
-без оружия
-%%%%
-no offhand
-
-левая рука пуста
-%%%%
-no body armour
-
-без доспеха
-%%%%
-no amulet
-
-без амулета
-%%%%
-no ring
-
-без кольца
-%%%%
-(no barding)
-
-без попоны
-%%%%
-no gizmo
-
-без устройства
-%%%%
-no talisman
-
-без талисмана
-%%%%
-(weapon unavailable)
-
-оружие недоступно
-%%%%
-(offhand unavailable)
-
-левая рука недоступна
-%%%%
-(body armour unavailable)
-
-доспех недоступен
-%%%%
-(cloak unavailable)
-
-плащ недоступен
-%%%%
-(helmet unavailable)
-
-шлем недоступен
-%%%%
-(gloves unavailable)
-
-перчатки недоступны
-%%%%
-(boots unavailable)
-
-сапоги недоступны
-%%%%
-(amulet unavailable)
-
-амулет недоступен
-%%%%
-(ring unavailable)
-
-кольцо недоступно
-%%%%
-(barding unavailable)
-
-попона недоступна
-%%%%
-[offhand occupied]
-
-левая рука занята
-%%%%
-[helmet occupied]
-
-шлем занят
-%%%%
-[gloves occupied]
-
-перчатки заняты
-%%%%
-[boots occupied]
-
-сапоги заняты
-%%%%
 Innate Abilities, Weirdness & Mutations
 
 Врождённые свойства, особенности и мутации
@@ -4012,10 +3888,6 @@ Talismans     (go to first with *)
 
 Талисманы     (перейти: *)
 %%%%
-(no body armour)
-
-(без доспеха)
-%%%%
 Goodbye, {0}.
 
 Прощай, {0:raw}.
@@ -4027,4 +3899,144 @@ You can find your morgue file in the '{0}' directory.
 Best Crawlers - {0}
 
 Лучшие исследователи - {0:raw}
+%%%%
+(no boots)
+
+(без сапог)
+%%%%
+(no amulet)
+
+(без амулета)
+%%%%
+(no offhand)
+
+(вторая рука пуста)
+%%%%
+(no gloves)
+
+(без перчаток)
+%%%%
+(no cloak)
+
+(без плаща)
+%%%%
+(no helmet)
+
+(без шлема)
+%%%%
+(no armour)
+
+(без брони)
+%%%%
+(no ring)
+
+(без кольца)
+%%%%
+(no weapon)
+
+(без оружия)
+%%%%
+no weapon
+
+без оружия
+%%%%
+no offhand
+
+левая рука пуста
+%%%%
+no body armour
+
+без доспеха
+%%%%
+no cloak
+
+без плаща
+%%%%
+no helmet
+
+без шлема
+%%%%
+no gloves
+
+без перчаток
+%%%%
+no boots
+
+без сапог
+%%%%
+no amulet
+
+без амулета
+%%%%
+no ring
+
+без кольца
+%%%%
+no barding
+
+без попоны
+%%%%
+no gizmo
+
+без устройства
+%%%%
+no talisman
+
+без талисмана
+%%%%
+weapon unavailable
+
+оружие недоступно
+%%%%
+offhand unavailable
+
+левая рука недоступна
+%%%%
+body armour unavailable
+
+доспех недоступен
+%%%%
+cloak unavailable
+
+плащ недоступен
+%%%%
+helmet unavailable
+
+шлем недоступен
+%%%%
+gloves unavailable
+
+перчатки недоступны
+%%%%
+boots unavailable
+
+сапоги недоступны
+%%%%
+amulet unavailable
+
+амулет недоступен
+%%%%
+ring unavailable
+
+кольцо недоступно
+%%%%
+barding unavailable
+
+попона недоступна
+%%%%
+offhand occupied
+
+левая рука занята
+%%%%
+helmet occupied
+
+шлем занят
+%%%%
+gloves occupied
+
+перчатки заняты
+%%%%
+boots occupied
+
+сапоги заняты
 %%%%

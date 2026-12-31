@@ -372,6 +372,7 @@ def check_msgid_sources(src, upstream):
         s = re.sub(r"@[A-Za-z0-9_ '\-]+@", "{*}", s)
         return s
 
+    blob = blob.replace(" @to_foe@", "").replace(" @at_foe@", "").replace("@player_only@", "")
     blobn = norm(blob)
     allow = set()
     ap = pathlib.Path(__file__).with_name("msgid_sources_allowlist.txt")
