@@ -23,7 +23,9 @@ got="$(sha256_of "$tarball")"
 [ "$got" = "$want" ] || die "sha256 архива не совпал: $got, ожидалось $want ($tarball)"
 
 mkdir -p "$dest/crawl-ref"
-tar -xf "$tarball" -C "$dest/crawl-ref" --strip-components=1
+tar -xf "$tarball" -C "$dest/crawl-ref" --strip-components=1 \
+    --exclude='*/source/android-project/*' \
+    --exclude='*/Xcode/*'
 [ -f "$dest/crawl-ref/source/message.cc" ] || die "неожиданная раскладка архива"
 echo "$want" > "$stamp"
 echo "upstream $(lock version) распакован в $dest"
