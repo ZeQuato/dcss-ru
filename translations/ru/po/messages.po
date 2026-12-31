@@ -655,3 +655,167 @@ msgstr "Твой удар головой проходит мимо {0:gen}."
 msgctxt "messages/combat"
 msgid "Your headbutt hits {0}."
 msgstr "Твой удар головой попадает по {0:dat}."
+
+msgctxt "messages/combat"
+msgid "Your kick misses {0}."
+msgstr "Твой пинок проходит мимо {0:gen}."
+
+msgctxt "messages/combat"
+msgid "Your tentacle spike misses {0}."
+msgstr "Удар шипом щупальца проходит мимо {0:gen}."
+
+msgctxt "messages/combat"
+msgid "Your peck misses {0}."
+msgstr "Твой удар клювом проходит мимо {0:gen}."
+
+msgctxt "messages/combat"
+msgid "Your tail-slap misses {0}."
+msgstr "Твой удар хвостом проходит мимо {0:gen}."
+
+msgctxt "messages/combat"
+msgid "Your sting misses {0}."
+msgstr "Твой удар жалом проходит мимо {0:gen}."
+
+msgctxt "messages/combat"
+msgid "Your touch misses {0}."
+msgstr "Твоё прикосновение проходит мимо {0:gen}."
+
+msgctxt "messages/combat"
+msgid "Your punch misses {0}."
+msgstr "Твой удар кулаком проходит мимо {0:gen}."
+
+msgctxt "messages/combat"
+msgid "Your bite misses {0}."
+msgstr "Твой укус проходит мимо {0:gen}."
+
+msgctxt "messages/combat"
+msgid "Your pseudopods misses {0}."
+msgstr "Твои ложноножки проходят мимо {0:gen}."
+
+msgctxt "messages/combat"
+msgid "Your pseudopods miss {0}."
+msgstr "Твои ложноножки проходят мимо {0:gen}."
+
+msgctxt "messages/combat"
+msgid "Your tentacle-slap misses {0}."
+msgstr "Твой удар щупальцем проходит мимо {0:gen}."
+
+msgctxt "messages/combat"
+msgid "Your maw misses {0}."
+msgstr "Твоя пасть промахивается по {0:dat}."
+
+msgctxt "messages/combat"
+msgid "Your blade misses {0}."
+msgstr "Твой клинок проходит мимо {0:gen}."
+
+msgctxt "messages/combat"
+msgid "Your cloak misses {0}."
+msgstr "Твой плащ проходит мимо {0:gen}."
+
+msgctxt "messages/combat"
+msgid "Your stinger misses {0}."
+msgstr "Твоё жало проходит мимо {0:gen}."
+
+msgctxt "messages/combat"
+msgid "You peck {0}."
+msgstr "Ты клюёшь {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You peck {0} but do no damage."
+msgstr "Ты клюёшь {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You tail-slap {0}."
+msgstr "Ты бьёшь хвостом {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You tail-slap {0} but do no damage."
+msgstr "Ты бьёшь хвостом {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You sting {0}."
+msgstr "Ты жалишь {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You sting {0} but do no damage."
+msgstr "Ты жалишь {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You tentacle-slap {0}."
+msgstr "Ты бьёшь щупальцем {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You tentacle-slap {0} but do no damage."
+msgstr "Ты бьёшь щупальцем {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You kick {0} but do no damage."
+msgstr "Ты пинаешь {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You punch {0} but do no damage."
+msgstr "Ты бьёшь кулаком {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You bite {0} but do no damage."
+msgstr "Ты кусаешь {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You touch {0}."
+msgstr "Ты касаешься {0:gen}."
+
+msgctxt "messages/combat"
+msgid "You touch {0} but do no damage."
+msgstr "Ты касаешься {0:gen}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You gore {0}."
+msgstr "Ты бодаешь рогами {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You gore {0} but do no damage."
+msgstr "Ты бодаешь рогами {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You slap {0}."
+msgstr "Ты бьёшь {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You slap {0} but do no damage."
+msgstr "Ты бьёшь {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You constrict {0}."
+msgstr "Ты обвиваешь {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You constrict {0}!"
+msgstr "Ты обвиваешь {0:acc}!"
+
+msgctxt "messages/combat"
+msgid "You grab {0} with your tentacles!"
+msgstr "Ты хватаешь {0:acc} щупальцами!"
+
+msgctxt "messages/combat"
+msgid "You slash {0} but do no damage."
+msgstr "Ты рубишь {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You impale {0} but do no damage."
+msgstr "Ты пронзаешь {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You pierce {0} but do no damage."
+msgstr "Ты прокалываешь {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You crush {0} but do no damage."
+msgstr "Ты сокрушаешь {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You bash {0} but do no damage."
+msgstr "Ты бьёшь {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You claw {0} but do no damage."
+msgstr "Ты царапаешь когтями {0:acc}, но не наносишь урона."

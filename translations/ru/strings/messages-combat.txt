@@ -312,3 +312,167 @@ Your headbutt hits {0}.
 
 Твой удар головой попадает по {0:dat}.
 %%%%
+Your kick misses {0}.
+
+Твой пинок проходит мимо {0:gen}.
+%%%%
+Your tentacle spike misses {0}.
+
+Удар шипом щупальца проходит мимо {0:gen}.
+%%%%
+Your peck misses {0}.
+
+Твой удар клювом проходит мимо {0:gen}.
+%%%%
+Your tail-slap misses {0}.
+
+Твой удар хвостом проходит мимо {0:gen}.
+%%%%
+Your sting misses {0}.
+
+Твой удар жалом проходит мимо {0:gen}.
+%%%%
+Your touch misses {0}.
+
+Твоё прикосновение проходит мимо {0:gen}.
+%%%%
+Your punch misses {0}.
+
+Твой удар кулаком проходит мимо {0:gen}.
+%%%%
+Your bite misses {0}.
+
+Твой укус проходит мимо {0:gen}.
+%%%%
+Your pseudopods misses {0}.
+
+Твои ложноножки проходят мимо {0:gen}.
+%%%%
+Your pseudopods miss {0}.
+
+Твои ложноножки проходят мимо {0:gen}.
+%%%%
+Your tentacle-slap misses {0}.
+
+Твой удар щупальцем проходит мимо {0:gen}.
+%%%%
+Your maw misses {0}.
+
+Твоя пасть промахивается по {0:dat}.
+%%%%
+Your blade misses {0}.
+
+Твой клинок проходит мимо {0:gen}.
+%%%%
+Your cloak misses {0}.
+
+Твой плащ проходит мимо {0:gen}.
+%%%%
+Your stinger misses {0}.
+
+Твоё жало проходит мимо {0:gen}.
+%%%%
+You peck {0}.
+
+Ты клюёшь {0:acc}.
+%%%%
+You peck {0} but do no damage.
+
+Ты клюёшь {0:acc}, но не наносишь урона.
+%%%%
+You tail-slap {0}.
+
+Ты бьёшь хвостом {0:acc}.
+%%%%
+You tail-slap {0} but do no damage.
+
+Ты бьёшь хвостом {0:acc}, но не наносишь урона.
+%%%%
+You sting {0}.
+
+Ты жалишь {0:acc}.
+%%%%
+You sting {0} but do no damage.
+
+Ты жалишь {0:acc}, но не наносишь урона.
+%%%%
+You tentacle-slap {0}.
+
+Ты бьёшь щупальцем {0:acc}.
+%%%%
+You tentacle-slap {0} but do no damage.
+
+Ты бьёшь щупальцем {0:acc}, но не наносишь урона.
+%%%%
+You kick {0} but do no damage.
+
+Ты пинаешь {0:acc}, но не наносишь урона.
+%%%%
+You punch {0} but do no damage.
+
+Ты бьёшь кулаком {0:acc}, но не наносишь урона.
+%%%%
+You bite {0} but do no damage.
+
+Ты кусаешь {0:acc}, но не наносишь урона.
+%%%%
+You touch {0}.
+
+Ты касаешься {0:gen}.
+%%%%
+You touch {0} but do no damage.
+
+Ты касаешься {0:gen}, но не наносишь урона.
+%%%%
+You gore {0}.
+
+Ты бодаешь рогами {0:acc}.
+%%%%
+You gore {0} but do no damage.
+
+Ты бодаешь рогами {0:acc}, но не наносишь урона.
+%%%%
+You slap {0}.
+
+Ты бьёшь {0:acc}.
+%%%%
+You slap {0} but do no damage.
+
+Ты бьёшь {0:acc}, но не наносишь урона.
+%%%%
+You constrict {0}.
+
+Ты обвиваешь {0:acc}.
+%%%%
+You constrict {0}!
+
+Ты обвиваешь {0:acc}!
+%%%%
+You grab {0} with your tentacles!
+
+Ты хватаешь {0:acc} щупальцами!
+%%%%
+You slash {0} but do no damage.
+
+Ты рубишь {0:acc}, но не наносишь урона.
+%%%%
+You impale {0} but do no damage.
+
+Ты пронзаешь {0:acc}, но не наносишь урона.
+%%%%
+You pierce {0} but do no damage.
+
+Ты прокалываешь {0:acc}, но не наносишь урона.
+%%%%
+You crush {0} but do no damage.
+
+Ты сокрушаешь {0:acc}, но не наносишь урона.
+%%%%
+You bash {0} but do no damage.
+
+Ты бьёшь {0:acc}, но не наносишь урона.
+%%%%
+You claw {0} but do no damage.
+
+Ты царапаешь когтями {0:acc}, но не наносишь урона.
+%%%%
