@@ -1,0 +1,14 @@
+dcss-ru: правильное чтение строк растра FreeType (буква ё и другие)
+diff --git a/crawl-ref/source/fontwrapper-ft.cc b/crawl-ref/source/fontwrapper-ft.cc
+--- a/crawl-ref/source/fontwrapper-ft.cc
++++ b/crawl-ref/source/fontwrapper-ft.cc
+@@ -290,7 +290,8 @@
+         memset(pixels, 0, sizeof(unsigned char) * 4 * charsz.x * charsz.y);
+ 
+         // Some fonts have wrong size info
+-        const ftint charw = bmp->width;
++        // FreeType выравнивает строки растра: шаг строки задаётся pitch.
++        const int charw = bmp->pitch;
+         bmp->width = min(bmp->width, ftint(charsz.x));
+         bmp->rows = min(bmp->rows, ftint(charsz.y));
+ 
