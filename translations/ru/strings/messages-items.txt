@@ -92,3 +92,7 @@ You add the spell {0} to your library.
 
 Заклинание {0} добавлено в твою библиотеку.
 %%%%
+a scroll labelled {0}
+
+свиток с надписью {0}
+%%%%

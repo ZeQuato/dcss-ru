@@ -120,3 +120,59 @@ There is an entrance to {0} here.
 
 Здесь вход: {0}.
 %%%%
+You start waiting.
+
+Ты начинаешь ждать.
+%%%%
+Done waiting.
+
+Ожидание завершено.
+%%%%
+Found two stairs.
+
+Найдены две лестницы.
+%%%%
+Found three stairs.
+
+Найдены три лестницы.
+%%%%
+Found an escape hatch in the floor.
+
+Найден аварийный люк в полу.
+%%%%
+There is an escape hatch in the floor here.
+
+Здесь аварийный люк в полу.
+%%%%
+Found an escape hatch in the ceiling.
+
+Найден аварийный люк в потолке.
+%%%%
+There is an escape hatch in the ceiling here.
+
+Здесь аварийный люк в потолке.
+%%%%
+Found a runed door.
+
+Найдена руническая дверь.
+%%%%
+There is a runed door here.
+
+Здесь руническая дверь.
+%%%%
+Found an altar of {0}.
+
+Найден алтарь ({0:tr}).
+%%%%
+There is an altar of {0} here.
+
+Здесь алтарь ({0:tr}).
+%%%%
+Loading maps...
+
+Загрузка карт...
+%%%%
+Loading spells and features...
+
+Загрузка заклинаний и объектов...
+%%%%

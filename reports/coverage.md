@@ -2,7 +2,7 @@
 
 | Раздел | Переведено | Всего | % |
 |---|---|---|---|
-| messages | 18 | 3003 | 0.6 |
+| messages | 20 | 3003 | 0.7 |
 | ui | 35 | 187 | 18.7 |
 | descript/ability.txt | 34 | 156 | 21.8 |
 | descript/backgrounds.txt | 26 | 28 | 92.9 |

@@ -819,3 +819,111 @@ msgstr "Ты бьёшь {0:acc}, но не наносишь урона."
 msgctxt "messages/combat"
 msgid "You claw {0} but do no damage."
 msgstr "Ты царапаешь когтями {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "{0} hisses."
+msgstr "{0:nom} {0:verb:шипит|шипят}."
+
+msgctxt "messages/combat"
+msgid "{0} roars!"
+msgstr "{0:nom} {0:verb:ревёт|ревут}!"
+
+msgctxt "messages/combat"
+msgid "{0} barks!"
+msgstr "{0:nom} {0:verb:лает|лают}!"
+
+msgctxt "messages/combat"
+msgid "{0} growls!"
+msgstr "{0:nom} {0:verb:рычит|рычат}!"
+
+msgctxt "messages/combat"
+msgid "{0} shrieks!"
+msgstr "{0:nom} {0:verb:визжит|визжат}!"
+
+msgctxt "messages/combat"
+msgid "{0} croaks."
+msgstr "{0:nom} {0:verb:квакает|квакают}."
+
+msgctxt "messages/combat"
+msgid "{0} buzzes."
+msgstr "{0:nom} {0:verb:жужжит|жужжат}."
+
+msgctxt "messages/combat"
+msgid "{0} squeaks."
+msgstr "{0:nom} {0:verb:пищит|пищат}."
+
+msgctxt "messages/combat"
+msgid "{0} is poisoned."
+msgstr "{0:nom} {0:adj:отравлен|отравлена|отравлено|отравлены}."
+
+msgctxt "messages/combat"
+msgid "{0} is confused."
+msgstr "{0:nom} в замешательстве."
+
+msgctxt "messages/combat"
+msgid "{0} is slowed."
+msgstr "{0:nom} {0:adj:замедлен|замедлена|замедлено|замедлены}."
+
+msgctxt "messages/combat"
+msgid "{0} is hasted."
+msgstr "{0:nom} {0:adj:ускорен|ускорена|ускорено|ускорены}."
+
+msgctxt "messages/items"
+msgid "a scroll labelled {0}"
+msgstr "свиток с надписью {0}"
+
+msgctxt "messages/system"
+msgid "You start waiting."
+msgstr "Ты начинаешь ждать."
+
+msgctxt "messages/system"
+msgid "Done waiting."
+msgstr "Ожидание завершено."
+
+msgctxt "messages/system"
+msgid "Found two stairs."
+msgstr "Найдены две лестницы."
+
+msgctxt "messages/system"
+msgid "Found three stairs."
+msgstr "Найдены три лестницы."
+
+msgctxt "messages/system"
+msgid "Found an escape hatch in the floor."
+msgstr "Найден аварийный люк в полу."
+
+msgctxt "messages/system"
+msgid "There is an escape hatch in the floor here."
+msgstr "Здесь аварийный люк в полу."
+
+msgctxt "messages/system"
+msgid "Found an escape hatch in the ceiling."
+msgstr "Найден аварийный люк в потолке."
+
+msgctxt "messages/system"
+msgid "There is an escape hatch in the ceiling here."
+msgstr "Здесь аварийный люк в потолке."
+
+msgctxt "messages/system"
+msgid "Found a runed door."
+msgstr "Найдена руническая дверь."
+
+msgctxt "messages/system"
+msgid "There is a runed door here."
+msgstr "Здесь руническая дверь."
+
+msgctxt "messages/system"
+msgid "Found an altar of {0}."
+msgstr "Найден алтарь ({0:tr})."
+
+msgctxt "messages/system"
+msgid "There is an altar of {0} here."
+msgstr "Здесь алтарь ({0:tr})."
+
+msgctxt "messages/system"
+msgid "Loading maps..."
+msgstr "Загрузка карт..."
+
+msgctxt "messages/system"
+msgid "Loading spells and features..."
+msgstr "Загрузка заклинаний и объектов..."
