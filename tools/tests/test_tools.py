@@ -212,7 +212,7 @@ class Packaging(TmpCase):
         self.assertEqual([v["ru_revision"] for v in m["versions"]], [2, 1])
         self.assertEqual(list(m["versions"][0]["ru_full"]), ["linux-tiles"])
         self.assertTrue(m["versions"][0]["source"]["url"].startswith(
-            "https://github.com/ZeQuato/dcss-ru/releases/download/0.35.0-ru2/"))
+            "https://github.com/ZeQuato/dcss-ru/releases/download/v0.35.0-ru2/"))
 
 
 class CheckUpstream(unittest.TestCase):

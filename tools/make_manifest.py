@@ -25,8 +25,8 @@ def asset(path, tag):
 
 def build(lock, release_dir, official, previous=None, coverage=None):
     version, rev = lock["version"], int(lock["ru_revision"])
-    tag = f"{version}-ru{rev}"
-    base = f"dcss-{tag}"
+    base = f"dcss-{version}-ru{rev}"
+    tag = f"v{version}-ru{rev}"
     source = release_dir / f"{base}-source.tar.xz"
     if not source.is_file():
         raise ValueError(f"нет архива исходников {source.name}: релиз без него нарушает GPL")

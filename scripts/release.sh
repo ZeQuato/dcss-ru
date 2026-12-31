@@ -6,6 +6,7 @@ source "$(dirname "$0")/common.sh"
 
 out="$ROOT/dist/release"
 mkdir -p "$out"
+cp "$ROOT/LICENSE" "$out/LICENSE"
 tag="$(lock version)-ru$(lock ru_revision)"
 stage="$(mktemp -d)"
 trap 'rm -rf "${stage:?}"' EXIT
