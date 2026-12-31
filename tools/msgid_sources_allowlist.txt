@@ -910,3 +910,5 @@ ui	offhand occupied
 ui	helmet occupied
 ui	gloves occupied
 ui	boots occupied
+# bailey.des: "$F{The} has been lowered almost to the ground.", $F{The} = The portcullis
+messages	The portcullis has been lowered almost to the ground.

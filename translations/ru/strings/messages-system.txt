@@ -824,3 +824,15 @@ You are sucked into a shaft and drop {0} floor!
 
 Тебя засасывает в шахту, и ты падаешь на {0:raw} этаж ниже!
 %%%%
+Welcome to the Realm of Zot!\nYou feel the power of the Orb interfering with translocations here.
+
+Добро пожаловать во Владения Зота!\nТы чувствуешь, как сила Сферы мешает перемещениям здесь.
+%%%%
+You enter the halls of Pandemonium!\nTo return, you must find a gate leading back.
+
+Ты входишь в чертоги Пандемониума!\nЧтобы вернуться, нужно найти врата, ведущие назад.
+%%%%
+The portcullis has been lowered almost to the ground.
+
+Опускная решётка почти опустилась до земли.
+%%%%
