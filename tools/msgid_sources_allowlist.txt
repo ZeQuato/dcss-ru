@@ -922,3 +922,7 @@ messages	{0} gestures at you while chanting.
 messages	He is wielding {0}.
 messages	She is wielding {0}.
 messages	They are wielding {0}.
+# lm_tmsg.lua: "You hear the " .. adjective .. verb .. " of " .. noisemaker
+messages	You hear the creaking of {0}.
+messages	You hear the hiss of {0}.
+messages	You hear the crackle of {0}.
