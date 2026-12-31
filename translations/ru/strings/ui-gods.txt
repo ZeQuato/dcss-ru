@@ -1,0 +1,1626 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/po
+%%%%
+No God
+
+Без бога
+%%%%
+The Shining One
+
+Сияющий
+%%%%
+Pakellas
+
+Пакеллас
+%%%%
+an unknown god
+
+неведомый бог
+%%%%
+of Zin
+
+Зина
+%%%%
+of the Shining One
+
+Сияющего
+%%%%
+of Kikubaaqudgha
+
+Кикубаакудги
+%%%%
+of Yredelemnul
+
+Иределемнула
+%%%%
+of Vehumet
+
+Вехумета
+%%%%
+of Okawaru
+
+Окавару
+%%%%
+of Makhleb
+
+Махлеба
+%%%%
+of Sif Muna
+
+Сиф Муны
+%%%%
+of Trog
+
+Трога
+%%%%
+of Nemelex Xobeh
+
+Немелекса Ксобеха
+%%%%
+of Elyvilon
+
+Эливилона
+%%%%
+of Lugonu
+
+Лугону
+%%%%
+of Beogh
+
+Беога
+%%%%
+of Jiyva
+
+Джийвы
+%%%%
+of Fedhas
+
+Федаса
+%%%%
+of Cheibriados
+
+Хейбриадоса
+%%%%
+of Xom
+
+Ксома
+%%%%
+of Ashenzari
+
+Ашензари
+%%%%
+of Dithmenos
+
+Дитменоса
+%%%%
+of Gozag
+
+Гозага
+%%%%
+of Qazlal
+
+Казлала
+%%%%
+of Ru
+
+Ру
+%%%%
+of Pakellas
+
+Пакелласа
+%%%%
+of Uskayaw
+
+Ускаява
+%%%%
+of Hepliaklqana
+
+Хеплиаклканы
+%%%%
+of Wu Jian
+
+У Цзяня
+%%%%
+of Ignis
+
+Игниса
+%%%%
+Zin the Law-Giver
+
+Зин Законодатель
+%%%%
+Yredelemnul the Fallen
+
+Иределемнул Падший
+%%%%
+Warmaster Okawaru
+
+Военачальник Окавару
+%%%%
+Makhleb the Destroyer
+
+Махлеб Разрушитель
+%%%%
+Sif Muna the Loreminder
+
+Сиф Муна Хранительница Знаний
+%%%%
+Trog the Wrathful
+
+Трог Гневный
+%%%%
+Elyvilon the Healer
+
+Эливилон Целитель
+%%%%
+Lugonu the Unformed
+
+Лугону Бесформенная
+%%%%
+Beogh the Shepherd
+
+Беог Пастырь
+%%%%
+Fedhas Madash
+
+Федас Мадаш
+%%%%
+Cheibriados the Contemplative
+
+Хейбриадос Созерцательный
+%%%%
+Ashenzari the Shackled
+
+Ашензари Скованный
+%%%%
+Dithmenos the Shrouded
+
+Дитменос Сокрытый
+%%%%
+Nemelex Xobeh the Trickster
+
+Немелекс Ксобех Трикстер
+%%%%
+Gozag Ym Sagoz the Greedy
+
+Гозаг Им Сагоз Алчный
+%%%%
+Qazlal Stormbringer
+
+Казлал Буревестник
+%%%%
+Ru the Awakened
+
+Ру Пробуждённый
+%%%%
+Pakellas the Inventive
+
+Пакеллас Изобретательный
+%%%%
+Uskayaw the Reveller
+
+Ускаяв Гуляка
+%%%%
+Hepliaklqana the Forgotten
+
+Хеплиаклкана Забытый
+%%%%
+Ignis, the Dying Flame
+
+Игнис, Угасающее Пламя
+%%%%
+The Wu Jian Council
+
+Совет У Цзянь
+%%%%
+the Wu Jian Council
+
+Совет У Цзянь
+%%%%
+Xom of Chaos
+
+Ксом Хаоса
+%%%%
+Xom the Chaotic
+
+Ксом Хаотичный
+%%%%
+Xom the Random
+
+Ксом Случайный
+%%%%
+Xom the Unpredictable
+
+Ксом Непредсказуемый
+%%%%
+Xom the Capricious
+
+Ксом Капризный
+%%%%
+Xom the Fickle
+
+Ксом Переменчивый
+%%%%
+Title  -
+
+Титул  -
+%%%%
+Favour -
+
+Милость -
+%%%%
+Overview
+
+Обзор
+%%%%
+Powers
+
+Дары
+%%%%
+Wrath
+
+Гнев
+%%%%
+Extra
+
+Прочее
+%%%%
+None.
+
+Нет.
+%%%%
+Godly wrath is upon you!
+
+На тебе божественный гнев!
+%%%%
+You've transgressed heavily! Be penitent!
+
+Тяжкий проступок! Кайся!
+%%%%
+You are under penance.
+
+На тебе епитимья.
+%%%%
+You should show more discipline.
+
+Следует проявить больше усердия.
+%%%%
+A prized avatar of {0}.
+
+Избранная аватара: {0:tr}.
+%%%%
+A favoured servant of {0}.
+
+Возлюбленный слуга: {0:tr}.
+%%%%
+A shining star in the eyes of {0}.
+
+Сияющая звезда в глазах бога ({0:tr}).
+%%%%
+A glorious shadow in the eyes of {0}.
+
+Славная тень в глазах бога ({0:tr}).
+%%%%
+A rising star in the eyes of {0}.
+
+Восходящая звезда в глазах бога ({0:tr}).
+%%%%
+A rising shadow in the eyes of {0}.
+
+Восходящая тень в глазах бога ({0:tr}).
+%%%%
+{0} is pleased with you.
+
+{0:tr} благоволит тебе.
+%%%%
+{0} is aware of your devotion.
+
+{0:tr} замечает твою преданность.
+%%%%
+{0} is noncommittal.
+
+{0:tr} пока присматривается.
+%%%%
+You are a worshipper of {0}.
+
+Ты почитаешь бога: {0:tr}.
+%%%%
+Puny
+
+Хилый
+%%%%
+Troglodyte
+
+Троглодит
+%%%%
+Angry Troglodyte
+
+Злой троглодит
+%%%%
+Frenzied
+
+Неистовый
+%%%%
+Rampant
+
+Безудержный
+%%%%
+Bane of Scribes
+
+Бич книжников
+%%%%
+Coward
+
+Трус
+%%%%
+Struggler
+
+Борец
+%%%%
+Combatant
+
+Воитель
+%%%%
+Knight
+
+Рыцарь
+%%%%
+Myrmidon
+
+Мирмидонец
+%%%%
+Warmonger
+
+Поджигатель войн
+%%%%
+Victor of a Thousand Battles
+
+Победитель тысячи битв
+%%%%
+Meek
+
+Кроткий
+%%%%
+Sorcerer's Apprentice
+
+Ученик чародея
+%%%%
+Scholar of Destruction
+
+Знаток разрушения
+%%%%
+Caster of Ruination
+
+Вестник разорения
+%%%%
+Traumaturge
+
+Травматург
+%%%%
+Battlemage
+
+Боевой маг
+%%%%
+Warlock
+
+Чернокнижник
+%%%%
+Luminary of Lethal Lore
+
+Светоч смертоносных знаний
+%%%%
+Orderly
+
+Законопослушный
+%%%%
+Spawn of Chaos
+
+Отродье хаоса
+%%%%
+Disciple of Destruction
+
+Адепт разрушения
+%%%%
+Fanfare of Bloodshed
+
+Фанфара кровопролития
+%%%%
+Fiendish
+
+Дьявольский
+%%%%
+Pandemonic
+
+Пандемонический
+%%%%
+Champion of Chaos
+
+Чемпион хаоса
+%%%%
+Ignorant
+
+Невежда
+%%%%
+Disciple
+
+Последователь
+%%%%
+Student
+
+Ученик
+%%%%
+Adept
+
+Адепт
+%%%%
+Scribe
+
+Писец
+%%%%
+Scholar
+
+Учёный
+%%%%
+Sage
+
+Мудрец
+%%%%
+Genius of the Arcane
+
+Гений тайных искусств
+%%%%
+Toy
+
+Игрушка
+%%%%
+Acolyte
+
+Послушник
+%%%%
+Righteous
+
+Праведник
+%%%%
+Unflinching
+
+Непоколебимый
+%%%%
+Holy Warrior
+
+Святой воин
+%%%%
+Exorcist
+
+Экзорцист
+%%%%
+Demon Slayer
+
+Истребитель демонов
+%%%%
+Bringer of Light
+
+Несущий свет
+%%%%
+Blasphemer
+
+Богохульник
+%%%%
+Anchorite
+
+Отшельник
+%%%%
+Apologist
+
+Апологет
+%%%%
+Pious
+
+Благочестивый
+%%%%
+Devout
+
+Набожный
+%%%%
+Orthodox
+
+Ортодокс
+%%%%
+Immaculate
+
+Непорочный
+%%%%
+Bringer of Law
+
+Несущий закон
+%%%%
+Extinguished
+
+Угасший
+%%%%
+Last Ember
+
+Последний уголёк
+%%%%
+Glowing Coal
+
+Тлеющий уголь
+%%%%
+Thurifer
+
+Кадильщик
+%%%%
+Hearthfire
+
+Огонь очага
+%%%%
+Furnace
+
+Горнило
+%%%%
+Raging Flame
+
+Яростное пламя
+%%%%
+Inferno
+
+Инферно
+%%%%
+Ability - do what?
+
+Способность - применить
+%%%%
+Ability - describe what?
+
+Способность - описание
+%%%%
+Invocations -
+
+Воззвания -
+%%%%
+toggle between ability selection and description.
+
+переключить выбор и описание способностей.
+%%%%
+None
+
+Нет
+%%%%
+{0:num} MP
+
+{0} ОМ
+%%%%
+{0:num} HP
+
+{0} ОЗ
+%%%%
+{0:num} Gold
+
+{0} злт
+%%%%
+MP
+
+ОМ
+%%%%
+Piety
+
+Вера
+%%%%
+Piety*
+
+Вера*
+%%%%
+Piety**
+
+Вера**
+%%%%
+Piety***
+
+Вера***
+%%%%
+Piety****
+
+Вера****
+%%%%
+Piety*****
+
+Вера*****
+%%%%
+{0:num} MP, Piety
+
+{0} ОМ, Вера
+%%%%
+{0:num} MP, Piety*
+
+{0} ОМ, Вера*
+%%%%
+{0:num} MP, Piety**
+
+{0} ОМ, Вера**
+%%%%
+{0:num} MP, Piety***
+
+{0} ОМ, Вера***
+%%%%
+{0:num} MP, Piety****
+
+{0} ОМ, Вера****
+%%%%
+{0:num} MP, Piety*****
+
+{0} ОМ, Вера*****
+%%%%
+{0:num} MP, Drain
+
+{0} ОМ, Истощ.
+%%%%
+{0:num} MP, Piety*, Drain
+
+{0} ОМ, Вера*, Истощ.
+%%%%
+{0:num} MP, Piety**, Drain
+
+{0} ОМ, Вера**, Истощ.
+%%%%
+{0:num} MP, Piety***, Drain
+
+{0} ОМ, Вера***, Истощ.
+%%%%
+{0:num} MP, Exhaustion
+
+{0} ОМ, Усталость
+%%%%
+{0:num} HP, Piety*
+
+{0} ОЗ, Вера*
+%%%%
+{0:num} HP, Piety**
+
+{0} ОЗ, Вера**
+%%%%
+{0:num} HP, Piety***
+
+{0} ОЗ, Вера***
+%%%%
+{0:num} MP, {1:num} HP
+
+{0} ОМ, {1} ОЗ
+%%%%
+{0:num} MP, {1:num} HP, Piety*
+
+{0} ОМ, {1} ОЗ, Вера*
+%%%%
+{0:num} MP, {1:num} HP, Piety**
+
+{0} ОМ, {1} ОЗ, Вера**
+%%%%
+{0:num} MP, Torchlight
+
+{0} ОМ, Огонь факела
+%%%%
+Piety*, Torchlight
+
+Вера*, Огонь факела
+%%%%
+Piety**, Torchlight
+
+Вера**, Огонь факела
+%%%%
+Piety*, Exhaustion
+
+Вера*, Усталость
+%%%%
+Piety**, Exhaustion
+
+Вера**, Усталость
+%%%%
+Piety***, Exhaustion
+
+Вера***, Усталость
+%%%%
+Exhaustion
+
+Усталость
+%%%%
+Drain
+
+Истощение
+%%%%
+Delay
+
+Задержка
+%%%%
+Torment
+
+Мучение
+%%%%
+Injury
+
+Ранение
+%%%%
+Instant
+
+Мгновенно
+%%%%
+Breath
+
+Дыхание
+%%%%
+Bound item
+
+Связанный предмет
+%%%%
+Torchlight
+
+Огонь факела
+%%%%
+Berserk
+
+Берсерк
+%%%%
+Heroism
+
+Героизм
+%%%%
+Finesse
+
+Искусность
+%%%%
+Duel
+
+Дуэль
+%%%%
+Receive Weapon
+
+Получить оружие
+%%%%
+Receive Armour
+
+Получить доспех
+%%%%
+Globe of Annihilation
+
+Сфера аннигиляции
+%%%%
+Infernal Legion
+
+Инфернальный легион
+%%%%
+Vessel of Slaughter
+
+Сосуд резни
+%%%%
+Channel Magic
+
+Проведение магии
+%%%%
+Forget Spell
+
+Забыть заклинание
+%%%%
+Divine Exegesis
+
+Божественная экзегеза
+%%%%
+Repeat Exegesis
+
+Повторить экзегезу
+%%%%
+Recite
+
+Проповедь
+%%%%
+Vitalisation
+
+Укрепление
+%%%%
+Imprison
+
+Заточение
+%%%%
+Sanctuary
+
+Святилище
+%%%%
+Donate Gold
+
+Пожертвовать золото
+%%%%
+Divine Shield
+
+Божественный щит
+%%%%
+Summon Divine Warrior
+
+Призыв божественного воина
+%%%%
+Brand Weapon With Holy Wrath
+
+Зачаровать оружие Святым гневом
+%%%%
+Unearth Wretches
+
+Поднять несчастных
+%%%%
+Receive Forbidden Knowledge
+
+Получить запретные знания
+%%%%
+Brand Weapon With Pain
+
+Зачаровать оружие Болью
+%%%%
+Light the Black Torch
+
+Зажечь Чёрный факел
+%%%%
+Recall Undead Harvest
+
+Призвать жатву нежити
+%%%%
+Bind Soul
+
+Связать душу
+%%%%
+Fathomless Shackles
+
+Бездонные оковы
+%%%%
+Purification
+
+Очищение
+%%%%
+Pacify
+
+Умиротворение
+%%%%
+Heal Self
+
+Самоисцеление
+%%%%
+Divine Alms
+
+Божественная милостыня
+%%%%
+Aura of Vigour
+
+Аура бодрости
+%%%%
+Depart the Abyss
+
+Покинуть Бездну
+%%%%
+Banish
+
+Изгнать в Бездну
+%%%%
+Enter the Abyss
+
+Войти в Бездну
+%%%%
+Brand Weapon With Distortion
+
+Зачаровать оружие Искажением
+%%%%
+Draw Destruction
+
+Вытянуть Разрушение
+%%%%
+Draw Escape
+
+Вытянуть Побег
+%%%%
+Draw Summoning
+
+Вытянуть Призыв
+%%%%
+Draw Stack
+
+Вытянуть из стопки
+%%%%
+Triple Draw
+
+Тройная вытяжка
+%%%%
+Deal Four
+
+Раздать четыре
+%%%%
+Stack Five
+
+Сложить пять
+%%%%
+Recall Apostles
+
+Призвать апостолов
+%%%%
+Recruit Apostle
+
+Принять апостола
+%%%%
+Blood for Blood
+
+Кровь за кровь
+%%%%
+Oozemancy
+
+Слиземантия
+%%%%
+Slimify
+
+Ослизнение
+%%%%
+Wall of Briars
+
+Стена терновника
+%%%%
+Grow Ballistomycete
+
+Вырастить баллистомицет
+%%%%
+Overgrow
+
+Буйный рост
+%%%%
+Grow Oklob
+
+Вырастить оклоба
+%%%%
+Bend Time
+
+Искривить время
+%%%%
+Temporal Distortion
+
+Временной сдвиг
+%%%%
+Slouch
+
+Тяжёлый шаг
+%%%%
+Step From Time
+
+Шаг вне времени
+%%%%
+Ritual of Binding
+
+Ритуал связывания
+%%%%
+Shatter the Chains
+
+Разбить цепи
+%%%%
+Shadowslip
+
+Скольжение в тень
+%%%%
+Aphotic Marionette
+
+Теневая марионетка
+%%%%
+Primordial Nightfall
+
+Первозданная ночь
+%%%%
+Draw Out Power
+
+Извлечь силу
+%%%%
+Power Leap
+
+Могучий прыжок
+%%%%
+Apocalypse
+
+Апокалипсис
+%%%%
+Reject Sacrifices
+
+Отвергнуть жертвы
+%%%%
+Purchase Blessing
+
+Купить благословение
+%%%%
+Call Merchant
+
+Призвать торговца
+%%%%
+Bribe Branch
+
+Подкупить ветвь
+%%%%
+Elemental Force
+
+Сила стихий
+%%%%
+Disaster Area
+
+Зона бедствия
+%%%%
+Stomp
+
+Топот
+%%%%
+Line Pass
+
+Проход сквозь строй
+%%%%
+Grand Finale
+
+Гранд-финал
+%%%%
+Recall Ancestor
+
+Призвать предка
+%%%%
+Transference
+
+Перемещение предка
+%%%%
+Idealise
+
+Идеализировать
+%%%%
+Ancestor Life: Knight
+
+Путь предка: Рыцарь
+%%%%
+Ancestor Life: Elementalist
+
+Путь предка: Элементалист
+%%%%
+Ancestor Life: Hexer
+
+Путь предка: Наговорщик
+%%%%
+Ancestor Identity
+
+Облик предка
+%%%%
+Serpent's Lash
+
+Удар змеи
+%%%%
+Heavenly Storm
+
+Небесная буря
+%%%%
+Wall Jump
+
+Прыжок от стены
+%%%%
+Fiery Armour
+
+Огненный доспех
+%%%%
+Foxfire Swarm
+
+Рой лисьих огней
+%%%%
+Rising Flame
+
+Восходящее пламя
+%%%%
+Chaos Eisegesis
+
+Экзегеза хаоса
+%%%%
+Renounce Religion
+
+Отречься от бога
+%%%%
+Convert to Beogh
+
+Обратиться к Беогу
+%%%%
+Imbue Servitor
+
+Вложить в слугу
+%%%%
+Imprint Weapon
+
+Запечатлеть оружие
+%%%%
+End Transformation
+
+Завершить превращение
+%%%%
+Evoke Blink
+
+Вызвать скачок
+%%%%
+Evoke Invisibility
+
+Вызвать невидимость
+%%%%
+Evoke Damnation
+
+Вызвать погибель
+%%%%
+Heal Wounds
+
+Залечить раны
+%%%%
+Shaft Self
+
+Провалиться ниже
+%%%%
+Hop
+
+Прыжок
+%%%%
+Jump
+
+Прыжок
+%%%%
+Enkindle
+
+Воспламенить душу
+%%%%
+Invent Gizmo
+
+Изобрести штуковину
+%%%%
+Cacophony
+
+Какофония
+%%%%
+Bat Swarm
+
+Стая летучих мышей
+%%%%
+Watery Grave
+
+Водяная могила
+%%%%
+Bestial Takedown
+
+Звериный бросок
+%%%%
+Breathe Rust
+
+Ржавое дыхание
+%%%%
+Breathe Poison Gas
+
+Выдох ядовитого газа
+%%%%
+Word of Chaos
+
+Слово хаоса
+%%%%
+Granted powers:
+
+Дарованные силы:
+%%%%
+(Cost)
+
+(Цена)
+%%%%
+Miscasting this spell causes magic contamination.
+
+Срыв этого заклинания вызывает магическое загрязнение.
+%%%%
+Piety-
+
+Вера-
+%%%%
+Piety--
+
+Вера--
+%%%%
+Piety---
+
+Вера---
+%%%%
+Piety----
+
+Вера----
+%%%%
+Piety-----
+
+Вера-----
+%%%%
+{0:num} MP, Piety-
+
+{0} ОМ, Вера-
+%%%%
+{0:num} MP, Piety--
+
+{0} ОМ, Вера--
+%%%%
+{0:num} MP, Piety---
+
+{0} ОМ, Вера---
+%%%%
+{0:num} MP, Piety----
+
+{0} ОМ, Вера----
+%%%%
+{0:num} MP, Piety-----
+
+{0} ОМ, Вера-----
+%%%%
+{0:num} MP, Piety-, Drain
+
+{0} ОМ, Вера-, Истощ.
+%%%%
+{0:num} MP, Piety--, Drain
+
+{0} ОМ, Вера--, Истощ.
+%%%%
+{0:num} MP, Piety---, Drain
+
+{0} ОМ, Вера---, Истощ.
+%%%%
+{0:num} HP, Piety-
+
+{0} ОЗ, Вера-
+%%%%
+{0:num} HP, Piety--
+
+{0} ОЗ, Вера--
+%%%%
+{0:num} HP, Piety---
+
+{0} ОЗ, Вера---
+%%%%
+{0:num} MP, {1:num} HP, Piety-
+
+{0} ОМ, {1} ОЗ, Вера-
+%%%%
+{0:num} MP, {1:num} HP, Piety--
+
+{0} ОМ, {1} ОЗ, Вера--
+%%%%
+Piety-, Exhaustion
+
+Вера-, Усталость
+%%%%
+Piety--, Exhaustion
+
+Вера--, Усталость
+%%%%
+Piety---, Exhaustion
+
+Вера---, Усталость
+%%%%
+Piety-, Torchlight
+
+Вера-, Огонь факела
+%%%%
+Piety--, Torchlight
+
+Вера--, Огонь факела
+%%%%
+You can go berserk at will.
+
+Ты можешь впадать в ярость берсерка по желанию.
+%%%%
+You can call upon Trog for regeneration and willpower.
+
+Ты можешь воззвать к Трогу за регенерацией и укреплением воли.
+%%%%
+You can call in reinforcements.
+
+Ты можешь призвать подкрепление.
+%%%%
+Trog will gift you melee weapons as you gain piety.
+
+Трог будет дарить тебе оружие ближнего боя с ростом благочестия.
+%%%%
+You can gain great but temporary skills.
+
+Ты можешь временно значительно усилить боевые навыки.
+%%%%
+You can speed up your combat.
+
+Ты можешь ускорить свои атаки в бою.
+%%%%
+You can enter into single combat with a foe.
+
+Ты можешь вызвать врага на поединок один на один.
+%%%%
+Okawaru will grant you a choice of weapons... once.
+
+Окавару дарует тебе оружие на выбор... один раз.
+%%%%
+Okawaru will grant you a choice of armour... once.
+
+Окавару дарует тебе доспех на выбор... один раз.
+%%%%
+You can unleash Makhleb's destructive might.
+
+Ты можешь обрушить разрушительную мощь Махлеба.
+%%%%
+You can summon an infernal servant of Makhleb.
+
+Ты можешь призвать инфернального слугу Махлеба.
+%%%%
+Makhleb will allow you to brand your body with an infernal mark... once.
+
+Махлеб позволит нанести на тело инфернальную метку... один раз.
+%%%%
+You can call upon Sif Muna for magical energy.
+
+Ты можешь воззвать к Сиф Муне за магической энергией.
+%%%%
+You can freely open your mind to new spells.
+
+Ты можешь свободно забывать заклинания ради новых.
+%%%%
+You can call upon Sif Muna to cast any spell from your library.
+
+Ты можешь воззвать к Сиф Муне, чтобы сотворить любое заклинание из библиотеки.
+%%%%
+You can recite Zin's Axioms of Law.
+
+Ты можешь читать Аксиомы Закона Зина.
+%%%%
+You can call upon Zin for vitalisation.
+
+Ты можешь воззвать к Зину за укреплением.
+%%%%
+You can call upon Zin to imprison the lawless.
+
+Ты можешь воззвать к Зину, чтобы заточить беззаконников.
+%%%%
+You can call upon Zin to create a sanctuary.
+
+Ты можешь воззвать к Зину для создания святилища.
+%%%%
+You can donate money to Zin.
+
+Ты можешь пожертвовать золото Зину.
+%%%%
+You can call upon the Shining One for a divine shield.
+
+Ты можешь воззвать к Сияющему за божественным щитом.
+%%%%
+You can channel blasts of cleansing flame.
+
+Ты можешь обрушивать взрывы очищающего пламени.
+%%%%
+You can summon a divine warrior.
+
+Ты можешь призвать божественного воина.
+%%%%
+The Shining One will bless your weapon with holy wrath... once.
+
+Сияющий благословит твоё оружие Святым гневом... один раз.
+%%%%
+You can bring forth the wretched and dying.
+
+Ты можешь поднимать несчастных и умирающих.
+%%%%
+You can invoke the sign of ruin.
+
+Ты можешь накладывать знак гибели.
+%%%%
+Kikubaaqudgha will grant you forbidden knowledge or bloody your weapon with pain... once.
+
+Кикубаакудга дарует запретные знания или окропит оружие Болью... один раз.
+%%%%
+Kikubaaqudgha will grant you forbidden knowledge.
+
+Кикубаакудга дарует тебе запретные знания.
+%%%%
+You can light the black torch and reap souls in Yredelemnul's name.
+
+Ты можешь зажечь Чёрный факел и собирать души во имя Иределемнула.
+%%%%
+You can recall your undead harvest.
+
+Ты можешь призвать свою жатву нежити.
+%%%%
+You can hurl gouts of umbral torchlight.
+
+Ты можешь метать сгустки сумрачного факельного огня.
+%%%%
+You can bind living souls.
+
+Ты можешь связывать живые души.
+%%%%
+You can engulf your surroundings in Yredelemnul's grip.
+
+Ты можешь сковать всех вокруг хваткой Иределемнула.
+%%%%
+You can choose one out of three cards.
+
+Ты можешь выбирать одну из трёх карт.
+%%%%
+You can deal four cards at a time.
+
+Ты можешь разыгрывать четыре карты сразу.
+%%%%
+You can stack five cards from your decks.
+
+Ты можешь укладывать пять карт из своих колод.
+%%%%
+You can purify yourself.
+
+Ты можешь очистить себя.
+%%%%
+You can attempt to pacify hostile creatures.
+
+Ты можешь пытаться умиротворять враждебных существ.
+%%%%
+You can provide healing for yourself.
+
+Ты можешь исцелять себя.
+%%%%
+You can comfort your suffering allies.
+
+Ты можешь исцелять страдающих союзников.
+%%%%
+You can call upon Elyvilon for divine vigour.
+
+Ты можешь воззвать к Эливилону за божественной бодростью.
+%%%%
+You can depart the Abyss.
+
+Ты можешь покинуть Бездну.
+%%%%
+You can banish your foes.
+
+Ты можешь изгонять врагов в Бездну.
+%%%%
+You can corrupt the fabric of space.
+
+Ты можешь осквернять ткань пространства.
+%%%%
+You can gate yourself to the Abyss.
+
+Ты можешь открыть себе врата в Бездну.
+%%%%
+Lugonu will corrupt your weapon with distortion... once.
+
+Лугону исказит твоё оружие силой Бездны... один раз.
+%%%%
+You can smite your foes.
+
+Ты можешь обрушивать кару на врагов.
+%%%%
+You can recall your apostles.
+
+Ты можешь призывать своих апостолов.
+%%%%
+You can rally a vengeful horde.
+
+Ты можешь поднять мстительную орду.
+%%%%
+You can call acidic ooze from nearby walls.
+
+Ты можешь вызывать кислотную слизь из ближайших стен.
+%%%%
+You can turn your foes to slime.
+
+Ты можешь превращать врагов в слизь.
+%%%%
+You can encircle yourself with summoned briar patches.
+
+Ты можешь окружать себя зарослями терновника.
+%%%%
+You can grow a ballistomycete.
+
+Ты можешь вырастить баллистомицет.
+%%%%
+You can transform dungeon walls and trees into plant allies.
+
+Ты можешь превращать стены и деревья в союзные растения.
+%%%%
+You can grow an oklob plant.
+
+Ты можешь вырастить оклоба.
+%%%%
+You can bend time to slow others.
+
+Ты можешь искривлять время, замедляя других.
+%%%%
+You can warp the flow of time around you.
+
+Ты можешь искажать течение времени вокруг себя.
+%%%%
+You can inflict damage on those overly hasty.
+
+Ты можешь наносить урон слишком торопливым врагам.
+%%%%
+You can step out of the flow of time.
+
+Ты можешь шагнуть вне потока времени.
+%%%%
+You can mislead enemies by swapping places with your shadow.
+
+Ты можешь сбивать врагов с толку, меняясь местами со своей тенью.
+%%%%
+You can unleash an enemy's spells as if they were a marionette.
+
+Ты можешь обрушивать заклинания врага, словно управляя марионеткой.
+%%%%
+You can surround yourself with impenetrable night.
+
+Ты можешь окружить себя непроглядной ночью.
+%%%%
+You can purchase blessings with gold.
+
+Ты можешь покупать благословения за золото.
+%%%%
+You can fund merchants seeking to open stores in the dungeon.
+
+Ты можешь оплачивать открытие лавок торговцев в подземелье.
+%%%%
+You can bribe branches to halt enemies' attacks and recruit allies.
+
+Ты можешь подкупать ветви, чтобы остановить врагов и нанять союзников.
+%%%%
+You can call upon nature to destroy your foes.
+
+Ты можешь призывать силы природы против врагов.
+%%%%
+You can give life to nearby clouds.
+
+Ты можешь оживлять ближайшие облака.
+%%%%
+You can call upon nature's wrath in a wide area around you.
+
+Ты можешь обрушить гнев природы на большую область вокруг.
+%%%%
+You can heal your body and restore your magic.
+
+Ты можешь исцелить тело и восстановить магию.
+%%%%
+You can gather your power into a mighty leap.
+
+Ты можешь вложить силу в могучий прыжок.
+%%%%
+You can wreak a terrible wrath on your foes.
+
+Ты можешь обрушить страшную кару на всех врагов.
+%%%%
+You can stomp with the beat.
+
+Ты можешь топать в такт танцу.
+%%%%
+You can pass through a line of other dancers.
+
+Ты можешь стремительно проходить сквозь строй врагов.
+%%%%
+You can merge with and destroy a victim.
+
+Ты можешь слиться с жертвой и разорвать её изнутри.
+%%%%
+You can recall your ancestor.
+
+Ты можешь призвать своего предка.
+%%%%
+You can remember your ancestor's identity.
+
+Ты можешь выбрать облик своего предка.
+%%%%
+You can swap creatures with your ancestor.
+
+Ты можешь менять существ местами с предком.
+%%%%
+You can heal and protect your ancestor.
+
+Ты можешь исцелять и защищать предка.
+%%%%
+You can perform airborne attacks.
+
+Ты можешь совершать атаки в прыжке.
+%%%%
+You can briefly move at supernatural speeds.
+
+Ты можешь ненадолго двигаться со сверхъестественной скоростью.
+%%%%
+You can summon a storm of heavenly clouds to empower your attacks.
+
+Ты можешь призвать бурю небесных облаков для усиления атак.
+%%%%
+You can memorise some of Vehumet's spells.
+
+Ты можешь запоминать заклинания, дарованные Вехуметом.
+%%%%
+You can memorise {0}.
+
+Ты можешь запомнить заклинание: {0:tr}.
+%%%%

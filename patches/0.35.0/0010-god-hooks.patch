@@ -1,0 +1,200 @@
+dcss-ru: перевод экрана религии, меню способностей богов и имени бога в панели статуса
+
+diff --git a/crawl-ref/source/ability.cc b/crawl-ref/source/ability.cc
+index a8718b9..9b31494 100644
+--- a/crawl-ref/source/ability.cc
++++ b/crawl-ref/source/ability.cc
+@@ -70,6 +70,7 @@
+ #include "potion.h"
+ #include "prompt.h"
+ #include "religion.h"
++#include "ru_hooks.h"
+ #include "rltiles/tiledef-icons.h"
+ #include "skills.h"
+ #include "species.h"
+@@ -4329,25 +4330,21 @@ int choose_ability_menu(const vector<talent>& talents)
+             | MF_INIT_HOVER);
+ 
+     abil_menu.set_highlighter(nullptr);
++    const string hdr_do = chop_string(ru::hook_text("Ability - do what?"), 36, true)
++                        + chop_string(ru::hook_text("Cost"), 32, true)
++                        + ru::hook_text("Failure");
++    const string hdr_desc = chop_string(ru::hook_text("Ability - describe what?"), 36, true)
++                          + chop_string(ru::hook_text("Cost"), 32, true)
++                          + ru::hook_text("Failure");
+ #ifdef USE_TILE_LOCAL
+     {
+         // Hack like the one in spl-cast.cc:list_spells() to align the title.
+-        ToggleableMenuEntry* me =
+-            new ToggleableMenuEntry("Ability - do what?                  "
+-                                    "Cost                            Failure",
+-                                    "Ability - describe what?            "
+-                                    "Cost                            Failure",
+-                                    MEL_ITEM);
++        ToggleableMenuEntry* me = new ToggleableMenuEntry(hdr_do, hdr_desc, MEL_ITEM);
+         me->colour = BLUE;
+         abil_menu.set_title(me, true, true);
+     }
+ #else
+-    abil_menu.set_title(
+-        new ToggleableMenuEntry("Ability - do what?                  "
+-                                "Cost                            Failure",
+-                                "Ability - describe what?            "
+-                                "Cost                            Failure",
+-                                MEL_TITLE), true, true);
++    abil_menu.set_title(new ToggleableMenuEntry(hdr_do, hdr_desc, MEL_TITLE), true, true);
+ #endif
+     abil_menu.set_tag("ability");
+     abil_menu.add_toggle_from_command(CMD_MENU_CYCLE_MODE);
+@@ -4365,8 +4362,8 @@ int choose_ability_menu(const vector<talent>& talents)
+     else
+     {
+         abil_menu.set_more(formatted_string::parse_string(
+-            menu_keyhelp_cmd(CMD_MENU_HELP) + " toggle "
+-                       "between ability selection and description."));
++            menu_keyhelp_cmd(CMD_MENU_HELP) + " "
++            + ru::hook_text("toggle between ability selection and description.")));
+     }
+ 
+     int numbers[52];
+@@ -4459,9 +4456,9 @@ string describe_talent(const talent& tal)
+ 
+     ostringstream desc;
+     desc << left
+-         << chop_string(ability_name(tal.which), 31)
++         << chop_string(ru::hook_text(ability_name(tal.which)), 31)
+          << " "
+-         << chop_string(make_cost_description(tal.which), 32)
++         << chop_string(ru::hook_text(make_cost_description(tal.which)), 32)
+          << chop_string(failure, 12);
+     return trimmed_string(desc.str());
+ }
+diff --git a/crawl-ref/source/describe-god.cc b/crawl-ref/source/describe-god.cc
+index db7cbbe..5768267 100644
+--- a/crawl-ref/source/describe-god.cc
++++ b/crawl-ref/source/describe-god.cc
+@@ -29,6 +29,7 @@
+ #include "menu.h"
+ #include "message.h"
+ #include "religion.h"
++#include "ru_hooks.h"
+ #include "skills.h"
+ #include "spl-util.h"
+ #include "stringutil.h"
+@@ -719,11 +720,11 @@ static formatted_string _describe_god_powers(god_type which_god)
+     int piety = you_worship(which_god) ? you.piety() : 0;
+ 
+     desc.textcolour(LIGHTGREY);
+-    const char *header = "Granted powers:";
+-    const char *cost   = "(Cost)";
+-    desc.cprintf("\n\n%s%*s%s\n", header,
+-            80 - strwidth(header) - strwidth(cost),
+-            "", cost);
++    const string header = ru::hook_text("Granted powers:");
++    const string cost   = ru::hook_text("(Cost)");
++    const int hpad = max(1, 80 - strwidth(header) - strwidth(cost));
++    desc.cprintf("\n\n%s%s%s\n", header.c_str(),
++            string(hpad, ' ').c_str(), cost.c_str());
+ 
+     bool have_any = false;
+ 
+@@ -972,18 +973,18 @@ static formatted_string _describe_god_powers(god_type which_god)
+ 
+         if (!isupper(buf[0])) // Complete sentence given?
+             buf = "You can " + buf + ".";
+-        const int desc_len = buf.size();
++        buf = ru::hook_text(buf);
++        const int desc_len = strwidth(buf);
+ 
+-        string abil_cost = "(" + make_cost_description(power.abil) + ")";
+-        if (abil_cost == "(None)")
+-            abil_cost = "";
++        const string raw_cost = make_cost_description(power.abil);
++        string abil_cost = raw_cost == "None" ? "" : "(" + ru::hook_text(raw_cost) + ")";
++        const int pad = max(1, 80 - desc_len - strwidth(abil_cost));
+ 
+-        desc.cprintf("%s%*s%s\n", buf.c_str(), 80 - desc_len - (int)abil_cost.size(),
+-                "", abil_cost.c_str());
++        desc.cprintf("%s%s%s\n", buf.c_str(), string(pad, ' ').c_str(), abil_cost.c_str());
+     }
+ 
+     if (!have_any)
+-        desc.cprintf("None.\n");
++        desc.cprintf("%s\n", ru::hook_text("None.").c_str());
+ 
+     // Show Jiyva's opening of the Slime Pits at the bottom of the list
+     // We want this to stay green permanently once the player hits 6*
+@@ -1011,10 +1012,11 @@ static formatted_string _god_overview_description(god_type which_god)
+     if (you_worship(which_god))
+     {
+         // Print title based on piety.
+-        desc.cprintf("\nTitle  - ");
++        desc.cprintf("\n%s", ru::hook_text("Title  -").c_str());
++        desc.cprintf(" ");
+         desc.textcolour(god_colour(which_god));
+ 
+-        string title = god_title(which_god, you.species, you.raw_piety);
++        string title = ru::hook_text(god_title(which_god, you.species, you.raw_piety));
+         desc.cprintf("%s", title.c_str());
+     }
+ 
+@@ -1023,13 +1025,14 @@ static formatted_string _god_overview_description(god_type which_god)
+     // something better, do it.
+ 
+     desc.textcolour(LIGHTGREY);
+-    desc.cprintf("\nFavour - ");
++    desc.cprintf("\n%s", ru::hook_text("Favour -").c_str());
++    desc.cprintf(" ");
+     desc.textcolour(god_colour(which_god));
+ 
+     if (!you_worship(which_god))
+-        desc.cprintf("%s", _god_penance_message(which_god).c_str());
++        desc.cprintf("%s", ru::hook_text(_god_penance_message(which_god)).c_str());
+     else
+-        desc.cprintf("%s", _describe_favour(which_god).c_str());
++        desc.cprintf("%s", ru::hook_text(_describe_favour(which_god)).c_str());
+     desc += _describe_god_powers(which_god);
+     desc.cprintf("\n\n");
+ 
+@@ -1040,7 +1043,7 @@ static void build_partial_god_ui(god_type which_god, shared_ptr<ui::Popup>& popu
+ {
+     formatted_string topline;
+     topline.textcolour(god_colour(which_god));
+-    topline += formatted_string(uppercase_first(god_name(which_god, true)));
++    topline += formatted_string(ru::hook_text(uppercase_first(god_name(which_god, true))));
+ 
+     auto vbox = make_shared<Box>(Widget::VERT);
+     vbox->set_cross_alignment(Widget::STRETCH);
+@@ -1074,19 +1077,23 @@ static void build_partial_god_ui(god_type which_god, shared_ptr<ui::Popup>& popu
+     };
+ 
+     int mores_index = descs[3].empty() ? 0 : 1;
+-    const char* mores[2][4] =
++    const string t_ov = ru::hook_text("Overview");
++    const string t_pw = ru::hook_text("Powers");
++    const string t_wr = ru::hook_text("Wrath");
++    const string t_ex = ru::hook_text("Extra");
++    const string mores[2][4] =
+     {
+         {
+-            "[<w>!</w>]: <w>Overview</w>|Powers|Wrath",
+-            "[<w>!</w>]: Overview|<w>Powers</w>|Wrath",
+-            "[<w>!</w>]: Overview|Powers|<w>Wrath</w>",
+-            "[<w>!</w>]: Overview|Powers|Wrath"
++            "[<w>!</w>]: <w>" + t_ov + "</w>|" + t_pw + "|" + t_wr,
++            "[<w>!</w>]: " + t_ov + "|<w>" + t_pw + "</w>|" + t_wr,
++            "[<w>!</w>]: " + t_ov + "|" + t_pw + "|<w>" + t_wr + "</w>",
++            "[<w>!</w>]: " + t_ov + "|" + t_pw + "|" + t_wr
+         },
+         {
+-            "[<w>!</w>]: <w>Overview</w>|Powers|Wrath|Extra",
+-            "[<w>!</w>]: Overview|<w>Powers</w>|Wrath|Extra",
+-            "[<w>!</w>]: Overview|Powers|<w>Wrath</w>|Extra",
+-            "[<w>!</w>]: Overview|Powers|Wrath|<w>Extra</w>"
++            "[<w>!</w>]: <w>" + t_ov + "</w>|" + t_pw + "|" + t_wr + "|" + t_ex,
++            "[<w>!</w>]: " + t_ov + "|<w>" + t_pw + "</w>|" + t_wr + "|" + t_ex,
++            "[<w>!</w>]: " + t_ov + "|" + t_pw + "|<w>" + t_wr + "</w>|" + t_ex,
++            "[<w>!</w>]: " + t_ov + "|" + t_pw + "|" + t_wr + "|<w>" + t_ex + "</w>"
+         }
+     };
+ 

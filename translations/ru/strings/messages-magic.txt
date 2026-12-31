@@ -1,0 +1,442 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/po
+%%%%
+Cast which spell? (? or * to list)
+
+Какое заклинание сотворить? (? или * для списка)
+%%%%
+You don't know that spell.
+
+Это заклинание тебе неизвестно.
+%%%%
+You don't know any spells.
+
+У тебя нет запомненных заклинаний.
+%%%%
+You don't know of any spells!
+
+В библиотеке нет ни одного заклинания!
+%%%%
+Your library has no spells.
+
+В твоей библиотеке нет заклинаний.
+%%%%
+You need no library to learn spells.
+
+Тебе не нужна библиотека для изучения заклинаний.
+%%%%
+You don't have enough magic to cast this spell.
+
+Не хватает магии для этого заклинания.
+%%%%
+You are unable to access your magic!
+
+Нет доступа к магии!
+%%%%
+Something interferes with your magic!
+
+Что-то мешает твоей магии!
+%%%%
+You're too confused to cast spells.
+
+В таком замешательстве нельзя творить заклинания.
+%%%%
+You cannot cast spells while in this form!
+
+В этой форме нельзя творить заклинания!
+%%%%
+You lose access to your magic!
+
+Доступ к магии утрачен!
+%%%%
+Magical energy flows into your mind!
+
+Магическая энергия вливается в твой разум!
+%%%%
+The residue of your spell condenses into glimmer.
+
+Остатки заклинания сгущаются в мерцание.
+%%%%
+Your spell misfires!
+
+Заклинание даёт осечку!
+%%%%
+You feel a surge of power!
+
+Ты чувствуешь прилив силы!
+%%%%
+You feel a wild surge of power!
+
+Ты чувствуешь дикий прилив силы!
+%%%%
+Sorry, this spell works on others only.
+
+Это заклинание действует только на других.
+%%%%
+You can't see any susceptible monsters within range!
+
+В зоне досягаемости нет уязвимых врагов!
+%%%%
+You can't see anything to fire at!
+
+Не видно цели для выстрела!
+%%%%
+You can't see a target there!
+
+Там не видно цели!
+%%%%
+That is beyond the maximum range.
+
+Это за пределами максимальной дальности.
+%%%%
+That's out of range!
+
+Это вне зоны досягаемости!
+%%%%
+You start memorising the spell.
+
+Ты начинаешь запоминать заклинание.
+%%%%
+You finish memorising.
+
+Заклинание запомнено.
+%%%%
+You already know that spell!
+
+Это заклинание уже в памяти!
+%%%%
+Your mind is already too full of spells!
+
+Память уже переполнена заклинаниями!
+%%%%
+You're too inexperienced to learn that spell!
+
+Не хватает опыта для изучения этого заклинания!
+%%%%
+You can't memorise that many levels of magic yet!
+
+Не хватает свободных уровней чар для запоминания!
+%%%%
+You haven't found that spell!
+
+Это заклинание ещё не найдено!
+%%%%
+You add the spells {0} to your library.
+
+Заклинания добавлены в библиотеку: {0}.
+%%%%
+Without enough magic to sustain it, your {0} dissipates.
+
+Магии не хватает на поддержание, и {0:tr} рассеивается.
+%%%%
+You blink.
+
+Ты совершаешь скачок!
+%%%%
+You feel jittery for a moment.
+
+На мгновение тебя пробирает дрожь.
+%%%%
+You jump in place.
+
+Ты подпрыгиваешь на месте.
+%%%%
+You jump through the air!
+
+Ты совершаешь прыжок по воздуху!
+%%%%
+Please don't blink into the map border.
+
+Нельзя совершить скачок за границу карты.
+%%%%
+Please don't try to blink into monsters.
+
+Нельзя совершить скачок прямо в монстра.
+%%%%
+You are hurled out of the way!
+
+Тебя отшвыривает в сторону!
+%%%%
+You charge forward with an electric crackle!
+
+Ты бросаешься вперёд с треском молний!
+%%%%
+You charge forward in eerie silence!
+
+Ты бросаешься вперёд в жуткой тишине!
+%%%%
+You feel the Orb interfering with your translocation!
+
+Сфера мешает твоему перемещению!
+%%%%
+Oops! There was something there already!
+
+Ой! Там уже что-то есть!
+%%%%
+Your teleport is interrupted.
+
+Телепортация прервана.
+%%%%
+You freeze {0}.
+
+Ты обмораживаешь {0:acc}.
+%%%%
+You freeze {0}!
+
+Ты обмораживаешь {0:acc}!
+%%%%
+You freeze {0}!!
+
+Ты обмораживаешь {0:acc}!!
+%%%%
+{0} appears in a puff of smoke.
+
+{0:nom} появляется в клубах дыма.
+%%%%
+{0} disappears in a puff of smoke!
+
+{0:nom} исчезает в клубах дыма!
+%%%%
+You call for your canine familiar and it appears with a howl!
+
+Ты зовёшь пса-фамильяра, и он появляется с воем!
+%%%%
+A chill wind blows around you.
+
+Вокруг тебя дует ледяной ветер.
+%%%%
+A mana viper appears with a sibilant hiss.
+
+С шипением появляется мана-гадюка.
+%%%%
+A dragon appears.
+
+Появляется дракон.
+%%%%
+A dragon arrives to answer your call!
+
+На твой зов прилетает дракон!
+%%%%
+You call forth a pillar of damnation!
+
+Ты обрушиваешь столп погибели!
+%%%%
+The momentum dissipates harmlessly.
+
+Инерция безвредно рассеивается.
+%%%%
+Bitter cold erupts, blasting rock from the ceiling!
+
+Лютый холод вырывается наружу, откалывая камни от потолка!
+%%%%
+You can't deconstruct that!
+
+Это невозможно разрушить!
+%%%%
+A door shatters!
+
+Дверь разлетается вдребезги!
+%%%%
+The dungeon shakes!
+
+Подземелье содрогается!
+%%%%
+The dungeon rumbles!
+
+Подземелье гудит!
+%%%%
+You stop channelling waves of flame.
+
+Ты прекращаешь поддерживать волну пламени.
+%%%%
+You stop channelling your searing ray.
+
+Ты прекращаешь поддерживать обжигающий луч.
+%%%%
+The insufficient charge dissipates harmlessly.
+
+Недостаточный заряд безвредно рассеивается.
+%%%%
+You stop assembling your clockwork bee.
+
+Ты прекращаешь сборку заводной пчелы.
+%%%%
+Pain shoots through your body!
+
+Тело пронзает острая боль!
+%%%%
+You convulse!
+
+Тебя бьют судороги!
+%%%%
+Your mind is blasted!
+
+Твой разум сотрясает удар!
+%%%%
+Strange energies course through your body.
+
+Странная энергия струится по твоему телу.
+%%%%
+You have difficulty breathing.
+
+Тебе трудно дышать.
+%%%%
+The magic dart hits {0}.
+
+Магическая стрела поражает {0:acc}.
+%%%%
+The magic dart hits {0}!
+
+Магическая стрела поражает {0:acc}!
+%%%%
+The magic dart misses {0}.
+
+Магическая стрела пролетает мимо {0:gen}.
+%%%%
+The fireball explodes!
+
+Огненный шар взрывается!
+%%%%
+The fireball engulfs {0}!
+
+Огненный шар охватывает {0:acc}!
+%%%%
+The fireball engulfs {0}.
+
+Огненный шар охватывает {0:acc}.
+%%%%
+The bolt of lightning hits {0}.
+
+Молния поражает {0:acc}.
+%%%%
+The bolt of lightning hits {0}!
+
+Молния поражает {0:acc}!
+%%%%
+The bolt of fire hits {0}.
+
+Болт огня поражает {0:acc}.
+%%%%
+The bolt of fire hits {0}!
+
+Болт огня поражает {0:acc}!
+%%%%
+The bolt of cold hits {0}.
+
+Болт холода поражает {0:acc}.
+%%%%
+The bolt of cold hits {0}!
+
+Болт холода поражает {0:acc}!
+%%%%
+The stone arrow hits {0}.
+
+Каменная стрела поражает {0:acc}.
+%%%%
+The stone arrow hits {0}!
+
+Каменная стрела поражает {0:acc}!
+%%%%
+The dart of poison hits {0}.
+
+Ядовитый дротик поражает {0:acc}.
+%%%%
+The dart of poison hits {0}!
+
+Ядовитый дротик поражает {0:acc}!
+%%%%
+The zap of electricity hits {0}.
+
+Разряд тока поражает {0:acc}.
+%%%%
+The zap of electricity hits {0}!
+
+Разряд тока поражает {0:acc}!
+%%%%
+The searing ray hits {0}.
+
+Обжигающий луч поражает {0:acc}.
+%%%%
+The searing ray hits {0}!
+
+Обжигающий луч поражает {0:acc}!
+%%%%
+The mystic blast hits {0}.
+
+Мистический взрыв поражает {0:acc}.
+%%%%
+The mystic blast hits {0}!
+
+Мистический взрыв поражает {0:acc}!
+%%%%
+The {0} misses you.
+
+{0:nom} пролетает мимо тебя.
+%%%%
+You conjure two foxfires.
+
+Ты создаёшь два лисьих огня.
+%%%%
+You conjure a foxfire.
+
+Ты создаёшь лисий огонь.
+%%%%
+You feel your movement speed up.
+
+Твои движения ускоряются.
+%%%%
+You feel sluggish.
+
+Ты чувствуешь вялость.
+%%%%
+A frosty film forms on your skin.
+
+Твою кожу покрывает ледяная корка.
+%%%%
+Your icy armour melts away.
+
+Твой ледяной доспех тает.
+%%%%
+You draw out an echo of {0}.
+
+Ты пробуждаешь эхо {0:gen}.
+%%%%
+You aren't wearing any armour!
+
+На тебе нет доспеха!
+%%%%
+Malevolent energies surge around you.
+
+Вокруг тебя бурлит зловещая энергия.
+%%%%
+You are momentarily dazzled by a brilliant light.
+
+Яркий свет на мгновение ослепляет тебя.
+%%%%
+You feel yourself grow more vulnerable to poison.
+
+Твоя уязвимость к яду растёт.
+%%%%
+Casting: {0} ({1}; {2:num}% risk of failure)
+
+Заклинание: {0:tr} ({1:tr}; риск срыва {2}%)
+%%%%
+safe
+
+безопасно
+%%%%
+wild
+
+дикий срыв
+%%%%
+dangerous
+
+опасно
+%%%%
+very dangerous
+
+очень опасно
+%%%%
+extremely dangerous
+
+крайне опасно
+%%%%

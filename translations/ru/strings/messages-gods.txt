@@ -1,0 +1,102 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/po
+%%%%
+Welcome, {0}!
+
+Добро пожаловать, {0}!
+%%%%
+You pray at the altar of {0}.
+
+Ты молишься у алтаря бога: {0:tr}.
+%%%%
+You kneel at the altar of {0}.
+
+Ты преклоняешь колени у алтаря: {0:tr}.
+%%%%
+You bow before the altar of {0}.
+
+Ты склоняешься перед алтарём: {0:tr}.
+%%%%
+You have lost your religion!
+
+Ты отрекаешься от своей веры!
+%%%%
+{0} accepts your worship!
+
+{0:tr} принимает твоё поклонение!
+%%%%
+{0} appreciates your sacrifice.
+
+{0:tr} ценит твоё подношение.
+%%%%
+{0} is enraged!
+
+{0:tr} в ярости!
+%%%%
+{0} booms: "You will pay for your transgression!"
+
+{0:tr} гремит: «Ты заплатишь за свой проступок!»
+%%%%
+You feel the wrath of {0} upon you!
+
+На тебя обрушивается гнев: {0:tr}!
+%%%%
+{0} has forgiven you.
+
+{0:tr} прощает тебя.
+%%%%
+You feel the divine notice you fully once more.
+
+Ты вновь ощущаешь полное внимание своего бога.
+%%%%
+{0} grants you a gift!
+
+{0:tr} дарует тебе дар!
+%%%%
+There is a gift from {0} here.
+
+Здесь лежит дар от бога ({0:tr}).
+%%%%
+You pay a service fee of {0:num} gold.
+
+Ты платишь взнос: {0} золота.
+%%%%
+You are shrouded in an aura of darkness!
+
+Тебя окутывает аура тьмы!
+%%%%
+You feel guilty.
+
+Тебя гложет вина.
+%%%%
+You sense decay.
+
+Ты чувствуешь запах тлена.
+%%%%
+You now have {0}.
+
+Теперь у тебя есть {0}.
+%%%%
+You feel yourself calms down.
+
+Ты успокаиваешься.
+%%%%
+You feel Trog's hand upon you.
+
+Ты чувствуешь на себе длань Трога.
+%%%%
+You feel more heroic!
+
+Ты чувствуешь прилив героизма!
+%%%%
+Your heroism fades.
+
+Твой героизм угасает.
+%%%%
+You feel more nimble!
+
+Твои движения становятся стремительнее!
+%%%%
+Your finesse fades.
+
+Твоя искусность угасает.
+%%%%

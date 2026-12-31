@@ -1271,3 +1271,544 @@ msgstr "Ты чувствуешь сильную слабость."
 msgctxt "messages/status"
 msgid "You feel less weak."
 msgstr "Слабость прошла."
+
+msgctxt "messages/magic"
+msgid "Cast which spell? (? or * to list)"
+msgstr "Какое заклинание сотворить? (? или * для списка)"
+
+msgctxt "messages/magic"
+msgid "You don't know that spell."
+msgstr "Это заклинание тебе неизвестно."
+
+msgctxt "messages/magic"
+msgid "You don't know any spells."
+msgstr "У тебя нет запомненных заклинаний."
+
+msgctxt "messages/magic"
+msgid "You don't know of any spells!"
+msgstr "В библиотеке нет ни одного заклинания!"
+
+msgctxt "messages/magic"
+msgid "Your library has no spells."
+msgstr "В твоей библиотеке нет заклинаний."
+
+msgctxt "messages/magic"
+msgid "You need no library to learn spells."
+msgstr "Тебе не нужна библиотека для изучения заклинаний."
+
+msgctxt "messages/magic"
+msgid "You don't have enough magic to cast this spell."
+msgstr "Не хватает магии для этого заклинания."
+
+msgctxt "messages/magic"
+msgid "You are unable to access your magic!"
+msgstr "Нет доступа к магии!"
+
+msgctxt "messages/magic"
+msgid "Something interferes with your magic!"
+msgstr "Что-то мешает твоей магии!"
+
+msgctxt "messages/magic"
+msgid "You're too confused to cast spells."
+msgstr "В таком замешательстве нельзя творить заклинания."
+
+msgctxt "messages/magic"
+msgid "You cannot cast spells while in this form!"
+msgstr "В этой форме нельзя творить заклинания!"
+
+msgctxt "messages/magic"
+msgid "You lose access to your magic!"
+msgstr "Доступ к магии утрачен!"
+
+msgctxt "messages/magic"
+msgid "Magical energy flows into your mind!"
+msgstr "Магическая энергия вливается в твой разум!"
+
+msgctxt "messages/magic"
+msgid "The residue of your spell condenses into glimmer."
+msgstr "Остатки заклинания сгущаются в мерцание."
+
+msgctxt "messages/magic"
+msgid "Your spell misfires!"
+msgstr "Заклинание даёт осечку!"
+
+msgctxt "messages/magic"
+msgid "You feel a surge of power!"
+msgstr "Ты чувствуешь прилив силы!"
+
+msgctxt "messages/magic"
+msgid "You feel a wild surge of power!"
+msgstr "Ты чувствуешь дикий прилив силы!"
+
+msgctxt "messages/magic"
+msgid "Sorry, this spell works on others only."
+msgstr "Это заклинание действует только на других."
+
+msgctxt "messages/magic"
+msgid "You can't see any susceptible monsters within range!"
+msgstr "В зоне досягаемости нет уязвимых врагов!"
+
+msgctxt "messages/magic"
+msgid "You can't see anything to fire at!"
+msgstr "Не видно цели для выстрела!"
+
+msgctxt "messages/magic"
+msgid "You can't see a target there!"
+msgstr "Там не видно цели!"
+
+msgctxt "messages/magic"
+msgid "That is beyond the maximum range."
+msgstr "Это за пределами максимальной дальности."
+
+msgctxt "messages/magic"
+msgid "That's out of range!"
+msgstr "Это вне зоны досягаемости!"
+
+msgctxt "messages/magic"
+msgid "You start memorising the spell."
+msgstr "Ты начинаешь запоминать заклинание."
+
+msgctxt "messages/magic"
+msgid "You finish memorising."
+msgstr "Заклинание запомнено."
+
+msgctxt "messages/magic"
+msgid "You already know that spell!"
+msgstr "Это заклинание уже в памяти!"
+
+msgctxt "messages/magic"
+msgid "Your mind is already too full of spells!"
+msgstr "Память уже переполнена заклинаниями!"
+
+msgctxt "messages/magic"
+msgid "You're too inexperienced to learn that spell!"
+msgstr "Не хватает опыта для изучения этого заклинания!"
+
+msgctxt "messages/magic"
+msgid "You can't memorise that many levels of magic yet!"
+msgstr "Не хватает свободных уровней чар для запоминания!"
+
+msgctxt "messages/magic"
+msgid "You haven't found that spell!"
+msgstr "Это заклинание ещё не найдено!"
+
+msgctxt "messages/magic"
+msgid "You add the spells {0} to your library."
+msgstr "Заклинания добавлены в библиотеку: {0}."
+
+msgctxt "messages/magic"
+msgid "Without enough magic to sustain it, your {0} dissipates."
+msgstr "Магии не хватает на поддержание, и {0:tr} рассеивается."
+
+msgctxt "messages/magic"
+msgid "You blink."
+msgstr "Ты совершаешь скачок!"
+
+msgctxt "messages/magic"
+msgid "You feel jittery for a moment."
+msgstr "На мгновение тебя пробирает дрожь."
+
+msgctxt "messages/magic"
+msgid "You jump in place."
+msgstr "Ты подпрыгиваешь на месте."
+
+msgctxt "messages/magic"
+msgid "You jump through the air!"
+msgstr "Ты совершаешь прыжок по воздуху!"
+
+msgctxt "messages/magic"
+msgid "Please don't blink into the map border."
+msgstr "Нельзя совершить скачок за границу карты."
+
+msgctxt "messages/magic"
+msgid "Please don't try to blink into monsters."
+msgstr "Нельзя совершить скачок прямо в монстра."
+
+msgctxt "messages/magic"
+msgid "You are hurled out of the way!"
+msgstr "Тебя отшвыривает в сторону!"
+
+msgctxt "messages/magic"
+msgid "You charge forward with an electric crackle!"
+msgstr "Ты бросаешься вперёд с треском молний!"
+
+msgctxt "messages/magic"
+msgid "You charge forward in eerie silence!"
+msgstr "Ты бросаешься вперёд в жуткой тишине!"
+
+msgctxt "messages/magic"
+msgid "You feel the Orb interfering with your translocation!"
+msgstr "Сфера мешает твоему перемещению!"
+
+msgctxt "messages/magic"
+msgid "Oops! There was something there already!"
+msgstr "Ой! Там уже что-то есть!"
+
+msgctxt "messages/magic"
+msgid "Your teleport is interrupted."
+msgstr "Телепортация прервана."
+
+msgctxt "messages/magic"
+msgid "You freeze {0}."
+msgstr "Ты обмораживаешь {0:acc}."
+
+msgctxt "messages/magic"
+msgid "You freeze {0}!"
+msgstr "Ты обмораживаешь {0:acc}!"
+
+msgctxt "messages/magic"
+msgid "You freeze {0}!!"
+msgstr "Ты обмораживаешь {0:acc}!!"
+
+msgctxt "messages/magic"
+msgid "{0} appears in a puff of smoke."
+msgstr "{0:nom} появляется в клубах дыма."
+
+msgctxt "messages/magic"
+msgid "{0} disappears in a puff of smoke!"
+msgstr "{0:nom} исчезает в клубах дыма!"
+
+msgctxt "messages/magic"
+msgid "You call for your canine familiar and it appears with a howl!"
+msgstr "Ты зовёшь пса-фамильяра, и он появляется с воем!"
+
+msgctxt "messages/magic"
+msgid "A chill wind blows around you."
+msgstr "Вокруг тебя дует ледяной ветер."
+
+msgctxt "messages/magic"
+msgid "A mana viper appears with a sibilant hiss."
+msgstr "С шипением появляется мана-гадюка."
+
+msgctxt "messages/magic"
+msgid "A dragon appears."
+msgstr "Появляется дракон."
+
+msgctxt "messages/magic"
+msgid "A dragon arrives to answer your call!"
+msgstr "На твой зов прилетает дракон!"
+
+msgctxt "messages/magic"
+msgid "You call forth a pillar of damnation!"
+msgstr "Ты обрушиваешь столп погибели!"
+
+msgctxt "messages/magic"
+msgid "The momentum dissipates harmlessly."
+msgstr "Инерция безвредно рассеивается."
+
+msgctxt "messages/magic"
+msgid "Bitter cold erupts, blasting rock from the ceiling!"
+msgstr "Лютый холод вырывается наружу, откалывая камни от потолка!"
+
+msgctxt "messages/magic"
+msgid "You can't deconstruct that!"
+msgstr "Это невозможно разрушить!"
+
+msgctxt "messages/magic"
+msgid "A door shatters!"
+msgstr "Дверь разлетается вдребезги!"
+
+msgctxt "messages/magic"
+msgid "The dungeon shakes!"
+msgstr "Подземелье содрогается!"
+
+msgctxt "messages/magic"
+msgid "The dungeon rumbles!"
+msgstr "Подземелье гудит!"
+
+msgctxt "messages/magic"
+msgid "You stop channelling waves of flame."
+msgstr "Ты прекращаешь поддерживать волну пламени."
+
+msgctxt "messages/magic"
+msgid "You stop channelling your searing ray."
+msgstr "Ты прекращаешь поддерживать обжигающий луч."
+
+msgctxt "messages/magic"
+msgid "The insufficient charge dissipates harmlessly."
+msgstr "Недостаточный заряд безвредно рассеивается."
+
+msgctxt "messages/magic"
+msgid "You stop assembling your clockwork bee."
+msgstr "Ты прекращаешь сборку заводной пчелы."
+
+msgctxt "messages/magic"
+msgid "Pain shoots through your body!"
+msgstr "Тело пронзает острая боль!"
+
+msgctxt "messages/magic"
+msgid "You convulse!"
+msgstr "Тебя бьют судороги!"
+
+msgctxt "messages/magic"
+msgid "Your mind is blasted!"
+msgstr "Твой разум сотрясает удар!"
+
+msgctxt "messages/magic"
+msgid "Strange energies course through your body."
+msgstr "Странная энергия струится по твоему телу."
+
+msgctxt "messages/magic"
+msgid "You have difficulty breathing."
+msgstr "Тебе трудно дышать."
+
+msgctxt "messages/magic"
+msgid "The magic dart hits {0}."
+msgstr "Магическая стрела поражает {0:acc}."
+
+msgctxt "messages/magic"
+msgid "The magic dart hits {0}!"
+msgstr "Магическая стрела поражает {0:acc}!"
+
+msgctxt "messages/magic"
+msgid "The magic dart misses {0}."
+msgstr "Магическая стрела пролетает мимо {0:gen}."
+
+msgctxt "messages/magic"
+msgid "The fireball explodes!"
+msgstr "Огненный шар взрывается!"
+
+msgctxt "messages/magic"
+msgid "The fireball engulfs {0}!"
+msgstr "Огненный шар охватывает {0:acc}!"
+
+msgctxt "messages/magic"
+msgid "The fireball engulfs {0}."
+msgstr "Огненный шар охватывает {0:acc}."
+
+msgctxt "messages/magic"
+msgid "The bolt of lightning hits {0}."
+msgstr "Молния поражает {0:acc}."
+
+msgctxt "messages/magic"
+msgid "The bolt of lightning hits {0}!"
+msgstr "Молния поражает {0:acc}!"
+
+msgctxt "messages/magic"
+msgid "The bolt of fire hits {0}."
+msgstr "Болт огня поражает {0:acc}."
+
+msgctxt "messages/magic"
+msgid "The bolt of fire hits {0}!"
+msgstr "Болт огня поражает {0:acc}!"
+
+msgctxt "messages/magic"
+msgid "The bolt of cold hits {0}."
+msgstr "Болт холода поражает {0:acc}."
+
+msgctxt "messages/magic"
+msgid "The bolt of cold hits {0}!"
+msgstr "Болт холода поражает {0:acc}!"
+
+msgctxt "messages/magic"
+msgid "The stone arrow hits {0}."
+msgstr "Каменная стрела поражает {0:acc}."
+
+msgctxt "messages/magic"
+msgid "The stone arrow hits {0}!"
+msgstr "Каменная стрела поражает {0:acc}!"
+
+msgctxt "messages/magic"
+msgid "The dart of poison hits {0}."
+msgstr "Ядовитый дротик поражает {0:acc}."
+
+msgctxt "messages/magic"
+msgid "The dart of poison hits {0}!"
+msgstr "Ядовитый дротик поражает {0:acc}!"
+
+msgctxt "messages/magic"
+msgid "The zap of electricity hits {0}."
+msgstr "Разряд тока поражает {0:acc}."
+
+msgctxt "messages/magic"
+msgid "The zap of electricity hits {0}!"
+msgstr "Разряд тока поражает {0:acc}!"
+
+msgctxt "messages/magic"
+msgid "The searing ray hits {0}."
+msgstr "Обжигающий луч поражает {0:acc}."
+
+msgctxt "messages/magic"
+msgid "The searing ray hits {0}!"
+msgstr "Обжигающий луч поражает {0:acc}!"
+
+msgctxt "messages/magic"
+msgid "The mystic blast hits {0}."
+msgstr "Мистический взрыв поражает {0:acc}."
+
+msgctxt "messages/magic"
+msgid "The mystic blast hits {0}!"
+msgstr "Мистический взрыв поражает {0:acc}!"
+
+msgctxt "messages/magic"
+msgid "The {0} misses you."
+msgstr "{0:nom} пролетает мимо тебя."
+
+msgctxt "messages/magic"
+msgid "You conjure two foxfires."
+msgstr "Ты создаёшь два лисьих огня."
+
+msgctxt "messages/magic"
+msgid "You conjure a foxfire."
+msgstr "Ты создаёшь лисий огонь."
+
+msgctxt "messages/magic"
+msgid "You feel your movement speed up."
+msgstr "Твои движения ускоряются."
+
+msgctxt "messages/magic"
+msgid "You feel sluggish."
+msgstr "Ты чувствуешь вялость."
+
+msgctxt "messages/magic"
+msgid "A frosty film forms on your skin."
+msgstr "Твою кожу покрывает ледяная корка."
+
+msgctxt "messages/magic"
+msgid "Your icy armour melts away."
+msgstr "Твой ледяной доспех тает."
+
+msgctxt "messages/magic"
+msgid "You draw out an echo of {0}."
+msgstr "Ты пробуждаешь эхо {0:gen}."
+
+msgctxt "messages/magic"
+msgid "You aren't wearing any armour!"
+msgstr "На тебе нет доспеха!"
+
+msgctxt "messages/magic"
+msgid "Malevolent energies surge around you."
+msgstr "Вокруг тебя бурлит зловещая энергия."
+
+msgctxt "messages/magic"
+msgid "You are momentarily dazzled by a brilliant light."
+msgstr "Яркий свет на мгновение ослепляет тебя."
+
+msgctxt "messages/magic"
+msgid "You feel yourself grow more vulnerable to poison."
+msgstr "Твоя уязвимость к яду растёт."
+
+msgctxt "messages/gods"
+msgid "Welcome, {0}!"
+msgstr "Добро пожаловать, {0}!"
+
+msgctxt "messages/gods"
+msgid "You pray at the altar of {0}."
+msgstr "Ты молишься у алтаря бога: {0:tr}."
+
+msgctxt "messages/gods"
+msgid "You kneel at the altar of {0}."
+msgstr "Ты преклоняешь колени у алтаря: {0:tr}."
+
+msgctxt "messages/gods"
+msgid "You bow before the altar of {0}."
+msgstr "Ты склоняешься перед алтарём: {0:tr}."
+
+msgctxt "messages/gods"
+msgid "You have lost your religion!"
+msgstr "Ты отрекаешься от своей веры!"
+
+msgctxt "messages/gods"
+msgid "{0} accepts your worship!"
+msgstr "{0:tr} принимает твоё поклонение!"
+
+msgctxt "messages/gods"
+msgid "{0} appreciates your sacrifice."
+msgstr "{0:tr} ценит твоё подношение."
+
+msgctxt "messages/gods"
+msgid "{0} is enraged!"
+msgstr "{0:tr} в ярости!"
+
+msgctxt "messages/gods"
+msgid "{0} booms: \"You will pay for your transgression!\""
+msgstr "{0:tr} гремит: «Ты заплатишь за свой проступок!»"
+
+msgctxt "messages/gods"
+msgid "You feel the wrath of {0} upon you!"
+msgstr "На тебя обрушивается гнев: {0:tr}!"
+
+msgctxt "messages/gods"
+msgid "{0} has forgiven you."
+msgstr "{0:tr} прощает тебя."
+
+msgctxt "messages/gods"
+msgid "You feel the divine notice you fully once more."
+msgstr "Ты вновь ощущаешь полное внимание своего бога."
+
+msgctxt "messages/gods"
+msgid "{0} grants you a gift!"
+msgstr "{0:tr} дарует тебе дар!"
+
+msgctxt "messages/gods"
+msgid "There is a gift from {0} here."
+msgstr "Здесь лежит дар от бога ({0:tr})."
+
+msgctxt "messages/gods"
+msgid "You pay a service fee of {0:num} gold."
+msgstr "Ты платишь взнос: {0} золота."
+
+msgctxt "messages/gods"
+msgid "You are shrouded in an aura of darkness!"
+msgstr "Тебя окутывает аура тьмы!"
+
+msgctxt "messages/gods"
+msgid "You feel guilty."
+msgstr "Тебя гложет вина."
+
+msgctxt "messages/gods"
+msgid "You sense decay."
+msgstr "Ты чувствуешь запах тлена."
+
+msgctxt "messages/gods"
+msgid "You now have {0}."
+msgstr "Теперь у тебя есть {0}."
+
+msgctxt "messages/gods"
+msgid "You feel yourself calms down."
+msgstr "Ты успокаиваешься."
+
+msgctxt "messages/gods"
+msgid "You feel Trog's hand upon you."
+msgstr "Ты чувствуешь на себе длань Трога."
+
+msgctxt "messages/gods"
+msgid "You feel more heroic!"
+msgstr "Ты чувствуешь прилив героизма!"
+
+msgctxt "messages/gods"
+msgid "Your heroism fades."
+msgstr "Твой героизм угасает."
+
+msgctxt "messages/gods"
+msgid "You feel more nimble!"
+msgstr "Твои движения становятся стремительнее!"
+
+msgctxt "messages/gods"
+msgid "Your finesse fades."
+msgstr "Твоя искусность угасает."
+
+msgctxt "messages/magic"
+msgid "Casting: {0} ({1}; {2:num}% risk of failure)"
+msgstr "Заклинание: {0:tr} ({1:tr}; риск срыва {2}%)"
+
+msgctxt "messages/magic"
+msgid "safe"
+msgstr "безопасно"
+
+msgctxt "messages/magic"
+msgid "wild"
+msgstr "дикий срыв"
+
+msgctxt "messages/magic"
+msgid "dangerous"
+msgstr "опасно"
+
+msgctxt "messages/magic"
+msgid "very dangerous"
+msgstr "очень опасно"
+
+msgctxt "messages/magic"
+msgid "extremely dangerous"
+msgstr "крайне опасно"
+

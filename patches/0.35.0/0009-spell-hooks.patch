@@ -1,0 +1,532 @@
+dcss-ru: перевод названий заклинаний, школ магии, меню и характеристик заклинаний
+
+diff --git a/crawl-ref/source/describe-spells.cc b/crawl-ref/source/describe-spells.cc
+index 667ab18..0a33203 100644
+--- a/crawl-ref/source/describe-spells.cc
++++ b/crawl-ref/source/describe-spells.cc
+@@ -22,6 +22,7 @@
+ #include "mon-explode.h" // ball_lightning_damage
+ #include "mon-project.h" // iood_damage
+ #include "religion.h"
++#include "ru_hooks.h"
+ #include "shopping.h"
+ #include "spl-book.h"
+ #include "spl-damage.h"
+@@ -329,7 +330,7 @@ static string _spell_schools(spell_type spell)
+ 
+         if (!schools.empty())
+             schools += "/";
+-        schools += spelltype_long_name(school_flag);
++        schools += ru::hook_text(spelltype_long_name(school_flag));
+     }
+ 
+     return schools;
+@@ -533,7 +534,7 @@ string spell_effect_string(spell_type spell, const monster_info *mon_owner,
+         }
+ 
+         if (you.immune_to_hex(spell))
+-            return "(immune)";
++            return ru::hook_text("(immune)");
+ 
+         const string hex_str = make_stringf("%d%%", hex_chance(spell, mon_owner, is_wand));
+ 
+@@ -641,10 +642,12 @@ static void _describe_book(const spellbook_contents &book,
+     // only display header for book spells
+     if (source_item)
+     {
+-        description.cprintf(
+-            "\n Spells                              Type                    Level");
++        description.cprintf("\n %s%s%s",
++            chop_string(ru::hook_text("Spells"), 36, true).c_str(),
++            chop_string(ru::hook_text("Type"), 24, true).c_str(),
++            ru::hook_text("Level").c_str());
+         if (crawl_state.need_save)
+-            description.cprintf("       Known");
++            description.cprintf("       %s", ru::hook_text("Known").c_str());
+     }
+     description.cprintf("\n");
+ 
+@@ -696,6 +699,7 @@ static void _describe_book(const spellbook_contents &book,
+             // looks nicer than Lehudib's Crystal S
+             spell_name = "Crystal Spear";
+         }
++        spell_name = ru::hook_text(spell_name);
+         description += formatted_string::parse_string(
+                 make_stringf("%c - %s%s%s%s%s", spell_letter,
+                              dith_marker.c_str(),
+@@ -725,7 +729,9 @@ static void _describe_book(const spellbook_contents &book,
+ 
+         string known = "";
+         if (!mon_owner && crawl_state.need_save)
+-            known = you.spell_library[spell] ? "         yes" : "          no";
++            known = you.spell_library[spell]
++                ? "         " + ru::hook_text("yes")
++                : "          " + ru::hook_text("no");
+ 
+         description.cprintf("%s%d%s\n",
+                             chop_string(schools, 28).c_str(),
+diff --git a/crawl-ref/source/describe.cc b/crawl-ref/source/describe.cc
+index 99cf309..e80c479 100644
+--- a/crawl-ref/source/describe.cc
++++ b/crawl-ref/source/describe.cc
+@@ -68,6 +68,7 @@
+ #include "player.h"
+ #include "ranged-attack.h" // describe_to_hit
+ #include "religion.h"
++#include "ru_hooks.h"
+ #include "rltiles/tiledef-feat.h"
+ #include "shout.h"
+ #include "skills.h"
+@@ -2249,7 +2250,7 @@ static string _spell_fail_change_list(FixedVector<int, MAX_KNOWN_SPELLS> cur_fai
+ 
+         string entry = make_stringf("<%s>%s%3d%%-> %3d%%</%s>\n",
+                 colour.c_str(),
+-                chop_string(spell_title(you.spells[index]), 32).c_str(),
++                chop_string(ru::hook_text(spell_title(you.spells[index])), 32).c_str(),
+                 cur_fail[index], new_fail[index], colour.c_str());
+ 
+         desc += entry;
+@@ -4587,16 +4588,44 @@ static bool _divine_casting()
+  *
+  * @param spell     The spell in question.
+  */
++static string _ru_join_schools(const string& schools)
++{
++    string out;
++    size_t pos = 0;
++    while (pos <= schools.size())
++    {
++        size_t slash = schools.find('/', pos);
++        string part = (slash == string::npos)
++            ? schools.substr(pos)
++            : schools.substr(pos, slash - pos);
++        if (!out.empty())
++            out += "/";
++        out += ru::hook_text(part);
++        if (slash == string::npos)
++            break;
++        pos = slash + 1;
++    }
++    return out;
++}
++
++static string _ru_pad_label(int width, const string& label)
++{
++    const int w = strwidth(label);
++    return (w < width ? string(width - w, ' ') : "") + label + ": ";
++}
++
+ static string _player_spell_stats(const spell_type spell)
+ {
+     string description;
+-    description += make_stringf("\nLevel: %d", spell_difficulty(spell));
++    description += make_stringf("\n%s: %d", ru::hook_text("Level").c_str(),
++                                spell_difficulty(spell));
+ 
+     const string schools = spell_schools_string(spell);
+-    description +=
+-        make_stringf("        School%s: %s",
+-                     schools.find("/") != string::npos ? "s" : "",
+-                     schools.c_str());
++    const string ru_schools = _ru_join_schools(schools);
++    const string school_lbl = ru::hook_text(
++        schools.find("/") != string::npos ? "Schools" : "School");
++    description += make_stringf("        %s: %s", school_lbl.c_str(),
++                                ru_schools.c_str());
+ 
+     if (!crawl_state.need_save
+         || (get_spell_flags(spell) & spflag::monster))
+@@ -4618,63 +4647,72 @@ static string _player_spell_stats(const spell_type spell)
+     }
+     else
+         failure = failure_rate_to_string(raw_spell_fail(spell));
+-    description += make_stringf("        Fail: %s", failure.c_str());
++    description += make_stringf("        %s: %s", ru::hook_text("Fail").c_str(),
++                                failure.c_str());
+ 
+     const pair<string, string> effect = effect_description(spell);
+     const string damage_string = spell_damage_string(spell);
+     const int acc = spell_acc(spell);
+     const string defence_string = spell_defence_string(spell);
+     const string resist_string = spell_resist_string(spell);
+-    // TODO: generalize this pattern? It's very common in descriptions
+-    int padding = (acc != -1 || !defence_string.empty()) ? 8
+-                   : damage_string.size() ? 6 : 5;
+-    padding = max(padding, static_cast<int>(effect.first.size()));
+-    description += make_stringf("\n\n%*s: ", padding, "Power");
+-    description += spell_power_string(spell);
++    const string range_str = spell_range_string(spell);
++
++    const string l_pow = ru::hook_text("Power");
++    const string l_eff = effect.first.empty() ? "" : ru::hook_text(effect.first);
++    const string l_dam = ru::hook_text("Damage");
++    const string l_acc = ru::hook_text("Accuracy");
++    const string l_rng = ru::hook_text("Range");
++    const string l_noi = ru::hook_text("Noise");
++    const string l_def = ru::hook_text("Defences");
++    const string l_res = ru::hook_text("Resists");
++
++    int padding = max(strwidth(l_pow), strwidth(l_noi));
++    if (!l_eff.empty()) padding = max(padding, strwidth(l_eff));
++    if (!damage_string.empty()) padding = max(padding, strwidth(l_dam));
++    if (acc != -1) padding = max(padding, strwidth(l_acc));
++    if (!range_str.empty()) padding = max(padding, strwidth(l_rng));
++    if (!defence_string.empty()) padding = max(padding, strwidth(l_def));
++    if (!resist_string.empty()) padding = max(padding, strwidth(l_res));
++
++    description += "\n\n" + _ru_pad_label(padding, l_pow)
++                   + ru::hook_text(spell_power_string(spell));
+ 
+     if (!effect.first.empty())
+     {
+-        description += make_stringf("\n%*s: %s", padding, effect.first.c_str(),
+-                                    effect.second.c_str());
++        description += "\n" + _ru_pad_label(padding, l_eff)
++                       + ru::hook_text(effect.second);
+ 
+         const string max_effect = spell_max_effect_string(spell);
+         if (!max_effect.empty())
+-            description += " (max power: " + max_effect + ")";
++            description += " (" + ru::hook_text("max power") + ": " + ru::hook_text(max_effect) + ")";
+     }
+     if (damage_string != "")
+     {
+-        description += make_stringf("\n%*s: ", padding, "Damage");
+-        description += damage_string;
++        description += "\n" + _ru_pad_label(padding, l_dam) + damage_string;
+ 
+         const string max_dam = spell_max_damage_string(spell);
+         if (!max_dam.empty())
+-            description += " (max " + max_dam + ")";
++            description += " (" + ru::hook_text("max") + " " + max_dam + ")";
+     }
+     if (acc != -1)
+     {
+         ostringstream acc_str;
+         _print_bar(acc, 3, "", acc_str);
+-        description += make_stringf("\n%*s: %s", padding, "Accuracy",
+-                                                    acc_str.str().c_str());
++        description += "\n" + _ru_pad_label(padding, l_acc) + acc_str.str();
+     }
+ 
+-    const string range_str = spell_range_string(spell);
+     if (!range_str.empty())
+     {
+-        description += make_stringf("\n%*s: %s", padding, "Range",
+-                                    range_str.c_str());
++        description += "\n" + _ru_pad_label(padding, l_rng) + ru::hook_text(range_str);
+     }
+-    description += make_stringf("\n%*s: ", padding, "Noise");
+-    description += spell_noise_string(spell);
++    description += "\n" + _ru_pad_label(padding, l_noi) + ru::hook_text(spell_noise_string(spell));
+     if (!defence_string.empty())
+     {
+-        description += make_stringf("\n%*s: %s", padding, "Defences",
+-                                    defence_string.c_str());
++        description += "\n" + _ru_pad_label(padding, l_def) + ru::hook_text(defence_string);
+     }
+     if (!resist_string.empty())
+     {
+-        description += make_stringf("\n%*s: %s", padding, "Resists",
+-                                    resist_string.c_str());
++        description += "\n" + _ru_pad_label(padding, l_res) + ru::hook_text(resist_string);
+     }
+     description += "\n";
+     return description;
+diff --git a/crawl-ref/source/quiver.cc b/crawl-ref/source/quiver.cc
+index ea143e4..30376a4 100644
+--- a/crawl-ref/source/quiver.cc
++++ b/crawl-ref/source/quiver.cc
+@@ -31,6 +31,7 @@
+ #include "potion.h"
+ #include "prompt.h"
+ #include "religion.h"
++#include "ru_hooks.h"
+ #include "sound.h"
+ #include "spl-damage.h"
+ #include "spl-monench.h"
+@@ -1183,15 +1184,15 @@ namespace quiver
+ 
+             qdesc.textcolour(Options.status_caption_colour);
+             if (channelled_spell_active(spell))
+-                qdesc.cprintf("Continue: ");
++                qdesc.cprintf("%s", ru::hook_text("Continue: ").c_str());
+             else
+-                qdesc.cprintf("Cast: ");
++                qdesc.cprintf("%s", ru::hook_text("Cast: ").c_str());
+ 
+             qdesc.textcolour(quiver_color());
+ 
+             // TODO: is showing the spell letter useful?
+-            qdesc.cprintf("%s", spell == SPELL_MAXWELLS_COUPLING ?
+-                                "Capacitive Coupling" : spell_title(spell));
++            qdesc.cprintf("%s", ru::hook_text(spell == SPELL_MAXWELLS_COUPLING ?
++                                "Capacitive Coupling" : spell_title(spell)).c_str());
+ 
+             if (spell == SPELL_GRAVE_CLAW)
+             {
+diff --git a/crawl-ref/source/spl-book.cc b/crawl-ref/source/spl-book.cc
+index b9ac065..18a9145 100644
+--- a/crawl-ref/source/spl-book.cc
++++ b/crawl-ref/source/spl-book.cc
+@@ -33,6 +33,7 @@
+ #include "prompt.h"
+ #include "random-pick.h"
+ #include "religion.h"
++#include "ru_hooks.h"
+ #include "shopping.h"
+ #include "spl-cast.h"
+ #include "spl-summoning.h"
+@@ -536,6 +537,26 @@ vector<spell_type> get_sorted_spell_list(bool silent, bool memorise_only)
+     return result;
+ }
+ 
++static string _ru_schools_str(const string& schools)
++{
++    string out;
++    size_t pos = 0;
++    while (pos <= schools.size())
++    {
++        size_t slash = schools.find('/', pos);
++        string part = (slash == string::npos)
++            ? schools.substr(pos)
++            : schools.substr(pos, slash - pos);
++        if (!out.empty())
++            out += "/";
++        out += ru::hook_text(part);
++        if (slash == string::npos)
++            break;
++        pos = slash + 1;
++    }
++    return out;
++}
++
+ class SpellLibraryMenu : public Menu
+ {
+ public:
+@@ -545,15 +566,22 @@ public:
+ protected:
+     virtual formatted_string calc_title() override
+     {
++        const string act =
++            current_action == action::cast ? "Spells (Cast)"
++            : current_action == action::memorise ? "Spells (Memorise)"
++            : current_action == action::describe ? "Spells (Describe)"
++            : current_action == action::hide ? "Spells (Hide)"
++            : current_action == action::imbue ? "Spells (Imbue)"
++            : "Spells (Show)";
++        const string fail_col = you.divine_exegesis
++            ? string(9, ' ')
++            : chop_string(ru::hook_text("Failure"), 9, true);
+         return formatted_string::parse_string(
+-                    make_stringf("<w>Spells %s                   Type                      %sLevel",
+-                        current_action == action::cast ? "(Cast)    "
+-                        : current_action == action::memorise ? "(Memorise)"
+-                        : current_action == action::describe ? "(Describe)"
+-                        : current_action == action::hide ? "(Hide)    "
+-                        : current_action == action::imbue ? "(Imbue)   "
+-                        : "(Show)    ",
+-                        you.divine_exegesis ? "         " : "Failure  "));
++            "<w>"
++            + chop_string(ru::hook_text(act), 36, true)
++            + chop_string(ru::hook_text("Type"), 26, true)
++            + fail_col
++            + ru::hook_text("Level"));
+     }
+ 
+ private:
+@@ -609,22 +637,23 @@ private:
+                            : default_action == action::imbue ? "Imbue" : "Cast";
+         // line 2
+         desc << menu_keyhelp_cmd(CMD_MENU_RIGHT) << " ";
+-        desc << ( current_action == action::cast
+-                            ? "<w>Cast</w>|Describe|Hide|Show"
+-                 : current_action == action::memorise
+-                            ? "<w>Memorise</w>|Describe|Hide|Show"
+-                 : current_action == action::imbue
+-                            ? "<w>Imbue</w>|Describe|Hide|Show"
++        const string ru_act = ru::hook_text(act);
++        const string ru_desc = ru::hook_text("Describe");
++        const string ru_hide = ru::hook_text("Hide");
++        const string ru_show = ru::hook_text("Show");
++        desc << ( current_action == action::cast || current_action == action::memorise
++                  || current_action == action::imbue
++                            ? "<w>" + ru_act + "</w>|" + ru_desc + "|" + ru_hide + "|" + ru_show
+                  : current_action == action::describe
+-                            ? act + "|<w>Describe</w>|Hide|Show"
++                            ? ru_act + "|<w>" + ru_desc + "</w>|" + ru_hide + "|" + ru_show
+                  : current_action == action::hide
+-                            ? act + "|Describe|<w>Hide</w>|Show"
+-                 : act + "|Describe|Hide|<w>Show</w>");
+-        desc << "   " << menu_keyhelp_cmd(CMD_MENU_SEARCH) << " search"
+-                "   [<w>?</w>] help"; // XX hardcoded for this menu
++                            ? ru_act + "|" + ru_desc + "|<w>" + ru_hide + "</w>|" + ru_show
++                 : ru_act + "|" + ru_desc + "|" + ru_hide + "|<w>" + ru_show + "</w>");
++        desc << "   " << menu_keyhelp_cmd(CMD_MENU_SEARCH) << " " << ru::hook_text("search")
++             << "   [<w>?</w>] " << ru::hook_text("help"); // XX hardcoded for this menu
+ 
+         if (search_text.size())
+-            return pad_more_with(desc.str(), "[<w>Esc</w>] clear"); // esc is hardcoded for this case
++            return pad_more_with(desc.str(), "[<w>Esc</w>] " + ru::hook_text("clear")); // esc is hardcoded for this case
+         else
+             return pad_more_with_esc(desc.str());
+     }
+@@ -775,9 +804,13 @@ private:
+         text_pattern pat(search_text, true);
+         for (auto& spell : spells)
+         {
++            const string ru_name = ru::hook_text(spell.name);
++            const string ru_school = _ru_schools_str(spell.school);
+             if (!search_text.empty()
+                 && !pat.matches(spell.name)
+-                && !pat.matches(spell.school))
++                && !pat.matches(spell.school)
++                && !pat.matches(ru_name)
++                && !pat.matches(ru_school))
+             {
+                 continue;
+             }
+@@ -807,8 +840,8 @@ private:
+             desc << "<" << colour_to_str(colour) << ">";
+ 
+             desc << left;
+-            desc << chop_string(spell.name, 32);
+-            desc << spell.school;
++            desc << chop_string(ru_name, 32);
++            desc << ru_school;
+ 
+             int so_far = strwidth(desc.str()) - (colour_to_str(colour).length()+2);
+             if (so_far < 58)
+@@ -892,6 +925,7 @@ public:
+             if (player_spell_levels() < 9)
+                 spell_levels_str += " ";
+         }
++        spell_levels_str = ru::hook_text(spell_levels_str);
+ 
+ #ifdef USE_TILE_LOCAL
+         FontWrapper *font = tiles.get_crt_font();
+diff --git a/crawl-ref/source/spl-cast.cc b/crawl-ref/source/spl-cast.cc
+index 7b4db0a..b119b43 100644
+--- a/crawl-ref/source/spl-cast.cc
++++ b/crawl-ref/source/spl-cast.cc
+@@ -58,6 +58,7 @@
+ #include "player-stats.h"
+ #include "prompt.h"
+ #include "religion.h"
++#include "ru_hooks.h"
+ #include "shout.h"
+ #include "skills.h"
+ #include "spl-book.h"
+@@ -120,6 +121,23 @@ void surge_power_wand(const int mp_cost)
+     }
+ }
+ 
++static string _ru_spell_schools(spell_type spell)
++{
++    string desc;
++    bool already = false;
++    for (const auto bit : spschools_type::range())
++    {
++        if (spell_typematch(spell, bit))
++        {
++            if (already)
++                desc += "/";
++            desc += ru::hook_text(spelltype_long_name(bit));
++            already = true;
++        }
++    }
++    return desc;
++}
++
+ static string _spell_base_description(spell_type spell, bool transient)
+ {
+     ostringstream desc;
+@@ -134,10 +152,10 @@ static string _spell_base_description(spell_type spell, bool transient)
+     desc << "<" << colour_to_str(highlight) << ">" << left;
+ 
+     // spell name
+-    desc << chop_string(spell_title(spell), 32);
++    desc << chop_string(ru::hook_text(spell_title(spell)), 32);
+ 
+     // spell schools
+-    desc << spell_schools_string(spell);
++    desc << _ru_spell_schools(spell);
+ 
+     const int so_far = strwidth(desc.str()) - (strwidth(colour_to_str(highlight))+2);
+     if (so_far < 58)
+@@ -172,16 +190,16 @@ static string _spell_extra_description(spell_type spell, bool transient)
+     desc << "<" << colour_to_str(highlight) << ">" << left;
+ 
+     // spell name
+-    desc << chop_string(spell_title(spell), 32);
++    desc << chop_string(ru::hook_text(spell_title(spell)), 32);
+ 
+     // spell power, spell range, noise
+     const string rangestring = spell_range_string(spell);
+     const string damagestring = spell_damage_string(spell, false, -1, true);
+ 
+-    desc << chop_string(spell_power_string(spell), 10)
+-         << chop_string(damagestring.length() ? damagestring : "N/A", 10)
+-         << chop_string(rangestring, 8)
+-         << chop_string(spell_noise_string(spell, 10), 14);
++    desc << chop_string(ru::hook_text(spell_power_string(spell)), 10)
++         << chop_string(damagestring.length() ? damagestring : ru::hook_text("N/A"), 10)
++         << chop_string(ru::hook_text(rangestring), 8)
++         << chop_string(ru::hook_text(spell_noise_string(spell, 10)), 14);
+ 
+     desc << "</" << colour_to_str(highlight) <<">";
+ 
+@@ -276,15 +294,22 @@ int list_spells(bool toggle_with_I, bool transient, bool viewing,
+     const string real_action = viewing ? "describe" : action;
+ 
+     SpellMenu spell_menu;
+-    const string titlestring = make_stringf("%-25.25s",
+-            make_stringf("Your spells (%s)", real_action.c_str()).c_str());
+-
+-    {
++    const string titlestring = chop_string(
++            ru::hook_text(make_stringf("Your spells (%s)", real_action.c_str())),
++            25, true);
++
++    {
++        const string hdr_base = titlestring + "           "
++            + chop_string(ru::hook_text("Type"), 26, true)
++            + chop_string(ru::hook_text("Failure"), 9, true)
++            + chop_string(ru::hook_text("Level"), 7, true);
++        const string hdr_extra = titlestring + "           "
++            + chop_string(ru::hook_text("Power"), 10, true)
++            + chop_string(ru::hook_text("Damage"), 10, true)
++            + chop_string(ru::hook_text("Range"), 8, true)
++            + chop_string(ru::hook_text("Noise"), 14, true);
+         ToggleableMenuEntry* me =
+-            new ToggleableMenuEntry(
+-                titlestring + "           Type                      Failure  Level  ",
+-                titlestring + "           Power     Damage    Range   Noise         ",
+-                MEL_TITLE);
++            new ToggleableMenuEntry(hdr_base, hdr_extra, MEL_TITLE);
+         spell_menu.set_title(me, true, true);
+     }
+     spell_menu.set_highlighter(nullptr);
+@@ -293,9 +318,10 @@ int list_spells(bool toggle_with_I, bool transient, bool viewing,
+     spell_menu.add_toggle_from_command(CMD_MENU_CYCLE_MODE);
+     spell_menu.add_toggle_from_command(CMD_MENU_CYCLE_MODE_REVERSE);
+ 
+-    string more_str = make_stringf("<lightgrey>Select a spell to %s</lightgrey>",
+-        real_action.c_str());
+-    string help_desc = make_stringf("   [<w>?</w>] help    ");
++    string more_str = ru::hook_text(
++        make_stringf("<lightgrey>Select a spell to %s</lightgrey>",
++                     real_action.c_str()));
++    string help_desc = "   [<w>?</w>] " + ru::hook_text("help") + "    ";
+     string toggle_desc = menu_keyhelp_cmd(CMD_MENU_CYCLE_MODE);
+     if (toggle_with_I)
+     {
+@@ -303,7 +329,7 @@ int list_spells(bool toggle_with_I, bool transient, bool viewing,
+         spell_menu.add_toggle_key('I');
+         toggle_desc += "/[<w>I</w>]";
+     }
+-    toggle_desc += " toggle spell headers";
++    toggle_desc += " " + ru::hook_text("toggle spell headers");
+     more_str = pad_more_with_esc(more_str + help_desc + toggle_desc);
+     spell_menu.set_more(formatted_string::parse_string(more_str));
+     // TODO: should allow toggling between execute and examine

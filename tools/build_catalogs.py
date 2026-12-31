@@ -167,7 +167,7 @@ def apply_descript_replace(src, dat):
     table = src / "descript-replace.tsv"
     if not table.is_file():
         return
-    if not (dat / "descript" / "ru").is_dir():
+    if not (dat / "descript" / "ru" / "species.txt").is_file():
         return
     lines = table.read_text(encoding="utf-8").splitlines()
     if not lines or lines[0] != "file	old	new":

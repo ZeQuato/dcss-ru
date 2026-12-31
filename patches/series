@@ -7,3 +7,5 @@
 0006-default-language.patch
 0007-skill-menu-hook.patch
 0008-wrapcprint-utf8.patch
+0009-spell-hooks.patch
+0010-god-hooks.patch

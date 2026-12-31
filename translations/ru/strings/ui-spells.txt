@@ -1,0 +1,2078 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/po
+%%%%
+Conjuration
+
+Колдовство
+%%%%
+Fire
+
+Огонь
+%%%%
+Ice
+
+Лёд
+%%%%
+Summoning
+
+Призыв
+%%%%
+Translocation
+
+Пространство
+%%%%
+Earth
+
+Земля
+%%%%
+Air
+
+Воздух
+%%%%
+Random
+
+Случайная
+%%%%
+Conj
+
+Колд
+%%%%
+Hex
+
+Наг
+%%%%
+Necr
+
+Некр
+%%%%
+Summ
+
+Приз
+%%%%
+Frge
+
+Соз
+%%%%
+Tloc
+
+Прос
+%%%%
+Alch
+
+Алх
+%%%%
+Erth
+
+Земл
+%%%%
+Rndm
+
+Случ
+%%%%
+Your spells (cast)
+
+Заклинания (каст)
+%%%%
+Your spells (describe)
+
+Заклинания (описание)
+%%%%
+Your spells (memorise)
+
+Заклинания (память)
+%%%%
+Your spells (forget)
+
+Заклинания (забыть)
+%%%%
+Your spells (quiver)
+
+Заклинания (колчан)
+%%%%
+Your spells (imbue)
+
+Заклинания (вложить)
+%%%%
+Type
+
+Школа
+%%%%
+Failure
+
+Срыв
+%%%%
+Fail
+
+Срыв
+%%%%
+Power
+
+Мощь
+%%%%
+Damage
+
+Урон
+%%%%
+Range
+
+Дальн.
+%%%%
+Noise
+
+Шум
+%%%%
+Accuracy
+
+Точность
+%%%%
+Defences
+
+Защита
+%%%%
+Resists
+
+Сопротивл.
+%%%%
+School
+
+Школа
+%%%%
+Schools
+
+Школы
+%%%%
+Spells
+
+Заклинания
+%%%%
+Known
+
+В памяти
+%%%%
+yes
+
+да
+%%%%
+no
+
+нет
+%%%%
+N/A
+
+н/д
+%%%%
+max power
+
+макс. мощь
+%%%%
+max
+
+макс.
+%%%%
+(immune)
+
+(иммунитет)
+%%%%
+Select a spell to cast
+
+Выбери заклинание для каста
+%%%%
+Select a spell to describe
+
+Выбери заклинание для описания
+%%%%
+Select a spell to memorise
+
+Выбери заклинание для запоминания
+%%%%
+Select a spell to forget
+
+Выбери заклинание, чтобы забыть
+%%%%
+Select a spell to quiver
+
+Выбери заклинание в колчан
+%%%%
+Select a spell to imbue
+
+Выбери заклинание для слуги
+%%%%
+help
+
+справка
+%%%%
+toggle spell headers
+
+переключить колонки
+%%%%
+Spells (Cast)
+
+Заклинания (Каст)
+%%%%
+Spells (Memorise)
+
+Заклинания (Память)
+%%%%
+Spells (Describe)
+
+Заклинания (Описание)
+%%%%
+Spells (Hide)
+
+Заклинания (Скрыть)
+%%%%
+Spells (Imbue)
+
+Заклинания (Вложить)
+%%%%
+Spells (Show)
+
+Заклинания (Показать)
+%%%%
+Cast
+
+Каст
+%%%%
+Memorise
+
+Запомнить
+%%%%
+Describe
+
+Описание
+%%%%
+Hide
+
+Скрыть
+%%%%
+Show
+
+Показать
+%%%%
+Imbue
+
+Вложить
+%%%%
+search
+
+поиск
+%%%%
+clear
+
+сброс
+%%%%
+Cast:
+
+Чары:
+%%%%
+Continue:
+
+Поток:
+%%%%
+Capacitive Coupling
+
+Конденсаторная связь
+%%%%
+{0:num} spell levels left
+
+Свободно {0} {0:plur:уровень|уровня|уровней} чар
+%%%%
+{0:num} spell level left
+
+Свободно {0} {0:plur:уровень|уровня|уровней} чар
+%%%%
+Select a spell to cast with Divine Exegesis: {0:num} MP available
+
+Выбери заклинание для Божественной экзегезы (доступно {0} ОМ):
+%%%%
+Select a spell to imbue your Spellspark Servitor with:
+
+Выбери заклинание для Искрового слуги:
+%%%%
+Silent
+
+Бесшумно
+%%%%
+Almost silent
+
+Почти тихо
+%%%%
+Quiet
+
+Тихо
+%%%%
+A bit loud
+
+Умеренно
+%%%%
+Loud
+
+Громко
+%%%%
+Very loud
+
+Очень громко
+%%%%
+Extremely loud
+
+Крайне громко
+%%%%
+Deafening
+
+Оглушительно
+%%%%
+AC
+
+AC
+%%%%
+EV
+
+EV
+%%%%
+SH
+
+SH
+%%%%
+WL
+
+Воля
+%%%%
+rF
+
+rF
+%%%%
+rC
+
+rC
+%%%%
+rElec
+
+rElec
+%%%%
+rPois
+
+rPois
+%%%%
+rN
+
+rN
+%%%%
+rCorr
+
+rCorr
+%%%%
+Chance
+
+Шанс
+%%%%
+Duration
+
+Длит.
+%%%%
+Radius
+
+Радиус
+%%%%
+Crystal Spear
+
+Кристальное копьё
+%%%%
+Cause Fear
+
+Внушение страха
+%%%%
+Magic Dart
+
+Магическая стрела
+%%%%
+Fireball
+
+Огненный шар
+%%%%
+Apportation
+
+Притягивание
+%%%%
+Volatile Blastmotes
+
+Летучие искры
+%%%%
+Dig
+
+Копание
+%%%%
+Arcjolt
+
+Дуговой разряд
+%%%%
+Plasma Beam
+
+Плазменный луч
+%%%%
+Permafrost Eruption
+
+Извержение мерзлоты
+%%%%
+Vhi's Electric Charge
+
+Электрорывок Вхи
+%%%%
+Polymorph
+
+Полиморф
+%%%%
+Slow
+
+Замедление
+%%%%
+Petrify
+
+Окаменение
+%%%%
+Throw Flame
+
+Бросок пламени
+%%%%
+Disjunction
+
+Разрыв пространства
+%%%%
+Freezing Cloud
+
+Морозное облако
+%%%%
+Mephitic Cloud
+
+Зловонное облако
+%%%%
+Olgreb's Toxic Radiance
+
+Ядовитое сияние Олгреба
+%%%%
+Teleport Other
+
+Телепорт цели
+%%%%
+Death's Door
+
+Врата смерти
+%%%%
+Smiting
+
+Кара
+%%%%
+Summon Small Mammal
+
+Призыв мелкого зверя
+%%%%
+Lehudib's Crystal Spear
+
+Кристальное копьё Лехудиба
+%%%%
+Polar Vortex
+
+Полярный вихрь
+%%%%
+Fire Storm
+
+Огненная буря
+%%%%
+Blink
+
+Скачок
+%%%%
+Iskenderun's Mystic Blast
+
+Мистический взрыв Искендеруна
+%%%%
+Summon Horrible Things
+
+Призыв жутких тварей
+%%%%
+Malign Gateway
+
+Зловещие врата
+%%%%
+Charm
+
+Очарование
+%%%%
+Animate Dead
+
+Поднятие мёртвых
+%%%%
+Soul Splinter
+
+Осколок души
+%%%%
+Vampiric Draining
+
+Вампирское иссушение
+%%%%
+Haunt
+
+Преследование духов
+%%%%
+Martyr's Knell
+
+Звон мученика
+%%%%
+Borgnjor's Revivification
+
+Оживление Боргньора
+%%%%
+Freeze
+
+Обморожение
+%%%%
+Ozocubu's Refrigeration
+
+Стужа Озокубу
+%%%%
+Sticky Flame
+
+Липкое пламя
+%%%%
+Summon Ice Beast
+
+Призыв ледяного зверя
+%%%%
+Ozocubu's Armour
+
+Доспех Озокубу
+%%%%
+Call Imp
+
+Вызов беса
+%%%%
+Dispel Undead
+
+Изгнание нежити
+%%%%
+Sublimation of Blood
+
+Сублимация крови
+%%%%
+Tukima's Dance
+
+Танец Тукимы
+%%%%
+Cigotuvi's Putrefaction
+
+Разложение Сиготуви
+%%%%
+Bombard
+
+Обстрел
+%%%%
+Stone Arrow
+
+Каменная стрела
+%%%%
+Shock
+
+Электрошок
+%%%%
+Swiftness
+
+Стремительность
+%%%%
+Debugging Ray
+
+Луч отладки
+%%%%
+Curse of Agony
+
+Проклятие агонии
+%%%%
+Mindburst
+
+Взрыв разума
+%%%%
+Death Channel
+
+Проводник смерти
+%%%%
+Airstrike
+
+Воздушный удар
+%%%%
+Momentum Strike
+
+Удар инерции
+%%%%
+Confusing Touch
+
+Касание замешательства
+%%%%
+Passwall
+
+Проход сквозь стену
+%%%%
+Ignite Poison
+
+Поджог яда
+%%%%
+Call Canine Familiar
+
+Вызов пса-фамильяра
+%%%%
+Ensorcelled Hibernation
+
+Чары спячки
+%%%%
+Metabolic Englaciation
+
+Оледенение обмена
+%%%%
+Silence
+
+Тишина
+%%%%
+Shatter
+
+Сокрушение
+%%%%
+Dispersal
+
+Рассеивание
+%%%%
+Static Discharge
+
+Статический разряд
+%%%%
+Alistair's Intoxication
+
+Опьянение Алистера
+%%%%
+Lee's Rapid Deconstruction
+
+Быстрое разрушение Ли
+%%%%
+Sandblast
+
+Песчаный залп
+%%%%
+Sculpt Simulacrum
+
+Лепка симулякра
+%%%%
+Conjure Ball Lightning
+
+Шаровая молния
+%%%%
+Chain Lightning
+
+Цепная молния
+%%%%
+Passage of Golubria
+
+Проход Голубрии
+%%%%
+Fulminant Prism
+
+Гремучая призма
+%%%%
+Paralyse
+
+Паралич
+%%%%
+Hurl Damnation
+
+Бросок погибели
+%%%%
+Quicksilver Bolt
+
+Ртутный болт
+%%%%
+Caustic Breath
+
+Едкое дыхание
+%%%%
+Glacial Breath
+
+Ледниковое дыхание
+%%%%
+Orb of Destruction
+
+Сфера разрушения
+%%%%
+Leda's Liquefaction
+
+Разжижение Леды
+%%%%
+Summon Hydra
+
+Призыв гидры
+%%%%
+Inner Flame
+
+Внутреннее пламя
+%%%%
+Thunderbolt
+
+Громовой удар
+%%%%
+Iskenderun's Battlesphere
+
+Боевая сфера Искендеруна
+%%%%
+Gloom
+
+Мрак
+%%%%
+Fugue of the Fallen
+
+Фуга павших
+%%%%
+Searing Ray
+
+Обжигающий луч
+%%%%
+Discord
+
+Раздор
+%%%%
+Summon Forest
+
+Призыв леса
+%%%%
+Forge Lightning Spire
+
+Шпиль молний
+%%%%
+Forge Blazeheart Golem
+
+Голем с пылающим сердцем
+%%%%
+Glaciate
+
+Оледенение
+%%%%
+Dragon's Call
+
+Зов драконов
+%%%%
+Spellspark Servitor
+
+Искровой слуга
+%%%%
+Summon Mana Viper
+
+Призыв мана-гадюки
+%%%%
+Phantom Mirror
+
+Фантомное зеркало
+%%%%
+Corrosive Bolt
+
+Разъедающий болт
+%%%%
+Bolt of Light
+
+Болт света
+%%%%
+Irradiate
+
+Облучение
+%%%%
+Gell's Gravitas
+
+Гравитация Гелла
+%%%%
+Yara's Violent Unravelling
+
+Яростное расплетение Яры
+%%%%
+Iceblast
+
+Ледяной взрыв
+%%%%
+Infestation
+
+Заражение
+%%%%
+Lesser Beckoning
+
+Малый зов
+%%%%
+Mercury Arrow
+
+Ртутная стрела
+%%%%
+Poisonous Vapours
+
+Ядовитые пары
+%%%%
+Ignition
+
+Воспламенение
+%%%%
+Borgnjor's Vile Clutch
+
+Мерзкая хватка Боргньора
+%%%%
+Fastroot
+
+Хваткие корни
+%%%%
+Warp Space
+
+Искривление пространства
+%%%%
+Starburst
+
+Звёздная вспышка
+%%%%
+Foxfire
+
+Лисьи огни
+%%%%
+Hailstorm
+
+Градобой
+%%%%
+Eringya's Noxious Bog
+
+Ядовитое болото Эрингии
+%%%%
+Frozen Ramparts
+
+Ледяные валы
+%%%%
+Maxwell's Capacitive Coupling
+
+Конденсаторная связь Максвелла
+%%%%
+Awaken Armour
+
+Пробуждение доспеха
+%%%%
+Manifold Assault
+
+Многомерный натиск
+%%%%
+Summon Cactus Giant
+
+Призыв кактуса-великана
+%%%%
+Scorch
+
+Ожог
+%%%%
+Flame Wave
+
+Волна пламени
+%%%%
+Enfeeble
+
+Ослабление
+%%%%
+Anguish
+
+Мука
+%%%%
+Kiss of Death
+
+Поцелуй смерти
+%%%%
+Jinxbite
+
+Укус сглаза
+%%%%
+Sigil of Binding
+
+Печать уз
+%%%%
+Dimensional Bullseye
+
+Пространственный прицел
+%%%%
+Brom's Barrelling Boulder
+
+Катящийся валун Брома
+%%%%
+Tremorstone
+
+Камень дрожи
+%%%%
+Noxious Breath
+
+Ядовитое дыхание
+%%%%
+Unleash Destruction
+
+Выплеск разрушения
+%%%%
+Hurl Torchlight
+
+Бросок факельного огня
+%%%%
+Combustion Breath
+
+Взрывное дыхание
+%%%%
+Nullifying Breath
+
+Обнуляющее дыхание
+%%%%
+Steam Breath
+
+Паровое дыхание
+%%%%
+Mud Breath
+
+Грязевое дыхание
+%%%%
+Galvanic Breath
+
+Гальваническое дыхание
+%%%%
+Maxwell's Portable Piledriver
+
+Карманный копёр Максвелла
+%%%%
+Gell's Gavotte
+
+Гавот Гелла
+%%%%
+Magnavolt
+
+Магнавольт
+%%%%
+Fulsome Fusillade
+
+Едкий шквал
+%%%%
+Rimeblight
+
+Инеевая порча
+%%%%
+Hoarfrost Cannonade
+
+Инеевая канонада
+%%%%
+Hellfire Mortar
+
+Мортира адского огня
+%%%%
+Grave Claw
+
+Могильный коготь
+%%%%
+Launch Clockwork Bee
+
+Запуск заводной пчелы
+%%%%
+Construct Spike Launcher
+
+Сборка шипомёта
+%%%%
+Kinetic Grapnel
+
+Кинетический гарпун
+%%%%
+Diamond Sawblades
+
+Алмазные пилы
+%%%%
+Eringya's Surprising Crocodile
+
+Внезапный крокодил Эрингии
+%%%%
+Platinum Paragon
+
+Платиновый эталон
+%%%%
+Alistair's Walking Alembic
+
+Шагающий перегонник Алистера
+%%%%
+Forge Monarch Bomb
+
+Сборка бомбы-монарха
+%%%%
+Splinterfrost Shell
+
+Осколочно-ледяной панцирь
+%%%%
+Nazja's Percussive Tempering
+
+Ударная закалка Назжи
+%%%%
+Fortress Blast
+
+Залп крепости
+%%%%
+Summon Seismosaurus Egg
+
+Призыв яйца сейсмозавра
+%%%%
+Forge Phalanx Beetle
+
+Сборка жука-фаланги
+%%%%
+Rending Blade
+
+Терзающий клинок
+%%%%
+Detonation Catalyst
+
+Катализатор детонации
+%%%%
+Rust Breath
+
+Ржавое дыхание
+%%%%
+Golden Breath
+
+Золотое дыхание
+%%%%
+Sphinx Sisters
+
+Сёстры-сфинксы
+%%%%
+nonexistent spell
+
+несуществующее заклинание
+%%%%
+Dragon Veins
+
+Драконьи жилы
+%%%%
+Dragon Vein (Fire)
+
+Драконья жила (Огонь)
+%%%%
+Dragon Vein (Ice)
+
+Драконья жила (Лёд)
+%%%%
+Dragon Vein (Air)
+
+Драконья жила (Воздух)
+%%%%
+Dragon Vein (Earth)
+
+Драконья жила (Земля)
+%%%%
+Ice Thorns
+
+Ледяные шипы
+%%%%
+Sirocco
+
+Сирокко
+%%%%
+Bolt of Fire
+
+Болт огня
+%%%%
+Bolt of Cold
+
+Болт холода
+%%%%
+Lightning Bolt
+
+Молния
+%%%%
+Blinkbolt
+
+Молниеносный скачок
+%%%%
+Vhi's Electrolunge
+
+Электровыпад Вхи
+%%%%
+Bolt of Magma
+
+Болт магмы
+%%%%
+Haste
+
+Ускорение
+%%%%
+Confuse
+
+Замешательство
+%%%%
+Invisibility
+
+Невидимость
+%%%%
+Throw Frost
+
+Бросок мороза
+%%%%
+Freezing Gust
+
+Морозный порыв
+%%%%
+Venom Bolt
+
+Ядовитый болт
+%%%%
+Mass Confusion
+
+Массовое замешательство
+%%%%
+Abjuration
+
+Изгнание призванных
+%%%%
+Bolt of Draining
+
+Болт иссушения
+%%%%
+Poisonous Cloud
+
+Ядовитое облако
+%%%%
+Call Down Damnation
+
+Вызов погибели
+%%%%
+Call Down Lightning
+
+Вызов молнии
+%%%%
+Blink Range
+
+Дальний скачок
+%%%%
+Blink Away
+
+Отскок
+%%%%
+Blink Close
+
+Ближний скачок
+%%%%
+Pain
+
+Боль
+%%%%
+Deflect Missiles
+
+Отражение снарядов
+%%%%
+Berserker Rage
+
+Ярость берсерка
+%%%%
+Poison Arrow
+
+Ядовитая стрела
+%%%%
+Banishment
+
+Изгнание в Бездну
+%%%%
+Sting
+
+Укол яда
+%%%%
+Summon Demon
+
+Призыв демона
+%%%%
+Summon Greater Demon
+
+Призыв высшего демона
+%%%%
+Iron Shot
+
+Железный снаряд
+%%%%
+Agonising Touch
+
+Мучительное касание
+%%%%
+Symbol of Torment
+
+Символ мучений
+%%%%
+Siphon Essence
+
+Вытягивание сущности
+%%%%
+Throw Icicle
+
+Бросок сосульки
+%%%%
+Shadow Creatures
+
+Теневые твари
+%%%%
+Summon Dragon
+
+Призыв дракона
+%%%%
+Corona
+
+Корона света
+%%%%
+Portal Projectile
+
+Портальный выстрел
+%%%%
+Monstrous Menagerie
+
+Зверинец чудовищ
+%%%%
+Minor Healing
+
+Малое исцеление
+%%%%
+Major Healing
+
+Великое исцеление
+%%%%
+Woodweal
+
+Древесное исцеление
+%%%%
+Brain Bite
+
+Укус разума
+%%%%
+Noxious Cloud
+
+Отравляющее облако
+%%%%
+Steam Ball
+
+Шар пара
+%%%%
+Ufetubi Swarm
+
+Рой уфетуби
+%%%%
+Summon Sin Beast
+
+Призыв зверя греха
+%%%%
+Bolt of Devastation
+
+Болт опустошения
+%%%%
+Spit Poison
+
+Плевок ядом
+%%%%
+Summon Undead
+
+Призыв нежити
+%%%%
+Cantrip
+
+Фокус
+%%%%
+Metal Splinters
+
+Металлические осколки
+%%%%
+Splinterspray
+
+Веер осколков
+%%%%
+Miasma Breath
+
+Дыхание миазмов
+%%%%
+Summon Drakes
+
+Призыв дрейков
+%%%%
+Blink Other
+
+Скачок цели
+%%%%
+Blink Other Close
+
+Притянуть скачком
+%%%%
+Summon Mushrooms
+
+Призыв грибов
+%%%%
+Spit Acid
+
+Плевок кислотой
+%%%%
+Pyre Arrow
+
+Стрела костра
+%%%%
+Fire Breath
+
+Огненное дыхание
+%%%%
+Searing Breath
+
+Обжигающее дыхание
+%%%%
+Chaos Breath
+
+Дыхание хаоса
+%%%%
+Cold Breath
+
+Ледяное дыхание
+%%%%
+Summon Water Elementals
+
+Призыв элементалей воды
+%%%%
+Porkalator
+
+Свиноморф
+%%%%
+Spawn Tentacles
+
+Порождение щупалец
+%%%%
+Summon Eyeballs
+
+Призыв глаз
+%%%%
+Haste Other
+
+Ускорение союзника
+%%%%
+Touch of Paradox
+
+Касание парадокса
+%%%%
+Summon Earth Elementals
+
+Призыв элементалей земли
+%%%%
+Summon Air Elementals
+
+Призыв элементалей воздуха
+%%%%
+Summon Fire Elementals
+
+Призыв элементалей огня
+%%%%
+Sleep
+
+Сон
+%%%%
+Mara Summon
+
+Призыв Мары
+%%%%
+Summon Illusion
+
+Призыв иллюзии
+%%%%
+Primal Wave
+
+Первозданная волна
+%%%%
+Call Tide
+
+Вызов прилива
+%%%%
+Ink Cloud
+
+Чернильное облако
+%%%%
+Might
+
+Могущество
+%%%%
+Might Other
+
+Могущество союзнику
+%%%%
+Awaken Forest
+
+Пробуждение леса
+%%%%
+Druid's Call
+
+Зов друида
+%%%%
+Brothers in Arms
+
+Братья по оружию
+%%%%
+Trog's Hand
+
+Длань Трога
+%%%%
+Summon Mortal Champion
+
+Призыв смертного чемпиона
+%%%%
+Vanquished Vanguard
+
+Поверженный авангард
+%%%%
+Summon Holies
+
+Призыв небесных
+%%%%
+Heal Other
+
+Исцеление союзника
+%%%%
+Holy Flames
+
+Священное пламя
+%%%%
+Holy Breath
+
+Священное дыхание
+%%%%
+Injury Mirror
+
+Зеркало ран
+%%%%
+Drain Life
+
+Вытягивание жизни
+%%%%
+Mesmerise
+
+Гипноз
+%%%%
+Hellfire Court
+
+Двор адского огня
+%%%%
+Petrifying Cloud
+
+Окаменяющее облако
+%%%%
+Ensnare
+
+Опутывание
+%%%%
+Greater Ensnare
+
+Великое опутывание
+%%%%
+Summon Minor Demon
+
+Призыв малого демона
+%%%%
+Sticks to Snakes
+
+Прутья в змей
+%%%%
+Malmutate
+
+Злая мутация
+%%%%
+Beckoning Gale
+
+Зовущий шквал
+%%%%
+Force Lance
+
+Силовое копьё
+%%%%
+Sentinel's Mark
+
+Метка стража
+%%%%
+Word of Recall
+
+Слово призыва
+%%%%
+Injury Bond
+
+Узы боли
+%%%%
+Spectral Cloud
+
+Призрачное облако
+%%%%
+Ghostly Fireball
+
+Призрачный огненный шар
+%%%%
+Call Lost Souls
+
+Зов потерянных душ
+%%%%
+Dimension Anchor
+
+Пространственный якорь
+%%%%
+Blink Allies Encircling
+
+Окружающий скачок союзников
+%%%%
+Awaken Vines
+
+Пробуждение лоз
+%%%%
+Volley of Thorns
+
+Залп шипов
+%%%%
+Cage of Brambles
+
+Клетка из ежевики
+%%%%
+Waterstrike
+
+Водяной удар
+%%%%
+Wind Blast
+
+Порыв ветра
+%%%%
+Strip Willpower
+
+Срыв воли
+%%%%
+Summon Vermin
+
+Призыв паразитов
+%%%%
+Malign Offering
+
+Зловещая жертва
+%%%%
+Invisibility Other
+
+Невидимость союзнику
+%%%%
+Virulence
+
+Заразность
+%%%%
+Orb of Electricity
+
+Сфера электричества
+%%%%
+Flash Freeze
+
+Мгновенная заморозка
+%%%%
+Creeping Frost
+
+Ползучий мороз
+%%%%
+Legendary Destruction
+
+Легендарное разрушение
+%%%%
+Forceful Invitation
+
+Принудительное приглашение
+%%%%
+Plane Rend
+
+Разрыв плана
+%%%%
+Chain of Chaos
+
+Цепь хаоса
+%%%%
+Call of Chaos
+
+Зов хаоса
+%%%%
+Sign of Ruin
+
+Знак гибели
+%%%%
+Sap Magic
+
+Истощение магии
+%%%%
+Major Destruction
+
+Великое разрушение
+%%%%
+Blink Allies Away
+
+Отскок союзников
+%%%%
+Rebounding Blaze
+
+Рикошет пламени
+%%%%
+Rebounding Chill
+
+Рикошет стужи
+%%%%
+Diminish Spells
+
+Ослабление чар
+%%%%
+Bolt of Antimagic
+
+Болт антимагии
+%%%%
+Bolt of Flesh
+
+Болт плоти
+%%%%
+Awaken Flesh
+
+Пробуждение плоти
+%%%%
+gehenna serpent of hell breath
+
+дыхание змея Геенны
+%%%%
+cocytus serpent of hell breath
+
+дыхание змея Коцита
+%%%%
+dis serpent of hell breath
+
+дыхание змея Диса
+%%%%
+tartarus serpent of hell breath
+
+дыхание змея Тартара
+%%%%
+Summon Emperor Scorpions
+
+Призыв императорских скорпионов
+%%%%
+Spit Lava
+
+Плевок лавой
+%%%%
+Electrical Bolt
+
+Электрический болт
+%%%%
+Flaming Cloud
+
+Пылающее облако
+%%%%
+Throw Barbs
+
+Бросок шипов
+%%%%
+Battlecry
+
+Боевой клич
+%%%%
+Warning Cry
+
+Крик тревоги
+%%%%
+Hunting Call
+
+Охотничий зов
+%%%%
+Funeral Dirge
+
+Похоронная песнь
+%%%%
+Seal Doors
+
+Запечатывание дверей
+%%%%
+Flay
+
+Сдирание кожи
+%%%%
+Berserk Other
+
+Берсерк союзнику
+%%%%
+Corrupting Pulse
+
+Импульс порчи
+%%%%
+Siren Song
+
+Песнь сирены
+%%%%
+Avatar Song
+
+Песнь аватары
+%%%%
+Murky Legion
+
+Мрачный легион
+%%%%
+Paralysis Gaze
+
+Парализующий взгляд
+%%%%
+Confusion Gaze
+
+Смущающий взгляд
+%%%%
+Antimagic Gaze
+
+Взгляд антимагии
+%%%%
+Draining Gaze
+
+Иссушающий взгляд
+%%%%
+Weakening Gaze
+
+Ослабляющий взгляд
+%%%%
+Mourning Wail
+
+Скорбный вопль
+%%%%
+Death Rattle
+
+Предсмертный хрип
+%%%%
+March of Sorrows
+
+Марш скорби
+%%%%
+Summon Scarabs
+
+Призыв скарабеев
+%%%%
+Throw Ally
+
+Бросок союзника
+%%%%
+Cleansing Flame
+
+Очищающее пламя
+%%%%
+Entropic Weave
+
+Энтропийное плетение
+%%%%
+Summon Executioners
+
+Призыв палачей
+%%%%
+Oblivion Howl
+
+Вой забвения
+%%%%
+Prayer of Brilliance
+
+Молитва озарения
+%%%%
+Slug Dart
+
+Слизневая стрела
+%%%%
+Fleetfoot
+
+Быстроногость
+%%%%
+Infernal Servant
+
+Инфернальный слуга
+%%%%
+Bind Souls
+
+Связывание душ
+%%%%
+Still Winds
+
+Затихание ветров
+%%%%
+Resonance Strike
+
+Резонансный удар
+%%%%
+Ghostly Sacrifice
+
+Призрачная жертва
+%%%%
+Dream Dust
+
+Сонная пыльца
+%%%%
+Upheaval
+
+Сотрясение
+%%%%
+Sojourning Bolt
+
+Болт странствия
+%%%%
+Harpoon Shot
+
+Выстрел гарпуном
+%%%%
+Grasping Roots
+
+Хватающие корни
+%%%%
+Throw Bolas
+
+Бросок боласа
+%%%%
+Throw Klown Pie
+
+Бросок клоунского пирога
+%%%%
+Sporulate
+
+Выброс спор
+%%%%
+Launch Sporangium
+
+Запуск спорангия
+%%%%
+Marshlight
+
+Болотный огонёк
+%%%%
+Agony
+
+Агония
+%%%%
+Dispel Undead Range
+
+Дальнее изгнание нежити
+%%%%
+Roll
+
+Перекат
+%%%%
+Hurl Sludge
+
+Бросок жижи
+%%%%
+Summon Tzitzimitl
+
+Призыв цицимитля
+%%%%
+Summon Hell Sentinel
+
+Призыв адского стража
+%%%%
+Concentrate Venom
+
+Сгущение яда
+%%%%
+Eruption
+
+Извержение
+%%%%
+Pyroclastic Surge
+
+Пирокластическая волна
+%%%%
+Stunning Burst
+
+Оглушающий всплеск
+%%%%
+Corrupt
+
+Осквернение
+%%%%
+Conjure Living Spells
+
+Живые заклинания
+%%%%
+Stoke Flames
+
+Раздувание пламени
+%%%%
+Seracfall
+
+Обвал сераков
+%%%%
+Summon Spiders
+
+Призыв пауков
+%%%%
+Summon Scorpions
+
+Призыв скорпионов
+%%%%
+Sheza's Dance
+
+Танец Шезы
+%%%%
+Divine Armament
+
+Божественное оружие
+%%%%
+Vitrify
+
+Остекленение
+%%%%
+Vitrifying Gaze
+
+Остекленяющий взгляд
+%%%%
+Crystallising Shot
+
+Кристаллизующий выстрел
+%%%%
+Regenerate Other
+
+Регенерация союзнику
+%%%%
+Mass Regeneration
+
+Массовая регенерация
+%%%%
+Seismic Stomp
+
+Сейсмический топот
+%%%%
+Hoarfrost Bullet
+
+Инеевая пуля
+%%%%
+Flashing Balestra
+
+Вспышка балестры
+%%%%
+Phantom Blitz
+
+Фантомный натиск
+%%%%
+Bestow Arms
+
+Дарование оружия
+%%%%
+Shadow Shard
+
+Осколок тени
+%%%%
+Shadow Beam
+
+Луч тени
+%%%%
+Shadowball
+
+Теневой шар
+%%%%
+Creeping Shadow
+
+Ползучая тень
+%%%%
+Shadow Tempest
+
+Теневая буря
+%%%%
+Shadow Prism
+
+Теневая призма
+%%%%
+Shadow Puppet
+
+Теневая марионетка
+%%%%
+Shadow Turret
+
+Теневая турель
+%%%%
+Shadow Shot
+
+Теневой выстрел
+%%%%
+Shadow Bind
+
+Теневые узы
+%%%%
+Shadow Torpor
+
+Теневое оцепенение
+%%%%
+Shadow Draining
+
+Теневое иссушение
+%%%%
+Shred
+
+Растерзание
+%%%%
+Launch Bomblet
+
+Запуск мини-бомбы
+%%%%
+Nazja's All-Purpose Tempering
+
+Универсальная закалка Назжи
+%%%%
+Magma Barrage
+
+Магмовый обстрел
+%%%%
+Vex
+
+Терзание
+%%%%
+Ravenous Swarm
+
+Прожорливый рой
+%%%%
+Dominate Undead
+
+Подчинение нежити
+%%%%
+Ill Omen
+
+Дурное знамение
+%%%%
+Doom Bolt
+
+Болт рока
+%%%%
+Warp Body
+
+Искажение тела
+%%%%
+Ostracise
+
+Остракизм
+%%%%
+Mutagenic Gaze
+
+Мутагенный взгляд
+%%%%
+Acid Ball
+
+Кислотный шар
+%%%%
+Pyrrhic Recollection
+
+Пиррово воспоминание
+%%%%
+Planar Overlay
+
+Наложение планов
+%%%%
+Doomsaying
+
+Пророчество рока
+%%%%
+Sleetstrike
+
+Удар мокрого снега
+%%%%
+Landbreaker
+
+Землелом
+%%%%
+Stampede
+
+Давка
+%%%%
+Bolster
+
+Укрепление
+%%%%
+Phase Shift
+
+Фазовый сдвиг
+%%%%
+Plinking
+
+Постреливание
+%%%%

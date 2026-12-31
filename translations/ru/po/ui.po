@@ -1293,3 +1293,3704 @@ msgstr "Позволяет сменить вид."
 msgctxt "ui/menu"
 msgid "Lists the numerical skill train aptitudes for all races."
 msgstr "Показывает склонности к навыкам для всех видов."
+
+msgctxt "ui/spells"
+msgid "Conjuration"
+msgstr "Колдовство"
+
+msgctxt "ui/spells"
+msgid "Fire"
+msgstr "Огонь"
+
+msgctxt "ui/spells"
+msgid "Ice"
+msgstr "Лёд"
+
+msgctxt "ui/spells"
+msgid "Summoning"
+msgstr "Призыв"
+
+msgctxt "ui/spells"
+msgid "Translocation"
+msgstr "Пространство"
+
+msgctxt "ui/spells"
+msgid "Earth"
+msgstr "Земля"
+
+msgctxt "ui/spells"
+msgid "Air"
+msgstr "Воздух"
+
+msgctxt "ui/spells"
+msgid "Random"
+msgstr "Случайная"
+
+msgctxt "ui/spells"
+msgid "Conj"
+msgstr "Колд"
+
+msgctxt "ui/spells"
+msgid "Hex"
+msgstr "Наг"
+
+msgctxt "ui/spells"
+msgid "Necr"
+msgstr "Некр"
+
+msgctxt "ui/spells"
+msgid "Summ"
+msgstr "Приз"
+
+msgctxt "ui/spells"
+msgid "Frge"
+msgstr "Соз"
+
+msgctxt "ui/spells"
+msgid "Tloc"
+msgstr "Прос"
+
+msgctxt "ui/spells"
+msgid "Alch"
+msgstr "Алх"
+
+msgctxt "ui/spells"
+msgid "Erth"
+msgstr "Земл"
+
+msgctxt "ui/spells"
+msgid "Rndm"
+msgstr "Случ"
+
+msgctxt "ui/spells"
+msgid "Your spells (cast)"
+msgstr "Заклинания (каст)"
+
+msgctxt "ui/spells"
+msgid "Your spells (describe)"
+msgstr "Заклинания (описание)"
+
+msgctxt "ui/spells"
+msgid "Your spells (memorise)"
+msgstr "Заклинания (память)"
+
+msgctxt "ui/spells"
+msgid "Your spells (forget)"
+msgstr "Заклинания (забыть)"
+
+msgctxt "ui/spells"
+msgid "Your spells (quiver)"
+msgstr "Заклинания (колчан)"
+
+msgctxt "ui/spells"
+msgid "Your spells (imbue)"
+msgstr "Заклинания (вложить)"
+
+msgctxt "ui/spells"
+msgid "Type"
+msgstr "Школа"
+
+msgctxt "ui/spells"
+msgid "Failure"
+msgstr "Срыв"
+
+msgctxt "ui/spells"
+msgid "Fail"
+msgstr "Срыв"
+
+msgctxt "ui/spells"
+msgid "Power"
+msgstr "Мощь"
+
+msgctxt "ui/spells"
+msgid "Damage"
+msgstr "Урон"
+
+msgctxt "ui/spells"
+msgid "Range"
+msgstr "Дальн."
+
+msgctxt "ui/spells"
+msgid "Noise"
+msgstr "Шум"
+
+msgctxt "ui/spells"
+msgid "Accuracy"
+msgstr "Точность"
+
+msgctxt "ui/spells"
+msgid "Defences"
+msgstr "Защита"
+
+msgctxt "ui/spells"
+msgid "Resists"
+msgstr "Сопротивл."
+
+msgctxt "ui/spells"
+msgid "School"
+msgstr "Школа"
+
+msgctxt "ui/spells"
+msgid "Schools"
+msgstr "Школы"
+
+msgctxt "ui/spells"
+msgid "Spells"
+msgstr "Заклинания"
+
+msgctxt "ui/spells"
+msgid "Known"
+msgstr "В памяти"
+
+msgctxt "ui/spells"
+msgid "yes"
+msgstr "да"
+
+msgctxt "ui/spells"
+msgid "no"
+msgstr "нет"
+
+msgctxt "ui/spells"
+msgid "N/A"
+msgstr "н/д"
+
+msgctxt "ui/spells"
+msgid "max power"
+msgstr "макс. мощь"
+
+msgctxt "ui/spells"
+msgid "max"
+msgstr "макс."
+
+msgctxt "ui/spells"
+msgid "(immune)"
+msgstr "(иммунитет)"
+
+msgctxt "ui/spells"
+msgid "Select a spell to cast"
+msgstr "Выбери заклинание для каста"
+
+msgctxt "ui/spells"
+msgid "Select a spell to describe"
+msgstr "Выбери заклинание для описания"
+
+msgctxt "ui/spells"
+msgid "Select a spell to memorise"
+msgstr "Выбери заклинание для запоминания"
+
+msgctxt "ui/spells"
+msgid "Select a spell to forget"
+msgstr "Выбери заклинание, чтобы забыть"
+
+msgctxt "ui/spells"
+msgid "Select a spell to quiver"
+msgstr "Выбери заклинание в колчан"
+
+msgctxt "ui/spells"
+msgid "Select a spell to imbue"
+msgstr "Выбери заклинание для слуги"
+
+msgctxt "ui/spells"
+msgid "help"
+msgstr "справка"
+
+msgctxt "ui/spells"
+msgid "toggle spell headers"
+msgstr "переключить колонки"
+
+msgctxt "ui/spells"
+msgid "Spells (Cast)"
+msgstr "Заклинания (Каст)"
+
+msgctxt "ui/spells"
+msgid "Spells (Memorise)"
+msgstr "Заклинания (Память)"
+
+msgctxt "ui/spells"
+msgid "Spells (Describe)"
+msgstr "Заклинания (Описание)"
+
+msgctxt "ui/spells"
+msgid "Spells (Hide)"
+msgstr "Заклинания (Скрыть)"
+
+msgctxt "ui/spells"
+msgid "Spells (Imbue)"
+msgstr "Заклинания (Вложить)"
+
+msgctxt "ui/spells"
+msgid "Spells (Show)"
+msgstr "Заклинания (Показать)"
+
+msgctxt "ui/spells"
+msgid "Cast"
+msgstr "Каст"
+
+msgctxt "ui/spells"
+msgid "Memorise"
+msgstr "Запомнить"
+
+msgctxt "ui/spells"
+msgid "Describe"
+msgstr "Описание"
+
+msgctxt "ui/spells"
+msgid "Hide"
+msgstr "Скрыть"
+
+msgctxt "ui/spells"
+msgid "Show"
+msgstr "Показать"
+
+msgctxt "ui/spells"
+msgid "Imbue"
+msgstr "Вложить"
+
+msgctxt "ui/spells"
+msgid "search"
+msgstr "поиск"
+
+msgctxt "ui/spells"
+msgid "clear"
+msgstr "сброс"
+
+msgctxt "ui/spells"
+msgid "Cast:"
+msgstr "Чары:"
+
+msgctxt "ui/spells"
+msgid "Continue:"
+msgstr "Поток:"
+
+msgctxt "ui/spells"
+msgid "Capacitive Coupling"
+msgstr "Конденсаторная связь"
+
+msgctxt "ui/spells"
+msgid "{0:num} spell levels left"
+msgstr "Свободно {0} {0:plur:уровень|уровня|уровней} чар"
+
+msgctxt "ui/spells"
+msgid "{0:num} spell level left"
+msgstr "Свободно {0} {0:plur:уровень|уровня|уровней} чар"
+
+msgctxt "ui/spells"
+msgid "Select a spell to cast with Divine Exegesis: {0:num} MP available"
+msgstr "Выбери заклинание для Божественной экзегезы (доступно {0} ОМ):"
+
+msgctxt "ui/spells"
+msgid "Select a spell to imbue your Spellspark Servitor with:"
+msgstr "Выбери заклинание для Искрового слуги:"
+
+msgctxt "ui/spells"
+msgid "Silent"
+msgstr "Бесшумно"
+
+msgctxt "ui/spells"
+msgid "Almost silent"
+msgstr "Почти тихо"
+
+msgctxt "ui/spells"
+msgid "Quiet"
+msgstr "Тихо"
+
+msgctxt "ui/spells"
+msgid "A bit loud"
+msgstr "Умеренно"
+
+msgctxt "ui/spells"
+msgid "Loud"
+msgstr "Громко"
+
+msgctxt "ui/spells"
+msgid "Very loud"
+msgstr "Очень громко"
+
+msgctxt "ui/spells"
+msgid "Extremely loud"
+msgstr "Крайне громко"
+
+msgctxt "ui/spells"
+msgid "Deafening"
+msgstr "Оглушительно"
+
+msgctxt "ui/spells"
+msgid "AC"
+msgstr "AC"
+
+msgctxt "ui/spells"
+msgid "EV"
+msgstr "EV"
+
+msgctxt "ui/spells"
+msgid "SH"
+msgstr "SH"
+
+msgctxt "ui/spells"
+msgid "WL"
+msgstr "Воля"
+
+msgctxt "ui/spells"
+msgid "rF"
+msgstr "rF"
+
+msgctxt "ui/spells"
+msgid "rC"
+msgstr "rC"
+
+msgctxt "ui/spells"
+msgid "rElec"
+msgstr "rElec"
+
+msgctxt "ui/spells"
+msgid "rPois"
+msgstr "rPois"
+
+msgctxt "ui/spells"
+msgid "rN"
+msgstr "rN"
+
+msgctxt "ui/spells"
+msgid "rCorr"
+msgstr "rCorr"
+
+msgctxt "ui/spells"
+msgid "Chance"
+msgstr "Шанс"
+
+msgctxt "ui/spells"
+msgid "Duration"
+msgstr "Длит."
+
+msgctxt "ui/spells"
+msgid "Radius"
+msgstr "Радиус"
+
+msgctxt "ui/spells"
+msgid "Crystal Spear"
+msgstr "Кристальное копьё"
+
+msgctxt "ui/spells"
+msgid "Cause Fear"
+msgstr "Внушение страха"
+
+msgctxt "ui/spells"
+msgid "Magic Dart"
+msgstr "Магическая стрела"
+
+msgctxt "ui/spells"
+msgid "Fireball"
+msgstr "Огненный шар"
+
+msgctxt "ui/spells"
+msgid "Apportation"
+msgstr "Притягивание"
+
+msgctxt "ui/spells"
+msgid "Volatile Blastmotes"
+msgstr "Летучие искры"
+
+msgctxt "ui/spells"
+msgid "Dig"
+msgstr "Копание"
+
+msgctxt "ui/spells"
+msgid "Arcjolt"
+msgstr "Дуговой разряд"
+
+msgctxt "ui/spells"
+msgid "Plasma Beam"
+msgstr "Плазменный луч"
+
+msgctxt "ui/spells"
+msgid "Permafrost Eruption"
+msgstr "Извержение мерзлоты"
+
+msgctxt "ui/spells"
+msgid "Vhi's Electric Charge"
+msgstr "Электрорывок Вхи"
+
+msgctxt "ui/spells"
+msgid "Polymorph"
+msgstr "Полиморф"
+
+msgctxt "ui/spells"
+msgid "Slow"
+msgstr "Замедление"
+
+msgctxt "ui/spells"
+msgid "Petrify"
+msgstr "Окаменение"
+
+msgctxt "ui/spells"
+msgid "Throw Flame"
+msgstr "Бросок пламени"
+
+msgctxt "ui/spells"
+msgid "Disjunction"
+msgstr "Разрыв пространства"
+
+msgctxt "ui/spells"
+msgid "Freezing Cloud"
+msgstr "Морозное облако"
+
+msgctxt "ui/spells"
+msgid "Mephitic Cloud"
+msgstr "Зловонное облако"
+
+msgctxt "ui/spells"
+msgid "Olgreb's Toxic Radiance"
+msgstr "Ядовитое сияние Олгреба"
+
+msgctxt "ui/spells"
+msgid "Teleport Other"
+msgstr "Телепорт цели"
+
+msgctxt "ui/spells"
+msgid "Death's Door"
+msgstr "Врата смерти"
+
+msgctxt "ui/spells"
+msgid "Smiting"
+msgstr "Кара"
+
+msgctxt "ui/spells"
+msgid "Summon Small Mammal"
+msgstr "Призыв мелкого зверя"
+
+msgctxt "ui/spells"
+msgid "Lehudib's Crystal Spear"
+msgstr "Кристальное копьё Лехудиба"
+
+msgctxt "ui/spells"
+msgid "Polar Vortex"
+msgstr "Полярный вихрь"
+
+msgctxt "ui/spells"
+msgid "Fire Storm"
+msgstr "Огненная буря"
+
+msgctxt "ui/spells"
+msgid "Blink"
+msgstr "Скачок"
+
+msgctxt "ui/spells"
+msgid "Iskenderun's Mystic Blast"
+msgstr "Мистический взрыв Искендеруна"
+
+msgctxt "ui/spells"
+msgid "Summon Horrible Things"
+msgstr "Призыв жутких тварей"
+
+msgctxt "ui/spells"
+msgid "Malign Gateway"
+msgstr "Зловещие врата"
+
+msgctxt "ui/spells"
+msgid "Charm"
+msgstr "Очарование"
+
+msgctxt "ui/spells"
+msgid "Animate Dead"
+msgstr "Поднятие мёртвых"
+
+msgctxt "ui/spells"
+msgid "Soul Splinter"
+msgstr "Осколок души"
+
+msgctxt "ui/spells"
+msgid "Vampiric Draining"
+msgstr "Вампирское иссушение"
+
+msgctxt "ui/spells"
+msgid "Haunt"
+msgstr "Преследование духов"
+
+msgctxt "ui/spells"
+msgid "Martyr's Knell"
+msgstr "Звон мученика"
+
+msgctxt "ui/spells"
+msgid "Borgnjor's Revivification"
+msgstr "Оживление Боргньора"
+
+msgctxt "ui/spells"
+msgid "Freeze"
+msgstr "Обморожение"
+
+msgctxt "ui/spells"
+msgid "Ozocubu's Refrigeration"
+msgstr "Стужа Озокубу"
+
+msgctxt "ui/spells"
+msgid "Sticky Flame"
+msgstr "Липкое пламя"
+
+msgctxt "ui/spells"
+msgid "Summon Ice Beast"
+msgstr "Призыв ледяного зверя"
+
+msgctxt "ui/spells"
+msgid "Ozocubu's Armour"
+msgstr "Доспех Озокубу"
+
+msgctxt "ui/spells"
+msgid "Call Imp"
+msgstr "Вызов беса"
+
+msgctxt "ui/spells"
+msgid "Dispel Undead"
+msgstr "Изгнание нежити"
+
+msgctxt "ui/spells"
+msgid "Sublimation of Blood"
+msgstr "Сублимация крови"
+
+msgctxt "ui/spells"
+msgid "Tukima's Dance"
+msgstr "Танец Тукимы"
+
+msgctxt "ui/spells"
+msgid "Cigotuvi's Putrefaction"
+msgstr "Разложение Сиготуви"
+
+msgctxt "ui/spells"
+msgid "Bombard"
+msgstr "Обстрел"
+
+msgctxt "ui/spells"
+msgid "Stone Arrow"
+msgstr "Каменная стрела"
+
+msgctxt "ui/spells"
+msgid "Shock"
+msgstr "Электрошок"
+
+msgctxt "ui/spells"
+msgid "Swiftness"
+msgstr "Стремительность"
+
+msgctxt "ui/spells"
+msgid "Debugging Ray"
+msgstr "Луч отладки"
+
+msgctxt "ui/spells"
+msgid "Curse of Agony"
+msgstr "Проклятие агонии"
+
+msgctxt "ui/spells"
+msgid "Mindburst"
+msgstr "Взрыв разума"
+
+msgctxt "ui/spells"
+msgid "Death Channel"
+msgstr "Проводник смерти"
+
+msgctxt "ui/spells"
+msgid "Airstrike"
+msgstr "Воздушный удар"
+
+msgctxt "ui/spells"
+msgid "Momentum Strike"
+msgstr "Удар инерции"
+
+msgctxt "ui/spells"
+msgid "Confusing Touch"
+msgstr "Касание замешательства"
+
+msgctxt "ui/spells"
+msgid "Passwall"
+msgstr "Проход сквозь стену"
+
+msgctxt "ui/spells"
+msgid "Ignite Poison"
+msgstr "Поджог яда"
+
+msgctxt "ui/spells"
+msgid "Call Canine Familiar"
+msgstr "Вызов пса-фамильяра"
+
+msgctxt "ui/spells"
+msgid "Ensorcelled Hibernation"
+msgstr "Чары спячки"
+
+msgctxt "ui/spells"
+msgid "Metabolic Englaciation"
+msgstr "Оледенение обмена"
+
+msgctxt "ui/spells"
+msgid "Silence"
+msgstr "Тишина"
+
+msgctxt "ui/spells"
+msgid "Shatter"
+msgstr "Сокрушение"
+
+msgctxt "ui/spells"
+msgid "Dispersal"
+msgstr "Рассеивание"
+
+msgctxt "ui/spells"
+msgid "Static Discharge"
+msgstr "Статический разряд"
+
+msgctxt "ui/spells"
+msgid "Alistair's Intoxication"
+msgstr "Опьянение Алистера"
+
+msgctxt "ui/spells"
+msgid "Lee's Rapid Deconstruction"
+msgstr "Быстрое разрушение Ли"
+
+msgctxt "ui/spells"
+msgid "Sandblast"
+msgstr "Песчаный залп"
+
+msgctxt "ui/spells"
+msgid "Sculpt Simulacrum"
+msgstr "Лепка симулякра"
+
+msgctxt "ui/spells"
+msgid "Conjure Ball Lightning"
+msgstr "Шаровая молния"
+
+msgctxt "ui/spells"
+msgid "Chain Lightning"
+msgstr "Цепная молния"
+
+msgctxt "ui/spells"
+msgid "Passage of Golubria"
+msgstr "Проход Голубрии"
+
+msgctxt "ui/spells"
+msgid "Fulminant Prism"
+msgstr "Гремучая призма"
+
+msgctxt "ui/spells"
+msgid "Paralyse"
+msgstr "Паралич"
+
+msgctxt "ui/spells"
+msgid "Hurl Damnation"
+msgstr "Бросок погибели"
+
+msgctxt "ui/spells"
+msgid "Quicksilver Bolt"
+msgstr "Ртутный болт"
+
+msgctxt "ui/spells"
+msgid "Caustic Breath"
+msgstr "Едкое дыхание"
+
+msgctxt "ui/spells"
+msgid "Glacial Breath"
+msgstr "Ледниковое дыхание"
+
+msgctxt "ui/spells"
+msgid "Orb of Destruction"
+msgstr "Сфера разрушения"
+
+msgctxt "ui/spells"
+msgid "Leda's Liquefaction"
+msgstr "Разжижение Леды"
+
+msgctxt "ui/spells"
+msgid "Summon Hydra"
+msgstr "Призыв гидры"
+
+msgctxt "ui/spells"
+msgid "Inner Flame"
+msgstr "Внутреннее пламя"
+
+msgctxt "ui/spells"
+msgid "Thunderbolt"
+msgstr "Громовой удар"
+
+msgctxt "ui/spells"
+msgid "Iskenderun's Battlesphere"
+msgstr "Боевая сфера Искендеруна"
+
+msgctxt "ui/spells"
+msgid "Gloom"
+msgstr "Мрак"
+
+msgctxt "ui/spells"
+msgid "Fugue of the Fallen"
+msgstr "Фуга павших"
+
+msgctxt "ui/spells"
+msgid "Searing Ray"
+msgstr "Обжигающий луч"
+
+msgctxt "ui/spells"
+msgid "Discord"
+msgstr "Раздор"
+
+msgctxt "ui/spells"
+msgid "Summon Forest"
+msgstr "Призыв леса"
+
+msgctxt "ui/spells"
+msgid "Forge Lightning Spire"
+msgstr "Шпиль молний"
+
+msgctxt "ui/spells"
+msgid "Forge Blazeheart Golem"
+msgstr "Голем с пылающим сердцем"
+
+msgctxt "ui/spells"
+msgid "Glaciate"
+msgstr "Оледенение"
+
+msgctxt "ui/spells"
+msgid "Dragon's Call"
+msgstr "Зов драконов"
+
+msgctxt "ui/spells"
+msgid "Spellspark Servitor"
+msgstr "Искровой слуга"
+
+msgctxt "ui/spells"
+msgid "Summon Mana Viper"
+msgstr "Призыв мана-гадюки"
+
+msgctxt "ui/spells"
+msgid "Phantom Mirror"
+msgstr "Фантомное зеркало"
+
+msgctxt "ui/spells"
+msgid "Corrosive Bolt"
+msgstr "Разъедающий болт"
+
+msgctxt "ui/spells"
+msgid "Bolt of Light"
+msgstr "Болт света"
+
+msgctxt "ui/spells"
+msgid "Irradiate"
+msgstr "Облучение"
+
+msgctxt "ui/spells"
+msgid "Gell's Gravitas"
+msgstr "Гравитация Гелла"
+
+msgctxt "ui/spells"
+msgid "Yara's Violent Unravelling"
+msgstr "Яростное расплетение Яры"
+
+msgctxt "ui/spells"
+msgid "Iceblast"
+msgstr "Ледяной взрыв"
+
+msgctxt "ui/spells"
+msgid "Infestation"
+msgstr "Заражение"
+
+msgctxt "ui/spells"
+msgid "Lesser Beckoning"
+msgstr "Малый зов"
+
+msgctxt "ui/spells"
+msgid "Mercury Arrow"
+msgstr "Ртутная стрела"
+
+msgctxt "ui/spells"
+msgid "Poisonous Vapours"
+msgstr "Ядовитые пары"
+
+msgctxt "ui/spells"
+msgid "Ignition"
+msgstr "Воспламенение"
+
+msgctxt "ui/spells"
+msgid "Borgnjor's Vile Clutch"
+msgstr "Мерзкая хватка Боргньора"
+
+msgctxt "ui/spells"
+msgid "Fastroot"
+msgstr "Хваткие корни"
+
+msgctxt "ui/spells"
+msgid "Warp Space"
+msgstr "Искривление пространства"
+
+msgctxt "ui/spells"
+msgid "Starburst"
+msgstr "Звёздная вспышка"
+
+msgctxt "ui/spells"
+msgid "Foxfire"
+msgstr "Лисьи огни"
+
+msgctxt "ui/spells"
+msgid "Hailstorm"
+msgstr "Градобой"
+
+msgctxt "ui/spells"
+msgid "Eringya's Noxious Bog"
+msgstr "Ядовитое болото Эрингии"
+
+msgctxt "ui/spells"
+msgid "Frozen Ramparts"
+msgstr "Ледяные валы"
+
+msgctxt "ui/spells"
+msgid "Maxwell's Capacitive Coupling"
+msgstr "Конденсаторная связь Максвелла"
+
+msgctxt "ui/spells"
+msgid "Awaken Armour"
+msgstr "Пробуждение доспеха"
+
+msgctxt "ui/spells"
+msgid "Manifold Assault"
+msgstr "Многомерный натиск"
+
+msgctxt "ui/spells"
+msgid "Summon Cactus Giant"
+msgstr "Призыв кактуса-великана"
+
+msgctxt "ui/spells"
+msgid "Scorch"
+msgstr "Ожог"
+
+msgctxt "ui/spells"
+msgid "Flame Wave"
+msgstr "Волна пламени"
+
+msgctxt "ui/spells"
+msgid "Enfeeble"
+msgstr "Ослабление"
+
+msgctxt "ui/spells"
+msgid "Anguish"
+msgstr "Мука"
+
+msgctxt "ui/spells"
+msgid "Kiss of Death"
+msgstr "Поцелуй смерти"
+
+msgctxt "ui/spells"
+msgid "Jinxbite"
+msgstr "Укус сглаза"
+
+msgctxt "ui/spells"
+msgid "Sigil of Binding"
+msgstr "Печать уз"
+
+msgctxt "ui/spells"
+msgid "Dimensional Bullseye"
+msgstr "Пространственный прицел"
+
+msgctxt "ui/spells"
+msgid "Brom's Barrelling Boulder"
+msgstr "Катящийся валун Брома"
+
+msgctxt "ui/spells"
+msgid "Tremorstone"
+msgstr "Камень дрожи"
+
+msgctxt "ui/spells"
+msgid "Noxious Breath"
+msgstr "Ядовитое дыхание"
+
+msgctxt "ui/spells"
+msgid "Unleash Destruction"
+msgstr "Выплеск разрушения"
+
+msgctxt "ui/spells"
+msgid "Hurl Torchlight"
+msgstr "Бросок факельного огня"
+
+msgctxt "ui/spells"
+msgid "Combustion Breath"
+msgstr "Взрывное дыхание"
+
+msgctxt "ui/spells"
+msgid "Nullifying Breath"
+msgstr "Обнуляющее дыхание"
+
+msgctxt "ui/spells"
+msgid "Steam Breath"
+msgstr "Паровое дыхание"
+
+msgctxt "ui/spells"
+msgid "Mud Breath"
+msgstr "Грязевое дыхание"
+
+msgctxt "ui/spells"
+msgid "Galvanic Breath"
+msgstr "Гальваническое дыхание"
+
+msgctxt "ui/spells"
+msgid "Maxwell's Portable Piledriver"
+msgstr "Карманный копёр Максвелла"
+
+msgctxt "ui/spells"
+msgid "Gell's Gavotte"
+msgstr "Гавот Гелла"
+
+msgctxt "ui/spells"
+msgid "Magnavolt"
+msgstr "Магнавольт"
+
+msgctxt "ui/spells"
+msgid "Fulsome Fusillade"
+msgstr "Едкий шквал"
+
+msgctxt "ui/spells"
+msgid "Rimeblight"
+msgstr "Инеевая порча"
+
+msgctxt "ui/spells"
+msgid "Hoarfrost Cannonade"
+msgstr "Инеевая канонада"
+
+msgctxt "ui/spells"
+msgid "Hellfire Mortar"
+msgstr "Мортира адского огня"
+
+msgctxt "ui/spells"
+msgid "Grave Claw"
+msgstr "Могильный коготь"
+
+msgctxt "ui/spells"
+msgid "Launch Clockwork Bee"
+msgstr "Запуск заводной пчелы"
+
+msgctxt "ui/spells"
+msgid "Construct Spike Launcher"
+msgstr "Сборка шипомёта"
+
+msgctxt "ui/spells"
+msgid "Kinetic Grapnel"
+msgstr "Кинетический гарпун"
+
+msgctxt "ui/spells"
+msgid "Diamond Sawblades"
+msgstr "Алмазные пилы"
+
+msgctxt "ui/spells"
+msgid "Eringya's Surprising Crocodile"
+msgstr "Внезапный крокодил Эрингии"
+
+msgctxt "ui/spells"
+msgid "Platinum Paragon"
+msgstr "Платиновый эталон"
+
+msgctxt "ui/spells"
+msgid "Alistair's Walking Alembic"
+msgstr "Шагающий перегонник Алистера"
+
+msgctxt "ui/spells"
+msgid "Forge Monarch Bomb"
+msgstr "Сборка бомбы-монарха"
+
+msgctxt "ui/spells"
+msgid "Splinterfrost Shell"
+msgstr "Осколочно-ледяной панцирь"
+
+msgctxt "ui/spells"
+msgid "Nazja's Percussive Tempering"
+msgstr "Ударная закалка Назжи"
+
+msgctxt "ui/spells"
+msgid "Fortress Blast"
+msgstr "Залп крепости"
+
+msgctxt "ui/spells"
+msgid "Summon Seismosaurus Egg"
+msgstr "Призыв яйца сейсмозавра"
+
+msgctxt "ui/spells"
+msgid "Forge Phalanx Beetle"
+msgstr "Сборка жука-фаланги"
+
+msgctxt "ui/spells"
+msgid "Rending Blade"
+msgstr "Терзающий клинок"
+
+msgctxt "ui/spells"
+msgid "Detonation Catalyst"
+msgstr "Катализатор детонации"
+
+msgctxt "ui/spells"
+msgid "Rust Breath"
+msgstr "Ржавое дыхание"
+
+msgctxt "ui/spells"
+msgid "Golden Breath"
+msgstr "Золотое дыхание"
+
+msgctxt "ui/spells"
+msgid "Sphinx Sisters"
+msgstr "Сёстры-сфинксы"
+
+msgctxt "ui/spells"
+msgid "nonexistent spell"
+msgstr "несуществующее заклинание"
+
+msgctxt "ui/spells"
+msgid "Dragon Veins"
+msgstr "Драконьи жилы"
+
+msgctxt "ui/spells"
+msgid "Dragon Vein (Fire)"
+msgstr "Драконья жила (Огонь)"
+
+msgctxt "ui/spells"
+msgid "Dragon Vein (Ice)"
+msgstr "Драконья жила (Лёд)"
+
+msgctxt "ui/spells"
+msgid "Dragon Vein (Air)"
+msgstr "Драконья жила (Воздух)"
+
+msgctxt "ui/spells"
+msgid "Dragon Vein (Earth)"
+msgstr "Драконья жила (Земля)"
+
+msgctxt "ui/spells"
+msgid "Ice Thorns"
+msgstr "Ледяные шипы"
+
+msgctxt "ui/spells"
+msgid "Sirocco"
+msgstr "Сирокко"
+
+msgctxt "ui/spells"
+msgid "Bolt of Fire"
+msgstr "Болт огня"
+
+msgctxt "ui/spells"
+msgid "Bolt of Cold"
+msgstr "Болт холода"
+
+msgctxt "ui/spells"
+msgid "Lightning Bolt"
+msgstr "Молния"
+
+msgctxt "ui/spells"
+msgid "Blinkbolt"
+msgstr "Молниеносный скачок"
+
+msgctxt "ui/spells"
+msgid "Vhi's Electrolunge"
+msgstr "Электровыпад Вхи"
+
+msgctxt "ui/spells"
+msgid "Bolt of Magma"
+msgstr "Болт магмы"
+
+msgctxt "ui/spells"
+msgid "Haste"
+msgstr "Ускорение"
+
+msgctxt "ui/spells"
+msgid "Confuse"
+msgstr "Замешательство"
+
+msgctxt "ui/spells"
+msgid "Invisibility"
+msgstr "Невидимость"
+
+msgctxt "ui/spells"
+msgid "Throw Frost"
+msgstr "Бросок мороза"
+
+msgctxt "ui/spells"
+msgid "Freezing Gust"
+msgstr "Морозный порыв"
+
+msgctxt "ui/spells"
+msgid "Venom Bolt"
+msgstr "Ядовитый болт"
+
+msgctxt "ui/spells"
+msgid "Mass Confusion"
+msgstr "Массовое замешательство"
+
+msgctxt "ui/spells"
+msgid "Abjuration"
+msgstr "Изгнание призванных"
+
+msgctxt "ui/spells"
+msgid "Bolt of Draining"
+msgstr "Болт иссушения"
+
+msgctxt "ui/spells"
+msgid "Poisonous Cloud"
+msgstr "Ядовитое облако"
+
+msgctxt "ui/spells"
+msgid "Call Down Damnation"
+msgstr "Вызов погибели"
+
+msgctxt "ui/spells"
+msgid "Call Down Lightning"
+msgstr "Вызов молнии"
+
+msgctxt "ui/spells"
+msgid "Blink Range"
+msgstr "Дальний скачок"
+
+msgctxt "ui/spells"
+msgid "Blink Away"
+msgstr "Отскок"
+
+msgctxt "ui/spells"
+msgid "Blink Close"
+msgstr "Ближний скачок"
+
+msgctxt "ui/spells"
+msgid "Pain"
+msgstr "Боль"
+
+msgctxt "ui/spells"
+msgid "Deflect Missiles"
+msgstr "Отражение снарядов"
+
+msgctxt "ui/spells"
+msgid "Berserker Rage"
+msgstr "Ярость берсерка"
+
+msgctxt "ui/spells"
+msgid "Poison Arrow"
+msgstr "Ядовитая стрела"
+
+msgctxt "ui/spells"
+msgid "Banishment"
+msgstr "Изгнание в Бездну"
+
+msgctxt "ui/spells"
+msgid "Sting"
+msgstr "Укол яда"
+
+msgctxt "ui/spells"
+msgid "Summon Demon"
+msgstr "Призыв демона"
+
+msgctxt "ui/spells"
+msgid "Summon Greater Demon"
+msgstr "Призыв высшего демона"
+
+msgctxt "ui/spells"
+msgid "Iron Shot"
+msgstr "Железный снаряд"
+
+msgctxt "ui/spells"
+msgid "Agonising Touch"
+msgstr "Мучительное касание"
+
+msgctxt "ui/spells"
+msgid "Symbol of Torment"
+msgstr "Символ мучений"
+
+msgctxt "ui/spells"
+msgid "Siphon Essence"
+msgstr "Вытягивание сущности"
+
+msgctxt "ui/spells"
+msgid "Throw Icicle"
+msgstr "Бросок сосульки"
+
+msgctxt "ui/spells"
+msgid "Shadow Creatures"
+msgstr "Теневые твари"
+
+msgctxt "ui/spells"
+msgid "Summon Dragon"
+msgstr "Призыв дракона"
+
+msgctxt "ui/spells"
+msgid "Corona"
+msgstr "Корона света"
+
+msgctxt "ui/spells"
+msgid "Portal Projectile"
+msgstr "Портальный выстрел"
+
+msgctxt "ui/spells"
+msgid "Monstrous Menagerie"
+msgstr "Зверинец чудовищ"
+
+msgctxt "ui/spells"
+msgid "Minor Healing"
+msgstr "Малое исцеление"
+
+msgctxt "ui/spells"
+msgid "Major Healing"
+msgstr "Великое исцеление"
+
+msgctxt "ui/spells"
+msgid "Woodweal"
+msgstr "Древесное исцеление"
+
+msgctxt "ui/spells"
+msgid "Brain Bite"
+msgstr "Укус разума"
+
+msgctxt "ui/spells"
+msgid "Noxious Cloud"
+msgstr "Отравляющее облако"
+
+msgctxt "ui/spells"
+msgid "Steam Ball"
+msgstr "Шар пара"
+
+msgctxt "ui/spells"
+msgid "Ufetubi Swarm"
+msgstr "Рой уфетуби"
+
+msgctxt "ui/spells"
+msgid "Summon Sin Beast"
+msgstr "Призыв зверя греха"
+
+msgctxt "ui/spells"
+msgid "Bolt of Devastation"
+msgstr "Болт опустошения"
+
+msgctxt "ui/spells"
+msgid "Spit Poison"
+msgstr "Плевок ядом"
+
+msgctxt "ui/spells"
+msgid "Summon Undead"
+msgstr "Призыв нежити"
+
+msgctxt "ui/spells"
+msgid "Cantrip"
+msgstr "Фокус"
+
+msgctxt "ui/spells"
+msgid "Metal Splinters"
+msgstr "Металлические осколки"
+
+msgctxt "ui/spells"
+msgid "Splinterspray"
+msgstr "Веер осколков"
+
+msgctxt "ui/spells"
+msgid "Miasma Breath"
+msgstr "Дыхание миазмов"
+
+msgctxt "ui/spells"
+msgid "Summon Drakes"
+msgstr "Призыв дрейков"
+
+msgctxt "ui/spells"
+msgid "Blink Other"
+msgstr "Скачок цели"
+
+msgctxt "ui/spells"
+msgid "Blink Other Close"
+msgstr "Притянуть скачком"
+
+msgctxt "ui/spells"
+msgid "Summon Mushrooms"
+msgstr "Призыв грибов"
+
+msgctxt "ui/spells"
+msgid "Spit Acid"
+msgstr "Плевок кислотой"
+
+msgctxt "ui/spells"
+msgid "Pyre Arrow"
+msgstr "Стрела костра"
+
+msgctxt "ui/spells"
+msgid "Fire Breath"
+msgstr "Огненное дыхание"
+
+msgctxt "ui/spells"
+msgid "Searing Breath"
+msgstr "Обжигающее дыхание"
+
+msgctxt "ui/spells"
+msgid "Chaos Breath"
+msgstr "Дыхание хаоса"
+
+msgctxt "ui/spells"
+msgid "Cold Breath"
+msgstr "Ледяное дыхание"
+
+msgctxt "ui/spells"
+msgid "Summon Water Elementals"
+msgstr "Призыв элементалей воды"
+
+msgctxt "ui/spells"
+msgid "Porkalator"
+msgstr "Свиноморф"
+
+msgctxt "ui/spells"
+msgid "Spawn Tentacles"
+msgstr "Порождение щупалец"
+
+msgctxt "ui/spells"
+msgid "Summon Eyeballs"
+msgstr "Призыв глаз"
+
+msgctxt "ui/spells"
+msgid "Haste Other"
+msgstr "Ускорение союзника"
+
+msgctxt "ui/spells"
+msgid "Touch of Paradox"
+msgstr "Касание парадокса"
+
+msgctxt "ui/spells"
+msgid "Summon Earth Elementals"
+msgstr "Призыв элементалей земли"
+
+msgctxt "ui/spells"
+msgid "Summon Air Elementals"
+msgstr "Призыв элементалей воздуха"
+
+msgctxt "ui/spells"
+msgid "Summon Fire Elementals"
+msgstr "Призыв элементалей огня"
+
+msgctxt "ui/spells"
+msgid "Sleep"
+msgstr "Сон"
+
+msgctxt "ui/spells"
+msgid "Mara Summon"
+msgstr "Призыв Мары"
+
+msgctxt "ui/spells"
+msgid "Summon Illusion"
+msgstr "Призыв иллюзии"
+
+msgctxt "ui/spells"
+msgid "Primal Wave"
+msgstr "Первозданная волна"
+
+msgctxt "ui/spells"
+msgid "Call Tide"
+msgstr "Вызов прилива"
+
+msgctxt "ui/spells"
+msgid "Ink Cloud"
+msgstr "Чернильное облако"
+
+msgctxt "ui/spells"
+msgid "Might"
+msgstr "Могущество"
+
+msgctxt "ui/spells"
+msgid "Might Other"
+msgstr "Могущество союзнику"
+
+msgctxt "ui/spells"
+msgid "Awaken Forest"
+msgstr "Пробуждение леса"
+
+msgctxt "ui/spells"
+msgid "Druid's Call"
+msgstr "Зов друида"
+
+msgctxt "ui/spells"
+msgid "Brothers in Arms"
+msgstr "Братья по оружию"
+
+msgctxt "ui/spells"
+msgid "Trog's Hand"
+msgstr "Длань Трога"
+
+msgctxt "ui/spells"
+msgid "Summon Mortal Champion"
+msgstr "Призыв смертного чемпиона"
+
+msgctxt "ui/spells"
+msgid "Vanquished Vanguard"
+msgstr "Поверженный авангард"
+
+msgctxt "ui/spells"
+msgid "Summon Holies"
+msgstr "Призыв небесных"
+
+msgctxt "ui/spells"
+msgid "Heal Other"
+msgstr "Исцеление союзника"
+
+msgctxt "ui/spells"
+msgid "Holy Flames"
+msgstr "Священное пламя"
+
+msgctxt "ui/spells"
+msgid "Holy Breath"
+msgstr "Священное дыхание"
+
+msgctxt "ui/spells"
+msgid "Injury Mirror"
+msgstr "Зеркало ран"
+
+msgctxt "ui/spells"
+msgid "Drain Life"
+msgstr "Вытягивание жизни"
+
+msgctxt "ui/spells"
+msgid "Mesmerise"
+msgstr "Гипноз"
+
+msgctxt "ui/spells"
+msgid "Hellfire Court"
+msgstr "Двор адского огня"
+
+msgctxt "ui/spells"
+msgid "Petrifying Cloud"
+msgstr "Окаменяющее облако"
+
+msgctxt "ui/spells"
+msgid "Ensnare"
+msgstr "Опутывание"
+
+msgctxt "ui/spells"
+msgid "Greater Ensnare"
+msgstr "Великое опутывание"
+
+msgctxt "ui/spells"
+msgid "Summon Minor Demon"
+msgstr "Призыв малого демона"
+
+msgctxt "ui/spells"
+msgid "Sticks to Snakes"
+msgstr "Прутья в змей"
+
+msgctxt "ui/spells"
+msgid "Malmutate"
+msgstr "Злая мутация"
+
+msgctxt "ui/spells"
+msgid "Beckoning Gale"
+msgstr "Зовущий шквал"
+
+msgctxt "ui/spells"
+msgid "Force Lance"
+msgstr "Силовое копьё"
+
+msgctxt "ui/spells"
+msgid "Sentinel's Mark"
+msgstr "Метка стража"
+
+msgctxt "ui/spells"
+msgid "Word of Recall"
+msgstr "Слово призыва"
+
+msgctxt "ui/spells"
+msgid "Injury Bond"
+msgstr "Узы боли"
+
+msgctxt "ui/spells"
+msgid "Spectral Cloud"
+msgstr "Призрачное облако"
+
+msgctxt "ui/spells"
+msgid "Ghostly Fireball"
+msgstr "Призрачный огненный шар"
+
+msgctxt "ui/spells"
+msgid "Call Lost Souls"
+msgstr "Зов потерянных душ"
+
+msgctxt "ui/spells"
+msgid "Dimension Anchor"
+msgstr "Пространственный якорь"
+
+msgctxt "ui/spells"
+msgid "Blink Allies Encircling"
+msgstr "Окружающий скачок союзников"
+
+msgctxt "ui/spells"
+msgid "Awaken Vines"
+msgstr "Пробуждение лоз"
+
+msgctxt "ui/spells"
+msgid "Volley of Thorns"
+msgstr "Залп шипов"
+
+msgctxt "ui/spells"
+msgid "Cage of Brambles"
+msgstr "Клетка из ежевики"
+
+msgctxt "ui/spells"
+msgid "Waterstrike"
+msgstr "Водяной удар"
+
+msgctxt "ui/spells"
+msgid "Wind Blast"
+msgstr "Порыв ветра"
+
+msgctxt "ui/spells"
+msgid "Strip Willpower"
+msgstr "Срыв воли"
+
+msgctxt "ui/spells"
+msgid "Summon Vermin"
+msgstr "Призыв паразитов"
+
+msgctxt "ui/spells"
+msgid "Malign Offering"
+msgstr "Зловещая жертва"
+
+msgctxt "ui/spells"
+msgid "Invisibility Other"
+msgstr "Невидимость союзнику"
+
+msgctxt "ui/spells"
+msgid "Virulence"
+msgstr "Заразность"
+
+msgctxt "ui/spells"
+msgid "Orb of Electricity"
+msgstr "Сфера электричества"
+
+msgctxt "ui/spells"
+msgid "Flash Freeze"
+msgstr "Мгновенная заморозка"
+
+msgctxt "ui/spells"
+msgid "Creeping Frost"
+msgstr "Ползучий мороз"
+
+msgctxt "ui/spells"
+msgid "Legendary Destruction"
+msgstr "Легендарное разрушение"
+
+msgctxt "ui/spells"
+msgid "Forceful Invitation"
+msgstr "Принудительное приглашение"
+
+msgctxt "ui/spells"
+msgid "Plane Rend"
+msgstr "Разрыв плана"
+
+msgctxt "ui/spells"
+msgid "Chain of Chaos"
+msgstr "Цепь хаоса"
+
+msgctxt "ui/spells"
+msgid "Call of Chaos"
+msgstr "Зов хаоса"
+
+msgctxt "ui/spells"
+msgid "Sign of Ruin"
+msgstr "Знак гибели"
+
+msgctxt "ui/spells"
+msgid "Sap Magic"
+msgstr "Истощение магии"
+
+msgctxt "ui/spells"
+msgid "Major Destruction"
+msgstr "Великое разрушение"
+
+msgctxt "ui/spells"
+msgid "Blink Allies Away"
+msgstr "Отскок союзников"
+
+msgctxt "ui/spells"
+msgid "Rebounding Blaze"
+msgstr "Рикошет пламени"
+
+msgctxt "ui/spells"
+msgid "Rebounding Chill"
+msgstr "Рикошет стужи"
+
+msgctxt "ui/spells"
+msgid "Diminish Spells"
+msgstr "Ослабление чар"
+
+msgctxt "ui/spells"
+msgid "Bolt of Antimagic"
+msgstr "Болт антимагии"
+
+msgctxt "ui/spells"
+msgid "Bolt of Flesh"
+msgstr "Болт плоти"
+
+msgctxt "ui/spells"
+msgid "Awaken Flesh"
+msgstr "Пробуждение плоти"
+
+msgctxt "ui/spells"
+msgid "gehenna serpent of hell breath"
+msgstr "дыхание змея Геенны"
+
+msgctxt "ui/spells"
+msgid "cocytus serpent of hell breath"
+msgstr "дыхание змея Коцита"
+
+msgctxt "ui/spells"
+msgid "dis serpent of hell breath"
+msgstr "дыхание змея Диса"
+
+msgctxt "ui/spells"
+msgid "tartarus serpent of hell breath"
+msgstr "дыхание змея Тартара"
+
+msgctxt "ui/spells"
+msgid "Summon Emperor Scorpions"
+msgstr "Призыв императорских скорпионов"
+
+msgctxt "ui/spells"
+msgid "Spit Lava"
+msgstr "Плевок лавой"
+
+msgctxt "ui/spells"
+msgid "Electrical Bolt"
+msgstr "Электрический болт"
+
+msgctxt "ui/spells"
+msgid "Flaming Cloud"
+msgstr "Пылающее облако"
+
+msgctxt "ui/spells"
+msgid "Throw Barbs"
+msgstr "Бросок шипов"
+
+msgctxt "ui/spells"
+msgid "Battlecry"
+msgstr "Боевой клич"
+
+msgctxt "ui/spells"
+msgid "Warning Cry"
+msgstr "Крик тревоги"
+
+msgctxt "ui/spells"
+msgid "Hunting Call"
+msgstr "Охотничий зов"
+
+msgctxt "ui/spells"
+msgid "Funeral Dirge"
+msgstr "Похоронная песнь"
+
+msgctxt "ui/spells"
+msgid "Seal Doors"
+msgstr "Запечатывание дверей"
+
+msgctxt "ui/spells"
+msgid "Flay"
+msgstr "Сдирание кожи"
+
+msgctxt "ui/spells"
+msgid "Berserk Other"
+msgstr "Берсерк союзнику"
+
+msgctxt "ui/spells"
+msgid "Corrupting Pulse"
+msgstr "Импульс порчи"
+
+msgctxt "ui/spells"
+msgid "Siren Song"
+msgstr "Песнь сирены"
+
+msgctxt "ui/spells"
+msgid "Avatar Song"
+msgstr "Песнь аватары"
+
+msgctxt "ui/spells"
+msgid "Murky Legion"
+msgstr "Мрачный легион"
+
+msgctxt "ui/spells"
+msgid "Paralysis Gaze"
+msgstr "Парализующий взгляд"
+
+msgctxt "ui/spells"
+msgid "Confusion Gaze"
+msgstr "Смущающий взгляд"
+
+msgctxt "ui/spells"
+msgid "Antimagic Gaze"
+msgstr "Взгляд антимагии"
+
+msgctxt "ui/spells"
+msgid "Draining Gaze"
+msgstr "Иссушающий взгляд"
+
+msgctxt "ui/spells"
+msgid "Weakening Gaze"
+msgstr "Ослабляющий взгляд"
+
+msgctxt "ui/spells"
+msgid "Mourning Wail"
+msgstr "Скорбный вопль"
+
+msgctxt "ui/spells"
+msgid "Death Rattle"
+msgstr "Предсмертный хрип"
+
+msgctxt "ui/spells"
+msgid "March of Sorrows"
+msgstr "Марш скорби"
+
+msgctxt "ui/spells"
+msgid "Summon Scarabs"
+msgstr "Призыв скарабеев"
+
+msgctxt "ui/spells"
+msgid "Throw Ally"
+msgstr "Бросок союзника"
+
+msgctxt "ui/spells"
+msgid "Cleansing Flame"
+msgstr "Очищающее пламя"
+
+msgctxt "ui/spells"
+msgid "Entropic Weave"
+msgstr "Энтропийное плетение"
+
+msgctxt "ui/spells"
+msgid "Summon Executioners"
+msgstr "Призыв палачей"
+
+msgctxt "ui/spells"
+msgid "Oblivion Howl"
+msgstr "Вой забвения"
+
+msgctxt "ui/spells"
+msgid "Prayer of Brilliance"
+msgstr "Молитва озарения"
+
+msgctxt "ui/spells"
+msgid "Slug Dart"
+msgstr "Слизневая стрела"
+
+msgctxt "ui/spells"
+msgid "Fleetfoot"
+msgstr "Быстроногость"
+
+msgctxt "ui/spells"
+msgid "Infernal Servant"
+msgstr "Инфернальный слуга"
+
+msgctxt "ui/spells"
+msgid "Bind Souls"
+msgstr "Связывание душ"
+
+msgctxt "ui/spells"
+msgid "Still Winds"
+msgstr "Затихание ветров"
+
+msgctxt "ui/spells"
+msgid "Resonance Strike"
+msgstr "Резонансный удар"
+
+msgctxt "ui/spells"
+msgid "Ghostly Sacrifice"
+msgstr "Призрачная жертва"
+
+msgctxt "ui/spells"
+msgid "Dream Dust"
+msgstr "Сонная пыльца"
+
+msgctxt "ui/spells"
+msgid "Upheaval"
+msgstr "Сотрясение"
+
+msgctxt "ui/spells"
+msgid "Sojourning Bolt"
+msgstr "Болт странствия"
+
+msgctxt "ui/spells"
+msgid "Harpoon Shot"
+msgstr "Выстрел гарпуном"
+
+msgctxt "ui/spells"
+msgid "Grasping Roots"
+msgstr "Хватающие корни"
+
+msgctxt "ui/spells"
+msgid "Throw Bolas"
+msgstr "Бросок боласа"
+
+msgctxt "ui/spells"
+msgid "Throw Klown Pie"
+msgstr "Бросок клоунского пирога"
+
+msgctxt "ui/spells"
+msgid "Sporulate"
+msgstr "Выброс спор"
+
+msgctxt "ui/spells"
+msgid "Launch Sporangium"
+msgstr "Запуск спорангия"
+
+msgctxt "ui/spells"
+msgid "Marshlight"
+msgstr "Болотный огонёк"
+
+msgctxt "ui/spells"
+msgid "Agony"
+msgstr "Агония"
+
+msgctxt "ui/spells"
+msgid "Dispel Undead Range"
+msgstr "Дальнее изгнание нежити"
+
+msgctxt "ui/spells"
+msgid "Roll"
+msgstr "Перекат"
+
+msgctxt "ui/spells"
+msgid "Hurl Sludge"
+msgstr "Бросок жижи"
+
+msgctxt "ui/spells"
+msgid "Summon Tzitzimitl"
+msgstr "Призыв цицимитля"
+
+msgctxt "ui/spells"
+msgid "Summon Hell Sentinel"
+msgstr "Призыв адского стража"
+
+msgctxt "ui/spells"
+msgid "Concentrate Venom"
+msgstr "Сгущение яда"
+
+msgctxt "ui/spells"
+msgid "Eruption"
+msgstr "Извержение"
+
+msgctxt "ui/spells"
+msgid "Pyroclastic Surge"
+msgstr "Пирокластическая волна"
+
+msgctxt "ui/spells"
+msgid "Stunning Burst"
+msgstr "Оглушающий всплеск"
+
+msgctxt "ui/spells"
+msgid "Corrupt"
+msgstr "Осквернение"
+
+msgctxt "ui/spells"
+msgid "Conjure Living Spells"
+msgstr "Живые заклинания"
+
+msgctxt "ui/spells"
+msgid "Stoke Flames"
+msgstr "Раздувание пламени"
+
+msgctxt "ui/spells"
+msgid "Seracfall"
+msgstr "Обвал сераков"
+
+msgctxt "ui/spells"
+msgid "Summon Spiders"
+msgstr "Призыв пауков"
+
+msgctxt "ui/spells"
+msgid "Summon Scorpions"
+msgstr "Призыв скорпионов"
+
+msgctxt "ui/spells"
+msgid "Sheza's Dance"
+msgstr "Танец Шезы"
+
+msgctxt "ui/spells"
+msgid "Divine Armament"
+msgstr "Божественное оружие"
+
+msgctxt "ui/spells"
+msgid "Vitrify"
+msgstr "Остекленение"
+
+msgctxt "ui/spells"
+msgid "Vitrifying Gaze"
+msgstr "Остекленяющий взгляд"
+
+msgctxt "ui/spells"
+msgid "Crystallising Shot"
+msgstr "Кристаллизующий выстрел"
+
+msgctxt "ui/spells"
+msgid "Regenerate Other"
+msgstr "Регенерация союзнику"
+
+msgctxt "ui/spells"
+msgid "Mass Regeneration"
+msgstr "Массовая регенерация"
+
+msgctxt "ui/spells"
+msgid "Seismic Stomp"
+msgstr "Сейсмический топот"
+
+msgctxt "ui/spells"
+msgid "Hoarfrost Bullet"
+msgstr "Инеевая пуля"
+
+msgctxt "ui/spells"
+msgid "Flashing Balestra"
+msgstr "Вспышка балестры"
+
+msgctxt "ui/spells"
+msgid "Phantom Blitz"
+msgstr "Фантомный натиск"
+
+msgctxt "ui/spells"
+msgid "Bestow Arms"
+msgstr "Дарование оружия"
+
+msgctxt "ui/spells"
+msgid "Shadow Shard"
+msgstr "Осколок тени"
+
+msgctxt "ui/spells"
+msgid "Shadow Beam"
+msgstr "Луч тени"
+
+msgctxt "ui/spells"
+msgid "Shadowball"
+msgstr "Теневой шар"
+
+msgctxt "ui/spells"
+msgid "Creeping Shadow"
+msgstr "Ползучая тень"
+
+msgctxt "ui/spells"
+msgid "Shadow Tempest"
+msgstr "Теневая буря"
+
+msgctxt "ui/spells"
+msgid "Shadow Prism"
+msgstr "Теневая призма"
+
+msgctxt "ui/spells"
+msgid "Shadow Puppet"
+msgstr "Теневая марионетка"
+
+msgctxt "ui/spells"
+msgid "Shadow Turret"
+msgstr "Теневая турель"
+
+msgctxt "ui/spells"
+msgid "Shadow Shot"
+msgstr "Теневой выстрел"
+
+msgctxt "ui/spells"
+msgid "Shadow Bind"
+msgstr "Теневые узы"
+
+msgctxt "ui/spells"
+msgid "Shadow Torpor"
+msgstr "Теневое оцепенение"
+
+msgctxt "ui/spells"
+msgid "Shadow Draining"
+msgstr "Теневое иссушение"
+
+msgctxt "ui/spells"
+msgid "Shred"
+msgstr "Растерзание"
+
+msgctxt "ui/spells"
+msgid "Launch Bomblet"
+msgstr "Запуск мини-бомбы"
+
+msgctxt "ui/spells"
+msgid "Nazja's All-Purpose Tempering"
+msgstr "Универсальная закалка Назжи"
+
+msgctxt "ui/spells"
+msgid "Magma Barrage"
+msgstr "Магмовый обстрел"
+
+msgctxt "ui/spells"
+msgid "Vex"
+msgstr "Терзание"
+
+msgctxt "ui/spells"
+msgid "Ravenous Swarm"
+msgstr "Прожорливый рой"
+
+msgctxt "ui/spells"
+msgid "Dominate Undead"
+msgstr "Подчинение нежити"
+
+msgctxt "ui/spells"
+msgid "Ill Omen"
+msgstr "Дурное знамение"
+
+msgctxt "ui/spells"
+msgid "Doom Bolt"
+msgstr "Болт рока"
+
+msgctxt "ui/spells"
+msgid "Warp Body"
+msgstr "Искажение тела"
+
+msgctxt "ui/spells"
+msgid "Ostracise"
+msgstr "Остракизм"
+
+msgctxt "ui/spells"
+msgid "Mutagenic Gaze"
+msgstr "Мутагенный взгляд"
+
+msgctxt "ui/spells"
+msgid "Acid Ball"
+msgstr "Кислотный шар"
+
+msgctxt "ui/spells"
+msgid "Pyrrhic Recollection"
+msgstr "Пиррово воспоминание"
+
+msgctxt "ui/spells"
+msgid "Planar Overlay"
+msgstr "Наложение планов"
+
+msgctxt "ui/spells"
+msgid "Doomsaying"
+msgstr "Пророчество рока"
+
+msgctxt "ui/spells"
+msgid "Sleetstrike"
+msgstr "Удар мокрого снега"
+
+msgctxt "ui/spells"
+msgid "Landbreaker"
+msgstr "Землелом"
+
+msgctxt "ui/spells"
+msgid "Stampede"
+msgstr "Давка"
+
+msgctxt "ui/spells"
+msgid "Bolster"
+msgstr "Укрепление"
+
+msgctxt "ui/spells"
+msgid "Phase Shift"
+msgstr "Фазовый сдвиг"
+
+msgctxt "ui/spells"
+msgid "Plinking"
+msgstr "Постреливание"
+
+msgctxt "ui/gods"
+msgid "No God"
+msgstr "Без бога"
+
+msgctxt "ui/gods"
+msgid "The Shining One"
+msgstr "Сияющий"
+
+msgctxt "ui/gods"
+msgid "Pakellas"
+msgstr "Пакеллас"
+
+msgctxt "ui/gods"
+msgid "an unknown god"
+msgstr "неведомый бог"
+
+msgctxt "ui/gods"
+msgid "of Zin"
+msgstr "Зина"
+
+msgctxt "ui/gods"
+msgid "of the Shining One"
+msgstr "Сияющего"
+
+msgctxt "ui/gods"
+msgid "of Kikubaaqudgha"
+msgstr "Кикубаакудги"
+
+msgctxt "ui/gods"
+msgid "of Yredelemnul"
+msgstr "Иределемнула"
+
+msgctxt "ui/gods"
+msgid "of Vehumet"
+msgstr "Вехумета"
+
+msgctxt "ui/gods"
+msgid "of Okawaru"
+msgstr "Окавару"
+
+msgctxt "ui/gods"
+msgid "of Makhleb"
+msgstr "Махлеба"
+
+msgctxt "ui/gods"
+msgid "of Sif Muna"
+msgstr "Сиф Муны"
+
+msgctxt "ui/gods"
+msgid "of Trog"
+msgstr "Трога"
+
+msgctxt "ui/gods"
+msgid "of Nemelex Xobeh"
+msgstr "Немелекса Ксобеха"
+
+msgctxt "ui/gods"
+msgid "of Elyvilon"
+msgstr "Эливилона"
+
+msgctxt "ui/gods"
+msgid "of Lugonu"
+msgstr "Лугону"
+
+msgctxt "ui/gods"
+msgid "of Beogh"
+msgstr "Беога"
+
+msgctxt "ui/gods"
+msgid "of Jiyva"
+msgstr "Джийвы"
+
+msgctxt "ui/gods"
+msgid "of Fedhas"
+msgstr "Федаса"
+
+msgctxt "ui/gods"
+msgid "of Cheibriados"
+msgstr "Хейбриадоса"
+
+msgctxt "ui/gods"
+msgid "of Xom"
+msgstr "Ксома"
+
+msgctxt "ui/gods"
+msgid "of Ashenzari"
+msgstr "Ашензари"
+
+msgctxt "ui/gods"
+msgid "of Dithmenos"
+msgstr "Дитменоса"
+
+msgctxt "ui/gods"
+msgid "of Gozag"
+msgstr "Гозага"
+
+msgctxt "ui/gods"
+msgid "of Qazlal"
+msgstr "Казлала"
+
+msgctxt "ui/gods"
+msgid "of Ru"
+msgstr "Ру"
+
+msgctxt "ui/gods"
+msgid "of Pakellas"
+msgstr "Пакелласа"
+
+msgctxt "ui/gods"
+msgid "of Uskayaw"
+msgstr "Ускаява"
+
+msgctxt "ui/gods"
+msgid "of Hepliaklqana"
+msgstr "Хеплиаклканы"
+
+msgctxt "ui/gods"
+msgid "of Wu Jian"
+msgstr "У Цзяня"
+
+msgctxt "ui/gods"
+msgid "of Ignis"
+msgstr "Игниса"
+
+msgctxt "ui/gods"
+msgid "Zin the Law-Giver"
+msgstr "Зин Законодатель"
+
+msgctxt "ui/gods"
+msgid "Yredelemnul the Fallen"
+msgstr "Иределемнул Падший"
+
+msgctxt "ui/gods"
+msgid "Warmaster Okawaru"
+msgstr "Военачальник Окавару"
+
+msgctxt "ui/gods"
+msgid "Makhleb the Destroyer"
+msgstr "Махлеб Разрушитель"
+
+msgctxt "ui/gods"
+msgid "Sif Muna the Loreminder"
+msgstr "Сиф Муна Хранительница Знаний"
+
+msgctxt "ui/gods"
+msgid "Trog the Wrathful"
+msgstr "Трог Гневный"
+
+msgctxt "ui/gods"
+msgid "Elyvilon the Healer"
+msgstr "Эливилон Целитель"
+
+msgctxt "ui/gods"
+msgid "Lugonu the Unformed"
+msgstr "Лугону Бесформенная"
+
+msgctxt "ui/gods"
+msgid "Beogh the Shepherd"
+msgstr "Беог Пастырь"
+
+msgctxt "ui/gods"
+msgid "Fedhas Madash"
+msgstr "Федас Мадаш"
+
+msgctxt "ui/gods"
+msgid "Cheibriados the Contemplative"
+msgstr "Хейбриадос Созерцательный"
+
+msgctxt "ui/gods"
+msgid "Ashenzari the Shackled"
+msgstr "Ашензари Скованный"
+
+msgctxt "ui/gods"
+msgid "Dithmenos the Shrouded"
+msgstr "Дитменос Сокрытый"
+
+msgctxt "ui/gods"
+msgid "Nemelex Xobeh the Trickster"
+msgstr "Немелекс Ксобех Трикстер"
+
+msgctxt "ui/gods"
+msgid "Gozag Ym Sagoz the Greedy"
+msgstr "Гозаг Им Сагоз Алчный"
+
+msgctxt "ui/gods"
+msgid "Qazlal Stormbringer"
+msgstr "Казлал Буревестник"
+
+msgctxt "ui/gods"
+msgid "Ru the Awakened"
+msgstr "Ру Пробуждённый"
+
+msgctxt "ui/gods"
+msgid "Pakellas the Inventive"
+msgstr "Пакеллас Изобретательный"
+
+msgctxt "ui/gods"
+msgid "Uskayaw the Reveller"
+msgstr "Ускаяв Гуляка"
+
+msgctxt "ui/gods"
+msgid "Hepliaklqana the Forgotten"
+msgstr "Хеплиаклкана Забытый"
+
+msgctxt "ui/gods"
+msgid "Ignis, the Dying Flame"
+msgstr "Игнис, Угасающее Пламя"
+
+msgctxt "ui/gods"
+msgid "The Wu Jian Council"
+msgstr "Совет У Цзянь"
+
+msgctxt "ui/gods"
+msgid "the Wu Jian Council"
+msgstr "Совет У Цзянь"
+
+msgctxt "ui/gods"
+msgid "Xom of Chaos"
+msgstr "Ксом Хаоса"
+
+msgctxt "ui/gods"
+msgid "Xom the Chaotic"
+msgstr "Ксом Хаотичный"
+
+msgctxt "ui/gods"
+msgid "Xom the Random"
+msgstr "Ксом Случайный"
+
+msgctxt "ui/gods"
+msgid "Xom the Unpredictable"
+msgstr "Ксом Непредсказуемый"
+
+msgctxt "ui/gods"
+msgid "Xom the Capricious"
+msgstr "Ксом Капризный"
+
+msgctxt "ui/gods"
+msgid "Xom the Fickle"
+msgstr "Ксом Переменчивый"
+
+msgctxt "ui/gods"
+msgid "Title  -"
+msgstr "Титул  -"
+
+msgctxt "ui/gods"
+msgid "Favour -"
+msgstr "Милость -"
+
+msgctxt "ui/gods"
+msgid "Overview"
+msgstr "Обзор"
+
+msgctxt "ui/gods"
+msgid "Powers"
+msgstr "Дары"
+
+msgctxt "ui/gods"
+msgid "Wrath"
+msgstr "Гнев"
+
+msgctxt "ui/gods"
+msgid "Extra"
+msgstr "Прочее"
+
+msgctxt "ui/gods"
+msgid "None."
+msgstr "Нет."
+
+msgctxt "ui/gods"
+msgid "Godly wrath is upon you!"
+msgstr "На тебе божественный гнев!"
+
+msgctxt "ui/gods"
+msgid "You've transgressed heavily! Be penitent!"
+msgstr "Тяжкий проступок! Кайся!"
+
+msgctxt "ui/gods"
+msgid "You are under penance."
+msgstr "На тебе епитимья."
+
+msgctxt "ui/gods"
+msgid "You should show more discipline."
+msgstr "Следует проявить больше усердия."
+
+msgctxt "ui/gods"
+msgid "A prized avatar of {0}."
+msgstr "Избранная аватара: {0:tr}."
+
+msgctxt "ui/gods"
+msgid "A favoured servant of {0}."
+msgstr "Возлюбленный слуга: {0:tr}."
+
+msgctxt "ui/gods"
+msgid "A shining star in the eyes of {0}."
+msgstr "Сияющая звезда в глазах бога ({0:tr})."
+
+msgctxt "ui/gods"
+msgid "A glorious shadow in the eyes of {0}."
+msgstr "Славная тень в глазах бога ({0:tr})."
+
+msgctxt "ui/gods"
+msgid "A rising star in the eyes of {0}."
+msgstr "Восходящая звезда в глазах бога ({0:tr})."
+
+msgctxt "ui/gods"
+msgid "A rising shadow in the eyes of {0}."
+msgstr "Восходящая тень в глазах бога ({0:tr})."
+
+msgctxt "ui/gods"
+msgid "{0} is pleased with you."
+msgstr "{0:tr} благоволит тебе."
+
+msgctxt "ui/gods"
+msgid "{0} is aware of your devotion."
+msgstr "{0:tr} замечает твою преданность."
+
+msgctxt "ui/gods"
+msgid "{0} is noncommittal."
+msgstr "{0:tr} пока присматривается."
+
+msgctxt "ui/gods"
+msgid "You are a worshipper of {0}."
+msgstr "Ты почитаешь бога: {0:tr}."
+
+msgctxt "ui/gods"
+msgid "Puny"
+msgstr "Хилый"
+
+msgctxt "ui/gods"
+msgid "Troglodyte"
+msgstr "Троглодит"
+
+msgctxt "ui/gods"
+msgid "Angry Troglodyte"
+msgstr "Злой троглодит"
+
+msgctxt "ui/gods"
+msgid "Frenzied"
+msgstr "Неистовый"
+
+msgctxt "ui/gods"
+msgid "Rampant"
+msgstr "Безудержный"
+
+msgctxt "ui/gods"
+msgid "Bane of Scribes"
+msgstr "Бич книжников"
+
+msgctxt "ui/gods"
+msgid "Coward"
+msgstr "Трус"
+
+msgctxt "ui/gods"
+msgid "Struggler"
+msgstr "Борец"
+
+msgctxt "ui/gods"
+msgid "Combatant"
+msgstr "Воитель"
+
+msgctxt "ui/gods"
+msgid "Knight"
+msgstr "Рыцарь"
+
+msgctxt "ui/gods"
+msgid "Myrmidon"
+msgstr "Мирмидонец"
+
+msgctxt "ui/gods"
+msgid "Warmonger"
+msgstr "Поджигатель войн"
+
+msgctxt "ui/gods"
+msgid "Victor of a Thousand Battles"
+msgstr "Победитель тысячи битв"
+
+msgctxt "ui/gods"
+msgid "Meek"
+msgstr "Кроткий"
+
+msgctxt "ui/gods"
+msgid "Sorcerer's Apprentice"
+msgstr "Ученик чародея"
+
+msgctxt "ui/gods"
+msgid "Scholar of Destruction"
+msgstr "Знаток разрушения"
+
+msgctxt "ui/gods"
+msgid "Caster of Ruination"
+msgstr "Вестник разорения"
+
+msgctxt "ui/gods"
+msgid "Traumaturge"
+msgstr "Травматург"
+
+msgctxt "ui/gods"
+msgid "Battlemage"
+msgstr "Боевой маг"
+
+msgctxt "ui/gods"
+msgid "Warlock"
+msgstr "Чернокнижник"
+
+msgctxt "ui/gods"
+msgid "Luminary of Lethal Lore"
+msgstr "Светоч смертоносных знаний"
+
+msgctxt "ui/gods"
+msgid "Orderly"
+msgstr "Законопослушный"
+
+msgctxt "ui/gods"
+msgid "Spawn of Chaos"
+msgstr "Отродье хаоса"
+
+msgctxt "ui/gods"
+msgid "Disciple of Destruction"
+msgstr "Адепт разрушения"
+
+msgctxt "ui/gods"
+msgid "Fanfare of Bloodshed"
+msgstr "Фанфара кровопролития"
+
+msgctxt "ui/gods"
+msgid "Fiendish"
+msgstr "Дьявольский"
+
+msgctxt "ui/gods"
+msgid "Pandemonic"
+msgstr "Пандемонический"
+
+msgctxt "ui/gods"
+msgid "Champion of Chaos"
+msgstr "Чемпион хаоса"
+
+msgctxt "ui/gods"
+msgid "Ignorant"
+msgstr "Невежда"
+
+msgctxt "ui/gods"
+msgid "Disciple"
+msgstr "Последователь"
+
+msgctxt "ui/gods"
+msgid "Student"
+msgstr "Ученик"
+
+msgctxt "ui/gods"
+msgid "Adept"
+msgstr "Адепт"
+
+msgctxt "ui/gods"
+msgid "Scribe"
+msgstr "Писец"
+
+msgctxt "ui/gods"
+msgid "Scholar"
+msgstr "Учёный"
+
+msgctxt "ui/gods"
+msgid "Sage"
+msgstr "Мудрец"
+
+msgctxt "ui/gods"
+msgid "Genius of the Arcane"
+msgstr "Гений тайных искусств"
+
+msgctxt "ui/gods"
+msgid "Toy"
+msgstr "Игрушка"
+
+msgctxt "ui/gods"
+msgid "Acolyte"
+msgstr "Послушник"
+
+msgctxt "ui/gods"
+msgid "Righteous"
+msgstr "Праведник"
+
+msgctxt "ui/gods"
+msgid "Unflinching"
+msgstr "Непоколебимый"
+
+msgctxt "ui/gods"
+msgid "Holy Warrior"
+msgstr "Святой воин"
+
+msgctxt "ui/gods"
+msgid "Exorcist"
+msgstr "Экзорцист"
+
+msgctxt "ui/gods"
+msgid "Demon Slayer"
+msgstr "Истребитель демонов"
+
+msgctxt "ui/gods"
+msgid "Bringer of Light"
+msgstr "Несущий свет"
+
+msgctxt "ui/gods"
+msgid "Blasphemer"
+msgstr "Богохульник"
+
+msgctxt "ui/gods"
+msgid "Anchorite"
+msgstr "Отшельник"
+
+msgctxt "ui/gods"
+msgid "Apologist"
+msgstr "Апологет"
+
+msgctxt "ui/gods"
+msgid "Pious"
+msgstr "Благочестивый"
+
+msgctxt "ui/gods"
+msgid "Devout"
+msgstr "Набожный"
+
+msgctxt "ui/gods"
+msgid "Orthodox"
+msgstr "Ортодокс"
+
+msgctxt "ui/gods"
+msgid "Immaculate"
+msgstr "Непорочный"
+
+msgctxt "ui/gods"
+msgid "Bringer of Law"
+msgstr "Несущий закон"
+
+msgctxt "ui/gods"
+msgid "Extinguished"
+msgstr "Угасший"
+
+msgctxt "ui/gods"
+msgid "Last Ember"
+msgstr "Последний уголёк"
+
+msgctxt "ui/gods"
+msgid "Glowing Coal"
+msgstr "Тлеющий уголь"
+
+msgctxt "ui/gods"
+msgid "Thurifer"
+msgstr "Кадильщик"
+
+msgctxt "ui/gods"
+msgid "Hearthfire"
+msgstr "Огонь очага"
+
+msgctxt "ui/gods"
+msgid "Furnace"
+msgstr "Горнило"
+
+msgctxt "ui/gods"
+msgid "Raging Flame"
+msgstr "Яростное пламя"
+
+msgctxt "ui/gods"
+msgid "Inferno"
+msgstr "Инферно"
+
+msgctxt "ui/gods"
+msgid "Ability - do what?"
+msgstr "Способность - применить"
+
+msgctxt "ui/gods"
+msgid "Ability - describe what?"
+msgstr "Способность - описание"
+
+msgctxt "ui/gods"
+msgid "Invocations -"
+msgstr "Воззвания -"
+
+msgctxt "ui/gods"
+msgid "toggle between ability selection and description."
+msgstr "переключить выбор и описание способностей."
+
+msgctxt "ui/gods"
+msgid "None"
+msgstr "Нет"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP"
+msgstr "{0} ОМ"
+
+msgctxt "ui/gods"
+msgid "{0:num} HP"
+msgstr "{0} ОЗ"
+
+msgctxt "ui/gods"
+msgid "{0:num} Gold"
+msgstr "{0} злт"
+
+msgctxt "ui/gods"
+msgid "MP"
+msgstr "ОМ"
+
+msgctxt "ui/gods"
+msgid "Piety"
+msgstr "Вера"
+
+msgctxt "ui/gods"
+msgid "Piety*"
+msgstr "Вера*"
+
+msgctxt "ui/gods"
+msgid "Piety**"
+msgstr "Вера**"
+
+msgctxt "ui/gods"
+msgid "Piety***"
+msgstr "Вера***"
+
+msgctxt "ui/gods"
+msgid "Piety****"
+msgstr "Вера****"
+
+msgctxt "ui/gods"
+msgid "Piety*****"
+msgstr "Вера*****"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety"
+msgstr "{0} ОМ, Вера"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety*"
+msgstr "{0} ОМ, Вера*"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety**"
+msgstr "{0} ОМ, Вера**"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety***"
+msgstr "{0} ОМ, Вера***"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety****"
+msgstr "{0} ОМ, Вера****"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety*****"
+msgstr "{0} ОМ, Вера*****"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Drain"
+msgstr "{0} ОМ, Истощ."
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety*, Drain"
+msgstr "{0} ОМ, Вера*, Истощ."
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety**, Drain"
+msgstr "{0} ОМ, Вера**, Истощ."
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety***, Drain"
+msgstr "{0} ОМ, Вера***, Истощ."
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Exhaustion"
+msgstr "{0} ОМ, Усталость"
+
+msgctxt "ui/gods"
+msgid "{0:num} HP, Piety*"
+msgstr "{0} ОЗ, Вера*"
+
+msgctxt "ui/gods"
+msgid "{0:num} HP, Piety**"
+msgstr "{0} ОЗ, Вера**"
+
+msgctxt "ui/gods"
+msgid "{0:num} HP, Piety***"
+msgstr "{0} ОЗ, Вера***"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, {1:num} HP"
+msgstr "{0} ОМ, {1} ОЗ"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, {1:num} HP, Piety*"
+msgstr "{0} ОМ, {1} ОЗ, Вера*"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, {1:num} HP, Piety**"
+msgstr "{0} ОМ, {1} ОЗ, Вера**"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Torchlight"
+msgstr "{0} ОМ, Огонь факела"
+
+msgctxt "ui/gods"
+msgid "Piety*, Torchlight"
+msgstr "Вера*, Огонь факела"
+
+msgctxt "ui/gods"
+msgid "Piety**, Torchlight"
+msgstr "Вера**, Огонь факела"
+
+msgctxt "ui/gods"
+msgid "Piety*, Exhaustion"
+msgstr "Вера*, Усталость"
+
+msgctxt "ui/gods"
+msgid "Piety**, Exhaustion"
+msgstr "Вера**, Усталость"
+
+msgctxt "ui/gods"
+msgid "Piety***, Exhaustion"
+msgstr "Вера***, Усталость"
+
+msgctxt "ui/gods"
+msgid "Exhaustion"
+msgstr "Усталость"
+
+msgctxt "ui/gods"
+msgid "Drain"
+msgstr "Истощение"
+
+msgctxt "ui/gods"
+msgid "Delay"
+msgstr "Задержка"
+
+msgctxt "ui/gods"
+msgid "Torment"
+msgstr "Мучение"
+
+msgctxt "ui/gods"
+msgid "Injury"
+msgstr "Ранение"
+
+msgctxt "ui/gods"
+msgid "Instant"
+msgstr "Мгновенно"
+
+msgctxt "ui/gods"
+msgid "Breath"
+msgstr "Дыхание"
+
+msgctxt "ui/gods"
+msgid "Bound item"
+msgstr "Связанный предмет"
+
+msgctxt "ui/gods"
+msgid "Torchlight"
+msgstr "Огонь факела"
+
+msgctxt "ui/gods"
+msgid "Berserk"
+msgstr "Берсерк"
+
+msgctxt "ui/gods"
+msgid "Heroism"
+msgstr "Героизм"
+
+msgctxt "ui/gods"
+msgid "Finesse"
+msgstr "Искусность"
+
+msgctxt "ui/gods"
+msgid "Duel"
+msgstr "Дуэль"
+
+msgctxt "ui/gods"
+msgid "Receive Weapon"
+msgstr "Получить оружие"
+
+msgctxt "ui/gods"
+msgid "Receive Armour"
+msgstr "Получить доспех"
+
+msgctxt "ui/gods"
+msgid "Globe of Annihilation"
+msgstr "Сфера аннигиляции"
+
+msgctxt "ui/gods"
+msgid "Infernal Legion"
+msgstr "Инфернальный легион"
+
+msgctxt "ui/gods"
+msgid "Vessel of Slaughter"
+msgstr "Сосуд резни"
+
+msgctxt "ui/gods"
+msgid "Channel Magic"
+msgstr "Проведение магии"
+
+msgctxt "ui/gods"
+msgid "Forget Spell"
+msgstr "Забыть заклинание"
+
+msgctxt "ui/gods"
+msgid "Divine Exegesis"
+msgstr "Божественная экзегеза"
+
+msgctxt "ui/gods"
+msgid "Repeat Exegesis"
+msgstr "Повторить экзегезу"
+
+msgctxt "ui/gods"
+msgid "Recite"
+msgstr "Проповедь"
+
+msgctxt "ui/gods"
+msgid "Vitalisation"
+msgstr "Укрепление"
+
+msgctxt "ui/gods"
+msgid "Imprison"
+msgstr "Заточение"
+
+msgctxt "ui/gods"
+msgid "Sanctuary"
+msgstr "Святилище"
+
+msgctxt "ui/gods"
+msgid "Donate Gold"
+msgstr "Пожертвовать золото"
+
+msgctxt "ui/gods"
+msgid "Divine Shield"
+msgstr "Божественный щит"
+
+msgctxt "ui/gods"
+msgid "Summon Divine Warrior"
+msgstr "Призыв божественного воина"
+
+msgctxt "ui/gods"
+msgid "Brand Weapon With Holy Wrath"
+msgstr "Зачаровать оружие Святым гневом"
+
+msgctxt "ui/gods"
+msgid "Unearth Wretches"
+msgstr "Поднять несчастных"
+
+msgctxt "ui/gods"
+msgid "Receive Forbidden Knowledge"
+msgstr "Получить запретные знания"
+
+msgctxt "ui/gods"
+msgid "Brand Weapon With Pain"
+msgstr "Зачаровать оружие Болью"
+
+msgctxt "ui/gods"
+msgid "Light the Black Torch"
+msgstr "Зажечь Чёрный факел"
+
+msgctxt "ui/gods"
+msgid "Recall Undead Harvest"
+msgstr "Призвать жатву нежити"
+
+msgctxt "ui/gods"
+msgid "Bind Soul"
+msgstr "Связать душу"
+
+msgctxt "ui/gods"
+msgid "Fathomless Shackles"
+msgstr "Бездонные оковы"
+
+msgctxt "ui/gods"
+msgid "Purification"
+msgstr "Очищение"
+
+msgctxt "ui/gods"
+msgid "Pacify"
+msgstr "Умиротворение"
+
+msgctxt "ui/gods"
+msgid "Heal Self"
+msgstr "Самоисцеление"
+
+msgctxt "ui/gods"
+msgid "Divine Alms"
+msgstr "Божественная милостыня"
+
+msgctxt "ui/gods"
+msgid "Aura of Vigour"
+msgstr "Аура бодрости"
+
+msgctxt "ui/gods"
+msgid "Depart the Abyss"
+msgstr "Покинуть Бездну"
+
+msgctxt "ui/gods"
+msgid "Banish"
+msgstr "Изгнать в Бездну"
+
+msgctxt "ui/gods"
+msgid "Enter the Abyss"
+msgstr "Войти в Бездну"
+
+msgctxt "ui/gods"
+msgid "Brand Weapon With Distortion"
+msgstr "Зачаровать оружие Искажением"
+
+msgctxt "ui/gods"
+msgid "Draw Destruction"
+msgstr "Вытянуть Разрушение"
+
+msgctxt "ui/gods"
+msgid "Draw Escape"
+msgstr "Вытянуть Побег"
+
+msgctxt "ui/gods"
+msgid "Draw Summoning"
+msgstr "Вытянуть Призыв"
+
+msgctxt "ui/gods"
+msgid "Draw Stack"
+msgstr "Вытянуть из стопки"
+
+msgctxt "ui/gods"
+msgid "Triple Draw"
+msgstr "Тройная вытяжка"
+
+msgctxt "ui/gods"
+msgid "Deal Four"
+msgstr "Раздать четыре"
+
+msgctxt "ui/gods"
+msgid "Stack Five"
+msgstr "Сложить пять"
+
+msgctxt "ui/gods"
+msgid "Recall Apostles"
+msgstr "Призвать апостолов"
+
+msgctxt "ui/gods"
+msgid "Recruit Apostle"
+msgstr "Принять апостола"
+
+msgctxt "ui/gods"
+msgid "Blood for Blood"
+msgstr "Кровь за кровь"
+
+msgctxt "ui/gods"
+msgid "Oozemancy"
+msgstr "Слиземантия"
+
+msgctxt "ui/gods"
+msgid "Slimify"
+msgstr "Ослизнение"
+
+msgctxt "ui/gods"
+msgid "Wall of Briars"
+msgstr "Стена терновника"
+
+msgctxt "ui/gods"
+msgid "Grow Ballistomycete"
+msgstr "Вырастить баллистомицет"
+
+msgctxt "ui/gods"
+msgid "Overgrow"
+msgstr "Буйный рост"
+
+msgctxt "ui/gods"
+msgid "Grow Oklob"
+msgstr "Вырастить оклоба"
+
+msgctxt "ui/gods"
+msgid "Bend Time"
+msgstr "Искривить время"
+
+msgctxt "ui/gods"
+msgid "Temporal Distortion"
+msgstr "Временной сдвиг"
+
+msgctxt "ui/gods"
+msgid "Slouch"
+msgstr "Тяжёлый шаг"
+
+msgctxt "ui/gods"
+msgid "Step From Time"
+msgstr "Шаг вне времени"
+
+msgctxt "ui/gods"
+msgid "Ritual of Binding"
+msgstr "Ритуал связывания"
+
+msgctxt "ui/gods"
+msgid "Shatter the Chains"
+msgstr "Разбить цепи"
+
+msgctxt "ui/gods"
+msgid "Shadowslip"
+msgstr "Скольжение в тень"
+
+msgctxt "ui/gods"
+msgid "Aphotic Marionette"
+msgstr "Теневая марионетка"
+
+msgctxt "ui/gods"
+msgid "Primordial Nightfall"
+msgstr "Первозданная ночь"
+
+msgctxt "ui/gods"
+msgid "Draw Out Power"
+msgstr "Извлечь силу"
+
+msgctxt "ui/gods"
+msgid "Power Leap"
+msgstr "Могучий прыжок"
+
+msgctxt "ui/gods"
+msgid "Apocalypse"
+msgstr "Апокалипсис"
+
+msgctxt "ui/gods"
+msgid "Reject Sacrifices"
+msgstr "Отвергнуть жертвы"
+
+msgctxt "ui/gods"
+msgid "Purchase Blessing"
+msgstr "Купить благословение"
+
+msgctxt "ui/gods"
+msgid "Call Merchant"
+msgstr "Призвать торговца"
+
+msgctxt "ui/gods"
+msgid "Bribe Branch"
+msgstr "Подкупить ветвь"
+
+msgctxt "ui/gods"
+msgid "Elemental Force"
+msgstr "Сила стихий"
+
+msgctxt "ui/gods"
+msgid "Disaster Area"
+msgstr "Зона бедствия"
+
+msgctxt "ui/gods"
+msgid "Stomp"
+msgstr "Топот"
+
+msgctxt "ui/gods"
+msgid "Line Pass"
+msgstr "Проход сквозь строй"
+
+msgctxt "ui/gods"
+msgid "Grand Finale"
+msgstr "Гранд-финал"
+
+msgctxt "ui/gods"
+msgid "Recall Ancestor"
+msgstr "Призвать предка"
+
+msgctxt "ui/gods"
+msgid "Transference"
+msgstr "Перемещение предка"
+
+msgctxt "ui/gods"
+msgid "Idealise"
+msgstr "Идеализировать"
+
+msgctxt "ui/gods"
+msgid "Ancestor Life: Knight"
+msgstr "Путь предка: Рыцарь"
+
+msgctxt "ui/gods"
+msgid "Ancestor Life: Elementalist"
+msgstr "Путь предка: Элементалист"
+
+msgctxt "ui/gods"
+msgid "Ancestor Life: Hexer"
+msgstr "Путь предка: Наговорщик"
+
+msgctxt "ui/gods"
+msgid "Ancestor Identity"
+msgstr "Облик предка"
+
+msgctxt "ui/gods"
+msgid "Serpent's Lash"
+msgstr "Удар змеи"
+
+msgctxt "ui/gods"
+msgid "Heavenly Storm"
+msgstr "Небесная буря"
+
+msgctxt "ui/gods"
+msgid "Wall Jump"
+msgstr "Прыжок от стены"
+
+msgctxt "ui/gods"
+msgid "Fiery Armour"
+msgstr "Огненный доспех"
+
+msgctxt "ui/gods"
+msgid "Foxfire Swarm"
+msgstr "Рой лисьих огней"
+
+msgctxt "ui/gods"
+msgid "Rising Flame"
+msgstr "Восходящее пламя"
+
+msgctxt "ui/gods"
+msgid "Chaos Eisegesis"
+msgstr "Экзегеза хаоса"
+
+msgctxt "ui/gods"
+msgid "Renounce Religion"
+msgstr "Отречься от бога"
+
+msgctxt "ui/gods"
+msgid "Convert to Beogh"
+msgstr "Обратиться к Беогу"
+
+msgctxt "ui/gods"
+msgid "Imbue Servitor"
+msgstr "Вложить в слугу"
+
+msgctxt "ui/gods"
+msgid "Imprint Weapon"
+msgstr "Запечатлеть оружие"
+
+msgctxt "ui/gods"
+msgid "End Transformation"
+msgstr "Завершить превращение"
+
+msgctxt "ui/gods"
+msgid "Evoke Blink"
+msgstr "Вызвать скачок"
+
+msgctxt "ui/gods"
+msgid "Evoke Invisibility"
+msgstr "Вызвать невидимость"
+
+msgctxt "ui/gods"
+msgid "Evoke Damnation"
+msgstr "Вызвать погибель"
+
+msgctxt "ui/gods"
+msgid "Heal Wounds"
+msgstr "Залечить раны"
+
+msgctxt "ui/gods"
+msgid "Shaft Self"
+msgstr "Провалиться ниже"
+
+msgctxt "ui/gods"
+msgid "Hop"
+msgstr "Прыжок"
+
+msgctxt "ui/gods"
+msgid "Jump"
+msgstr "Прыжок"
+
+msgctxt "ui/gods"
+msgid "Enkindle"
+msgstr "Воспламенить душу"
+
+msgctxt "ui/gods"
+msgid "Invent Gizmo"
+msgstr "Изобрести штуковину"
+
+msgctxt "ui/gods"
+msgid "Cacophony"
+msgstr "Какофония"
+
+msgctxt "ui/gods"
+msgid "Bat Swarm"
+msgstr "Стая летучих мышей"
+
+msgctxt "ui/gods"
+msgid "Watery Grave"
+msgstr "Водяная могила"
+
+msgctxt "ui/gods"
+msgid "Bestial Takedown"
+msgstr "Звериный бросок"
+
+msgctxt "ui/gods"
+msgid "Breathe Rust"
+msgstr "Ржавое дыхание"
+
+msgctxt "ui/gods"
+msgid "Breathe Poison Gas"
+msgstr "Выдох ядовитого газа"
+
+msgctxt "ui/gods"
+msgid "Word of Chaos"
+msgstr "Слово хаоса"
+
+msgctxt "ui/gods"
+msgid "Granted powers:"
+msgstr "Дарованные силы:"
+
+msgctxt "ui/gods"
+msgid "(Cost)"
+msgstr "(Цена)"
+
+msgctxt "ui/gods"
+msgid "Miscasting this spell causes magic contamination."
+msgstr "Срыв этого заклинания вызывает магическое загрязнение."
+
+msgctxt "ui/gods"
+msgid "Piety-"
+msgstr "Вера-"
+
+msgctxt "ui/gods"
+msgid "Piety--"
+msgstr "Вера--"
+
+msgctxt "ui/gods"
+msgid "Piety---"
+msgstr "Вера---"
+
+msgctxt "ui/gods"
+msgid "Piety----"
+msgstr "Вера----"
+
+msgctxt "ui/gods"
+msgid "Piety-----"
+msgstr "Вера-----"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety-"
+msgstr "{0} ОМ, Вера-"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety--"
+msgstr "{0} ОМ, Вера--"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety---"
+msgstr "{0} ОМ, Вера---"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety----"
+msgstr "{0} ОМ, Вера----"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety-----"
+msgstr "{0} ОМ, Вера-----"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety-, Drain"
+msgstr "{0} ОМ, Вера-, Истощ."
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety--, Drain"
+msgstr "{0} ОМ, Вера--, Истощ."
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, Piety---, Drain"
+msgstr "{0} ОМ, Вера---, Истощ."
+
+msgctxt "ui/gods"
+msgid "{0:num} HP, Piety-"
+msgstr "{0} ОЗ, Вера-"
+
+msgctxt "ui/gods"
+msgid "{0:num} HP, Piety--"
+msgstr "{0} ОЗ, Вера--"
+
+msgctxt "ui/gods"
+msgid "{0:num} HP, Piety---"
+msgstr "{0} ОЗ, Вера---"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, {1:num} HP, Piety-"
+msgstr "{0} ОМ, {1} ОЗ, Вера-"
+
+msgctxt "ui/gods"
+msgid "{0:num} MP, {1:num} HP, Piety--"
+msgstr "{0} ОМ, {1} ОЗ, Вера--"
+
+msgctxt "ui/gods"
+msgid "Piety-, Exhaustion"
+msgstr "Вера-, Усталость"
+
+msgctxt "ui/gods"
+msgid "Piety--, Exhaustion"
+msgstr "Вера--, Усталость"
+
+msgctxt "ui/gods"
+msgid "Piety---, Exhaustion"
+msgstr "Вера---, Усталость"
+
+msgctxt "ui/gods"
+msgid "Piety-, Torchlight"
+msgstr "Вера-, Огонь факела"
+
+msgctxt "ui/gods"
+msgid "Piety--, Torchlight"
+msgstr "Вера--, Огонь факела"
+
+msgctxt "ui/gods"
+msgid "You can go berserk at will."
+msgstr "Ты можешь впадать в ярость берсерка по желанию."
+
+msgctxt "ui/gods"
+msgid "You can call upon Trog for regeneration and willpower."
+msgstr "Ты можешь воззвать к Трогу за регенерацией и укреплением воли."
+
+msgctxt "ui/gods"
+msgid "You can call in reinforcements."
+msgstr "Ты можешь призвать подкрепление."
+
+msgctxt "ui/gods"
+msgid "Trog will gift you melee weapons as you gain piety."
+msgstr "Трог будет дарить тебе оружие ближнего боя с ростом благочестия."
+
+msgctxt "ui/gods"
+msgid "You can gain great but temporary skills."
+msgstr "Ты можешь временно значительно усилить боевые навыки."
+
+msgctxt "ui/gods"
+msgid "You can speed up your combat."
+msgstr "Ты можешь ускорить свои атаки в бою."
+
+msgctxt "ui/gods"
+msgid "You can enter into single combat with a foe."
+msgstr "Ты можешь вызвать врага на поединок один на один."
+
+msgctxt "ui/gods"
+msgid "Okawaru will grant you a choice of weapons... once."
+msgstr "Окавару дарует тебе оружие на выбор... один раз."
+
+msgctxt "ui/gods"
+msgid "Okawaru will grant you a choice of armour... once."
+msgstr "Окавару дарует тебе доспех на выбор... один раз."
+
+msgctxt "ui/gods"
+msgid "You can unleash Makhleb's destructive might."
+msgstr "Ты можешь обрушить разрушительную мощь Махлеба."
+
+msgctxt "ui/gods"
+msgid "You can summon an infernal servant of Makhleb."
+msgstr "Ты можешь призвать инфернального слугу Махлеба."
+
+msgctxt "ui/gods"
+msgid "Makhleb will allow you to brand your body with an infernal mark... once."
+msgstr "Махлеб позволит нанести на тело инфернальную метку... один раз."
+
+msgctxt "ui/gods"
+msgid "You can call upon Sif Muna for magical energy."
+msgstr "Ты можешь воззвать к Сиф Муне за магической энергией."
+
+msgctxt "ui/gods"
+msgid "You can freely open your mind to new spells."
+msgstr "Ты можешь свободно забывать заклинания ради новых."
+
+msgctxt "ui/gods"
+msgid "You can call upon Sif Muna to cast any spell from your library."
+msgstr "Ты можешь воззвать к Сиф Муне, чтобы сотворить любое заклинание из библиотеки."
+
+msgctxt "ui/gods"
+msgid "You can recite Zin's Axioms of Law."
+msgstr "Ты можешь читать Аксиомы Закона Зина."
+
+msgctxt "ui/gods"
+msgid "You can call upon Zin for vitalisation."
+msgstr "Ты можешь воззвать к Зину за укреплением."
+
+msgctxt "ui/gods"
+msgid "You can call upon Zin to imprison the lawless."
+msgstr "Ты можешь воззвать к Зину, чтобы заточить беззаконников."
+
+msgctxt "ui/gods"
+msgid "You can call upon Zin to create a sanctuary."
+msgstr "Ты можешь воззвать к Зину для создания святилища."
+
+msgctxt "ui/gods"
+msgid "You can donate money to Zin."
+msgstr "Ты можешь пожертвовать золото Зину."
+
+msgctxt "ui/gods"
+msgid "You can call upon the Shining One for a divine shield."
+msgstr "Ты можешь воззвать к Сияющему за божественным щитом."
+
+msgctxt "ui/gods"
+msgid "You can channel blasts of cleansing flame."
+msgstr "Ты можешь обрушивать взрывы очищающего пламени."
+
+msgctxt "ui/gods"
+msgid "You can summon a divine warrior."
+msgstr "Ты можешь призвать божественного воина."
+
+msgctxt "ui/gods"
+msgid "The Shining One will bless your weapon with holy wrath... once."
+msgstr "Сияющий благословит твоё оружие Святым гневом... один раз."
+
+msgctxt "ui/gods"
+msgid "You can bring forth the wretched and dying."
+msgstr "Ты можешь поднимать несчастных и умирающих."
+
+msgctxt "ui/gods"
+msgid "You can invoke the sign of ruin."
+msgstr "Ты можешь накладывать знак гибели."
+
+msgctxt "ui/gods"
+msgid "Kikubaaqudgha will grant you forbidden knowledge or bloody your weapon with pain... once."
+msgstr "Кикубаакудга дарует запретные знания или окропит оружие Болью... один раз."
+
+msgctxt "ui/gods"
+msgid "Kikubaaqudgha will grant you forbidden knowledge."
+msgstr "Кикубаакудга дарует тебе запретные знания."
+
+msgctxt "ui/gods"
+msgid "You can light the black torch and reap souls in Yredelemnul's name."
+msgstr "Ты можешь зажечь Чёрный факел и собирать души во имя Иределемнула."
+
+msgctxt "ui/gods"
+msgid "You can recall your undead harvest."
+msgstr "Ты можешь призвать свою жатву нежити."
+
+msgctxt "ui/gods"
+msgid "You can hurl gouts of umbral torchlight."
+msgstr "Ты можешь метать сгустки сумрачного факельного огня."
+
+msgctxt "ui/gods"
+msgid "You can bind living souls."
+msgstr "Ты можешь связывать живые души."
+
+msgctxt "ui/gods"
+msgid "You can engulf your surroundings in Yredelemnul's grip."
+msgstr "Ты можешь сковать всех вокруг хваткой Иределемнула."
+
+msgctxt "ui/gods"
+msgid "You can choose one out of three cards."
+msgstr "Ты можешь выбирать одну из трёх карт."
+
+msgctxt "ui/gods"
+msgid "You can deal four cards at a time."
+msgstr "Ты можешь разыгрывать четыре карты сразу."
+
+msgctxt "ui/gods"
+msgid "You can stack five cards from your decks."
+msgstr "Ты можешь укладывать пять карт из своих колод."
+
+msgctxt "ui/gods"
+msgid "You can purify yourself."
+msgstr "Ты можешь очистить себя."
+
+msgctxt "ui/gods"
+msgid "You can attempt to pacify hostile creatures."
+msgstr "Ты можешь пытаться умиротворять враждебных существ."
+
+msgctxt "ui/gods"
+msgid "You can provide healing for yourself."
+msgstr "Ты можешь исцелять себя."
+
+msgctxt "ui/gods"
+msgid "You can comfort your suffering allies."
+msgstr "Ты можешь исцелять страдающих союзников."
+
+msgctxt "ui/gods"
+msgid "You can call upon Elyvilon for divine vigour."
+msgstr "Ты можешь воззвать к Эливилону за божественной бодростью."
+
+msgctxt "ui/gods"
+msgid "You can depart the Abyss."
+msgstr "Ты можешь покинуть Бездну."
+
+msgctxt "ui/gods"
+msgid "You can banish your foes."
+msgstr "Ты можешь изгонять врагов в Бездну."
+
+msgctxt "ui/gods"
+msgid "You can corrupt the fabric of space."
+msgstr "Ты можешь осквернять ткань пространства."
+
+msgctxt "ui/gods"
+msgid "You can gate yourself to the Abyss."
+msgstr "Ты можешь открыть себе врата в Бездну."
+
+msgctxt "ui/gods"
+msgid "Lugonu will corrupt your weapon with distortion... once."
+msgstr "Лугону исказит твоё оружие силой Бездны... один раз."
+
+msgctxt "ui/gods"
+msgid "You can smite your foes."
+msgstr "Ты можешь обрушивать кару на врагов."
+
+msgctxt "ui/gods"
+msgid "You can recall your apostles."
+msgstr "Ты можешь призывать своих апостолов."
+
+msgctxt "ui/gods"
+msgid "You can rally a vengeful horde."
+msgstr "Ты можешь поднять мстительную орду."
+
+msgctxt "ui/gods"
+msgid "You can call acidic ooze from nearby walls."
+msgstr "Ты можешь вызывать кислотную слизь из ближайших стен."
+
+msgctxt "ui/gods"
+msgid "You can turn your foes to slime."
+msgstr "Ты можешь превращать врагов в слизь."
+
+msgctxt "ui/gods"
+msgid "You can encircle yourself with summoned briar patches."
+msgstr "Ты можешь окружать себя зарослями терновника."
+
+msgctxt "ui/gods"
+msgid "You can grow a ballistomycete."
+msgstr "Ты можешь вырастить баллистомицет."
+
+msgctxt "ui/gods"
+msgid "You can transform dungeon walls and trees into plant allies."
+msgstr "Ты можешь превращать стены и деревья в союзные растения."
+
+msgctxt "ui/gods"
+msgid "You can grow an oklob plant."
+msgstr "Ты можешь вырастить оклоба."
+
+msgctxt "ui/gods"
+msgid "You can bend time to slow others."
+msgstr "Ты можешь искривлять время, замедляя других."
+
+msgctxt "ui/gods"
+msgid "You can warp the flow of time around you."
+msgstr "Ты можешь искажать течение времени вокруг себя."
+
+msgctxt "ui/gods"
+msgid "You can inflict damage on those overly hasty."
+msgstr "Ты можешь наносить урон слишком торопливым врагам."
+
+msgctxt "ui/gods"
+msgid "You can step out of the flow of time."
+msgstr "Ты можешь шагнуть вне потока времени."
+
+msgctxt "ui/gods"
+msgid "You can mislead enemies by swapping places with your shadow."
+msgstr "Ты можешь сбивать врагов с толку, меняясь местами со своей тенью."
+
+msgctxt "ui/gods"
+msgid "You can unleash an enemy's spells as if they were a marionette."
+msgstr "Ты можешь обрушивать заклинания врага, словно управляя марионеткой."
+
+msgctxt "ui/gods"
+msgid "You can surround yourself with impenetrable night."
+msgstr "Ты можешь окружить себя непроглядной ночью."
+
+msgctxt "ui/gods"
+msgid "You can purchase blessings with gold."
+msgstr "Ты можешь покупать благословения за золото."
+
+msgctxt "ui/gods"
+msgid "You can fund merchants seeking to open stores in the dungeon."
+msgstr "Ты можешь оплачивать открытие лавок торговцев в подземелье."
+
+msgctxt "ui/gods"
+msgid "You can bribe branches to halt enemies' attacks and recruit allies."
+msgstr "Ты можешь подкупать ветви, чтобы остановить врагов и нанять союзников."
+
+msgctxt "ui/gods"
+msgid "You can call upon nature to destroy your foes."
+msgstr "Ты можешь призывать силы природы против врагов."
+
+msgctxt "ui/gods"
+msgid "You can give life to nearby clouds."
+msgstr "Ты можешь оживлять ближайшие облака."
+
+msgctxt "ui/gods"
+msgid "You can call upon nature's wrath in a wide area around you."
+msgstr "Ты можешь обрушить гнев природы на большую область вокруг."
+
+msgctxt "ui/gods"
+msgid "You can heal your body and restore your magic."
+msgstr "Ты можешь исцелить тело и восстановить магию."
+
+msgctxt "ui/gods"
+msgid "You can gather your power into a mighty leap."
+msgstr "Ты можешь вложить силу в могучий прыжок."
+
+msgctxt "ui/gods"
+msgid "You can wreak a terrible wrath on your foes."
+msgstr "Ты можешь обрушить страшную кару на всех врагов."
+
+msgctxt "ui/gods"
+msgid "You can stomp with the beat."
+msgstr "Ты можешь топать в такт танцу."
+
+msgctxt "ui/gods"
+msgid "You can pass through a line of other dancers."
+msgstr "Ты можешь стремительно проходить сквозь строй врагов."
+
+msgctxt "ui/gods"
+msgid "You can merge with and destroy a victim."
+msgstr "Ты можешь слиться с жертвой и разорвать её изнутри."
+
+msgctxt "ui/gods"
+msgid "You can recall your ancestor."
+msgstr "Ты можешь призвать своего предка."
+
+msgctxt "ui/gods"
+msgid "You can remember your ancestor's identity."
+msgstr "Ты можешь выбрать облик своего предка."
+
+msgctxt "ui/gods"
+msgid "You can swap creatures with your ancestor."
+msgstr "Ты можешь менять существ местами с предком."
+
+msgctxt "ui/gods"
+msgid "You can heal and protect your ancestor."
+msgstr "Ты можешь исцелять и защищать предка."
+
+msgctxt "ui/gods"
+msgid "You can perform airborne attacks."
+msgstr "Ты можешь совершать атаки в прыжке."
+
+msgctxt "ui/gods"
+msgid "You can briefly move at supernatural speeds."
+msgstr "Ты можешь ненадолго двигаться со сверхъестественной скоростью."
+
+msgctxt "ui/gods"
+msgid "You can summon a storm of heavenly clouds to empower your attacks."
+msgstr "Ты можешь призвать бурю небесных облаков для усиления атак."
+
+msgctxt "ui/gods"
+msgid "You can memorise some of Vehumet's spells."
+msgstr "Ты можешь запоминать заклинания, дарованные Вехуметом."
+
+msgctxt "ui/gods"
+msgid "You can memorise {0}."
+msgstr "Ты можешь запомнить заклинание: {0:tr}."
+
