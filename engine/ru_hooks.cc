@@ -59,6 +59,11 @@ string hook_menu_entry(const string& text)
     return _ready() ? translate_menu_entry(text) : text;
 }
 
+bool hook_active()
+{
+    return _ready();
+}
+
 string hook_text(const string& text)
 {
     return _ready() ? translate_ui(text) : text;

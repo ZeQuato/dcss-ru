@@ -1,0 +1,210 @@
+dcss-ru: выравнивание оружия и русская справка при создании персонажа
+diff --git a/crawl-ref/source/newgame.cc b/crawl-ref/source/newgame.cc
+--- a/crawl-ref/source/newgame.cc
++++ b/crawl-ref/source/newgame.cc
+@@ -43,6 +43,7 @@
+ #include "version.h"
+ #include "ui.h"
+ #include "outer-menu.h"
++#include "ru_hooks.h"
+ 
+ using namespace ui;
+ 
+@@ -1694,6 +1695,10 @@
+         }
+     }
+ 
++    if (ru::hook_active())
++        for (auto& choice : choices)
++            choice.label = ru::hook_text(choice.label);
++
+     int max_text_width = 0;
+     for (const auto& choice : choices)
+         max_text_width = max(max_text_width, strwidth(choice.label));
+diff --git a/crawl-ref/source/command.cc b/crawl-ref/source/command.cc
+--- a/crawl-ref/source/command.cc
++++ b/crawl-ref/source/command.cc
+@@ -38,6 +38,7 @@
+ #include "syscalls.h"
+ #include "unicode.h"
+ #include "version.h"
++#include "ru_hooks.h"
+ #include "viewchar.h"
+ 
+ using namespace ui;
+@@ -1319,10 +1320,144 @@
+     return contents;
+ }
+ 
++static bool _ru_help_read(const char *name, string &out)
++{
++    out.clear();
++    const string path = datafile_path(string("strings/ru/") + name, false);
++    if (path.empty())
++        return false;
++    FILE *fp = fopen_u(path.c_str(), "rb");
++    if (!fp)
++        return false;
++    char buf[4096];
++    size_t n;
++    while ((n = fread(buf, 1, sizeof(buf), fp)) > 0)
++        out.append(buf, n);
++    fclose(fp);
++    return !out.empty();
++}
++
++struct ru_help_section
++{
++    size_t pos;
++    char key;
++};
++
++static vector<ru_help_section> _ru_help_sections(const string &text)
++{
++    vector<ru_help_section> result;
++    size_t pos = 0, prev = string::npos;
++    bool prev_sep = false;
++    while (pos < text.size())
++    {
++        const size_t end = text.find('\n', pos);
++        const string line = text.substr(pos, end == string::npos
++                                            ? string::npos : end - pos);
++        if (prev_sep && !line.empty()
++            && (isaupper(line[0]) || isadigit(line[0])))
++        {
++            result.push_back({prev, static_cast<char>(tolower_safe(line[0]))});
++        }
++        prev_sep = line.compare(0, 72, string(72, '-')) == 0;
++        prev = pos;
++        if (end == string::npos)
++            break;
++        pos = end + 1;
++    }
++    return result;
++}
++
++static void _ru_help_load(int hotkey, formatted_string &text,
++                          map<int, int> &hotkeys)
++{
++    if (!ru::hook_active())
++        return;
++    if (hotkey == '%')
++    {
++        string translated;
++        if (_ru_help_read("help-aptitudes.txt", translated))
++        {
++            while (!translated.empty() && translated.back() == '\n')
++                translated.pop_back();
++            text = formatted_string(translated);
++        }
++        return;
++    }
++    if (hotkey != '*')
++        return;
++
++    string manual = text.tostring();
++    for (const char key : {'b', '1', '2'})
++    {
++        const string name = string("help-manual-") + key + ".txt";
++        string translated;
++        if (!_ru_help_read(name.c_str(), translated))
++            continue;
++        const vector<ru_help_section> sections = _ru_help_sections(manual);
++        for (size_t i = 0; i < sections.size(); ++i)
++            if (sections[i].key == key)
++            {
++                const size_t end = i + 1 < sections.size()
++                                   ? sections[i + 1].pos : manual.size();
++                manual.replace(sections[i].pos, end - sections[i].pos, translated);
++                break;
++            }
++    }
++    text = formatted_string(manual);
++    for (const ru_help_section &section : _ru_help_sections(manual))
++    {
++        // Строка заголовка следует сразу за разделителем.
++        hotkeys[section.key] = count_occurrences(
++            manual.substr(0, manual.find('\n', section.pos) + 1), "\n") + 1;
++    }
++}
++
++static void _ru_colour_aptitudes(formatted_string &contents, const string &pattern)
++{
++    vector<string> names;
++    size_t from = 0;
++    for (;;)
++    {
++        const size_t end = pattern.find('|', from);
++        string part = pattern.substr(from, end == string::npos
++                                           ? string::npos : end - from);
++        const size_t last = part.find_last_not_of(' ');
++        if (last != string::npos)
++            names.push_back(ru::hook_text(part.substr(0, last + 1)) + " ");
++        if (end == string::npos)
++            break;
++        from = end + 1;
++    }
++    const string original = contents.tostring();
++    formatted_string result;
++    size_t pos = 0;
++    while (pos < original.size())
++    {
++        size_t end = original.find('\n', pos);
++        end = end == string::npos ? original.size() : end + 1;
++        const string line = original.substr(pos, end - pos);
++        bool found = false;
++        for (const string &name : names)
++            if (line.compare(0, name.size(), name) == 0)
++                found = true;
++        result.textcolour(found ? WHITE : LIGHTGREY);
++        result += line;
++        pos = end;
++    }
++    contents = result;
++}
++
+ static int _get_help_section(int section, formatted_string &header_out, formatted_string &text_out, int &scroll_out)
+ {
+     static map<int, int> hotkeys;
+     static map<int, formatted_string> page_text;
++    static bool cached_russian = ru::hook_active();
++    if (cached_russian != ru::hook_active())
++    {
++        hotkeys.clear();
++        page_text.clear();
++        cached_russian = ru::hook_active();
++    }
+     static map<int, string> headers = {
+         {'*', "Manual"}, {'%', "Aptitudes"}, {'^', "Quickstart"},
+         {'~', "Macros"}, {'&', "Options"}, {'t', "Tiles"},
+@@ -1353,6 +1488,7 @@
+                                         "------------------------------") == buf;
+             }
+             trim_string_right(text.ops.back().text);
++            _ru_help_load(help_files[i].hotkey, text, hotkeys);
+             page_text[help_files[i].hotkey] = text;
+         }
+     }
+@@ -1395,6 +1531,10 @@
+         set_tag("help");
+         process_key(key);
+     };
++    void colour_aptitudes(const string &pattern)
++    {
++        _ru_colour_aptitudes(contents, pattern);
++    }
+ private:
+     maybe_bool process_key(int ch) override
+     {
+@@ -1477,7 +1617,10 @@
+     if (_show_help_special(toalower(section)))
+         return;
+     help_popup help(section);
+-    help.highlight = highlight_string;
++    if (section == '%' && !highlight_string.empty() && ru::hook_active())
++        help.colour_aptitudes(highlight_string);
++    else
++        help.highlight = highlight_string;
+     int key = toalower(help.show());
+     // handle the case where one of the special case help sections is triggered
+     // from the help main menu.

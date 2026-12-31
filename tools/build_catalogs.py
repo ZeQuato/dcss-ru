@@ -194,6 +194,11 @@ def overlay(src, dat):
         for f in sorted((src / sub).glob("*.txt")) if (src / sub).is_dir() else []:
             (dat / sub / "ru").mkdir(parents=True, exist_ok=True)
             shutil.copyfile(f, dat / sub / "ru" / f.name)
+    help_dir = src / "help"
+    if help_dir.is_dir():
+        (dat / "strings" / "ru").mkdir(parents=True, exist_ok=True)
+        for f in sorted(help_dir.glob("*.txt")):
+            shutil.copyfile(f, dat / "strings" / "ru" / ("help-" + f.name))
     apply_descript_replace(src, dat)
 
 

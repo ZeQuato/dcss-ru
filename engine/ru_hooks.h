@@ -22,6 +22,9 @@ formatted_string hook_ui(const formatted_string& text);
 // Результат MenuEntry::get_text(), только для показа и поиска.
 std::string hook_menu_entry(const std::string& text);
 
+// Включён ли русский перевод.
+bool hook_active();
+
 // Обычная строка интерфейса без тегов, например имя оружия в панели.
 std::string hook_text(const std::string& text);
 
