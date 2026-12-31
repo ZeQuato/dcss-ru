@@ -274,6 +274,82 @@ def check_noun_gender(src):
     return errs
 
 
+def check_newgame(src, upstream=None):
+    """Полнота перевода создания персонажа и формат разделов справки."""
+    errs = []
+    header = pathlib.Path(__file__).resolve().parent.parent / "engine" / "ru_newgame.h"
+    if not (src / "help").is_dir() or not header.is_file():
+        return errs
+    text = header.read_text(encoding="utf-8")
+    groups = {}
+    for table, folder, desc in (("NG_SPECIES", "species", "species.txt"),
+                                ("NG_JOBS", "jobs", "backgrounds.txt")):
+        m = re.search(r"const NewgameTerm " + table + r"\[\] = \{(.*?)\n\};", text, re.S)
+        terms = re.findall(r'\{"([^"]+)",\s*"([^"]+)",\s*.([mf]).\}', m.group(1)) if m else []
+        groups[folder] = {en.lower(): (en, ru, gender) for en, ru, gender in terms}
+        if not terms:
+            errs.append(f"ru_newgame.h: пустая таблица {table}")
+        dpath = src / "descript" / desc
+        descriptions = {k.lower(): v for k, v in textdb.parse(
+            dpath.read_text(encoding="utf-8"))} if dpath.exists() else {}
+        ui = {}
+        for f in sorted((src / "po").glob("*.po")):
+            for e in po.load(f):
+                if not e.obsolete and e.msgctxt.startswith("ui/") and e.translated:
+                    ui[e.msgid] = e.msgstr
+        if upstream:
+            for f in sorted((upstream / "crawl-ref" / "source" / "dat" / folder).glob("*.yaml")):
+                if f.name.startswith("deprecated-"):
+                    continue
+                name = re.search(r"^name:\s*(.+?)\s*$", f.read_text(encoding="utf-8"), re.M)
+                if name:
+                    value = name.group(1).strip("\"'")
+                    if value.lower() not in groups[folder]:
+                        errs.append(f"ru_newgame.h: нет перевода {folder}: {value}")
+        for key, (en, ru, gender) in groups[folder].items():
+            if en in ui and ui[en].lower() != ru.lower():
+                errs.append(f"ru_newgame.h: {en}: {ru!r}, а в интерфейсе {ui[en]!r}")
+            noun = ru.split()[-1].lower()
+            actual = "f" if noun.endswith(("а", "я")) else "m"
+            if folder == "species" and actual != gender:
+                errs.append(f"ru_newgame.h: {en}: неверный род для {ru!r}")
+            if folder == "species" and en.endswith(" Draconian"):
+                continue  # цветные дракониды недоступны в начале игры
+            body = descriptions.get(key, "")
+            if not re.search("[А-Яа-яЁё]", body):
+                errs.append(f"descript/{desc}: нет русского описания для {en}")
+
+    for name, key in (("manual-b.txt", "B"), ("manual-1.txt", "1"),
+                      ("manual-2.txt", "2"), ("aptitudes.txt", None)):
+        f = src / "help" / name
+        if not f.is_file():
+            errs.append(f"help/{name}: файл отсутствует")
+            continue
+        content = f.read_text(encoding="utf-8")
+        lines = content.splitlines()
+        if key:
+            if (len(lines) < 3 or lines[0] != "-" * 72 or lines[2] != "-" * 72
+                    or not lines[1].startswith(key + ".") or not content.endswith("\n")):
+                errs.append(f"help/{name}: неверный заголовок раздела {key}")
+        for n, line in enumerate(lines, 1):
+            if len(line) > 80:
+                errs.append(f"help/{name}:{n}: строка длиннее 80 символов")
+            if "\t" in line or "<" in line or ">" in line:
+                errs.append(f"help/{name}:{n}: табуляция или угловые скобки")
+            if "—" in line or "–" in line:
+                errs.append(f"help/{name}:{n}: длинное тире")
+            if FORMAL.search(line):
+                errs.append(f"help/{name}:{n}: обращение на вы, нужно на ты")
+        if not key:
+            for en, ru, gender in groups["species"].values():
+                if en.endswith(" Draconian"):
+                    continue
+                count = sum(line.startswith(ru + " ") for line in lines)
+                if count != 3:
+                    errs.append(f"help/{name}: {ru}: найдено строк {count}, нужно 3")
+    return errs
+
+
 def validate(src, upstream=None):
     errs = []
     for f in sorted(src.rglob("*")):
@@ -291,6 +367,7 @@ def validate(src, upstream=None):
     except ValueError as x:
         errs.append(str(x))
     errs += check_noun_gender(src)
+    errs += check_newgame(src, upstream)
     english = extract.textdb_keys(upstream) if upstream else None
     for sub in ("descript", "database"):
         for f in sorted((src / sub).glob("*.txt")):
