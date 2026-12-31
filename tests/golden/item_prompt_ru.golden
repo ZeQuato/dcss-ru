@@ -1,0 +1,80 @@
+=== wield_prompt ===
+Взять или убрать какой предмет (- для пустых рук)?
+ - - Без оружия
+Оружие         (к первому: ))
+ a - боевой топор +0 (в руке)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[?] описать выбранное
+[!] equip|wield|wear                                      [tab] equip|unequip
+
+=== drop_prompt ===
+Что выбросить? (Влево/Вправо/Tab - категория) 3/52 слотов (_ - справка)
+Ручное оружие  (выбрать всё: ))
+ a - боевой топор +0 (в руке)
+Броня          (выбрать всё: [)
+ b - чешуйчатый доспех +0 (надето)
+ c - баклер +0 (надето)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Up|Down] select                                                     [Esc] exit
+Letters toggle    [.|Space] toggle selected                               [top]
+
+=== help_commands ===
+Movement:                                Game Saving and Quitting:
+To move in a direction or to attack,     S      : Сохранить игру и выйти
+use the numpad (try Numlock off and      Ctrl-S : Сохранить и выйти без вопроса
+on) or vi keys:                          Ctrl-Q : Бросить текущего персонажа
+                 7 8 9      y k u                 and quit the game
+                  \|/        \|/
+                 4-5-6      h-.-l        Player Character Information:
+                  /|\        /|\         @ : показать статусы персонажа
+                 1 2 3      b j n        m : открыть экран навыков
+                                         % : обзор персонажа
+Rest:                                    ^ : открыть экран религии
+. : ждать ход (также s, Del)             A : показать способности и мутации
+5 : отдых и долгое ожидание              \ : показать известные предметы
+    Health or Magic become full or       M : открыть библиотеку заклинаний
+    something is detected. If Health     } : показать собранные руны
+    and Magic are already full, stops    [ : показать надетую броню
+    when 100 turns over (numpad-5)       " : показать надетую бижутерию
+                                         $ : показать запас золота
+Extended Movement:                       E : показать данные об опыте
+o      : auto-explore
+G      : interlevel travel               Dungeon Interaction and Information:
+Ctrl-F : Find items                      O/C    : Open/Close door
+Ctrl-W : set Waypoint                    </>    : use staircase
+/ Dir., Shift-Dir.: long walk            ;      : осмотреть свою клетку и
+
+=== exit ===
+clean_exit=True

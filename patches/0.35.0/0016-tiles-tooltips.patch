@@ -1,0 +1,21 @@
+dcss-ru: перевод всплывающих подсказок мыши в tiles
+
+diff --git a/crawl-ref/source/tilesdl.cc b/crawl-ref/source/tilesdl.cc
+--- a/crawl-ref/source/tilesdl.cc
++++ b/crawl-ref/source/tilesdl.cc
+@@ -22,6 +22,7 @@
+ #include "options.h"
+ #include "output.h"
+ #include "player.h"
++#include "ru_hooks.h"
+ #include "state.h"
+ #include "rltiles/tiledef-dngn.h"
+ #include "rltiles/tiledef-gui.h"
+@@ -762,6 +763,7 @@ void TilesDungeonInterface::run_event_loop()
+                             continue;
+                         if (reg->update_tip_text(m_tooltip))
+                         {
++                            m_tooltip = ru::hook_text(m_tooltip);
+                             set_need_redraw();
+                             break;
+                         }

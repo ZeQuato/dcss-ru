@@ -65,3 +65,11 @@ You pick up <darkgrey>an orc corpse<lightgrey>.	Ты подбираешь <darkg
 <cyan>Casting: <white>Magic Dart<cyan> <lightgrey>(<lightgrey>safe<lightgrey>; <lightgrey>3%<lightgrey> risk of failure)<lightgrey>	<cyan>Заклинание: <white>Магическая стрела<cyan> <lightgrey>(безопасно; риск срыва 3%)<lightgrey>	casting tagged
 Casting: Magic Dart (dangerous; 40% risk of failure)	Заклинание: Магическая стрела (опасно; риск срыва 40%)	casting plain
 <yellow>Welcome, GoldMg the Human Conjurer.<lightgrey>	<yellow>Добро пожаловать, GoldMg. Человек, класс: Колдун.<lightgrey>	welcome species and job
+A tree.	Дерево.	осмотр дерева
+A rock wall.	Каменная стена.	осмотр стены
+A fountain of clear blue water.	Фонтан чистой голубой воды.	осмотр фонтана
+A staff of fire.	Посох огня.	заголовок описания посоха
+You feel heavily drained.	Ты чувствуешь сильное истощение.	сообщение истощения
+As you read the scroll labelled JOMYOBUUXTOLL, it crumbles to dust.	Когда ты читаешь свиток с надписью JOMYOBUUXTOLL, он рассыпается в прах.	неопознанный свиток
+It is a scroll of identify.	Это свиток идентификации.	опознанный свиток
+Aiming: <w>Magic Dart</w> <lightgrey>(<green>safe</green>; <lightgrey>3%</lightgrey> risk of failure)</lightgrey>	Прицел: Магическая стрела (безопасно; риск срыва 3%)	прицеливание заклинанием с тегами

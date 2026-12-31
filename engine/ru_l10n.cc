@@ -92,11 +92,15 @@ bool Translator::Impl::render(Domain d, const Template& t, const Captures& caps,
         }
         if (p.text == "tr")
         {
-            std::string sub;
+            std::string lead, core, tail, sub;
+            peel_tags(cap, lead, core, tail);
             bool matched = false;
-            if (depth > 3 || !sentence(d, cap, sub, matched, depth + 1))
+            if (depth > 3
+                || (!sentence(d, core, sub, matched, depth + 1)
+                    && (d == Domain::Ui
+                        || !sentence(Domain::Ui, core, sub, matched, depth + 1))))
                 return false;
-            out += sub;
+            out += lead + sub + tail;
             continue;
         }
         const std::string plain = strip_tags(cap);
@@ -318,6 +322,12 @@ std::string Translator::Impl::fragment(Domain d, const std::string& text) const
     bool matched = false;
     if (sentence(d, core, out, matched, 0))
         return lead + out + tail;
+    if (text.find('<') != std::string::npos)
+    {
+        const std::string plain = trim(strip_tags(text));
+        if (!plain.empty() && plain != core && sentence(d, plain, out, matched, 0))
+            return out;
+    }
 
     // "d - a green potion", "Space - Pick background first": клавишу не трогаем.
     const size_t dash = core.find(" - ");

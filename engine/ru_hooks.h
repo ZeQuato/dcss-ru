@@ -30,4 +30,7 @@ std::string hook_text(const std::string& text);
 
 // Подпись фиксированной ширины (панель статуса).
 std::string hook_caption(const std::string& text);
+
+// Перевод кириллической клавиши (ЙЦУКЕН -> QWERTY) для команд и меню.
+int hook_command_key(int key);
 }

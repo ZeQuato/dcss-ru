@@ -126,6 +126,56 @@ for _lang in ("ru", "en"):
         "steps": _steps,
         "expect_no_cyrillic": _lang == "en",
     })
+SCENARIOS.extend([
+    {
+        "name": "item_describe_ru",
+        "args": ["-seed", "1", "-name", "GoldItem", "-species", "Mi", "-background", "Fi",
+                 "-extra-opt-last", "language=ru"],
+        "steps": [
+            ("c", None),
+            (["i", "a"], "weapon_describe"),
+            (["", "b"], "armour_describe"),
+            (["", "", "S", "y"], None),
+        ],
+        "expect_no_cyrillic": False,
+    },
+    {
+        "name": "examine_tile_ru",
+        "args": ["-seed", "1", "-name", "GoldExam", "-species", "Mi", "-background", "Fi",
+                 "-extra-opt-last", "language=ru"],
+        "steps": [
+            ("c", None),
+            (["x", "k", "k", "v"], "wall_describe"),
+            (["", "", "S", "y"], None),
+        ],
+        "expect_no_cyrillic": False,
+    },
+    {
+        "name": "aiming_spell_ru",
+        "args": ["-seed", "3", "-name", "GoldAim", "-species", "Hu", "-background", "Cj",
+                 "-extra-opt-last", "language=ru"],
+        "steps": [
+            (["z", "a"], "aiming_prompt"),
+            (["", "M", "a"], "memorise_spell_desc"),
+            (["", "", "S", "y"], None),
+        ],
+        "expect_no_cyrillic": False,
+    },
+    {
+        "name": "item_prompt_ru",
+        "args": ["-seed", "1", "-name", "GoldPrm", "-species", "Mi", "-background", "Fi",
+                 "-extra-opt-last", "language=ru"],
+        "steps": [
+            ("c", None),
+            ("w", "wield_prompt"),
+            (["", "d"], "drop_prompt"),
+            (["", "?", "?"], "help_commands"),
+            (["", "", "S", "y"], None),
+        ],
+        "expect_no_cyrillic": False,
+    },
+])
+
 SCENARIOS.append({
     "name": "newgame_named_ru",
     "args": ["-seed", "1", "-name", "Fighter", "-extra-opt-last", "language=ru"],

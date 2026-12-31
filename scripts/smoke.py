@@ -73,7 +73,7 @@ def main():
 
     with tempfile.TemporaryDirectory() as home:
         ru, alive, status = session(exe, home, ["-seed", "1"], ["b", "a", "a", "\x10", "\x1b", "S", "y"])
-        check("панель статуса на русском", "Жизнь:" in ru and "Health:" not in ru)
+        check("панель статуса на русском", "ОЗ:" in ru and "Health:" not in ru)
         check("сообщение на русском", "Найдена лестница" in ru)
         check("описание вида на русском", "Гнолл" in ru or "Минотавр" in ru)
         check("игра сохранилась и вышла сама", not alive and os.WIFEXITED(status)

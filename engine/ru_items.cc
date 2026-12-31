@@ -61,6 +61,9 @@ bool ItemNamer::_parse(const std::string& text, NounPhrase& out,
             tail = " " + it->second + tail;
         else if (_neutral_note(note))
             tail = " " + note + tail;
+        else if (starts_with(ascii_lower(note), "(gained ") && note.size() > 9
+                 && is_number(note.substr(8, note.size() - 9)))
+            tail = " (получено " + note.substr(8, note.size() - 9) + ")" + tail;
         else
             return false;
         body = body.substr(0, at);
@@ -135,6 +138,18 @@ bool ItemNamer::_parse_core(const std::string& text, NounPhrase& out,
             return false;
         out.suffix += " " + first;
         return true;
+    }
+
+    // 5b. Неопознанные свитки: "scroll labelled X" -> "свиток с надписью X".
+    const size_t labelled = low.find(" labelled ");
+    if (labelled != std::string::npos)
+    {
+        const std::string label = trim(text.substr(labelled + 10));
+        if (!label.empty() && _parse_core(text.substr(0, labelled), out, depth))
+        {
+            out.suffix = " с надписью " + label + out.suffix;
+            return true;
+        }
     }
 
     // 6. "X of Y": известный хвост или существительное в родительном.
