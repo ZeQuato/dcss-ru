@@ -149,7 +149,15 @@ bool Translator::Impl::render(Domain d, const Template& t, const Captures& caps,
         }
         NounPhrase np;
         if (!items.parse(core, np))
+        {
+            // Имя уже по-русски (титул уника из montitle): оставляем как есть.
+            if (has_cyrillic(core))
+            {
+                out += lead + core + tail;
+                continue;
+            }
             return false;
+        }
         Case c;
         std::string word;
         if (parse_case(p.text, c))

@@ -780,3 +780,39 @@ You feel stable again.
 
 {0:nom} ослеплён.
 %%%%
+You encounter {0}. He is wielding {1}.
+
+Тебе встречается {0:nom}. В руках: {1:nom}.
+%%%%
+You encounter {0}. She is wielding {1}.
+
+Тебе встречается {0:nom}. В руках: {1:nom}.
+%%%%
+You encounter {0}. They are wielding {1}.
+
+Тебе встречается {0:nom}. В руках: {1:nom}.
+%%%%
+{0} gestures at you while chanting.
+
+{0:nom} делает жест в твою сторону и читает заклинание.
+%%%%
+* * * LOW HITPOINT WARNING * * *
+
+* * * МАЛО ЗДОРОВЬЯ * * *
+%%%%
+He is wielding {0}.
+
+В руках: {0:nom}.
+%%%%
+She is wielding {0}.
+
+В руках: {0:nom}.
+%%%%
+It is wielding {0}.
+
+В руках: {0:nom}.
+%%%%
+They are wielding {0}.
+
+В руках: {0:nom}.
+%%%%

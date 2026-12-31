@@ -912,3 +912,13 @@ ui	gloves occupied
 ui	boots occupied
 # bailey.des: "$F{The} has been lowered almost to the ground.", $F{The} = The portcullis
 messages	The portcullis has been lowered almost to the ground.
+# player-notices.cc: "You encounter " + name + ". " + pronoun + " is/are wielding"
+messages	You encounter {0}. He is wielding {1}.
+messages	You encounter {0}. She is wielding {1}.
+messages	You encounter {0}. They are wielding {1}.
+# monspell.txt: @The_monster@ gestures @at@ @target@ while chanting.
+messages	{0} gestures at you while chanting.
+# player-notices.cc: pronoun + " is/are" + equipment, отдельное предложение после точки
+messages	He is wielding {0}.
+messages	She is wielding {0}.
+messages	They are wielding {0}.

@@ -2867,3 +2867,39 @@ msgstr "Ты входишь в чертоги Пандемониума!\nЧто�
 msgctxt "messages/system"
 msgid "The portcullis has been lowered almost to the ground."
 msgstr "Опускная решётка почти опустилась до земли."
+
+msgctxt "messages/combat"
+msgid "You encounter {0}. He is wielding {1}."
+msgstr "Тебе встречается {0:nom}. В руках: {1:nom}."
+
+msgctxt "messages/combat"
+msgid "You encounter {0}. She is wielding {1}."
+msgstr "Тебе встречается {0:nom}. В руках: {1:nom}."
+
+msgctxt "messages/combat"
+msgid "You encounter {0}. They are wielding {1}."
+msgstr "Тебе встречается {0:nom}. В руках: {1:nom}."
+
+msgctxt "messages/combat"
+msgid "{0} gestures at you while chanting."
+msgstr "{0:nom} делает жест в твою сторону и читает заклинание."
+
+msgctxt "messages/combat"
+msgid "* * * LOW HITPOINT WARNING * * *"
+msgstr "* * * МАЛО ЗДОРОВЬЯ * * *"
+
+msgctxt "messages/combat"
+msgid "He is wielding {0}."
+msgstr "В руках: {0:nom}."
+
+msgctxt "messages/combat"
+msgid "She is wielding {0}."
+msgstr "В руках: {0:nom}."
+
+msgctxt "messages/combat"
+msgid "It is wielding {0}."
+msgstr "В руках: {0:nom}."
+
+msgctxt "messages/combat"
+msgid "They are wielding {0}."
+msgstr "В руках: {0:nom}."
