@@ -35,8 +35,53 @@ def read_tsv(path, columns):
     return out
 
 
+def expand_base_ref(decl, rows_by_key, gender):
+    """@base::, хвост: формы базовой записи плюс хвост.
+
+    Смена базового термина (например demonspawn) делается одной правкой
+    базовой строки: производные записи подставляют её формы при сборке.
+    Хвост склоняется по классу своего главного слова, не по роду базы.
+    """
+    body = decl[1:]
+    base_key, sep, tail = body.partition("::")
+    base_key = base_key.strip().lower()
+    if not base_key or base_key not in rows_by_key:
+        raise ru_decline.DeclError(f"нет базовой записи {base_key!r} для {decl!r}")
+    base = rows_by_key[base_key]
+    if base["decl"].startswith("@"):
+        raise ru_decline.DeclError("ссылка на ссылку не поддерживается")
+    if base["gender"] != gender:
+        raise ru_decline.DeclError(
+            f"род {gender!r} не совпадает с родом базы {base_key!r} ({base['gender']!r})")
+    forms = ru_decline.decline(base["decl"], base["gender"], base["animacy"] == "anim")
+    if not sep or not tail.strip():
+        return forms
+    tail = tail.strip()
+    prefix = ""
+    while tail and tail[0] in ",- ":
+        prefix += tail[0]
+        tail = tail[1:]
+    tail = tail.strip()
+    # род хвоста берём из класса главного слова
+    tail_gender = "m"
+    for tok in tail.split():
+        word, _, cls = tok.partition(":")
+        cls = cls.rstrip("!")
+        if cls in ("m", "f", "f3", "n"):
+            tail_gender = "f" if cls == "f3" else cls
+    tail_forms = ru_decline.decline(tail, tail_gender, True)
+    joined = []
+    for a, b in zip(forms, tail_forms):
+        if not a or a == "-" or not b or b == "-":
+            joined.append(a or "-")
+        else:
+            joined.append(a + prefix + b)
+    return joined
+
+
 def noun_entries(rows):
     out, seen = [], set()
+    rows_by_key = {r["en"].lower(): r for r in rows}
     for r in rows:
         key = r["en"].lower()
         if key in seen:
@@ -47,7 +92,10 @@ def noun_entries(rows):
         if r["animacy"] not in ("anim", "inan"):
             raise ValueError(f"nouns.tsv: одушевлённость {r['animacy']!r} у {r['en']!r}")
         try:
-            forms = ru_decline.decline(r["decl"], r["gender"], r["animacy"] == "anim")
+            if r["decl"].startswith("@"):
+                forms = expand_base_ref(r["decl"], rows_by_key, r["gender"])
+            else:
+                forms = ru_decline.decline(r["decl"], r["gender"], r["animacy"] == "anim")
         except ru_decline.DeclError as e:
             raise ValueError(f"nouns.tsv: {r['en']!r}: {e}") from e
         forms = [f or "-" for f in forms]
