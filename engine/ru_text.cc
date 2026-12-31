@@ -98,6 +98,11 @@ std::string capitalise(const std::string& s)
     std::string r(s);
     for (size_t i = 0; i < r.size(); ++i)
     {
+        if (const size_t n = tag_length(r, i))
+        {
+            i += n - 1;
+            continue;
+        }
         if (_upper(r[i]))
             return r;
         if (_lower(r[i]))

@@ -6,99 +6,1302 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: ru\n"
 
-#. src: Health:
-#: crawl-ref/source/output.cc:982
 msgctxt "ui/status"
 msgid "Health:"
 msgstr "Жизнь:"
 
-#. src: HP:
-#: crawl-ref/source/output.cc:982
 msgctxt "ui/status"
 msgid "HP:"
 msgstr "ОЗ:"
 
-#. src: Magic:
-#: crawl-ref/source/output.cc:916
 msgctxt "ui/status"
 msgid "Magic:"
 msgstr "Магия:"
 
-#. src: MP:
-#: crawl-ref/source/output.cc:916
 msgctxt "ui/status"
 msgid "MP:"
 msgstr "ОМ:"
 
-#. src: Place:
-#: crawl-ref/source/output.cc:1652
 msgctxt "ui/status"
 msgid "Place:"
 msgstr "Место:"
 
-#. src: Noise:
-#: crawl-ref/source/output.cc:777
 msgctxt "ui/status"
 msgid "Noise:"
 msgstr "Шум:"
 
-#. src: XL:
-#: crawl-ref/source/output.cc:1600
 msgctxt "ui/status"
 msgid "XL:"
 msgstr "УР:"
 
-#. src: Next:
-#: crawl-ref/source/output.cc:1611
 msgctxt "ui/status"
 msgid "Next:"
 msgstr "След:"
 
-#. src: Time:
-#: crawl-ref/source/output.cc:1699
 msgctxt "ui/status"
 msgid "Time:"
 msgstr "Время"
 
-#. src: Turn:
-#: crawl-ref/source/output.cc:1699
 msgctxt "ui/status"
 msgid "Turn:"
 msgstr "Ход:"
 
-#. src: Gold:
-#: crawl-ref/source/output.cc:872
 msgctxt "ui/status"
 msgid "Gold:"
 msgstr "Злт:"
 
-#. src: manual
+msgctxt "ui/status"
+msgid "Gd"
+msgstr "Зл"
+
+msgctxt "ui/status"
+msgid "AC:"
+msgstr "КБ:"
+
+msgctxt "ui/status"
+msgid "EV:"
+msgstr "Ук:"
+
+msgctxt "ui/status"
+msgid "SH:"
+msgstr "Щт:"
+
+msgctxt "ui/status"
+msgid "Str:"
+msgstr "Сил:"
+
+msgctxt "ui/status"
+msgid "Int:"
+msgstr "Инт:"
+
+msgctxt "ui/status"
+msgid "Dex:"
+msgstr "Лов:"
+
+msgctxt "ui/status"
+msgid "Silenced"
+msgstr "Тишина"
+
+msgctxt "ui/status"
+msgid "Doom:"
+msgstr "Рок:"
+
+msgctxt "ui/status"
+msgid "Doom"
+msgstr "Рок"
+
+msgctxt "ui/status"
+msgid "Contam:"
+msgstr "Зараж.:"
+
+msgctxt "ui/status"
+msgid "Cont"
+msgstr "Зар."
+
+msgctxt "ui/menu"
+msgid "Nothing quivered"
+msgstr "Колчан пуст"
+
+msgctxt "ui/menu"
+msgid "Throw: {0}"
+msgstr "Метнуть: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "Fire: {0}"
+msgstr "Выстрел: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "Cast: {0}"
+msgstr "Закл.: {0}"
+
+msgctxt "ui/menu"
+msgid "Evoke: {0}"
+msgstr "Активир.: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "Unarmed"
+msgstr "Без оружия"
+
+msgctxt "ui/menu"
+msgid "Claws"
+msgstr "Когти"
+
+msgctxt "ui/menu"
+msgid "Fists"
+msgstr "Кулаки"
+
+msgctxt "ui/menu"
+msgid "Paws"
+msgstr "Лапы"
+
+msgctxt "ui/menu"
+msgid "Teeth"
+msgstr "Зубы"
+
+msgctxt "ui/menu"
+msgid "Tentacles"
+msgstr "Щупальца"
+
+msgctxt "ui/menu"
+msgid "Dungeon:{0}"
+msgstr "Подземелье:{0}"
+
+msgctxt "ui/menu"
+msgid "Dungeon"
+msgstr "Подземелье"
+
+msgctxt "ui/menu"
+msgid "Lair:{0}"
+msgstr "Логово:{0}"
+
+msgctxt "ui/menu"
+msgid "Lair"
+msgstr "Логово"
+
+msgctxt "ui/menu"
+msgid "Orc:{0}"
+msgstr "Копи орков:{0}"
+
+msgctxt "ui/menu"
+msgid "Orcish Mines:{0}"
+msgstr "Копи орков:{0}"
+
+msgctxt "ui/menu"
+msgid "Orcish Mines"
+msgstr "Копи орков"
+
+msgctxt "ui/menu"
+msgid "Elf:{0}"
+msgstr "Залы эльфов:{0}"
+
+msgctxt "ui/menu"
+msgid "Elven Halls:{0}"
+msgstr "Залы эльфов:{0}"
+
+msgctxt "ui/menu"
+msgid "Elven Halls"
+msgstr "Залы эльфов"
+
+msgctxt "ui/menu"
+msgid "Swamp:{0}"
+msgstr "Болото:{0}"
+
+msgctxt "ui/menu"
+msgid "Snake Pit:{0}"
+msgstr "Змеиная яма:{0}"
+
+msgctxt "ui/menu"
+msgid "Shoals:{0}"
+msgstr "Отмели:{0}"
+
+msgctxt "ui/menu"
+msgid "Spider Nest:{0}"
+msgstr "Паучье гнездо:{0}"
+
+msgctxt "ui/menu"
+msgid "Slime Pits:{0}"
+msgstr "Ямы слизи:{0}"
+
+msgctxt "ui/menu"
+msgid "Vaults:{0}"
+msgstr "Хранилища:{0}"
+
+msgctxt "ui/menu"
+msgid "Crypt:{0}"
+msgstr "Склеп:{0}"
+
+msgctxt "ui/menu"
+msgid "Tomb:{0}"
+msgstr "Гробница:{0}"
+
+msgctxt "ui/menu"
+msgid "Depths:{0}"
+msgstr "Глубины:{0}"
+
+msgctxt "ui/menu"
+msgid "Zot:{0}"
+msgstr "Зот:{0}"
+
+msgctxt "ui/menu"
+msgid "Realm of Zot:{0}"
+msgstr "Зот:{0}"
+
+msgctxt "ui/menu"
+msgid "Abyss:{0}"
+msgstr "Бездна:{0}"
+
+msgctxt "ui/menu"
+msgid "Abyss"
+msgstr "Бездна"
+
+msgctxt "ui/menu"
+msgid "Pandemonium"
+msgstr "Пандемоний"
+
+msgctxt "ui/menu"
+msgid "Hell"
+msgstr "Ад"
+
+msgctxt "ui/menu"
+msgid "Vestibule"
+msgstr "Преддверие"
+
+msgctxt "ui/menu"
+msgid "Dis:{0}"
+msgstr "Дис:{0}"
+
+msgctxt "ui/menu"
+msgid "Gehenna:{0}"
+msgstr "Геенна:{0}"
+
+msgctxt "ui/menu"
+msgid "Cocytus:{0}"
+msgstr "Коцит:{0}"
+
+msgctxt "ui/menu"
+msgid "Tartarus:{0}"
+msgstr "Тартар:{0}"
+
+msgctxt "ui/menu"
+msgid "Ziggurat:{0}"
+msgstr "Зиккурат:{0}"
+
+msgctxt "ui/menu"
+msgid "Temple"
+msgstr "Храм"
+
+msgctxt "ui/menu"
+msgid "Ecumenical Temple"
+msgstr "Храм"
+
+msgctxt "ui/menu"
+msgid "Bazaar"
+msgstr "Базар"
+
+msgctxt "ui/menu"
+msgid "Sewer"
+msgstr "Стоки"
+
+msgctxt "ui/menu"
+msgid "Ossuary"
+msgstr "Оссуарий"
+
+msgctxt "ui/menu"
+msgid "Bailey"
+msgstr "Бастион"
+
+msgctxt "ui/menu"
+msgid "Ice Cave"
+msgstr "Ледяная пещера"
+
+msgctxt "ui/menu"
+msgid "Volcano"
+msgstr "Вулкан"
+
+msgctxt "ui/menu"
+msgid "Trove"
+msgstr "Тайник"
+
+msgctxt "ui/menu"
+msgid "Desolation"
+msgstr "Пустошь"
+
+msgctxt "ui/menu"
+msgid "Gauntlet"
+msgstr "Полоса"
+
+msgctxt "ui/menu"
+msgid "Wizlab"
+msgstr "Лаборатория"
+
+msgctxt "ui/menu"
+msgid "Arena"
+msgstr "Арена"
+
+msgctxt "ui/menu"
+msgid "Necropolis"
+msgstr "Некрополь"
+
+msgctxt "ui/menu"
+msgid "Crucible"
+msgstr "Горнило"
+
+msgctxt "ui/menu"
+msgid "the {0}"
+msgstr "{0:tr}"
+
+msgctxt "ui/menu"
+msgid "of {0}"
+msgstr "({0:tr})"
+
+msgctxt "ui/menu"
+msgid "Shield-Bearer"
+msgstr "Щитоносец"
+
+msgctxt "ui/menu"
+msgid "Cutter"
+msgstr "Рубака"
+
+msgctxt "ui/menu"
+msgid "Skirmisher"
+msgstr "Застрельщик"
+
+msgctxt "ui/menu"
+msgid "Chopper"
+msgstr "Дровосек"
+
+msgctxt "ui/menu"
+msgid "Archer"
+msgstr "Лучник"
+
+msgctxt "ui/menu"
+msgid "Slinger"
+msgstr "Пращник"
+
+msgctxt "ui/menu"
+msgid "Brawler"
+msgstr "Драчун"
+
+msgctxt "ui/menu"
+msgid "Sneak"
+msgstr "Тихоня"
+
+msgctxt "ui/menu"
+msgid "Ruffian"
+msgstr "Головорез"
+
+msgctxt "ui/menu"
+msgid "Tinker"
+msgstr "Умелец"
+
+msgctxt "ui/menu"
+msgid "Caller"
+msgstr "Призыватель"
+
+msgctxt "ui/menu"
+msgid "Initiate"
+msgstr "Послушник"
+
+msgctxt "ui/menu"
+msgid "Unbeliever"
+msgstr "Неверующий"
+
+msgctxt "ui/menu"
+msgid "Pyromancer"
+msgstr "Пиромант"
+
+msgctxt "ui/menu"
+msgid "Cryomancer"
+msgstr "Криомант"
+
+msgctxt "ui/menu"
+msgid "Geomancer"
+msgstr "Геомант"
+
+msgctxt "ui/menu"
+msgid "Wind Mage"
+msgstr "Маг ветра"
+
+msgctxt "ui/menu"
+msgid "Swordsman"
+msgstr "Мечник"
+
+msgctxt "ui/menu"
+msgid "Axeman"
+msgstr "Топорщик"
+
+msgctxt "ui/menu"
+msgid "Spearman"
+msgstr "Копейщик"
+
+msgctxt "ui/menu"
+msgid "Cleaver"
+msgstr "Мясник"
+
+msgctxt "ui/menu"
+msgid "Impaler"
+msgstr "Пронзатель"
+
+msgctxt "ui/menu"
+msgid "Striker"
+msgstr "Ударник"
+
+msgctxt "ui/menu"
+msgid "Slayer"
+msgstr "Убийца"
+
+msgctxt "ui/menu"
+msgid "Ashenzari"
+msgstr "Ашензари"
+
+msgctxt "ui/menu"
+msgid "Beogh"
+msgstr "Беог"
+
+msgctxt "ui/menu"
+msgid "Cheibriados"
+msgstr "Хейбриадос"
+
+msgctxt "ui/menu"
+msgid "Dithmenos"
+msgstr "Дитменос"
+
+msgctxt "ui/menu"
+msgid "Elyvilon"
+msgstr "Эливилон"
+
+msgctxt "ui/menu"
+msgid "Fedhas"
+msgstr "Федхас"
+
+msgctxt "ui/menu"
+msgid "Gozag"
+msgstr "Гозаг"
+
+msgctxt "ui/menu"
+msgid "Hepliaklqana"
+msgstr "Хеплиаклкана"
+
+msgctxt "ui/menu"
+msgid "Ignis"
+msgstr "Игнис"
+
+msgctxt "ui/menu"
+msgid "Jiyva"
+msgstr "Джайва"
+
+msgctxt "ui/menu"
+msgid "Kikubaaqudgha"
+msgstr "Кикубаакудха"
+
+msgctxt "ui/menu"
+msgid "Lugonu"
+msgstr "Лугону"
+
+msgctxt "ui/menu"
+msgid "Makhleb"
+msgstr "Махлеб"
+
+msgctxt "ui/menu"
+msgid "Nemelex Xobeh"
+msgstr "Немелекс Ксобех"
+
+msgctxt "ui/menu"
+msgid "Okawaru"
+msgstr "Окавару"
+
+msgctxt "ui/menu"
+msgid "Qazlal"
+msgstr "Казлал"
+
+msgctxt "ui/menu"
+msgid "Ru"
+msgstr "Ру"
+
+msgctxt "ui/menu"
+msgid "Sif Muna"
+msgstr "Сиф Муна"
+
+msgctxt "ui/menu"
+msgid "Trog"
+msgstr "Трог"
+
+msgctxt "ui/menu"
+msgid "Uskayaw"
+msgstr "Ускаяв"
+
+msgctxt "ui/menu"
+msgid "Vehumet"
+msgstr "Вехумет"
+
+msgctxt "ui/menu"
+msgid "Wu Jian"
+msgstr "У Цзянь"
+
+msgctxt "ui/menu"
+msgid "Xom"
+msgstr "Ксом"
+
+msgctxt "ui/menu"
+msgid "Yredelemnul"
+msgstr "Иределемнул"
+
+msgctxt "ui/menu"
+msgid "Zin"
+msgstr "Зин"
+
+msgctxt "ui/menu"
+msgid "the Shining One"
+msgstr "Сияющий"
+
+msgctxt "ui/menu"
+msgid "Barachi"
+msgstr "Барахим"
+
+msgctxt "ui/menu"
+msgid "Coglin"
+msgstr "Коглин"
+
+msgctxt "ui/menu"
+msgid "Deep Elf"
+msgstr "Глубинный эльф"
+
+msgctxt "ui/menu"
+msgid "Demigod"
+msgstr "Полубог"
+
+msgctxt "ui/menu"
+msgid "Demonspawn"
+msgstr "Отродье демона"
+
+msgctxt "ui/menu"
+msgid "Djinni"
+msgstr "Джинн"
+
+msgctxt "ui/menu"
+msgid "Draconian"
+msgstr "Драконианец"
+
+msgctxt "ui/menu"
+msgid "Felid"
+msgstr "Кошка"
+
+msgctxt "ui/menu"
+msgid "Formicid"
+msgstr "Формицид"
+
+msgctxt "ui/menu"
+msgid "Gale Centaur"
+msgstr "Штормовой кентавр"
+
+msgctxt "ui/menu"
+msgid "Gargoyle"
+msgstr "Горгулья"
+
+msgctxt "ui/menu"
+msgid "Gnoll"
+msgstr "Гнолл"
+
+msgctxt "ui/menu"
+msgid "Human"
+msgstr "Человек"
+
+msgctxt "ui/menu"
+msgid "Kobold"
+msgstr "Кобольд"
+
+msgctxt "ui/menu"
+msgid "Merfolk"
+msgstr "Мерфолк"
+
+msgctxt "ui/menu"
+msgid "Minotaur"
+msgstr "Минотавр"
+
+msgctxt "ui/menu"
+msgid "Mountain Dwarf"
+msgstr "Горный дварф"
+
+msgctxt "ui/menu"
+msgid "Mummy"
+msgstr "Мумия"
+
+msgctxt "ui/menu"
+msgid "Naga"
+msgstr "Нага"
+
+msgctxt "ui/menu"
+msgid "Octopode"
+msgstr "Осьминог"
+
+msgctxt "ui/menu"
+msgid "Oni"
+msgstr "Они"
+
+msgctxt "ui/menu"
+msgid "Poltergeist"
+msgstr "Полтергейст"
+
+msgctxt "ui/menu"
+msgid "Revenant"
+msgstr "Ревант"
+
+msgctxt "ui/menu"
+msgid "Spriggan"
+msgstr "Спригган"
+
+msgctxt "ui/menu"
+msgid "Tengu"
+msgstr "Тэнгу"
+
+msgctxt "ui/menu"
+msgid "Troll"
+msgstr "Тролль"
+
+msgctxt "ui/menu"
+msgid "Vine Stalker"
+msgstr "Лозовый сталкер"
+
+msgctxt "ui/menu"
+msgid "Fighter"
+msgstr "Боец"
+
+msgctxt "ui/menu"
+msgid "Gladiator"
+msgstr "Гладиатор"
+
+msgctxt "ui/menu"
+msgid "Monk"
+msgstr "Монах"
+
+msgctxt "ui/menu"
+msgid "Hunter"
+msgstr "Охотник"
+
+msgctxt "ui/menu"
+msgid "Brigand"
+msgstr "Разбойник"
+
+msgctxt "ui/menu"
+msgid "Berserker"
+msgstr "Берсерк"
+
+msgctxt "ui/menu"
+msgid "Cinder Acolyte"
+msgstr "Служитель пепла"
+
+msgctxt "ui/menu"
+msgid "Chaos Knight"
+msgstr "Рыцарь хаоса"
+
+msgctxt "ui/menu"
+msgid "Artificer"
+msgstr "Ремесленник"
+
+msgctxt "ui/menu"
+msgid "Wanderer"
+msgstr "Странник"
+
+msgctxt "ui/menu"
+msgid "Delver"
+msgstr "Диггер"
+
+msgctxt "ui/menu"
+msgid "Shapeshifter"
+msgstr "Перевёртыш"
+
+msgctxt "ui/menu"
+msgid "Warper"
+msgstr "Сновальщик"
+
+msgctxt "ui/menu"
+msgid "Hexslinger"
+msgstr "Наговорщик"
+
+msgctxt "ui/menu"
+msgid "Enchanter"
+msgstr "Чародей"
+
+msgctxt "ui/menu"
+msgid "Reaver"
+msgstr "Налётчик"
+
+msgctxt "ui/menu"
+msgid "Hedge Wizard"
+msgstr "Волшебник"
+
+msgctxt "ui/menu"
+msgid "Conjurer"
+msgstr "Колдун"
+
+msgctxt "ui/menu"
+msgid "Summoner"
+msgstr "Призыватель"
+
+msgctxt "ui/menu"
+msgid "Necromancer"
+msgstr "Некромант"
+
+msgctxt "ui/menu"
+msgid "Forgewright"
+msgstr "Созидатель"
+
+msgctxt "ui/menu"
+msgid "Fire Elementalist"
+msgstr "Маг огня"
+
+msgctxt "ui/menu"
+msgid "Ice Elementalist"
+msgstr "Маг льда"
+
+msgctxt "ui/menu"
+msgid "Air Elementalist"
+msgstr "Маг воздуха"
+
+msgctxt "ui/menu"
+msgid "Earth Elementalist"
+msgstr "Маг земли"
+
+msgctxt "ui/menu"
+msgid "Alchemist"
+msgstr "Алхимик"
+
+msgctxt "ui/menu"
+msgid "Mystic"
+msgstr "Мистик"
+
+msgctxt "ui/menu"
+msgid "Stalker"
+msgstr "Сталкер"
+
+msgctxt "ui/menu"
+msgid "Simple"
+msgstr "Простые"
+
+msgctxt "ui/menu"
+msgid "Intermediate"
+msgstr "Средние"
+
+msgctxt "ui/menu"
+msgid "Advanced"
+msgstr "Сложные"
+
+msgctxt "ui/menu"
+msgid "Warrior"
+msgstr "Воины"
+
+msgctxt "ui/menu"
+msgid "Zealot"
+msgstr "Фанатики"
+
+msgctxt "ui/menu"
+msgid "Mage"
+msgstr "Маги"
+
+msgctxt "ui/menu"
+msgid "Warrior-mage"
+msgstr "Боевые маги"
+
+msgctxt "ui/menu"
+msgid "Adventurer"
+msgstr "Авантюристы"
+
+msgctxt "ui/menu"
+msgid "Metamorph"
+msgstr "Метаморфы"
+
+msgctxt "ui/menu"
+msgid "Welcome, {0}. Please select your species."
+msgstr "Добро пожаловать, {0}. Выбери вид."
+
+msgctxt "ui/menu"
+msgid "Welcome, {0}.<yellow> Please select your species."
+msgstr "Добро пожаловать, {0}.<yellow> Выбери вид."
+
+msgctxt "ui/menu"
+msgid "Welcome, {0}.<yellow> Please select your background."
+msgstr "Добро пожаловать, {0}.<yellow> Выбери класс."
+
+msgctxt "ui/menu"
+msgid "Welcome, {0}. Please select your background."
+msgstr "Добро пожаловать, {0}. Выбери класс."
+
+msgctxt "ui/menu"
+msgid "Welcome, {0}."
+msgstr "Добро пожаловать, {0}."
+
+msgctxt "ui/menu"
+msgid "Please select your species."
+msgstr "Выбери вид."
+
+msgctxt "ui/menu"
+msgid "Please select your background."
+msgstr "Выбери класс."
+
+msgctxt "ui/menu"
+msgid "You have a choice of weapons."
+msgstr "Выбери начальное оружие."
+
+msgctxt "ui/menu"
+msgid "What is your name today?"
+msgstr "Как тебя зовут сегодня?"
+
+msgctxt "ui/menu"
+msgid "Recommended species"
+msgstr "Рекомендуемый вид"
+
+msgctxt "ui/menu"
+msgid "Random species"
+msgstr "Случайный вид"
+
+msgctxt "ui/menu"
+msgid "Recommended background"
+msgstr "Рекомендуемый класс"
+
+msgctxt "ui/menu"
+msgid "Random background"
+msgstr "Случайный класс"
+
+msgctxt "ui/menu"
+msgid "Recommended character"
+msgstr "Рекомендуемый персонаж"
+
+msgctxt "ui/menu"
+msgid "Random character"
+msgstr "Случайный персонаж"
+
+msgctxt "ui/menu"
+msgid "Recommended random choice"
+msgstr "Рекомендуемый случайный выбор"
+
+msgctxt "ui/menu"
+msgid "Random weapon"
+msgstr "Случайное оружие"
+
+msgctxt "ui/menu"
+msgid "List aptitudes"
+msgstr "Склонности"
+
+msgctxt "ui/menu"
+msgid "Pick background first"
+msgstr "Сначала выбрать класс"
+
+msgctxt "ui/menu"
+msgid "Change species"
+msgstr "Сменить вид"
+
+msgctxt "ui/menu"
+msgid "Return to character menu"
+msgstr "Назад к созданию персонажа"
+
+msgctxt "ui/menu"
+msgid "Enter - Begin!"
+msgstr "Enter - Начать!"
+
+msgctxt "ui/menu"
+msgid "[Enter] Begin!"
+msgstr "[Enter] Начать!"
+
+msgctxt "ui/menu"
+msgid "[-] Clear"
+msgstr "[-] Очистить"
+
+msgctxt "ui/menu"
+msgid "[d] Today's daily seed"
+msgstr "[d] Сид дня"
+
+msgctxt "ui/menu"
+msgid "({0} apt)"
+msgstr "({0} скл.)"
+
+msgctxt "ui/menu"
+msgid "unarmed"
+msgstr "без оружия"
+
+msgctxt "ui/menu"
+msgid "New Game"
+msgstr "Новая игра"
+
+msgctxt "ui/menu"
+msgid "Dungeon Crawl"
+msgstr "Подземелье (основная игра)"
+
+msgctxt "ui/menu"
+msgid "Tutorial for Dungeon Crawl"
+msgstr "Обучение"
+
+msgctxt "ui/menu"
+msgid "Hints Mode for Dungeon Crawl"
+msgstr "Режим с подсказками"
+
+msgctxt "ui/menu"
+msgid "Dungeon Sprint"
+msgstr "Спринт"
+
+msgctxt "ui/menu"
+msgid "Enter your name:"
+msgstr "Введи имя:"
+
+msgctxt "ui/menu"
+msgid "Loading complete, press any key to start."
+msgstr "Загрузка завершена, нажми любую клавишу."
+
+msgctxt "ui/menu"
+msgid "Fighting"
+msgstr "Бой"
+
+msgctxt "ui/menu"
+msgid "Short Blades"
+msgstr "Коротк. клинки"
+
+msgctxt "ui/menu"
+msgid "Long Blades"
+msgstr "Длинн. клинки"
+
+msgctxt "ui/menu"
+msgid "Axes"
+msgstr "Топоры"
+
+msgctxt "ui/menu"
+msgid "Maces & Flails"
+msgstr "Булавы и цепы"
+
+msgctxt "ui/menu"
+msgid "Polearms"
+msgstr "Древковое"
+
+msgctxt "ui/menu"
+msgid "Staves"
+msgstr "Посохи"
+
+msgctxt "ui/menu"
+msgid "Unarmed Combat"
+msgstr "Рукопашный бой"
+
+msgctxt "ui/menu"
+msgid "Ranged Weapons"
+msgstr "Дальний бой"
+
+msgctxt "ui/menu"
+msgid "Throwing"
+msgstr "Метание"
+
+msgctxt "ui/menu"
+msgid "Armour"
+msgstr "Доспехи"
+
+msgctxt "ui/menu"
+msgid "Dodging"
+msgstr "Уклонение"
+
+msgctxt "ui/menu"
+msgid "Shields"
+msgstr "Щиты"
+
+msgctxt "ui/menu"
+msgid "Stealth"
+msgstr "Скрытность"
+
+msgctxt "ui/menu"
+msgid "Spellcasting"
+msgstr "Чародейство"
+
+msgctxt "ui/menu"
+msgid "Conjurations"
+msgstr "Колдовство"
+
+msgctxt "ui/menu"
+msgid "Hexes"
+msgstr "Наговоры"
+
+msgctxt "ui/menu"
+msgid "Summonings"
+msgstr "Призыв"
+
+msgctxt "ui/menu"
+msgid "Necromancy"
+msgstr "Некромантия"
+
+msgctxt "ui/menu"
+msgid "Forgecraft"
+msgstr "Созидание"
+
+msgctxt "ui/menu"
+msgid "Translocations"
+msgstr "Пространство"
+
+msgctxt "ui/menu"
+msgid "Alchemy"
+msgstr "Алхимия"
+
+msgctxt "ui/menu"
+msgid "Fire Magic"
+msgstr "Магия огня"
+
+msgctxt "ui/menu"
+msgid "Ice Magic"
+msgstr "Магия льда"
+
+msgctxt "ui/menu"
+msgid "Air Magic"
+msgstr "Магия воздуха"
+
+msgctxt "ui/menu"
+msgid "Earth Magic"
+msgstr "Магия земли"
+
+msgctxt "ui/menu"
+msgid "Invocations"
+msgstr "Воззвание"
+
+msgctxt "ui/menu"
+msgid "Evocations"
+msgstr "Магия вещей"
+
+msgctxt "ui/menu"
+msgid "Shapeshifting"
+msgstr "Перевоплощение"
+
+msgctxt "ui/menu"
+msgid "Skill"
+msgstr "Навык"
+
+msgctxt "ui/menu"
+msgid "Level"
+msgstr "Ур."
+
+msgctxt "ui/menu"
+msgid "Train"
+msgstr "Обуч."
+
+msgctxt "ui/menu"
+msgid "Target"
+msgstr "Цель"
+
+msgctxt "ui/menu"
+msgid "Progr"
+msgstr "Прогр"
+
+msgctxt "ui/menu"
+msgid "Points"
+msgstr "Очки"
+
+msgctxt "ui/menu"
+msgid "Cost"
+msgstr "Цена"
+
+msgctxt "ui/menu"
+msgid "> New"
+msgstr "> Нов"
+
+msgctxt "ui/menu"
+msgid "Apt"
+msgstr "Скл"
+
+msgctxt "ui/menu"
+msgid "Select the skills you want to train."
+msgstr "Выбери навыки для тренировки."
+
+msgctxt "ui/menu"
+msgid "Press the letter of a skill to choose whether you want to practise it."
+msgstr "Нажми букву навыка, чтобы включить или выключить тренировку."
+
 msgctxt "ui/menu"
 msgid "Inventory"
 msgstr "Инвентарь"
 
-#. src: manual
+msgctxt "ui/menu"
+msgid "Inventory: {0}"
+msgstr "Инвентарь: {0}"
+
+msgctxt "ui/menu"
+msgid "Gear: {0}"
+msgstr "Снаряжение: {0}"
+
+msgctxt "ui/menu"
+msgid "Potions: {0}"
+msgstr "Зелья: {0}"
+
+msgctxt "ui/menu"
+msgid "Scrolls: {0}"
+msgstr "Свитки: {0}"
+
 msgctxt "ui/menu"
 msgid "Hand Weapons"
 msgstr "Оружие"
 
-#. src: manual
 msgctxt "ui/menu"
-msgid "Armour"
-msgstr "Броня"
+msgid "Body Armour"
+msgstr "Нагрудник"
 
-#. src: manual
 msgctxt "ui/menu"
 msgid "Scrolls"
 msgstr "Свитки"
 
-#. src: manual
 msgctxt "ui/menu"
 msgid "Potions"
 msgstr "Зелья"
 
-#. src: manual
+msgctxt "ui/menu"
+msgid "Jewellery"
+msgstr "Украшения"
+
+msgctxt "ui/menu"
+msgid "Wands"
+msgstr "Палочки"
+
+msgctxt "ui/menu"
+msgid "Evocables"
+msgstr "Артефакты"
+
+msgctxt "ui/menu"
+msgid "Missiles"
+msgstr "Метательное"
+
+msgctxt "ui/menu"
+msgid "Talismans"
+msgstr "Талисманы"
+
+msgctxt "ui/menu"
+msgid "Books"
+msgstr "Книги"
+
+msgctxt "ui/menu"
+msgid "Orbs"
+msgstr "Сферы"
+
+msgctxt "ui/menu"
+msgid "Miscellaneous"
+msgstr "Разное"
+
 msgctxt "ui/menu"
 msgid "Help"
 msgstr "Помощь"
 
+msgctxt "ui/menu"
+msgid "Equip or unequip which item?"
+msgstr "Какой предмет надеть или снять?"
+
+msgctxt "ui/menu"
+msgid "Wield which item?"
+msgstr "Что взять в руки?"
+
+msgctxt "ui/menu"
+msgid "Wear which item?"
+msgstr "Что надеть?"
+
+msgctxt "ui/menu"
+msgid "Drop which items?"
+msgstr "Какие предметы выбросить?"
+
+msgctxt "ui/menu"
+msgid "Quaff which potion?"
+msgstr "Какое зелье выпить?"
+
+msgctxt "ui/menu"
+msgid "Read which scroll?"
+msgstr "Какой свиток прочитать?"
+
+msgctxt "ui/menu"
+msgid "Evoke which item?"
+msgstr "Какой предмет активировать?"
+
+msgctxt "ui/menu"
+msgid "[?] describe selected"
+msgstr "[?] описать выбранное"
+
+msgctxt "ui/menu"
+msgid "[!] equip|wield|wear"
+msgstr "[!] надеть/взять"
+
+msgctxt "ui/menu"
+msgid "[tab] equip|unequip"
+msgstr "[tab] надеть/снять"
+
+msgctxt "ui/menu"
+msgid "(Left/Right/Tab to switch category)"
+msgstr "(Влево/Вправо/Tab - сменить вкладку)"
+
+msgctxt "ui/menu"
+msgid "(go to first with ))"
+msgstr "(к первому: ))"
+
+msgctxt "ui/menu"
+msgid "(go to first with [)"
+msgstr "(к первому: [)"
+
+msgctxt "ui/menu"
+msgid "(go to first with ?)"
+msgstr "(к первому: ?)"
+
+msgctxt "ui/menu"
+msgid "(go to first with !)"
+msgstr "(к первому: !)"
+
+msgctxt "ui/menu"
+msgid "[<yellow>?</yellow>] Help"
+msgstr "[<yellow>?</yellow>] Помощь"
+
+msgctxt "ui/menu"
+msgid "[<yellow>=</yellow>] set a skill target"
+msgstr "[<yellow>=</yellow>] задать цель навыка"
+
+msgctxt "ui/menu"
+msgid "[<yellow>/</yellow>] <white>auto</white>|<darkgrey>manual</darkgrey> mode"
+msgstr "[<yellow>/</yellow>] <white>авто</white>|<darkgrey>вручную</darkgrey>"
+
+msgctxt "ui/menu"
+msgid "[<yellow>/</yellow>] <darkgrey>auto</darkgrey>|<white>manual</white> mode"
+msgstr "[<yellow>/</yellow>] <darkgrey>авто</darkgrey>|<white>вручную</white>"
+
+msgctxt "ui/menu"
+msgid "[<yellow>*</yellow>] <white>useful</white>|<darkgrey>all</darkgrey> skills"
+msgstr "[<yellow>*</yellow>] <white>нужные</white>|<darkgrey>все</darkgrey> навыки"
+
+msgctxt "ui/menu"
+msgid "[<yellow>*</yellow>] <darkgrey>useful</darkgrey>|<white>all</white> skills"
+msgstr "[<yellow>*</yellow>] <darkgrey>нужные</darkgrey>|<white>все</white> навыки"
+
+msgctxt "ui/menu"
+msgid "[<yellow>_</yellow>] <white>enhanced</white>|<darkgrey>base</darkgrey> level"
+msgstr "[<yellow>_</yellow>] <white>итого</white>|<darkgrey>база</darkgrey>"
+
+msgctxt "ui/menu"
+msgid "[<yellow>_</yellow>] <darkgrey>enhanced</darkgrey>|<white>base</darkgrey> level"
+msgstr "[<yellow>_</yellow>] <darkgrey>итого</darkgrey>|<white>база</darkgrey>"
+
+msgctxt "ui/menu"
+msgid "[<yellow>!</yellow>] <white>training</white>|<darkgrey>cost</darkgrey>|<darkgrey>targets"
+msgstr "[<yellow>!</yellow>] <white>обучение</white>|<darkgrey>цена</darkgrey>|<darkgrey>цели"
+
+msgctxt "ui/menu"
+msgid "The percentage of incoming experience used to train each skill is in <brown>brown</brown>."
+msgstr "Процент опыта на тренировку каждого навыка показан <brown>коричневым</brown>."
+
+msgctxt "ui/menu"
+msgid "Skills enhanced by cross-training are in <green>green</green>."
+msgstr "Навыки с бонусом от смежного обучения показаны <green>зелёным</green>."
+
+msgctxt "ui/menu"
+msgid "Hand Weapons   (go to first with <w>)</w><blue>)"
+msgstr "Оружие         (к первому: <w>)</w><blue>)"
+
+msgctxt "ui/menu"
+msgid "Armour         (go to first with <w>[</w><blue>)"
+msgstr "Броня          (к первому: <w>[</w><blue>)"
+
+msgctxt "ui/menu"
+msgid "Gear: {0} gear slots    (Left/Right/Tab to switch category)"
+msgstr "Снаряжение: {0} слотов  (Влево/Вправо/Tab - вкладки)"
+
+msgctxt "ui/menu"
+msgid "flail"
+msgstr "цеп"
+
+msgctxt "ui/menu"
+msgid "trident"
+msgstr "трезубец"
+
+msgctxt "ui/menu"
+msgid "Picks a random species."
+msgstr "Выбирает случайный вид."
+
+msgctxt "ui/menu"
+msgid "Picks a random background."
+msgstr "Выбирает случайный класс."
+
+msgctxt "ui/menu"
+msgid "Opens the help screen."
+msgstr "Открывает экран справки."
+
+msgctxt "ui/menu"
+msgid "Lets you pick your background first."
+msgstr "Позволяет сначала выбрать класс."
+
+msgctxt "ui/menu"
+msgid "Lets you change your species choice."
+msgstr "Позволяет сменить вид."
+
+msgctxt "ui/menu"
+msgid "Lists the numerical skill train aptitudes for all races."
+msgstr "Показывает склонности к навыкам для всех видов."

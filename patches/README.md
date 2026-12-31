@@ -8,10 +8,11 @@
 | 0002-message-hook | перевод сообщений при показе |
 | 0003-ui-text-hook | текст виджетов `ui::Text` |
 | 0004-menu-hook | пункты меню, ширина колонок, поиск на двух языках |
-| 0005-status-hook | подписи и оружие в панели статуса |
+| 0005-status-hook | панель статуса: подписи, оружие, колчан, титул, вид, место |
 | 0006-default-language | русский по умолчанию |
+| 0007-skill-menu-hook | экран навыков (skill-menu.cc) и PrecisionMenu (TextItem::_wrap_text) |
 
-Проверено: все шесть проходят `git apply --check --ignore-whitespace` на теге 0.35.0 (commit `c5371359e89cfeca8e81a352f17019da98ac79e1`) и на официальном архиве исходников.
+Проверено: все семь проходят `git apply --check --ignore-whitespace` на теге 0.35.0 (commit `c5371359e89cfeca8e81a352f17019da98ac79e1`) и на официальном архиве исходников.
 
 Ключ `--ignore-whitespace` нужен из-за 0001: файлы `MSVC/*.vcxproj*` в upstream с CRLF, а патчи хранятся с LF.
 

@@ -1,7 +1,7 @@
-dcss-ru: подписи и оружие в панели статуса
+dcss-ru: панель статуса (подписи, оружие, колчан, титул, вид, место)
 
 diff --git a/crawl-ref/source/output.cc b/crawl-ref/source/output.cc
-index 1cd60c4..75b57ee 100644
+index 1cd60c4..c8e59af 100644
 --- a/crawl-ref/source/output.cc
 +++ b/crawl-ref/source/output.cc
 @@ -42,6 +42,7 @@
@@ -21,6 +21,31 @@ index 1cd60c4..75b57ee 100644
      colour_t noisecolour;
  
      // This is calibrated roughly so that in an open-ish area:
+@@ -827,7 +828,7 @@ static void _print_stats_noise(int x, int y)
+ 
+         // This needs to be one extra wide in case silence happens
+         // immediately after super-loud (magenta) noise
+-        CPRINTF("Silenced  ");
++        CPRINTF("%s", ru::hook_caption("Silenced  ").c_str());
+         Noise_Bar.reset(); // so it doesn't display a change bar after silence ends
+     }
+     else
+@@ -869,13 +870,13 @@ static void _print_stats_gold(int x, int y)
+     if (!_is_using_small_layout())
+     {
+         CGOTOXY(x, y, GOTO_STAT);
+-        CPRINTF("Gold:");
++        CPRINTF("%s", ru::hook_caption("Gold:").c_str());
+         CGOTOXY(x+6, y, GOTO_STAT);
+     }
+     else
+     {
+         CGOTOXY(3, 2, GOTO_STAT);
+-        CPRINTF("Gd ");
++        CPRINTF("%s", ru::hook_caption("Gd ").c_str());
+     }
+     if (you.duration[DUR_GOZAG_GOLD_AURA])
+         textcolour(LIGHTBLUE);
 @@ -913,7 +914,8 @@ static void _print_stats_mp(int x, int y)
      }
  
@@ -41,6 +66,39 @@ index 1cd60c4..75b57ee 100644
      textcolour(hp_colour);
      CPRINTF("%d", you.hp);
      if (!boosted)
+@@ -1051,9 +1054,9 @@ static void _print_stats_doom(int x, int y)
+     CGOTOXY(x, y, GOTO_STAT);
+     textcolour(HUD_CAPTION_COLOUR);
+     if (!_is_using_small_layout())
+-        CPRINTF("Doom: ");
++        CPRINTF("%s", ru::hook_caption("Doom: ").c_str());
+     else
+-        CPRINTF("Doom ");
++        CPRINTF("%s", ru::hook_caption("Doom ").c_str());
+ 
+     if (you.attribute[ATTR_DOOM] >= 75)
+         textcolour(LIGHTMAGENTA);
+@@ -1084,9 +1087,9 @@ static void _print_stats_contam(int x, int y)
+     CGOTOXY(x, y, GOTO_STAT);
+     textcolour(HUD_CAPTION_COLOUR);
+     if (!_is_using_small_layout())
+-        CPRINTF("Contam: ");
++        CPRINTF("%s", ru::hook_caption("Contam: ").c_str());
+     else
+-        CPRINTF("Cont ");
++        CPRINTF("%s", ru::hook_caption("Cont ").c_str());
+ 
+     const int contam = max(you.magic_contamination > 0 ? 1 : 0,
+                            you.magic_contamination / 10);
+@@ -1161,7 +1164,7 @@ static void _print_unarmed_name()
+     CPRINTF("%s", slot_name.c_str());
+     textcolour(get_form()->uc_colour);
+     const int max_name_width = crawl_view.hudsz.x - slot_name.size();
+-    CPRINTF("%s", chop_string(you.unarmed_attack_name(),
++    CPRINTF("%s", chop_string(ru::hook_text(you.unarmed_attack_name()),
+                               max_name_width).c_str());
+     textcolour(LIGHTGREY);
+ }
 @@ -1174,7 +1177,7 @@ static void _print_weapon_name(const item_def &weapon, int width)
      CPRINTF("%s", slot_name.c_str());
      textcolour(wielded_weapon_colour(weapon));
@@ -50,7 +108,51 @@ index 1cd60c4..75b57ee 100644
      CPRINTF("%s", chop_string(name, max_name_width).c_str());
      textcolour(LIGHTGREY);
  }
-@@ -1597,7 +1600,7 @@ void print_stats()
+@@ -1219,7 +1222,7 @@ static void _print_stats_qv(int y)
+         return;
+     }
+ 
+-    formatted_string qdesc = quiver::get_secondary_action()->quiver_description();
++    formatted_string qdesc = ru::hook_ui(quiver::get_secondary_action()->quiver_description());
+ #ifdef USE_TILE_LOCAL
+     const int max_width = crawl_view.hudsz.x - (_is_using_small_layout() ? 0 : 4);
+ #else
+@@ -1428,7 +1431,7 @@ static void _draw_wizmode_flag(const char *word)
+ static void _redraw_title()
+ {
+     const unsigned int WIDTH = crawl_view.hudsz.x;
+-    string title = filtered_lang(player_title());
++    string title = ru::hook_text(filtered_lang(player_title()));
+     title = you.your_name + title;
+     const bool small_layout = _is_using_small_layout();
+ 
+@@ -1450,7 +1453,7 @@ static void _redraw_title()
+                                            name_len - (in_len - WIDTH) - 1);
+             }
+ 
+-            title = trimmed_name + ", " + filtered_lang(player_title(false));
++            title = trimmed_name + ", " + ru::hook_text(filtered_lang(player_title(false)));
+         }
+     }
+ 
+@@ -1472,7 +1475,7 @@ static void _redraw_title()
+     // Minotaur [of God] [Piety]
+     textcolour(YELLOW);
+     CGOTOXY(1, 2, GOTO_STAT);
+-    string species = player_species_name();
++    string species = ru::hook_text(player_species_name());
+     NOWRAP_EOL_CPRINTF("%s", species.c_str());
+     if (you_worship(GOD_NO_GOD))
+     {
+@@ -1506,6 +1509,7 @@ static void _redraw_title()
+             god = " of ";
+         god += you_worship(GOD_JIYVA) ? god_name_jiyva(true)
+                                       : god_name(you.religion);
++        god = ru::hook_text(god);
+         NOWRAP_EOL_CPRINTF("%s", god.c_str());
+         formatted_string piety = formatted_string::parse_string(_god_asterisks(true));
+         textcolour(_god_status_colour(YELLOW));
+@@ -1597,7 +1601,7 @@ void print_stats()
      {
          CGOTOXY(1, 8 - rows_hidden, GOTO_STAT);
          textcolour(Options.status_caption_colour);
@@ -59,7 +161,7 @@ index 1cd60c4..75b57ee 100644
          if (_is_using_small_layout())
              CGOTOXY(5, 8, GOTO_STAT);
          textcolour(HUD_VALUE_COLOUR);
-@@ -1608,7 +1611,7 @@ void print_stats()
+@@ -1608,7 +1612,7 @@ void print_stats()
          {
              textcolour(Options.status_caption_colour);
              if (!_is_using_small_layout())
@@ -68,7 +170,7 @@ index 1cd60c4..75b57ee 100644
              else
                  CGOTOXY(14, 8, GOTO_STAT);
              textcolour(HUD_VALUE_COLOUR);
-@@ -1649,7 +1652,7 @@ void print_stats_level()
+@@ -1649,7 +1653,7 @@ void print_stats_level()
  
      CGOTOXY(19, ypos, GOTO_STAT);
      textcolour(HUD_CAPTION_COLOUR);
@@ -77,7 +179,33 @@ index 1cd60c4..75b57ee 100644
  
      if (_is_using_small_layout())
          CGOTOXY(26, ypos, GOTO_STAT);
-@@ -1696,7 +1699,8 @@ void draw_border()
+@@ -1657,7 +1661,7 @@ void print_stats_level()
+ #ifdef DEBUG_DIAGNOSTICS
+     CPRINTF("(%d) ", env.absdepth0 + 1);
+ #endif
+-    CPRINTF("%s", _level_description_string_hud().c_str());
++    CPRINTF("%s", ru::hook_text(_level_description_string_hud()).c_str());
+     clear_to_end_of_line();
+ }
+ 
+@@ -1685,18 +1689,19 @@ void draw_border()
+     int dex_pos = sh_pos;
+ 
+     // "Health:" and "Magic:" printed elsewhere
+-    CGOTOXY(1, ac_pos, GOTO_STAT); CPRINTF("AC:");
+-    CGOTOXY(1, ev_pos, GOTO_STAT); CPRINTF("EV:");
+-    CGOTOXY(1, sh_pos, GOTO_STAT); CPRINTF("SH:");
++    CGOTOXY(1, ac_pos, GOTO_STAT); CPRINTF("%s", ru::hook_caption("AC:").c_str());
++    CGOTOXY(1, ev_pos, GOTO_STAT); CPRINTF("%s", ru::hook_caption("EV:").c_str());
++    CGOTOXY(1, sh_pos, GOTO_STAT); CPRINTF("%s", ru::hook_caption("SH:").c_str());
+ 
+-    CGOTOXY(19, str_pos, GOTO_STAT); CPRINTF("Str:");
+-    CGOTOXY(19, int_pos, GOTO_STAT); CPRINTF("Int:");
+-    CGOTOXY(19, dex_pos, GOTO_STAT); CPRINTF("Dex:");
++    CGOTOXY(19, str_pos, GOTO_STAT); CPRINTF("%s", ru::hook_caption("Str:").c_str());
++    CGOTOXY(19, int_pos, GOTO_STAT); CPRINTF("%s", ru::hook_caption("Int:").c_str());
++    CGOTOXY(19, dex_pos, GOTO_STAT); CPRINTF("%s", ru::hook_caption("Dex:").c_str());
+ 
      // "XL:" and "Place:" printed elsewhere
      // "Noise:" printed elsewhere
      CGOTOXY(19, ac_pos + 4, GOTO_STAT);

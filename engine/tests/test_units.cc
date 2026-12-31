@@ -17,6 +17,7 @@ static void test_text()
 {
     CHECK_EQ(text_width("Жизнь:"), 6);
     CHECK_EQ(capitalise("орк"), string("Орк"));
+    CHECK_EQ(capitalise("[<yellow>?</yellow>] помощь"), "[<yellow>?</yellow>] Помощь");
     CHECK_EQ(capitalise("ёж"), string("Ёж"));
     CHECK_EQ(capitalise("яд"), string("Яд"));
     CHECK_EQ(capitalise("3 орка"), string("3 Орка"));

@@ -45,8 +45,9 @@ translations/ru ----------+                                     |
 | `menu.cc:602`, `612` | отрисовка меню в console | `ru::hook_menu_entry` | 0004 |
 | `menu.cc:784` | оценка числа колонок: байты вместо символов | `strwidth(...)` | 0004 |
 | `menu.cc:1615` | поиск в меню | английский или русский текст | 0004 |
-| `output.cc:777, 916, 982, 1600, 1611, 1652, 1699` | подписи панели статуса | `ru::hook_caption` | 0005 |
-| `output.cc:1177` `_print_weapon_name` | оружие в панели | `ru::hook_text` | 0005 |
+| `output.cc:777, 831, 873, 916, 982, 1057, 1090, 1600, 1611, 1652, 1691-1699` | все подписи панели статуса (включая AC/EV/SH, Str/Int/Dex, Gold, Doom, Contam) | `ru::hook_caption` | 0005 |
+| `output.cc:1167, 1177, 1225, 1433-1515, 1660` | оружие, безоружный бой, колчан, титул, вид, бог, место | `ru::hook_text`, `ru::hook_ui` | 0005 |
+| `precision-menu.cc:680`, `skill-menu.cc:234` | экран навыков и `TextItem::_wrap_text` | `ru::hook_text` | 0007 |
 | `initfile.cc:2671-2672` | язык по умолчанию | `RU`, `"ru"` | 0006 |
 | `Makefile.obj:208`, `MSVC/*` | список файлов | `ru_*.o` | 0001 |
 | `Makefile:1599` | `make install` | копирование `dat/strings` | 0001 |

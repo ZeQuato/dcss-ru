@@ -1,16 +1,1020 @@
 # Создано tools/build_catalogs.py, не править: источник в translations/ru/po
 %%%%
+Nothing quivered
+
+Колчан пуст
+%%%%
+Throw: {0}
+
+Метнуть: {0:nom}
+%%%%
+Fire: {0}
+
+Выстрел: {0:nom}
+%%%%
+Cast: {0}
+
+Закл.: {0}
+%%%%
+Evoke: {0}
+
+Активир.: {0:nom}
+%%%%
+Unarmed
+
+Без оружия
+%%%%
+Claws
+
+Когти
+%%%%
+Fists
+
+Кулаки
+%%%%
+Paws
+
+Лапы
+%%%%
+Teeth
+
+Зубы
+%%%%
+Tentacles
+
+Щупальца
+%%%%
+Dungeon:{0}
+
+Подземелье:{0}
+%%%%
+Dungeon
+
+Подземелье
+%%%%
+Lair:{0}
+
+Логово:{0}
+%%%%
+Lair
+
+Логово
+%%%%
+Orc:{0}
+
+Копи орков:{0}
+%%%%
+Orcish Mines:{0}
+
+Копи орков:{0}
+%%%%
+Orcish Mines
+
+Копи орков
+%%%%
+Elf:{0}
+
+Залы эльфов:{0}
+%%%%
+Elven Halls:{0}
+
+Залы эльфов:{0}
+%%%%
+Elven Halls
+
+Залы эльфов
+%%%%
+Swamp:{0}
+
+Болото:{0}
+%%%%
+Snake Pit:{0}
+
+Змеиная яма:{0}
+%%%%
+Shoals:{0}
+
+Отмели:{0}
+%%%%
+Spider Nest:{0}
+
+Паучье гнездо:{0}
+%%%%
+Slime Pits:{0}
+
+Ямы слизи:{0}
+%%%%
+Vaults:{0}
+
+Хранилища:{0}
+%%%%
+Crypt:{0}
+
+Склеп:{0}
+%%%%
+Tomb:{0}
+
+Гробница:{0}
+%%%%
+Depths:{0}
+
+Глубины:{0}
+%%%%
+Zot:{0}
+
+Зот:{0}
+%%%%
+Realm of Zot:{0}
+
+Зот:{0}
+%%%%
+Abyss:{0}
+
+Бездна:{0}
+%%%%
+Abyss
+
+Бездна
+%%%%
+Pandemonium
+
+Пандемоний
+%%%%
+Hell
+
+Ад
+%%%%
+Vestibule
+
+Преддверие
+%%%%
+Dis:{0}
+
+Дис:{0}
+%%%%
+Gehenna:{0}
+
+Геенна:{0}
+%%%%
+Cocytus:{0}
+
+Коцит:{0}
+%%%%
+Tartarus:{0}
+
+Тартар:{0}
+%%%%
+Ziggurat:{0}
+
+Зиккурат:{0}
+%%%%
+Temple
+
+Храм
+%%%%
+Ecumenical Temple
+
+Храм
+%%%%
+Bazaar
+
+Базар
+%%%%
+Sewer
+
+Стоки
+%%%%
+Ossuary
+
+Оссуарий
+%%%%
+Bailey
+
+Бастион
+%%%%
+Ice Cave
+
+Ледяная пещера
+%%%%
+Volcano
+
+Вулкан
+%%%%
+Trove
+
+Тайник
+%%%%
+Desolation
+
+Пустошь
+%%%%
+Gauntlet
+
+Полоса
+%%%%
+Wizlab
+
+Лаборатория
+%%%%
+Arena
+
+Арена
+%%%%
+Necropolis
+
+Некрополь
+%%%%
+Crucible
+
+Горнило
+%%%%
+the {0}
+
+{0:tr}
+%%%%
+of {0}
+
+({0:tr})
+%%%%
+Shield-Bearer
+
+Щитоносец
+%%%%
+Cutter
+
+Рубака
+%%%%
+Skirmisher
+
+Застрельщик
+%%%%
+Chopper
+
+Дровосек
+%%%%
+Archer
+
+Лучник
+%%%%
+Slinger
+
+Пращник
+%%%%
+Brawler
+
+Драчун
+%%%%
+Sneak
+
+Тихоня
+%%%%
+Ruffian
+
+Головорез
+%%%%
+Tinker
+
+Умелец
+%%%%
+Caller
+
+Призыватель
+%%%%
+Initiate
+
+Послушник
+%%%%
+Unbeliever
+
+Неверующий
+%%%%
+Pyromancer
+
+Пиромант
+%%%%
+Cryomancer
+
+Криомант
+%%%%
+Geomancer
+
+Геомант
+%%%%
+Wind Mage
+
+Маг ветра
+%%%%
+Swordsman
+
+Мечник
+%%%%
+Axeman
+
+Топорщик
+%%%%
+Spearman
+
+Копейщик
+%%%%
+Cleaver
+
+Мясник
+%%%%
+Impaler
+
+Пронзатель
+%%%%
+Striker
+
+Ударник
+%%%%
+Slayer
+
+Убийца
+%%%%
+Ashenzari
+
+Ашензари
+%%%%
+Beogh
+
+Беог
+%%%%
+Cheibriados
+
+Хейбриадос
+%%%%
+Dithmenos
+
+Дитменос
+%%%%
+Elyvilon
+
+Эливилон
+%%%%
+Fedhas
+
+Федхас
+%%%%
+Gozag
+
+Гозаг
+%%%%
+Hepliaklqana
+
+Хеплиаклкана
+%%%%
+Ignis
+
+Игнис
+%%%%
+Jiyva
+
+Джайва
+%%%%
+Kikubaaqudgha
+
+Кикубаакудха
+%%%%
+Lugonu
+
+Лугону
+%%%%
+Makhleb
+
+Махлеб
+%%%%
+Nemelex Xobeh
+
+Немелекс Ксобех
+%%%%
+Okawaru
+
+Окавару
+%%%%
+Qazlal
+
+Казлал
+%%%%
+Ru
+
+Ру
+%%%%
+Sif Muna
+
+Сиф Муна
+%%%%
+Trog
+
+Трог
+%%%%
+Uskayaw
+
+Ускаяв
+%%%%
+Vehumet
+
+Вехумет
+%%%%
+Wu Jian
+
+У Цзянь
+%%%%
+Xom
+
+Ксом
+%%%%
+Yredelemnul
+
+Иределемнул
+%%%%
+Zin
+
+Зин
+%%%%
+the Shining One
+
+Сияющий
+%%%%
+Barachi
+
+Барахим
+%%%%
+Coglin
+
+Коглин
+%%%%
+Deep Elf
+
+Глубинный эльф
+%%%%
+Demigod
+
+Полубог
+%%%%
+Demonspawn
+
+Отродье демона
+%%%%
+Djinni
+
+Джинн
+%%%%
+Draconian
+
+Драконианец
+%%%%
+Felid
+
+Кошка
+%%%%
+Formicid
+
+Формицид
+%%%%
+Gale Centaur
+
+Штормовой кентавр
+%%%%
+Gargoyle
+
+Горгулья
+%%%%
+Gnoll
+
+Гнолл
+%%%%
+Human
+
+Человек
+%%%%
+Kobold
+
+Кобольд
+%%%%
+Merfolk
+
+Мерфолк
+%%%%
+Minotaur
+
+Минотавр
+%%%%
+Mountain Dwarf
+
+Горный дварф
+%%%%
+Mummy
+
+Мумия
+%%%%
+Naga
+
+Нага
+%%%%
+Octopode
+
+Осьминог
+%%%%
+Oni
+
+Они
+%%%%
+Poltergeist
+
+Полтергейст
+%%%%
+Revenant
+
+Ревант
+%%%%
+Spriggan
+
+Спригган
+%%%%
+Tengu
+
+Тэнгу
+%%%%
+Troll
+
+Тролль
+%%%%
+Vine Stalker
+
+Лозовый сталкер
+%%%%
+Fighter
+
+Боец
+%%%%
+Gladiator
+
+Гладиатор
+%%%%
+Monk
+
+Монах
+%%%%
+Hunter
+
+Охотник
+%%%%
+Brigand
+
+Разбойник
+%%%%
+Berserker
+
+Берсерк
+%%%%
+Cinder Acolyte
+
+Служитель пепла
+%%%%
+Chaos Knight
+
+Рыцарь хаоса
+%%%%
+Artificer
+
+Ремесленник
+%%%%
+Wanderer
+
+Странник
+%%%%
+Delver
+
+Диггер
+%%%%
+Shapeshifter
+
+Перевёртыш
+%%%%
+Warper
+
+Сновальщик
+%%%%
+Hexslinger
+
+Наговорщик
+%%%%
+Enchanter
+
+Чародей
+%%%%
+Reaver
+
+Налётчик
+%%%%
+Hedge Wizard
+
+Волшебник
+%%%%
+Conjurer
+
+Колдун
+%%%%
+Summoner
+
+Призыватель
+%%%%
+Necromancer
+
+Некромант
+%%%%
+Forgewright
+
+Созидатель
+%%%%
+Fire Elementalist
+
+Маг огня
+%%%%
+Ice Elementalist
+
+Маг льда
+%%%%
+Air Elementalist
+
+Маг воздуха
+%%%%
+Earth Elementalist
+
+Маг земли
+%%%%
+Alchemist
+
+Алхимик
+%%%%
+Mystic
+
+Мистик
+%%%%
+Stalker
+
+Сталкер
+%%%%
+Simple
+
+Простые
+%%%%
+Intermediate
+
+Средние
+%%%%
+Advanced
+
+Сложные
+%%%%
+Warrior
+
+Воины
+%%%%
+Zealot
+
+Фанатики
+%%%%
+Mage
+
+Маги
+%%%%
+Warrior-mage
+
+Боевые маги
+%%%%
+Adventurer
+
+Авантюристы
+%%%%
+Metamorph
+
+Метаморфы
+%%%%
+Welcome, {0}. Please select your species.
+
+Добро пожаловать, {0}. Выбери вид.
+%%%%
+Welcome, {0}.<yellow> Please select your species.
+
+Добро пожаловать, {0}.<yellow> Выбери вид.
+%%%%
+Welcome, {0}.<yellow> Please select your background.
+
+Добро пожаловать, {0}.<yellow> Выбери класс.
+%%%%
+Welcome, {0}. Please select your background.
+
+Добро пожаловать, {0}. Выбери класс.
+%%%%
+Welcome, {0}.
+
+Добро пожаловать, {0}.
+%%%%
+Please select your species.
+
+Выбери вид.
+%%%%
+Please select your background.
+
+Выбери класс.
+%%%%
+You have a choice of weapons.
+
+Выбери начальное оружие.
+%%%%
+What is your name today?
+
+Как тебя зовут сегодня?
+%%%%
+Recommended species
+
+Рекомендуемый вид
+%%%%
+Random species
+
+Случайный вид
+%%%%
+Recommended background
+
+Рекомендуемый класс
+%%%%
+Random background
+
+Случайный класс
+%%%%
+Recommended character
+
+Рекомендуемый персонаж
+%%%%
+Random character
+
+Случайный персонаж
+%%%%
+Recommended random choice
+
+Рекомендуемый случайный выбор
+%%%%
+Random weapon
+
+Случайное оружие
+%%%%
+List aptitudes
+
+Склонности
+%%%%
+Pick background first
+
+Сначала выбрать класс
+%%%%
+Change species
+
+Сменить вид
+%%%%
+Return to character menu
+
+Назад к созданию персонажа
+%%%%
+Enter - Begin!
+
+Enter - Начать!
+%%%%
+[Enter] Begin!
+
+[Enter] Начать!
+%%%%
+[-] Clear
+
+[-] Очистить
+%%%%
+[d] Today's daily seed
+
+[d] Сид дня
+%%%%
+({0} apt)
+
+({0} скл.)
+%%%%
+unarmed
+
+без оружия
+%%%%
+New Game
+
+Новая игра
+%%%%
+Dungeon Crawl
+
+Подземелье (основная игра)
+%%%%
+Tutorial for Dungeon Crawl
+
+Обучение
+%%%%
+Hints Mode for Dungeon Crawl
+
+Режим с подсказками
+%%%%
+Dungeon Sprint
+
+Спринт
+%%%%
+Enter your name:
+
+Введи имя:
+%%%%
+Loading complete, press any key to start.
+
+Загрузка завершена, нажми любую клавишу.
+%%%%
+Fighting
+
+Бой
+%%%%
+Short Blades
+
+Коротк. клинки
+%%%%
+Long Blades
+
+Длинн. клинки
+%%%%
+Axes
+
+Топоры
+%%%%
+Maces & Flails
+
+Булавы и цепы
+%%%%
+Polearms
+
+Древковое
+%%%%
+Staves
+
+Посохи
+%%%%
+Unarmed Combat
+
+Рукопашный бой
+%%%%
+Ranged Weapons
+
+Дальний бой
+%%%%
+Throwing
+
+Метание
+%%%%
+Armour
+
+Доспехи
+%%%%
+Dodging
+
+Уклонение
+%%%%
+Shields
+
+Щиты
+%%%%
+Stealth
+
+Скрытность
+%%%%
+Spellcasting
+
+Чародейство
+%%%%
+Conjurations
+
+Колдовство
+%%%%
+Hexes
+
+Наговоры
+%%%%
+Summonings
+
+Призыв
+%%%%
+Necromancy
+
+Некромантия
+%%%%
+Forgecraft
+
+Созидание
+%%%%
+Translocations
+
+Пространство
+%%%%
+Alchemy
+
+Алхимия
+%%%%
+Fire Magic
+
+Магия огня
+%%%%
+Ice Magic
+
+Магия льда
+%%%%
+Air Magic
+
+Магия воздуха
+%%%%
+Earth Magic
+
+Магия земли
+%%%%
+Invocations
+
+Воззвание
+%%%%
+Evocations
+
+Магия вещей
+%%%%
+Shapeshifting
+
+Перевоплощение
+%%%%
+Skill
+
+Навык
+%%%%
+Level
+
+Ур.
+%%%%
+Train
+
+Обуч.
+%%%%
+Target
+
+Цель
+%%%%
+Progr
+
+Прогр
+%%%%
+Points
+
+Очки
+%%%%
+Cost
+
+Цена
+%%%%
+> New
+
+> Нов
+%%%%
+Apt
+
+Скл
+%%%%
+Select the skills you want to train.
+
+Выбери навыки для тренировки.
+%%%%
+Press the letter of a skill to choose whether you want to practise it.
+
+Нажми букву навыка, чтобы включить или выключить тренировку.
+%%%%
 Inventory
 
 Инвентарь
+%%%%
+Inventory: {0}
+
+Инвентарь: {0}
+%%%%
+Gear: {0}
+
+Снаряжение: {0}
+%%%%
+Potions: {0}
+
+Зелья: {0}
+%%%%
+Scrolls: {0}
+
+Свитки: {0}
 %%%%
 Hand Weapons
 
 Оружие
 %%%%
-Armour
+Body Armour
 
-Броня
+Нагрудник
 %%%%
 Scrolls
 
@@ -20,7 +1024,187 @@ Potions
 
 Зелья
 %%%%
+Jewellery
+
+Украшения
+%%%%
+Wands
+
+Палочки
+%%%%
+Evocables
+
+Артефакты
+%%%%
+Missiles
+
+Метательное
+%%%%
+Talismans
+
+Талисманы
+%%%%
+Books
+
+Книги
+%%%%
+Orbs
+
+Сферы
+%%%%
+Miscellaneous
+
+Разное
+%%%%
 Help
 
 Помощь
+%%%%
+Equip or unequip which item?
+
+Какой предмет надеть или снять?
+%%%%
+Wield which item?
+
+Что взять в руки?
+%%%%
+Wear which item?
+
+Что надеть?
+%%%%
+Drop which items?
+
+Какие предметы выбросить?
+%%%%
+Quaff which potion?
+
+Какое зелье выпить?
+%%%%
+Read which scroll?
+
+Какой свиток прочитать?
+%%%%
+Evoke which item?
+
+Какой предмет активировать?
+%%%%
+[?] describe selected
+
+[?] описать выбранное
+%%%%
+[!] equip|wield|wear
+
+[!] надеть/взять
+%%%%
+[tab] equip|unequip
+
+[tab] надеть/снять
+%%%%
+(Left/Right/Tab to switch category)
+
+(Влево/Вправо/Tab - сменить вкладку)
+%%%%
+(go to first with ))
+
+(к первому: ))
+%%%%
+(go to first with [)
+
+(к первому: [)
+%%%%
+(go to first with ?)
+
+(к первому: ?)
+%%%%
+(go to first with !)
+
+(к первому: !)
+%%%%
+[<yellow>?</yellow>] Help
+
+[<yellow>?</yellow>] Помощь
+%%%%
+[<yellow>=</yellow>] set a skill target
+
+[<yellow>=</yellow>] задать цель навыка
+%%%%
+[<yellow>/</yellow>] <white>auto</white>|<darkgrey>manual</darkgrey> mode
+
+[<yellow>/</yellow>] <white>авто</white>|<darkgrey>вручную</darkgrey>
+%%%%
+[<yellow>/</yellow>] <darkgrey>auto</darkgrey>|<white>manual</white> mode
+
+[<yellow>/</yellow>] <darkgrey>авто</darkgrey>|<white>вручную</white>
+%%%%
+[<yellow>*</yellow>] <white>useful</white>|<darkgrey>all</darkgrey> skills
+
+[<yellow>*</yellow>] <white>нужные</white>|<darkgrey>все</darkgrey> навыки
+%%%%
+[<yellow>*</yellow>] <darkgrey>useful</darkgrey>|<white>all</white> skills
+
+[<yellow>*</yellow>] <darkgrey>нужные</darkgrey>|<white>все</white> навыки
+%%%%
+[<yellow>_</yellow>] <white>enhanced</white>|<darkgrey>base</darkgrey> level
+
+[<yellow>_</yellow>] <white>итого</white>|<darkgrey>база</darkgrey>
+%%%%
+[<yellow>_</yellow>] <darkgrey>enhanced</darkgrey>|<white>base</darkgrey> level
+
+[<yellow>_</yellow>] <darkgrey>итого</darkgrey>|<white>база</darkgrey>
+%%%%
+[<yellow>!</yellow>] <white>training</white>|<darkgrey>cost</darkgrey>|<darkgrey>targets
+
+[<yellow>!</yellow>] <white>обучение</white>|<darkgrey>цена</darkgrey>|<darkgrey>цели
+%%%%
+The percentage of incoming experience used to train each skill is in <brown>brown</brown>.
+
+Процент опыта на тренировку каждого навыка показан <brown>коричневым</brown>.
+%%%%
+Skills enhanced by cross-training are in <green>green</green>.
+
+Навыки с бонусом от смежного обучения показаны <green>зелёным</green>.
+%%%%
+Hand Weapons   (go to first with <w>)</w><blue>)
+
+Оружие         (к первому: <w>)</w><blue>)
+%%%%
+Armour         (go to first with <w>[</w><blue>)
+
+Броня          (к первому: <w>[</w><blue>)
+%%%%
+Gear: {0} gear slots    (Left/Right/Tab to switch category)
+
+Снаряжение: {0} слотов  (Влево/Вправо/Tab - вкладки)
+%%%%
+flail
+
+цеп
+%%%%
+trident
+
+трезубец
+%%%%
+Picks a random species.
+
+Выбирает случайный вид.
+%%%%
+Picks a random background.
+
+Выбирает случайный класс.
+%%%%
+Opens the help screen.
+
+Открывает экран справки.
+%%%%
+Lets you pick your background first.
+
+Позволяет сначала выбрать класс.
+%%%%
+Lets you change your species choice.
+
+Позволяет сменить вид.
+%%%%
+Lists the numerical skill train aptitudes for all races.
+
+Показывает склонности к навыкам для всех видов.
 %%%%
