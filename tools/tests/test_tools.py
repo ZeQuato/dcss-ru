@@ -312,7 +312,17 @@ class Upgrade(TmpCase):
 class Prepare(TmpCase):
     def setUp(self):
         super().setUp()
-        fake_tree(self.tmp / "up", 'mpr("Hi there.");')
+        src = fake_tree(self.tmp / "up", 'mpr("Hi there.");')
+        # Минимальные исходные описания для точечных замен из настоящего каталога.
+        target = src / "dat" / "descript" / "ru"
+        target.mkdir(parents=True)
+        table = ROOT / "translations" / "ru" / "descript-replace.tsv"
+        if table.exists():
+            for line in table.read_text(encoding="utf-8").splitlines()[1:]:
+                if line and not line.startswith("#"):
+                    name, old, _ = line.split("\t")
+                    with (target / name).open("a", encoding="utf-8") as f:
+                        f.write(old + "\n")
         self.patches = self.tmp / "patches"
         (self.patches / "0.35.0").mkdir(parents=True)
 
