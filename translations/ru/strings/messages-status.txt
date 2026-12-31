@@ -8,3 +8,47 @@ You now have {0:num} gold pieces (gained {1:num}).
 
 Теперь у тебя {0} {0:plur:золотая монета|золотые монеты|золотых монет} (+{1}).
 %%%%
+HP restored.
+
+Здоровье восстановлено.
+%%%%
+Magic restored.
+
+Магия восстановлена.
+%%%%
+You feel poisoned.
+
+Ты чувствуешь отравление.
+%%%%
+You are no longer poisoned.
+
+Отравление прошло.
+%%%%
+You feel better.
+
+Тебе становится лучше.
+%%%%
+You feel much better.
+
+Тебе становится намного лучше.
+%%%%
+You feel stronger.
+
+Ты чувствуешь прилив сил.
+%%%%
+You feel clever.
+
+Ты чувствуешь ясность ума.
+%%%%
+You feel agile.
+
+Ты чувствуешь ловкость.
+%%%%
+You have reached level {0}!
+
+Достигнут уровень {0}!
+%%%%
+Your {0} skill increases to level {1}!
+
+Навык {0:tr} повышен до уровня {1}!
+%%%%

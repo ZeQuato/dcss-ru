@@ -24,6 +24,50 @@ protection
 
 защиты
 %%%%
+electrocution
+
+молнии
+%%%%
+heavy
+
+тяжести
+%%%%
+vampirism
+
+вампиризма
+%%%%
+pain
+
+боли
+%%%%
+holy wrath
+
+святого гнева
+%%%%
+antimagic
+
+антимагии
+%%%%
+distortion
+
+искажения
+%%%%
+chaos
+
+хаоса
+%%%%
+spectralizing
+
+призрачности
+%%%%
+penetration
+
+пробивания
+%%%%
+foul flame
+
+скверного пламени
+%%%%
 identify
 
 идентификации
@@ -40,6 +84,70 @@ enchant armour
 
 зачарования брони
 %%%%
+enchant weapon
+
+зачарования оружия
+%%%%
+brand weapon
+
+клеймения оружия
+%%%%
+fear
+
+страха
+%%%%
+fog
+
+тумана
+%%%%
+noise
+
+шума
+%%%%
+magic mapping
+
+магической карты
+%%%%
+acquirement
+
+обретения
+%%%%
+amnesia
+
+амнезии
+%%%%
+silence
+
+тишины
+%%%%
+summoning
+
+призыва
+%%%%
+torment
+
+мучений
+%%%%
+immolation
+
+жертвенного огня
+%%%%
+vulnerability
+
+уязвимости
+%%%%
+poison
+
+яда
+%%%%
+butterflies
+
+бабочек
+%%%%
+revelation
+
+откровения
+%%%%
 curing
 
 лечения
@@ -52,7 +160,239 @@ might
 
 мощи
 %%%%
+haste
+
+ускорения
+%%%%
+brilliance
+
+озарения
+%%%%
+berserk rage
+
+ярости берсерка
+%%%%
+invisibility
+
+невидимости
+%%%%
+magic
+
+магии
+%%%%
+resistance
+
+сопротивления
+%%%%
+mutation
+
+мутации
+%%%%
+cancellation
+
+отмены
+%%%%
+ambrosia
+
+амброзии
+%%%%
+enlightenment
+
+просветления
+%%%%
+experience
+
+опыта
+%%%%
+lignification
+
+одревеснения
+%%%%
+attraction
+
+притяжения
+%%%%
+moonshine
+
+самогона
+%%%%
 flame
 
 огня
+%%%%
+iceblast
+
+ледяного взрыва
+%%%%
+acid
+
+кислоты
+%%%%
+mindburst
+
+разрыва разума
+%%%%
+polymorph
+
+полиморфа
+%%%%
+charming
+
+очарования
+%%%%
+paralysis
+
+паралича
+%%%%
+digging
+
+копания
+%%%%
+quicksilver
+
+ртути
+%%%%
+roots
+
+корней
+%%%%
+warping
+
+искривления
+%%%%
+light
+
+света
+%%%%
+evasion
+
+уклонения
+%%%%
+strength
+
+силы
+%%%%
+intelligence
+
+интеллекта
+%%%%
+dexterity
+
+ловкости
+%%%%
+slaying
+
+убийства
+%%%%
+wizardry
+
+колдовства
+%%%%
+magical power
+
+магической силы
+%%%%
+see invisible
+
+зрения невидимого
+%%%%
+flight
+
+полёта
+%%%%
+poison resistance
+
+стойкости к яду
+%%%%
+positive energy
+
+положительной энергии
+%%%%
+willpower
+
+силы воли
+%%%%
+fire
+
+огня
+%%%%
+ice
+
+льда
+%%%%
+protection from fire
+
+защиты от огня
+%%%%
+protection from cold
+
+защиты от холода
+%%%%
+resist corrosion
+
+стойкости к коррозии
+%%%%
+stealth
+
+скрытности
+%%%%
+regeneration
+
+регенерации
+%%%%
+reflection
+
+отражения
+%%%%
+faith
+
+веры
+%%%%
+guardian spirit
+
+духа-хранителя
+%%%%
+magic regeneration
+
+регенерации магии
+%%%%
+the acrobat
+
+акробата
+%%%%
+wildshape
+
+дикого облика
+%%%%
+dissipation
+
+рассеивания
+%%%%
+chemistry
+
+химии
+%%%%
+cold resistance
+
+стойкости к холоду
+%%%%
+fire resistance
+
+стойкости к огню
+%%%%
+running
+
+бега
+%%%%
+rampaging
+
+натиска
+%%%%
+archery
+
+стрельбы
+%%%%
+shadows
+
+теней
 %%%%

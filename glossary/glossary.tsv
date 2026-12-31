@@ -6,3 +6,102 @@ slime creature	слизень	монстр	род мужской
 scroll of identify	свиток идентификации	предмет	
 Health	Жизнь	панель статуса	не шире 6 знаков
 Magic	Магия	панель статуса	не шире 5 знаков
+HP	ОЗ	панель статуса	очки здоровья, 2 знака
+MP	ОМ	панель статуса	очки магии, 2 знака
+AC	КБ	панель статуса	класс брони (как в descript/ru/skills.txt); вариант: оставить AC
+EV	Ук	панель статуса	уклонение; вариант: оставить EV
+SH	Щт	панель статуса	щит; вариант: оставить SH
+Str	Сил	панель статуса	сила; вариант: оставить Str
+Int	Инт	панель статуса	интеллект; вариант: оставить Int
+Dex	Лов	панель статуса	ловкость; вариант: оставить Dex
+XL	УР	панель статуса	уровень опыта
+Next	След	панель статуса	до следующего уровня
+Place	Место	панель статуса	
+Noise	Шум	панель статуса	
+Time	Время	панель статуса	
+Turn	Ход	панель статуса	
+Gold	Злт	панель статуса	
+Nothing quivered	Колчан пуст	панель статуса	
+Barachi	Барахим	вид	как в upstream ru
+Coglin	Коглин	вид	как в upstream ru
+Deep Elf	Глубинный эльф	вид	
+Demigod	Полубог	вид	как в upstream ru
+Demonspawn	Отродье демона	вид	в upstream Демоническое Отродье, сокращено для меню
+Djinni	Джинн	вид	как в upstream ru
+Draconian	Драконианец	вид	как в upstream ru
+Felid	Кошка	вид	как в upstream ru
+Formicid	Формицид	вид	как в upstream ru
+Gale Centaur	Штормовой кентавр	вид	как в upstream ru
+Gargoyle	Горгулья	вид	как в upstream ru
+Gnoll	Гнолл	вид	как в upstream ru
+Human	Человек	вид	как в upstream ru
+Merfolk	Мерфолк	вид	как в upstream ru
+Minotaur	Минотавр	вид	как в upstream ru
+Mountain Dwarf	Горный дварф	вид	как в upstream ru
+Mummy	Мумия	вид	как в upstream ru
+Naga	Нага	вид	как в upstream ru
+Octopode	Осьминог	вид	вариант: Октопод
+Oni	Они	вид	несклоняемое
+Poltergeist	Полтергейст	вид	
+Revenant	Ревант	вид	как в upstream ru
+Spriggan	Спригган	вид	как в upstream ru
+Tengu	Тэнгу	вид	несклоняемое
+Troll	Тролль	вид	как в upstream ru
+Vine Stalker	Лозовый сталкер	вид	в upstream Виноградный Сталкер
+Fighter	Боец	класс	как в upstream ru
+Gladiator	Гладиатор	класс	как в upstream ru
+Monk	Монах	класс	как в upstream ru
+Hunter	Охотник	класс	как в upstream ru
+Brigand	Разбойник	класс	как в upstream ru
+Berserker	Берсерк	класс	как в upstream ru
+Cinder Acolyte	Служитель пепла	класс	как в upstream ru
+Chaos Knight	Рыцарь хаоса	класс	как в upstream ru
+Artificer	Ремесленник	класс	как в upstream ru
+Wanderer	Странник	класс	как в upstream ru
+Delver	Диггер	класс	как в upstream ru; вариант: Копатель
+Shapeshifter	Перевёртыш	класс	как в upstream ru
+Warper	Сновальщик	класс	как в upstream ru; вариант: Искажатель
+Hexslinger	Наговорщик	класс	как в upstream ru
+Enchanter	Чародей	класс	как в upstream ru
+Reaver	Налётчик	класс	как в upstream ru
+Hedge Wizard	Волшебник	класс	как в upstream ru
+Conjurer	Колдун	класс	как в upstream ru
+Summoner	Призыватель	класс	как в upstream ru
+Necromancer	Некромант	класс	как в upstream ru
+Forgewright	Созидатель	класс	как в upstream ru
+Alchemist	Алхимик	класс	как в upstream ru
+Dungeon	Подземелье	ветка	как в upstream ru
+Lair	Логово	ветка	Логово зверей
+Orcish Mines	Копи орков	ветка	
+Elven Halls	Залы эльфов	ветка	
+Swamp	Болото	ветка	
+Snake Pit	Змеиная яма	ветка	
+Shoals	Отмели	ветка	
+Spider Nest	Паучье гнездо	ветка	
+Slime Pits	Ямы слизи	ветка	
+Vaults	Хранилища	ветка	как в upstream ru
+Crypt	Склеп	ветка	
+Tomb	Гробница	ветка	
+Depths	Глубины	ветка	как в upstream ru
+Realm of Zot	Зот	ветка	
+Abyss	Бездна	ветка	как в upstream ru
+Pandemonium	Пандемоний	ветка	
+Ecumenical Temple	Храм	ветка	
+Fighting	Бой	навык	как в upstream ru
+Dodging	Уклонение	навык	как в upstream ru
+Stealth	Скрытность	навык	как в upstream ru
+Spellcasting	Чародейство	навык	не шире 15 знаков
+Conjurations	Колдовство	навык	как в upstream ru
+Hexes	Наговоры	навык	как в upstream ru
+Invocations	Воззвание	навык	как в upstream ru
+Evocations	Магия вещей	навык	сокращено для колонки 15 знаков
+Translocations	Пространство	навык	сокращено для колонки 15 знаков
+wand	жезл	предмет	в upstream также палочка; выбран жезл
+talisman	талисман	предмет	
+scroll	свиток	предмет	
+potion	зелье	предмет	
+ring	кольцо	предмет	
+amulet	амулет	предмет	
+buckler	баклер	броня	
+kite shield	каплевидный щит	броня	
+tower shield	башенный щит	броня	

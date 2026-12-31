@@ -40,3 +40,55 @@ As you open the door, it creaks loudly!
 
 Дверь открывается с громким скрипом!
 %%%%
+You now have {0} gold pieces.
+
+Теперь у тебя {0} {0:plur:золотая монета|золотые монеты|золотых монет}.
+%%%%
+You drop {0}.
+
+Ты выбрасываешь {0:acc}.
+%%%%
+You throw {0}.
+
+Ты метаешь {0:acc}.
+%%%%
+You quaff {0}.
+
+Ты пьёшь {0:acc}.
+%%%%
+You read {0}.
+
+Ты читаешь {0:acc}.
+%%%%
+You put on {0}.
+
+Ты надеваешь {0:acc}.
+%%%%
+You remove {0}.
+
+Ты снимаешь {0:acc}.
+%%%%
+You take off {0}.
+
+Ты снимаешь {0:acc}.
+%%%%
+You unwield {0}.
+
+Ты убираешь {0:acc}.
+%%%%
+Nothing to pick up.
+
+Здесь нечего подобрать.
+%%%%
+You see here {0} corpse.
+
+Здесь лежит труп {0:gen}.
+%%%%
+You pick up a parchment of {0} and begin reading...
+
+Ты подбираешь пергамент ({0}) и начинаешь читать...
+%%%%
+You add the spell {0} to your library.
+
+Заклинание {0} добавлено в твою библиотеку.
+%%%%

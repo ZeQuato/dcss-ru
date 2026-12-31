@@ -9,22 +9,139 @@ adj	elven	эльфийский:a
 adj	dwarven	дворфский:a	
 adj	cursed	проклятый:a	
 adj	unidentified	неопознанный:a	
+adj	poisoned	отравленный:a	снаряд
+adj	curare-tipped	отравленный:a	снаряд
+adj	silver	серебряный:a	
+adj	golden	золотой:a	
+adj	runed	рунический:a	
+adj	glowing	сияющий:a	непознанный предмет
+adj	sparkling	искристый:a	зелье
+adj	murky	мутный:a	зелье
+adj	bubbling	пенистый:a	зелье
+adj	fuming	дымный:a	зелье
+adj	fizzy	шипучий:a	зелье
+adj	viscous	вязкий:a	зелье
+adj	lumpy	комковатый:a	зелье
+adj	smoky	дымчатый:a	зелье
+adj	clear	прозрачный:a	зелье
+adj	shiny	блестящий:a	
+adj	dyed	крашеный:a	
+adj	embroidered	вышитый:a	
+adj	faded	выцветший:a	
+adj	green	зелёный:a	зелье
+adj	red	красный:a	зелье
+adj	blue	синий:a	зелье
+adj	orange	оранжевый:a	зелье
+adj	yellow	жёлтый:a	зелье
+adj	purple	фиолетовый:a	зелье
+adj	pink	розовый:a	зелье
+adj	white	белый:a	зелье
+adj	black	чёрный:a	зелье
+adj	brown	коричневый:a	зелье
+adj	cyan	голубой:a	зелье
+adj	ruby	рубиновый:a	
+adj	emerald	изумрудный:a	
+adj	helpless	беспомощный:a	
 suffix	flaming	пламени	бренд
 suffix	freezing	мороза	бренд
 suffix	draining	иссушения	бренд
 suffix	venom	яда	бренд
 suffix	speed	скорости	бренд
 suffix	protection	защиты	бренд, кольцо
+suffix	electrocution	молнии	бренд
+suffix	heavy	тяжести	бренд
+suffix	vampirism	вампиризма	бренд
+suffix	pain	боли	бренд
+suffix	holy wrath	святого гнева	бренд
+suffix	antimagic	антимагии	бренд
+suffix	distortion	искажения	бренд
+suffix	chaos	хаоса	бренд
+suffix	spectralizing	призрачности	бренд
+suffix	penetration	пробивания	бренд
+suffix	foul flame	скверного пламени	бренд
 suffix	identify	идентификации	свиток
 suffix	teleportation	телепортации	свиток
 suffix	blinking	мерцания	свиток
 suffix	enchant armour	зачарования брони	свиток
+suffix	enchant weapon	зачарования оружия	свиток
+suffix	brand weapon	клеймения оружия	свиток
+suffix	fear	страха	свиток
+suffix	fog	тумана	свиток
+suffix	noise	шума	свиток
+suffix	magic mapping	магической карты	свиток
+suffix	acquirement	обретения	свиток
+suffix	amnesia	амнезии	свиток
+suffix	silence	тишины	свиток
+suffix	summoning	призыва	свиток
+suffix	torment	мучений	свиток
+suffix	immolation	жертвенного огня	свиток
+suffix	vulnerability	уязвимости	свиток
+suffix	poison	яда	свиток
+suffix	butterflies	бабочек	свиток
+suffix	revelation	откровения	свиток
 suffix	curing	лечения	зелье
 suffix	heal wounds	исцеления ран	зелье
 suffix	might	мощи	зелье
+suffix	haste	ускорения	зелье
+suffix	brilliance	озарения	зелье
+suffix	berserk rage	ярости берсерка	зелье
+suffix	invisibility	невидимости	зелье
+suffix	magic	магии	зелье
+suffix	resistance	сопротивления	зелье
+suffix	mutation	мутации	зелье
+suffix	cancellation	отмены	зелье
+suffix	ambrosia	амброзии	зелье
+suffix	enlightenment	просветления	зелье
+suffix	experience	опыта	зелье
+suffix	lignification	одревеснения	зелье
+suffix	attraction	притяжения	зелье
+suffix	moonshine	самогона	зелье
 suffix	flame	огня	жезл
+suffix	iceblast	ледяного взрыва	жезл
+suffix	acid	кислоты	жезл
+suffix	mindburst	разрыва разума	жезл
+suffix	polymorph	полиморфа	жезл
+suffix	charming	очарования	жезл
+suffix	paralysis	паралича	жезл
+suffix	digging	копания	жезл
+suffix	quicksilver	ртути	жезл
+suffix	roots	корней	жезл
+suffix	warping	искривления	жезл
+suffix	light	света	жезл
+suffix	evasion	уклонения	кольцо
+suffix	strength	силы	кольцо
+suffix	intelligence	интеллекта	кольцо
+suffix	dexterity	ловкости	кольцо
+suffix	slaying	убийства	кольцо
+suffix	wizardry	колдовства	кольцо
+suffix	magical power	магической силы	кольцо
+suffix	see invisible	зрения невидимого	кольцо
+suffix	flight	полёта	кольцо
+suffix	poison resistance	стойкости к яду	кольцо
+suffix	positive energy	положительной энергии	кольцо
+suffix	willpower	силы воли	кольцо
+suffix	fire	огня	кольцо
+suffix	ice	льда	кольцо
+suffix	protection from fire	защиты от огня	кольцо
+suffix	protection from cold	защиты от холода	кольцо
+suffix	resist corrosion	стойкости к коррозии	кольцо
+suffix	stealth	скрытности	кольцо
+suffix	regeneration	регенерации	амулет
+suffix	reflection	отражения	амулет
+suffix	faith	веры	амулет
+suffix	guardian spirit	духа-хранителя	амулет
+suffix	magic regeneration	регенерации магии	амулет
+suffix	the acrobat	акробата	амулет
+suffix	wildshape	дикого облика	амулет
+suffix	dissipation	рассеивания	амулет
+suffix	chemistry	химии	амулет
+suffix	cold resistance	стойкости к холоду	броня
+suffix	fire resistance	стойкости к огню	броня
+suffix	running	бега	броня
+suffix	rampaging	натиска	броня
+suffix	archery	стрельбы	броня
+suffix	shadows	теней	броня
 note	(worn)	(надето)	
 note	(weapon)	(в руке)	
 note	(in hand)	(в руке)	
 note	(quivered)	(наготове)	
-adj	green	зелёный:a	зелье без названия

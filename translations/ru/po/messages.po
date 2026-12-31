@@ -263,3 +263,395 @@ msgstr "Неизвестная команда."
 msgctxt "messages/system"
 msgid "Save game and exit?"
 msgstr "Сохранить игру и выйти?"
+
+msgctxt "messages/combat"
+msgid "You hit {0} but do no damage."
+msgstr "Ты бьёшь {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "You headbutt {0} but do no damage."
+msgstr "Ты бодаешь {0:acc}, но не наносишь урона."
+
+msgctxt "messages/combat"
+msgid "{0} hits you but does no damage."
+msgstr "{0:nom} {0:verb:бьёт|бьют} тебя, но не наносит урона."
+
+msgctxt "messages/combat"
+msgid "{0} hits you with {1}."
+msgstr "{0:nom} {0:verb:бьёт|бьют} тебя ({1:ins})."
+
+msgctxt "messages/combat"
+msgid "{0} hits you with {1} but does no damage."
+msgstr "{0:nom} {0:verb:бьёт|бьют} тебя ({1:ins}), но не наносит урона."
+
+msgctxt "messages/combat"
+msgid "{0} misses you with {1}."
+msgstr "{0:nom} {0:verb:промахивается|промахиваются} по тебе ({1:ins})."
+
+msgctxt "messages/combat"
+msgid "{0} completely misses you."
+msgstr "{0:nom} совсем {0:verb:промахивается|промахиваются} по тебе."
+
+msgctxt "messages/combat"
+msgid "You completely miss {0}."
+msgstr "Ты совсем промахиваешься по {0:dat}."
+
+msgctxt "messages/combat"
+msgid "You impale {0}."
+msgstr "Ты пронзаешь {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You stab {0}."
+msgstr "Ты наносишь удар в уязвимое место {0:gen}."
+
+msgctxt "messages/combat"
+msgid "You pierce {0}."
+msgstr "Ты прокалываешь {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You poke {0}."
+msgstr "Ты тычешь {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You slice {0}."
+msgstr "Ты режешь {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You cleave {0}."
+msgstr "Ты рассекаешь {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You crush {0}."
+msgstr "Ты сокрушаешь {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You bash {0}."
+msgstr "Ты оглушаешь ударом {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You bludgeon {0}."
+msgstr "Ты дубасишь {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You maul {0}."
+msgstr "Ты терзаешь {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You claw {0}."
+msgstr "Ты царапаешь когтями {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You whip {0}."
+msgstr "Ты хлещешь {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You bite {0}."
+msgstr "Ты кусаешь {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You smite {0}."
+msgstr "Ты поражаешь {0:acc}."
+
+msgctxt "messages/combat"
+msgid "You shoot {0}."
+msgstr "Ты стреляешь в {0:acc}."
+
+msgctxt "messages/combat"
+msgid "{0} claws you."
+msgstr "{0:nom} {0:verb:царапает|царапают} тебя."
+
+msgctxt "messages/combat"
+msgid "{0} claws you but does no damage."
+msgstr "{0:nom} {0:verb:царапает|царапают} тебя, но не наносит урона."
+
+msgctxt "messages/combat"
+msgid "{0} stings you."
+msgstr "{0:nom} {0:verb:жалит|жалят} тебя."
+
+msgctxt "messages/combat"
+msgid "{0} stings you but does no damage."
+msgstr "{0:nom} {0:verb:жалит|жалят} тебя, но не наносит урона."
+
+msgctxt "messages/combat"
+msgid "{0} kicks you."
+msgstr "{0:nom} {0:verb:пинает|пинают} тебя."
+
+msgctxt "messages/combat"
+msgid "{0} punches you."
+msgstr "{0:nom} {0:verb:бьёт|бьют} тебя кулаком."
+
+msgctxt "messages/combat"
+msgid "{0} constricts you!"
+msgstr "{0:nom} {0:verb:обвивает|обвивают} тебя!"
+
+msgctxt "messages/combat"
+msgid "The helpless {0} fails to defend itself."
+msgstr "Беспомощный противник ({0:nom}) не может защититься."
+
+msgctxt "messages/combat"
+msgid "You encounter {0}. It is wielding {1}."
+msgstr "Тебе встречается {0:nom}. В руках: {1:nom}."
+
+msgctxt "messages/combat"
+msgid "There are monsters nearby!"
+msgstr "Рядом монстры!"
+
+msgctxt "messages/combat"
+msgid "{0} wakes up."
+msgstr "{0:nom} {0:verb:просыпается|просыпаются}."
+
+msgctxt "messages/combat"
+msgid "{0} falls asleep."
+msgstr "{0:nom} {0:verb:засыпает|засыпают}."
+
+msgctxt "messages/combat"
+msgid "{0} flees!"
+msgstr "{0:nom} {0:verb:бежит|бегут}!"
+
+msgctxt "messages/combat"
+msgid "{0} turns to fight!"
+msgstr "{0:nom} {0:verb:разворачивается|разворачиваются} для боя!"
+
+msgctxt "messages/combat"
+msgid "{0} is lightly wounded."
+msgstr "{0:nom} слегка {0:adj:ранен|ранена|ранено|ранены}."
+
+msgctxt "messages/combat"
+msgid "{0} is moderately wounded."
+msgstr "{0:nom} умеренно {0:adj:ранен|ранена|ранено|ранены}."
+
+msgctxt "messages/combat"
+msgid "{0} is severely wounded."
+msgstr "{0:nom} серьёзно {0:adj:ранен|ранена|ранено|ранены}."
+
+msgctxt "messages/combat"
+msgid "{0} is almost dead."
+msgstr "{0:nom} почти при смерти."
+
+msgctxt "messages/combat"
+msgid "You dodge {0}'s attack."
+msgstr "Ты уклоняешься от атаки {0:gen}."
+
+msgctxt "messages/combat"
+msgid "You cannot see any targets!"
+msgstr "Целей не видно!"
+
+msgctxt "messages/combat"
+msgid "You hear a shout!"
+msgstr "Слышен крик!"
+
+msgctxt "messages/combat"
+msgid "You hear an angry hiss."
+msgstr "Слышно злобное шипение."
+
+msgctxt "messages/combat"
+msgid "You hear a roar!"
+msgstr "Слышен рёв!"
+
+msgctxt "messages/combat"
+msgid "You hear a distant roar!"
+msgstr "Вдалеке слышен рёв!"
+
+msgctxt "messages/items"
+msgid "You now have {0} gold pieces."
+msgstr "Теперь у тебя {0} {0:plur:золотая монета|золотые монеты|золотых монет}."
+
+msgctxt "messages/items"
+msgid "You drop {0}."
+msgstr "Ты выбрасываешь {0:acc}."
+
+msgctxt "messages/items"
+msgid "You throw {0}."
+msgstr "Ты метаешь {0:acc}."
+
+msgctxt "messages/items"
+msgid "You quaff {0}."
+msgstr "Ты пьёшь {0:acc}."
+
+msgctxt "messages/items"
+msgid "You read {0}."
+msgstr "Ты читаешь {0:acc}."
+
+msgctxt "messages/items"
+msgid "You put on {0}."
+msgstr "Ты надеваешь {0:acc}."
+
+msgctxt "messages/items"
+msgid "You remove {0}."
+msgstr "Ты снимаешь {0:acc}."
+
+msgctxt "messages/items"
+msgid "You take off {0}."
+msgstr "Ты снимаешь {0:acc}."
+
+msgctxt "messages/items"
+msgid "You unwield {0}."
+msgstr "Ты убираешь {0:acc}."
+
+msgctxt "messages/items"
+msgid "Nothing to pick up."
+msgstr "Здесь нечего подобрать."
+
+msgctxt "messages/items"
+msgid "You see here {0} corpse."
+msgstr "Здесь лежит труп {0:gen}."
+
+msgctxt "messages/items"
+msgid "You pick up a parchment of {0} and begin reading..."
+msgstr "Ты подбираешь пергамент ({0}) и начинаешь читать..."
+
+msgctxt "messages/items"
+msgid "You add the spell {0} to your library."
+msgstr "Заклинание {0} добавлено в твою библиотеку."
+
+msgctxt "messages/status"
+msgid "HP restored."
+msgstr "Здоровье восстановлено."
+
+msgctxt "messages/status"
+msgid "Magic restored."
+msgstr "Магия восстановлена."
+
+msgctxt "messages/status"
+msgid "You feel poisoned."
+msgstr "Ты чувствуешь отравление."
+
+msgctxt "messages/status"
+msgid "You are no longer poisoned."
+msgstr "Отравление прошло."
+
+msgctxt "messages/status"
+msgid "You feel better."
+msgstr "Тебе становится лучше."
+
+msgctxt "messages/status"
+msgid "You feel much better."
+msgstr "Тебе становится намного лучше."
+
+msgctxt "messages/status"
+msgid "You feel stronger."
+msgstr "Ты чувствуешь прилив сил."
+
+msgctxt "messages/status"
+msgid "You feel clever."
+msgstr "Ты чувствуешь ясность ума."
+
+msgctxt "messages/status"
+msgid "You feel agile."
+msgstr "Ты чувствуешь ловкость."
+
+msgctxt "messages/status"
+msgid "You have reached level {0}!"
+msgstr "Достигнут уровень {0}!"
+
+msgctxt "messages/status"
+msgid "Your {0} skill increases to level {1}!"
+msgstr "Навык {0:tr} повышен до уровня {1}!"
+
+msgctxt "messages/system"
+msgid "Welcome, {0}."
+msgstr "Добро пожаловать, {0}."
+
+msgctxt "messages/system"
+msgid "Game seed: {0} (custom seed)"
+msgstr "Сид игры: {0} (заданный)"
+
+msgctxt "messages/system"
+msgid "Press <white>?<lightgrey> for a list of commands and other information."
+msgstr "Нажми <white>?<lightgrey> для списка команд и справки."
+
+msgctxt "messages/system"
+msgid "You open the door."
+msgstr "Ты открываешь дверь."
+
+msgctxt "messages/system"
+msgid "You close the door."
+msgstr "Ты закрываешь дверь."
+
+msgctxt "messages/system"
+msgid "You open the gate."
+msgstr "Ты открываешь ворота."
+
+msgctxt "messages/system"
+msgid "You close the gate."
+msgstr "Ты закрываешь ворота."
+
+msgctxt "messages/system"
+msgid "There is an open gate here."
+msgstr "Здесь открытые ворота."
+
+msgctxt "messages/system"
+msgid "There is a closed door here."
+msgstr "Здесь закрытая дверь."
+
+msgctxt "messages/system"
+msgid "Found a stone staircase leading down."
+msgstr "Найдена каменная лестница вниз."
+
+msgctxt "messages/system"
+msgid "Found a stone staircase leading up."
+msgstr "Найдена каменная лестница вверх."
+
+msgctxt "messages/system"
+msgid "There is a stone staircase leading down here."
+msgstr "Здесь каменная лестница вниз."
+
+msgctxt "messages/system"
+msgid "There is a stone staircase leading up here."
+msgstr "Здесь каменная лестница вверх."
+
+msgctxt "messages/system"
+msgid "There is a stone staircase leading out of the dungeon here."
+msgstr "Здесь лестница, ведущая из подземелья."
+
+msgctxt "messages/system"
+msgid "You climb downwards."
+msgstr "Ты спускаешься вниз."
+
+msgctxt "messages/system"
+msgid "You climb upwards."
+msgstr "Ты поднимаешься вверх."
+
+msgctxt "messages/system"
+msgid "You fall into a shaft!"
+msgstr "Ты проваливаешься в шахту!"
+
+msgctxt "messages/system"
+msgid "Done exploring."
+msgstr "Уровень исследован."
+
+msgctxt "messages/system"
+msgid "Partly explored, can't reach some places."
+msgstr "Исследовано частично, до некоторых мест не добраться."
+
+msgctxt "messages/system"
+msgid "Sorry, you're not good enough to have a special ability."
+msgstr "Пока у тебя нет особых способностей."
+
+msgctxt "messages/system"
+msgid "Okay, then."
+msgstr "Хорошо."
+
+msgctxt "messages/system"
+msgid "Cancelled."
+msgstr "Отменено."
+
+msgctxt "messages/system"
+msgid "That's a wall."
+msgstr "Это стена."
+
+msgctxt "messages/system"
+msgid "You cannot move there."
+msgstr "Туда нельзя пройти."
+
+msgctxt "messages/system"
+msgid "There is an entrance to {0} here."
+msgstr "Здесь вход: {0}."
+
+msgctxt "messages/combat"
+msgid "Your headbutt misses {0}."
+msgstr "Твой удар головой проходит мимо {0:gen}."
+
+msgctxt "messages/combat"
+msgid "Your headbutt hits {0}."
+msgstr "Твой удар головой попадает по {0:dat}."

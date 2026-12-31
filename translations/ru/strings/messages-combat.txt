@@ -116,3 +116,199 @@ No target in view!
 
 Целей не видно!
 %%%%
+You hit {0} but do no damage.
+
+Ты бьёшь {0:acc}, но не наносишь урона.
+%%%%
+You headbutt {0} but do no damage.
+
+Ты бодаешь {0:acc}, но не наносишь урона.
+%%%%
+{0} hits you but does no damage.
+
+{0:nom} {0:verb:бьёт|бьют} тебя, но не наносит урона.
+%%%%
+{0} hits you with {1}.
+
+{0:nom} {0:verb:бьёт|бьют} тебя ({1:ins}).
+%%%%
+{0} hits you with {1} but does no damage.
+
+{0:nom} {0:verb:бьёт|бьют} тебя ({1:ins}), но не наносит урона.
+%%%%
+{0} misses you with {1}.
+
+{0:nom} {0:verb:промахивается|промахиваются} по тебе ({1:ins}).
+%%%%
+{0} completely misses you.
+
+{0:nom} совсем {0:verb:промахивается|промахиваются} по тебе.
+%%%%
+You completely miss {0}.
+
+Ты совсем промахиваешься по {0:dat}.
+%%%%
+You impale {0}.
+
+Ты пронзаешь {0:acc}.
+%%%%
+You stab {0}.
+
+Ты наносишь удар в уязвимое место {0:gen}.
+%%%%
+You pierce {0}.
+
+Ты прокалываешь {0:acc}.
+%%%%
+You poke {0}.
+
+Ты тычешь {0:acc}.
+%%%%
+You slice {0}.
+
+Ты режешь {0:acc}.
+%%%%
+You cleave {0}.
+
+Ты рассекаешь {0:acc}.
+%%%%
+You crush {0}.
+
+Ты сокрушаешь {0:acc}.
+%%%%
+You bash {0}.
+
+Ты оглушаешь ударом {0:acc}.
+%%%%
+You bludgeon {0}.
+
+Ты дубасишь {0:acc}.
+%%%%
+You maul {0}.
+
+Ты терзаешь {0:acc}.
+%%%%
+You claw {0}.
+
+Ты царапаешь когтями {0:acc}.
+%%%%
+You whip {0}.
+
+Ты хлещешь {0:acc}.
+%%%%
+You bite {0}.
+
+Ты кусаешь {0:acc}.
+%%%%
+You smite {0}.
+
+Ты поражаешь {0:acc}.
+%%%%
+You shoot {0}.
+
+Ты стреляешь в {0:acc}.
+%%%%
+{0} claws you.
+
+{0:nom} {0:verb:царапает|царапают} тебя.
+%%%%
+{0} claws you but does no damage.
+
+{0:nom} {0:verb:царапает|царапают} тебя, но не наносит урона.
+%%%%
+{0} stings you.
+
+{0:nom} {0:verb:жалит|жалят} тебя.
+%%%%
+{0} stings you but does no damage.
+
+{0:nom} {0:verb:жалит|жалят} тебя, но не наносит урона.
+%%%%
+{0} kicks you.
+
+{0:nom} {0:verb:пинает|пинают} тебя.
+%%%%
+{0} punches you.
+
+{0:nom} {0:verb:бьёт|бьют} тебя кулаком.
+%%%%
+{0} constricts you!
+
+{0:nom} {0:verb:обвивает|обвивают} тебя!
+%%%%
+The helpless {0} fails to defend itself.
+
+Беспомощный противник ({0:nom}) не может защититься.
+%%%%
+You encounter {0}. It is wielding {1}.
+
+Тебе встречается {0:nom}. В руках: {1:nom}.
+%%%%
+There are monsters nearby!
+
+Рядом монстры!
+%%%%
+{0} wakes up.
+
+{0:nom} {0:verb:просыпается|просыпаются}.
+%%%%
+{0} falls asleep.
+
+{0:nom} {0:verb:засыпает|засыпают}.
+%%%%
+{0} flees!
+
+{0:nom} {0:verb:бежит|бегут}!
+%%%%
+{0} turns to fight!
+
+{0:nom} {0:verb:разворачивается|разворачиваются} для боя!
+%%%%
+{0} is lightly wounded.
+
+{0:nom} слегка {0:adj:ранен|ранена|ранено|ранены}.
+%%%%
+{0} is moderately wounded.
+
+{0:nom} умеренно {0:adj:ранен|ранена|ранено|ранены}.
+%%%%
+{0} is severely wounded.
+
+{0:nom} серьёзно {0:adj:ранен|ранена|ранено|ранены}.
+%%%%
+{0} is almost dead.
+
+{0:nom} почти при смерти.
+%%%%
+You dodge {0}'s attack.
+
+Ты уклоняешься от атаки {0:gen}.
+%%%%
+You cannot see any targets!
+
+Целей не видно!
+%%%%
+You hear a shout!
+
+Слышен крик!
+%%%%
+You hear an angry hiss.
+
+Слышно злобное шипение.
+%%%%
+You hear a roar!
+
+Слышен рёв!
+%%%%
+You hear a distant roar!
+
+Вдалеке слышен рёв!
+%%%%
+Your headbutt misses {0}.
+
+Твой удар головой проходит мимо {0:gen}.
+%%%%
+Your headbutt hits {0}.
+
+Твой удар головой попадает по {0:dat}.
+%%%%

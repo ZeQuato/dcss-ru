@@ -20,3 +20,103 @@ Save game and exit?
 
 Сохранить игру и выйти?
 %%%%
+Welcome, {0}.
+
+Добро пожаловать, {0}.
+%%%%
+Game seed: {0} (custom seed)
+
+Сид игры: {0} (заданный)
+%%%%
+Press <white>?<lightgrey> for a list of commands and other information.
+
+Нажми <white>?<lightgrey> для списка команд и справки.
+%%%%
+You open the door.
+
+Ты открываешь дверь.
+%%%%
+You close the door.
+
+Ты закрываешь дверь.
+%%%%
+You open the gate.
+
+Ты открываешь ворота.
+%%%%
+You close the gate.
+
+Ты закрываешь ворота.
+%%%%
+There is an open gate here.
+
+Здесь открытые ворота.
+%%%%
+There is a closed door here.
+
+Здесь закрытая дверь.
+%%%%
+Found a stone staircase leading down.
+
+Найдена каменная лестница вниз.
+%%%%
+Found a stone staircase leading up.
+
+Найдена каменная лестница вверх.
+%%%%
+There is a stone staircase leading down here.
+
+Здесь каменная лестница вниз.
+%%%%
+There is a stone staircase leading up here.
+
+Здесь каменная лестница вверх.
+%%%%
+There is a stone staircase leading out of the dungeon here.
+
+Здесь лестница, ведущая из подземелья.
+%%%%
+You climb downwards.
+
+Ты спускаешься вниз.
+%%%%
+You climb upwards.
+
+Ты поднимаешься вверх.
+%%%%
+You fall into a shaft!
+
+Ты проваливаешься в шахту!
+%%%%
+Done exploring.
+
+Уровень исследован.
+%%%%
+Partly explored, can't reach some places.
+
+Исследовано частично, до некоторых мест не добраться.
+%%%%
+Sorry, you're not good enough to have a special ability.
+
+Пока у тебя нет особых способностей.
+%%%%
+Okay, then.
+
+Хорошо.
+%%%%
+Cancelled.
+
+Отменено.
+%%%%
+That's a wall.
+
+Это стена.
+%%%%
+You cannot move there.
+
+Туда нельзя пройти.
+%%%%
+There is an entrance to {0} here.
+
+Здесь вход: {0}.
+%%%%
