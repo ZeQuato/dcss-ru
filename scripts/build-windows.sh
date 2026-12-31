@@ -5,7 +5,9 @@
 source "$(dirname "$0")/common.sh"
 
 mode="${1:-}"
-case "$mode" in tiles) flags="TILES=y" ;; console) flags="" ;;
+case "$mode" in
+    tiles) flags="TILES=y PROPORTIONAL_FONT=DejaVuSans.ttf MONOSPACED_FONT=DejaVuSansMono.ttf" ;;
+    console) flags="" ;;
     *) die "использование: build-windows.sh <tiles|console> [tree]" ;; esac
 tree="${2:-$ROOT/dist/tree-windows-$mode}"
 [ -d "$tree" ] || bash "$ROOT/scripts/prepare.sh" "$tree"

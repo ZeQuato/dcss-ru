@@ -53,3 +53,47 @@ func TestOSRunnerCapturesEarlyCrash(t *testing.T) {
 		t.Fatalf("expected launch.log to contain stderr, err=%v raw=%q", readErr, string(raw))
 	}
 }
+
+func TestSanitizeInitFonts(t *testing.T) {
+	dir := t.TempDir()
+	existingFont := filepath.Join(dir, "Custom.ttf")
+	if err := os.WriteFile(existingFont, []byte("ttf"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	missingFont := filepath.Join(dir, "ru4", "dat", "tiles", "DejaVuSansMono.ttf")
+	rc := filepath.Join(dir, "init.txt")
+	content := strings.Join([]string{
+		"# user config",
+		"autofight_stop = 50",
+		"# dcss-ru fonts",
+		"tile_font_crt_file = " + existingFont,
+		"tile_font_msg_file = " + missingFont,
+		"",
+		"tile_font_stat_file = " + missingFont,
+		"tile_font_lbl_file = " + existingFont,
+		"",
+	}, "\n")
+	if err := os.WriteFile(rc, []byte(content), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if err := sanitizeInitFonts(rc); err != nil {
+		t.Fatal(err)
+	}
+	gotBytes, err := os.ReadFile(rc)
+	if err != nil {
+		t.Fatal(err)
+	}
+	got := string(gotBytes)
+	if strings.Contains(got, "# dcss-ru fonts") {
+		t.Fatalf("expected # dcss-ru fonts block removed, got:\n%s", got)
+	}
+	if strings.Contains(got, missingFont) {
+		t.Fatalf("expected missing font line removed, got:\n%s", got)
+	}
+	if !strings.Contains(got, "autofight_stop = 50") {
+		t.Fatalf("expected user setting preserved, got:\n%s", got)
+	}
+	if !strings.Contains(got, "tile_font_lbl_file = "+existingFont) {
+		t.Fatalf("expected valid custom font preserved, got:\n%s", got)
+	}
+}

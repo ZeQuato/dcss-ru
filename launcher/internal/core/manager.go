@@ -12,6 +12,7 @@ import (
 	"os"
 	"path/filepath"
 	"sort"
+	"strings"
 	"sync"
 )
 
@@ -265,6 +266,7 @@ func (m *Manager) Install(ctx context.Context, r InstallRequest, p Progress) (*B
 	if drop != "" {
 		_ = os.RemoveAll(filepath.Join(dir, drop))
 	}
+	_ = sanitizeInitFonts(filepath.Join(m.store.userDir(r.Upstream), "init.txt"))
 	return b, nil
 }
 
@@ -299,6 +301,8 @@ func (m *Manager) Launch(r LaunchRequest) error {
 		if err := os.WriteFile(rc, []byte(text), 0o644); err != nil {
 			return err
 		}
+	} else {
+		_ = sanitizeInitFonts(rc)
 	}
 	bin := filepath.Join(m.store.slotDir(r.Upstream, r.Mode), sl.Current.ID,
 		filepath.FromSlash(sl.Current.Binary))
@@ -360,4 +364,55 @@ func (m *Manager) Uninstall(upstream string, mode Mode, removeSaves bool) error 
 		return os.RemoveAll(m.store.userDir(upstream))
 	}
 	return nil
+}
+
+// sanitizeInitFonts убирает из init.txt временный блок «# dcss-ru fonts»
+// и битые пути tile_font_*_file (например, на удалённую ревизию ru4),
+// не трогая валидные пользовательские шрифты.
+func sanitizeInitFonts(rcPath string) error {
+	raw, err := os.ReadFile(rcPath)
+	if err != nil {
+		if errors.Is(err, fs.ErrNotExist) {
+			return nil
+		}
+		return err
+	}
+	lines := strings.Split(string(raw), "\n")
+	out := make([]string, 0, len(lines))
+	inBlock := false
+	changed := false
+	for _, line := range lines {
+		trimmed := strings.TrimSpace(line)
+		if strings.HasPrefix(trimmed, "# dcss-ru fonts") {
+			inBlock = true
+			changed = true
+			continue
+		}
+		if inBlock {
+			if strings.HasPrefix(trimmed, "tile_font_") {
+				changed = true
+				continue
+			}
+			inBlock = false
+		}
+		if strings.HasPrefix(trimmed, "tile_font_") {
+			if eq := strings.IndexByte(trimmed, '='); eq > 0 {
+				key := strings.TrimSpace(trimmed[:eq])
+				val := strings.TrimSpace(trimmed[eq+1:])
+				if strings.HasSuffix(key, "_file") && val != "" {
+					if filepath.IsAbs(val) {
+						if _, statErr := os.Stat(val); statErr != nil {
+							changed = true
+							continue
+						}
+					}
+				}
+			}
+		}
+		out = append(out, line)
+	}
+	if !changed {
+		return nil
+	}
+	return os.WriteFile(rcPath, []byte(strings.Join(out, "\n")), 0o644)
 }
