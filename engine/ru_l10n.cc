@@ -4,6 +4,7 @@
 #include <cstdio>
 #include <cstdlib>
 #include <fstream>
+#include <regex>
 #include <set>
 #include <sstream>
 #include <unordered_map>
@@ -62,6 +63,7 @@ struct Translator::Impl
     bool sentence(Domain d, const std::string& text, std::string& out,
                   bool& matched, int depth) const;
     std::string fragment(Domain d, const std::string& text) const;
+    std::string fragment_extended(Domain d, const std::string& text) const;
     template <typename F>
     std::string cached(char tag, const std::string& s, F f) const;
 };
@@ -312,6 +314,87 @@ std::string Translator::Impl::fragment(Domain d, const std::string& text) const
     return text;
 }
 
+// Подсказка повторного применения заклинания собирается из нескольких
+// цветных фрагментов. Переводим только её экранное представление.
+std::string Translator::Impl::fragment_extended(Domain d, const std::string& text) const
+{
+    if (d != Domain::Message)
+        return fragment(d, text);
+    std::string lead, core, tail;
+    peel_tags(text, lead, core, tail);
+
+    const std::string plain = strip_tags(core);
+    if (starts_with(plain, "Casting: ") && ends_with(plain, "% risk of failure)"))
+    {
+        static const std::regex re("^Casting: (.+) \\(([^;]+); ([0-9]+)% risk of failure\\)$");
+        std::smatch match;
+        if (std::regex_match(plain, match, re))
+        {
+            const std::string name = match[1].str();
+            const std::string severity = match[2].str();
+            const std::string rate = match[3].str();
+            std::string translated_name = name;
+            bool matched = false;
+            std::string translated;
+            if (lookup(Domain::Ui, name, translated, matched, 0))
+                translated_name = translated;
+            else if (sentence(Domain::Message, name, translated, matched, 0))
+                translated_name = translated;
+
+            std::string translated_severity = severity;
+            if (lookup(Domain::Message, severity, translated, matched, 0)
+                || lookup(Domain::Ui, severity, translated, matched, 0))
+                translated_severity = translated;
+
+            // Сохраняем цветовую структуру обычного сообщения DCSS.
+            const std::string prefix = "Casting: <white>" + name;
+            if (starts_with(core, prefix))
+            {
+                const std::string rest = core.substr(prefix.size());
+                const size_t open = rest.find('(');
+                if (open != std::string::npos)
+                {
+                    return lead + "Заклинание: <white>" + translated_name
+                        + rest.substr(0, open) + "(" + translated_severity
+                        + "; риск срыва " + rate + "%)" + tail;
+                }
+            }
+            // Для другой раскраски убираем только внутренние теги перевода.
+            return lead + "Заклинание: " + translated_name + " ("
+                + translated_severity + "; риск срыва " + rate + "%)" + tail;
+        }
+    }
+
+    const bool back = starts_with(plain, "Welcome back, ");
+    if ((back || starts_with(plain, "Welcome, ")) && ends_with(plain, "."))
+    {
+        const size_t begin = back ? 14 : 9;
+        const std::string who = plain.substr(begin, plain.size() - begin - 1);
+        size_t at = who.rfind(" the ");
+        while (at != std::string::npos)
+        {
+            const std::string character = who.substr(at + 5);
+            for (size_t space = character.find(' '); space != std::string::npos;
+                 space = character.find(' ', space + 1))
+            {
+                std::string species, job;
+                bool matched = false;
+                if (lookup(Domain::Ui, character.substr(0, space), species, matched, 0)
+                    && lookup(Domain::Ui, character.substr(space + 1), job, matched, 0))
+                {
+                    return lead + (back ? "С возвращением, " : "Добро пожаловать, ")
+                        + who.substr(0, at) + ". " + species + ", класс: " + job + "."
+                        + tail;
+                }
+            }
+            if (at == 0)
+                break;
+            at = who.rfind(" the ", at - 1);
+        }
+    }
+    return fragment(d, text);
+}
+
 template <typename F>
 std::string Translator::Impl::cached(char tag, const std::string& s, F f) const
 {
@@ -429,10 +512,10 @@ std::string Translator::message(const std::string& english) const
             }
             if (at == std::string::npos)
             {
-                out += m->fragment(Domain::Message, english.substr(from));
+                out += m->fragment_extended(Domain::Message, english.substr(from));
                 break;
             }
-            out += m->fragment(Domain::Message,
+            out += m->fragment_extended(Domain::Message,
                                english.substr(from, at - from)) + joiner;
             from = at + joiner.size();
         }

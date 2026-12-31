@@ -1208,3 +1208,11 @@ Lists the numerical skill train aptitudes for all races.
 
 Показывает склонности к навыкам для всех видов.
 %%%%
+Nothing wielded
+
+Без оружия
+%%%%
+The species aptitude is in <white>white</white>.
+
+Склонность вида к навыку показана <white>белым</white>.
+%%%%

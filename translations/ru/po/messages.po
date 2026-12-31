@@ -1812,3 +1812,15 @@ msgctxt "messages/magic"
 msgid "extremely dangerous"
 msgstr "крайне опасно"
 
+
+msgctxt "messages/magic"
+msgid "mildly dangerous"
+msgstr "слегка опасно"
+
+msgctxt "messages/magic"
+msgid "quite dangerous"
+msgstr "весьма опасно"
+
+msgctxt "messages/magic"
+msgid "astonishingly dangerous"
+msgstr "чудовищно опасно"

@@ -4994,3 +4994,19 @@ msgctxt "ui/gods"
 msgid "You can memorise {0}."
 msgstr "Ты можешь запомнить заклинание: {0:tr}."
 
+
+msgctxt "ui/spells"
+msgid "This spell would have no effect right now because you can't see any hostile targets that would be affected."
+msgstr "Сейчас это заклинание ничего не даст: ты не видишь врагов, на которых оно подействует."
+
+msgctxt "ui/spells"
+msgid "This spell would have no effect right now because you can't cast spells right now."
+msgstr "Сейчас ты не можешь применять заклинания."
+
+msgctxt "ui/menu"
+msgid "Nothing wielded"
+msgstr "Без оружия"
+
+msgctxt "ui/menu"
+msgid "The species aptitude is in <white>white</white>."
+msgstr "Склонность вида к навыку показана <white>белым</white>."

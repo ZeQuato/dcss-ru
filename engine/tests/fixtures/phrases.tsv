@@ -62,3 +62,6 @@ You see here <darkgrey>a hobgoblin corpse<lightgrey>.	Здесь лежит <dar
 You see here <darkgrey>a ball python corpse<lightgrey>.	Здесь лежит <darkgrey>труп королевского питона<lightgrey>.	инлайн-теги цвета вокруг трупа
 You see here a <darkgrey>kobold</darkgrey> corpse.	Здесь лежит труп <darkgrey>кобольда</darkgrey>.	инлайн-теги цвета внутри фразы
 You pick up <darkgrey>an orc corpse<lightgrey>.	Ты подбираешь <darkgrey>труп орка<lightgrey>.	труп в винительном падеже с тегами
+<cyan>Casting: <white>Magic Dart<cyan> <lightgrey>(<lightgrey>safe<lightgrey>; <lightgrey>3%<lightgrey> risk of failure)<lightgrey>	<cyan>Заклинание: <white>Магическая стрела<cyan> <lightgrey>(безопасно; риск срыва 3%)<lightgrey>	casting tagged
+Casting: Magic Dart (dangerous; 40% risk of failure)	Заклинание: Магическая стрела (опасно; риск срыва 40%)	casting plain
+<yellow>Welcome, GoldMg the Human Conjurer.<lightgrey>	<yellow>Добро пожаловать, GoldMg. Человек, класс: Колдун.<lightgrey>	welcome species and job

@@ -2076,3 +2076,11 @@ Plinking
 
 Постреливание
 %%%%
+This spell would have no effect right now because you can't see any hostile targets that would be affected.
+
+Сейчас это заклинание ничего не даст: ты не видишь врагов, на которых оно подействует.
+%%%%
+This spell would have no effect right now because you can't cast spells right now.
+
+Сейчас ты не можешь применять заклинания.
+%%%%
