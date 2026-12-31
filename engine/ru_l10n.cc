@@ -1,4 +1,245 @@
-[... earlier output omitted: 242 lines, 7845 characters dropped from the start ...]
+// SPDX-License-Identifier: GPL-2.0-or-later
+#include "ru_l10n.h"
+
+#include <cstdio>
+#include <cstdlib>
+#include <cstring>
+#include <fstream>
+#include <regex>
+#include <set>
+#include <sstream>
+#include <unordered_map>
+
+#include "ru_items.h"
+#include "ru_text.h"
+#include "ru_newgame.h"
+
+namespace ru
+{
+static const char* const FORMAT_LINE = "format 1";
+static const size_t CACHE_LIMIT = 4096;
+
+// Разделители склеенных сообщений, см. message_line::full_text() в 0.35.0.
+static const char* const JOINERS[] = {
+    "<lightgrey> </lightgrey>", "<lightgrey>; </lightgrey>",
+};
+
+struct Translator::Impl
+{
+    Catalog messages;
+    Catalog uicat;
+    NounTable nouns;
+    ItemNamer items;
+    std::vector<std::string> errors;
+    std::string log_path;
+    mutable std::set<std::string> logged;
+    mutable std::unordered_map<std::string, std::string> cache;
+
+    Impl() : messages(true), uicat(false), items(nouns) {}
+
+    const Catalog& catalog(Domain d) const
+    {
+        return d == Domain::Message ? messages : uicat;
+    }
+
+    void miss(Domain d, const char* reason, const std::string& text) const
+    {
+        if (log_path.empty() || !has_ascii_letter(strip_tags(text))
+            || has_cyrillic(text))
+        {
+            return;
+        }
+        const std::string line =
+            std::string(d == Domain::Message ? "message" : "ui") + "\t"
+            + reason + "\t" + escape(text);
+        if (!logged.insert(line).second)
+            return;
+        std::ofstream out(log_path.c_str(), std::ios::app | std::ios::binary);
+        out << line << "\n";
+    }
+
+    bool render(Domain d, const Template& t, const Captures& caps,
+                std::string& out, int depth) const;
+    bool lookup(Domain d, const std::string& text, std::string& out,
+                bool& matched, int depth) const;
+    bool sentence(Domain d, const std::string& text, std::string& out,
+                  bool& matched, int depth) const;
+    std::string fragment(Domain d, const std::string& text) const;
+    bool god_fragment(const std::string& text, std::string& result) const;
+    bool newgame_fragment(const std::string& text, std::string& result) const;
+    std::string fragment_extended(Domain d, const std::string& text) const;
+    template <typename F>
+    std::string cached(char tag, const std::string& s, F f) const;
+};
+
+bool Translator::Impl::render(Domain d, const Template& t, const Captures& caps,
+                              std::string& out, int depth) const
+{
+    out.clear();
+    for (size_t i = 0; i < t.value.size(); ++i)
+    {
+        const Piece& p = t.value[i];
+        if (p.capture < 0)
+        {
+            out += p.text;
+            continue;
+        }
+        const std::string& cap = caps[p.capture];
+        if (p.text.empty() || p.text == "raw")
+        {
+            out += cap;
+            continue;
+        }
+        if (p.text == "tr")
+        {
+            std::string sub;
+            bool matched = false;
+            if (depth > 3 || !sentence(d, cap, sub, matched, depth + 1))
+                return false;
+            out += sub;
+            continue;
+        }
+        const std::string plain = strip_tags(cap);
+        if (p.text == "plur" && is_number(plain))
+        {
+            out += p.args[plural_index(std::strtoul(plain.c_str(), nullptr,
+                                                    10))];
+            continue;
+        }
+
+        // Сохраняем крайние или внутренние цветовые теги внутри {N}:
+        // "<darkgrey>a ball python corpse<lightgrey>", "the <red>orc</red>",
+        // "a <darkgrey>kobold</darkgrey> corpse", "2 <blue>potions</blue>".
+        std::string lead, core, tail;
+        peel_tags(cap, lead, core, tail);
+        if (lead.empty())
+        {
+            size_t first_at = std::string::npos, first_len = 0;
+            size_t last_at = std::string::npos, last_len = 0;
+            for (size_t k = 0; k < core.size();)
+            {
+                if (const size_t tl = tag_length(core, k))
+                {
+                    if (first_at == std::string::npos)
+                    {
+                        first_at = k;
+                        first_len = tl;
+                    }
+                    else
+                    {
+                        last_at = k;
+                        last_len = tl;
+                    }
+                    k += tl;
+                }
+                else
+                    ++k;
+            }
+            if (first_at != std::string::npos)
+            {
+                lead = core.substr(first_at, first_len);
+                if (tail.empty() && last_at != std::string::npos)
+                    tail = core.substr(last_at, last_len);
+            }
+        }
+        NounPhrase np;
+        if (!items.parse(core, np))
+            return false;
+        Case c;
+        std::string word;
+        if (parse_case(p.text, c))
+        {
+            word = np.form(c);
+            if (word.empty())
+                return false;
+            out += lead + word + tail;
+            continue;
+        }
+        if (p.text == "plur")
+        {
+            if (np.count < 0)
+                return false;
+            word = p.args[plural_index(np.count)];
+        }
+        else if (p.text == "verb")
+        {
+            const Gender g = np.agreement();
+            if (g == Gender::Player)
+                return false;
+            word = p.args[g == Gender::Pl ? 1 : 0];
+        }
+        else if (!agree(np.agreement(), p.args, word))
+            return false;
+        out += word;
+    }
+    return true;
+}
+
+// Точный ключ, затем шаблоны. matched = шаблон подошёл, но не хватило формы.
+bool Translator::Impl::lookup(Domain d, const std::string& text,
+                              std::string& out, bool& matched, int depth) const
+{
+    const Catalog& cat = catalog(d);
+    if (const Template* t = cat.find_exact(text))
+        return render(d, *t, Captures(10), out, depth);
+    return cat.match(text, [&](const Template& t, const Captures& caps)
+    {
+        matched = true;
+        return render(d, t, caps, out, depth);
+    });
+}
+
+// Одно предложение без крайних тегов и пробелов.
+bool Translator::Impl::sentence(Domain d, const std::string& text,
+                                std::string& out, bool& matched,
+                                int depth) const
+{
+    bool ok = lookup(d, text, out, matched, depth);
+
+    size_t body = text.size();
+    while (body > 0 && text[body - 1] == '!')
+        --body;
+    const std::string bangs = text.substr(body);
+    const std::string stem = text.substr(0, body);
+
+    // Сила удара кодируется числом '!': ключ хранится с точкой или одним '!'.
+    if (!ok && !bangs.empty()
+        && lookup(d, stem + ".", out, matched, depth) && ends_with(out, "."))
+    {
+        out = out.substr(0, out.size() - 1) + bangs;
+        ok = true;
+    }
+    if (!ok && bangs.size() > 1
+        && lookup(d, stem + "!", out, matched, depth) && ends_with(out, "!"))
+    {
+        out = out.substr(0, out.size() - 1) + bangs;
+        ok = true;
+    }
+    // Нет конечного знака: пробуем ключ с точкой.
+    if (!ok && bangs.empty() && !text.empty()
+        && std::string(".?:;,").find(text[text.size() - 1])
+           == std::string::npos
+        && lookup(d, text + ".", out, matched, depth) && ends_with(out, "."))
+    {
+        out.erase(out.size() - 1);
+        ok = true;
+    }
+    // Вся строка это имя: списки предметов на полу, заголовки описаний.
+    if (!ok)
+    {
+        const bool dot = ends_with(text, ".") && !ends_with(text, "..");
+        NounPhrase np;
+        if (items.parse(dot ? text.substr(0, text.size() - 1) : text, np)
+            && np.noun.gender != Gender::Player)
+        {
+            out = np.form(Case::Nom);
+            ok = !out.empty();
+            if (dot)
+                out += ".";
+        }
+    }
+    if (ok && first_letter_upper(strip_tags(text)))
+    {
         std::string lead, core, tail;
         peel_tags(out, lead, core, tail);
         out = lead + capitalise(core) + tail;
