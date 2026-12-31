@@ -927,3 +927,347 @@ msgstr "Загрузка карт..."
 msgctxt "messages/system"
 msgid "Loading spells and features..."
 msgstr "Загрузка заклинаний и объектов..."
+
+msgctxt "messages/system"
+msgid "Confirm with . or Enter, or press ? or * to list all spells."
+msgstr "Подтверди клавишей . или Enter, либо нажми ? или * для списка заклинаний."
+
+msgctxt "messages/system"
+msgid "You can't see any susceptible monsters within range! (Use <white>Z<lightgrey> to cast anyway.)"
+msgstr "В радиусе действия нет уязвимых монстров! (Нажми <white>Z<lightgrey>, чтобы сотворить всё равно.)"
+
+msgctxt "messages/system"
+msgid "Press: ? - help, Shift-Dir - straight line"
+msgstr "Клавиши: ? - справка, Shift+направление - прямая линия"
+
+msgctxt "messages/combat"
+msgid "You don't have enough magic to cast that spell."
+msgstr "Не хватает магии для этого заклинания."
+
+msgctxt "messages/combat"
+msgid "You cannot cast spells while berserk!"
+msgstr "В ярости нельзя творить заклинания!"
+
+msgctxt "messages/combat"
+msgid "You cannot cast spells while silenced!"
+msgstr "В немоте нельзя творить заклинания!"
+
+msgctxt "messages/combat"
+msgid "You miscast {0}."
+msgstr "Заклинание {0} сорвалось."
+
+msgctxt "messages/combat"
+msgid "Your spell fizzles."
+msgstr "Твоё заклинание рассеивается впустую."
+
+msgctxt "messages/combat"
+msgid "{0} resists."
+msgstr "{0:nom} {0:verb:сопротивляется|сопротивляются}."
+
+msgctxt "messages/combat"
+msgid "{0} completely resists."
+msgstr "{0:nom} полностью {0:verb:сопротивляется|сопротивляются}."
+
+msgctxt "messages/combat"
+msgid "{0} is unaffected."
+msgstr "На {0:acc} это не действует."
+
+msgctxt "messages/combat"
+msgid "You resist."
+msgstr "Ты сопротивляешься."
+
+msgctxt "messages/combat"
+msgid "You conjure some foxfire!"
+msgstr "Ты призываешь лисий огонь!"
+
+msgctxt "messages/combat"
+msgid "Your foxfire dissipates."
+msgstr "Твой лисий огонь рассеивается."
+
+msgctxt "messages/combat"
+msgid "{0} burns {1}."
+msgstr "{0:nom} {0:verb:обжигает|обжигают} {1:acc}."
+
+msgctxt "messages/combat"
+msgid "{0} burns {1} but does no damage."
+msgstr "{0:nom} {0:verb:обжигает|обжигают} {1:acc}, но не наносит урона."
+
+msgctxt "messages/combat"
+msgid "{0} freezes {1}."
+msgstr "{0:nom} {0:verb:замораживает|замораживают} {1:acc}."
+
+msgctxt "messages/combat"
+msgid "{0} freezes {1} but does no damage."
+msgstr "{0:nom} {0:verb:замораживает|замораживают} {1:acc}, но не наносит урона."
+
+msgctxt "messages/combat"
+msgid "{0} shocks {1}."
+msgstr "{0:nom} {0:verb:бьёт|бьют} током {1:acc}."
+
+msgctxt "messages/combat"
+msgid "{0} blasts {1}."
+msgstr "{0:nom} {0:verb:поражает|поражают} {1:acc}."
+
+msgctxt "messages/combat"
+msgid "You blink!"
+msgstr "Ты совершаешь скачок!"
+
+msgctxt "messages/combat"
+msgid "You teleport!"
+msgstr "Ты телепортируешься!"
+
+msgctxt "messages/combat"
+msgid "You feel strangely unstable."
+msgstr "Ты чувствуешь странную нестабильность."
+
+msgctxt "messages/combat"
+msgid "You feel stable again."
+msgstr "Нестабильность прошла."
+
+msgctxt "messages/combat"
+msgid "{0} casts a spell."
+msgstr "{0:nom} {0:verb:творит|творят} заклинание."
+
+msgctxt "messages/combat"
+msgid "{0} gestures wildly."
+msgstr "{0:nom} яростно {0:verb:жестикулирует|жестикулируют}."
+
+msgctxt "messages/combat"
+msgid "{0} mumbles some strange words."
+msgstr "{0:nom} {0:verb:бормочет|бормочут} странные слова."
+
+msgctxt "messages/combat"
+msgid "{0} vanishes in a puff of smoke!"
+msgstr "{0:nom} {0:verb:исчезает|исчезают} в клубах дыма!"
+
+msgctxt "messages/system"
+msgid "{0} accepts your kill."
+msgstr "{0:tr} принимает твоё убийство."
+
+msgctxt "messages/system"
+msgid "Trog says: Kill them all!"
+msgstr "Трог говорит: Убей их всех!"
+
+msgctxt "messages/system"
+msgid "You feel the power of Trog in you as your rage grows."
+msgstr "Ты чувствуешь силу Трога по мере роста ярости."
+
+msgctxt "messages/system"
+msgid "{0} is pleased with you."
+msgstr "{0:tr} благоволит тебе."
+
+msgctxt "messages/system"
+msgid "{0} is very pleased with you."
+msgstr "{0:tr} очень доволен тобой."
+
+msgctxt "messages/system"
+msgid "{0} is most pleased with you."
+msgstr "{0:tr} в восторге от тебя."
+
+msgctxt "messages/system"
+msgid "{0} is disappointed with you."
+msgstr "{0:tr} разочарован в тебе."
+
+msgctxt "messages/system"
+msgid "{0} is angry with you!"
+msgstr "{0:tr} гневается на тебя!"
+
+msgctxt "messages/system"
+msgid "{0} has a gift for you!"
+msgstr "{0:tr} дарует тебе дар!"
+
+msgctxt "messages/system"
+msgid "You have gained a level of piety!"
+msgstr "Твоё благочестие выросло!"
+
+msgctxt "messages/system"
+msgid "You have lost a level of piety."
+msgstr "Твоё благочестие снизилось."
+
+msgctxt "messages/system"
+msgid "You are now a worshipper of {0}."
+msgstr "Теперь ты поклоняешься богу: {0:tr}."
+
+msgctxt "messages/system"
+msgid "You have abandoned {0}!"
+msgstr "Ты отрекаешься от бога: {0:tr}!"
+
+msgctxt "messages/system"
+msgid "{0} forgives you."
+msgstr "{0:tr} прощает тебя."
+
+msgctxt "messages/system"
+msgid "You pray to {0}."
+msgstr "Ты возносишь молитву ({0:tr})."
+
+msgctxt "messages/system"
+msgid "You are not currently worshipping any god."
+msgstr "Ты сейчас не поклоняешься ни одному богу."
+
+msgctxt "messages/status"
+msgid "A red film seems to cover your vision as you go berserk!"
+msgstr "Красная пелена застилает глаза: ты впадаешь в ярость!"
+
+msgctxt "messages/status"
+msgid "You feel a strong urge to attack something."
+msgstr "Тебя охватывает жгучее желание атаковать."
+
+msgctxt "messages/status"
+msgid "Calm down first, please."
+msgstr "Сначала успокойся."
+
+msgctxt "messages/status"
+msgid "You are no longer berserk."
+msgstr "Ярость прошла."
+
+msgctxt "messages/status"
+msgid "You feel yourself moving faster!"
+msgstr "Ты начинаешь двигаться быстрее!"
+
+msgctxt "messages/status"
+msgid "Your extra speed is starting to run out."
+msgstr "Ускорение почти закончилось."
+
+msgctxt "messages/status"
+msgid "You feel yourself speed up."
+msgstr "Замедление прошло."
+
+msgctxt "messages/status"
+msgid "You feel mighty!"
+msgstr "Ты чувствуешь прилив мощи!"
+
+msgctxt "messages/status"
+msgid "You feel a little less mighty now."
+msgstr "Прилив мощи проходит."
+
+msgctxt "messages/status"
+msgid "You feel brilliant!"
+msgstr "Твой разум озаряется!"
+
+msgctxt "messages/status"
+msgid "You feel a little less brilliant now."
+msgstr "Озарение разума проходит."
+
+msgctxt "messages/status"
+msgid "You fade into invisibility!"
+msgstr "Ты растворяешься в невидимости!"
+
+msgctxt "messages/status"
+msgid "You flicker for a moment."
+msgstr "Твоя невидимость на миг мерцает."
+
+msgctxt "messages/status"
+msgid "You flicker back into view."
+msgstr "Ты снова становишься видимым."
+
+msgctxt "messages/status"
+msgid "You float gracefully upwards."
+msgstr "Ты плавно поднимаешься в воздух."
+
+msgctxt "messages/status"
+msgid "You are starting to lose your buoyancy."
+msgstr "Полёт почти закончился."
+
+msgctxt "messages/status"
+msgid "You float gracefully downwards."
+msgstr "Ты плавно опускаешься на землю."
+
+msgctxt "messages/status"
+msgid "You feel confused!"
+msgstr "Твои мысли путаются!"
+
+msgctxt "messages/status"
+msgid "You feel less confused."
+msgstr "Замешательство прошло."
+
+msgctxt "messages/status"
+msgid "You suddenly lose the ability to move!"
+msgstr "Ты внезапно теряешь способность двигаться!"
+
+msgctxt "messages/status"
+msgid "You can move again."
+msgstr "Ты снова можешь двигаться."
+
+msgctxt "messages/status"
+msgid "You are slowing down."
+msgstr "Ты начинаешь каменеть."
+
+msgctxt "messages/status"
+msgid "You turn to stone!"
+msgstr "Ты превращаешься в камень!"
+
+msgctxt "messages/status"
+msgid "You feel limber!"
+msgstr "Окаменение прошло!"
+
+msgctxt "messages/status"
+msgid "You are blinded!"
+msgstr "Ты слепнешь!"
+
+msgctxt "messages/status"
+msgid "You can see again."
+msgstr "Зрение вернулось."
+
+msgctxt "messages/status"
+msgid "A profound silence falls around you."
+msgstr "Вокруг тебя воцаряется глубокая тишина."
+
+msgctxt "messages/status"
+msgid "You can hear again."
+msgstr "Тишина рассеивается."
+
+msgctxt "messages/status"
+msgid "You feel your flesh regenerating."
+msgstr "Твои раны начинают быстро затягиваться."
+
+msgctxt "messages/status"
+msgid "Your skin stops crawling."
+msgstr "Ускоренная регенерация закончилась."
+
+msgctxt "messages/status"
+msgid "You are corroded!"
+msgstr "Твоё снаряжение разъедено кислотой!"
+
+msgctxt "messages/status"
+msgid "You are no longer corroded."
+msgstr "Разъедание кислотой прошло."
+
+msgctxt "messages/status"
+msgid "You feel drained."
+msgstr "Ты чувствуешь истощение."
+
+msgctxt "messages/status"
+msgid "You feel less drained."
+msgstr "Истощение ослабевает."
+
+msgctxt "messages/status"
+msgid "You feel contaminated with residual magic."
+msgstr "Ты чувствуешь магическое заражение."
+
+msgctxt "messages/status"
+msgid "You feel less contaminated."
+msgstr "Магическое заражение ослабевает."
+
+msgctxt "messages/status"
+msgid "You feel less protected."
+msgstr "Твоя защита ослабевает."
+
+msgctxt "messages/status"
+msgid "You feel more protected."
+msgstr "Твоя защита усиливается."
+
+msgctxt "messages/status"
+msgid "You feel sick."
+msgstr "Ты чувствуешь недомогание."
+
+msgctxt "messages/status"
+msgid "You feel healthier."
+msgstr "Недомогание прошло."
+
+msgctxt "messages/status"
+msgid "You feel very weak."
+msgstr "Ты чувствуешь сильную слабость."
+
+msgctxt "messages/status"
+msgid "You feel less weak."
+msgstr "Слабость прошла."

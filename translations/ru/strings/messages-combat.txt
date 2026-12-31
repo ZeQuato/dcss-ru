@@ -524,3 +524,103 @@ You claw {0} but do no damage.
 
 {0:nom} {0:adj:ускорен|ускорена|ускорено|ускорены}.
 %%%%
+You don't have enough magic to cast that spell.
+
+Не хватает магии для этого заклинания.
+%%%%
+You cannot cast spells while berserk!
+
+В ярости нельзя творить заклинания!
+%%%%
+You cannot cast spells while silenced!
+
+В немоте нельзя творить заклинания!
+%%%%
+You miscast {0}.
+
+Заклинание {0} сорвалось.
+%%%%
+Your spell fizzles.
+
+Твоё заклинание рассеивается впустую.
+%%%%
+{0} resists.
+
+{0:nom} {0:verb:сопротивляется|сопротивляются}.
+%%%%
+{0} completely resists.
+
+{0:nom} полностью {0:verb:сопротивляется|сопротивляются}.
+%%%%
+{0} is unaffected.
+
+На {0:acc} это не действует.
+%%%%
+You resist.
+
+Ты сопротивляешься.
+%%%%
+You conjure some foxfire!
+
+Ты призываешь лисий огонь!
+%%%%
+Your foxfire dissipates.
+
+Твой лисий огонь рассеивается.
+%%%%
+{0} burns {1}.
+
+{0:nom} {0:verb:обжигает|обжигают} {1:acc}.
+%%%%
+{0} burns {1} but does no damage.
+
+{0:nom} {0:verb:обжигает|обжигают} {1:acc}, но не наносит урона.
+%%%%
+{0} freezes {1}.
+
+{0:nom} {0:verb:замораживает|замораживают} {1:acc}.
+%%%%
+{0} freezes {1} but does no damage.
+
+{0:nom} {0:verb:замораживает|замораживают} {1:acc}, но не наносит урона.
+%%%%
+{0} shocks {1}.
+
+{0:nom} {0:verb:бьёт|бьют} током {1:acc}.
+%%%%
+{0} blasts {1}.
+
+{0:nom} {0:verb:поражает|поражают} {1:acc}.
+%%%%
+You blink!
+
+Ты совершаешь скачок!
+%%%%
+You teleport!
+
+Ты телепортируешься!
+%%%%
+You feel strangely unstable.
+
+Ты чувствуешь странную нестабильность.
+%%%%
+You feel stable again.
+
+Нестабильность прошла.
+%%%%
+{0} casts a spell.
+
+{0:nom} {0:verb:творит|творят} заклинание.
+%%%%
+{0} gestures wildly.
+
+{0:nom} яростно {0:verb:жестикулирует|жестикулируют}.
+%%%%
+{0} mumbles some strange words.
+
+{0:nom} {0:verb:бормочет|бормочут} странные слова.
+%%%%
+{0} vanishes in a puff of smoke!
+
+{0:nom} {0:verb:исчезает|исчезают} в клубах дыма!
+%%%%

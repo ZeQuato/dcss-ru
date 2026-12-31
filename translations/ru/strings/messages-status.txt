@@ -52,3 +52,171 @@ Your {0} skill increases to level {1}!
 
 Навык {0:tr} повышен до уровня {1}!
 %%%%
+A red film seems to cover your vision as you go berserk!
+
+Красная пелена застилает глаза: ты впадаешь в ярость!
+%%%%
+You feel a strong urge to attack something.
+
+Тебя охватывает жгучее желание атаковать.
+%%%%
+Calm down first, please.
+
+Сначала успокойся.
+%%%%
+You are no longer berserk.
+
+Ярость прошла.
+%%%%
+You feel yourself moving faster!
+
+Ты начинаешь двигаться быстрее!
+%%%%
+Your extra speed is starting to run out.
+
+Ускорение почти закончилось.
+%%%%
+You feel yourself speed up.
+
+Замедление прошло.
+%%%%
+You feel mighty!
+
+Ты чувствуешь прилив мощи!
+%%%%
+You feel a little less mighty now.
+
+Прилив мощи проходит.
+%%%%
+You feel brilliant!
+
+Твой разум озаряется!
+%%%%
+You feel a little less brilliant now.
+
+Озарение разума проходит.
+%%%%
+You fade into invisibility!
+
+Ты растворяешься в невидимости!
+%%%%
+You flicker for a moment.
+
+Твоя невидимость на миг мерцает.
+%%%%
+You flicker back into view.
+
+Ты снова становишься видимым.
+%%%%
+You float gracefully upwards.
+
+Ты плавно поднимаешься в воздух.
+%%%%
+You are starting to lose your buoyancy.
+
+Полёт почти закончился.
+%%%%
+You float gracefully downwards.
+
+Ты плавно опускаешься на землю.
+%%%%
+You feel confused!
+
+Твои мысли путаются!
+%%%%
+You feel less confused.
+
+Замешательство прошло.
+%%%%
+You suddenly lose the ability to move!
+
+Ты внезапно теряешь способность двигаться!
+%%%%
+You can move again.
+
+Ты снова можешь двигаться.
+%%%%
+You are slowing down.
+
+Ты начинаешь каменеть.
+%%%%
+You turn to stone!
+
+Ты превращаешься в камень!
+%%%%
+You feel limber!
+
+Окаменение прошло!
+%%%%
+You are blinded!
+
+Ты слепнешь!
+%%%%
+You can see again.
+
+Зрение вернулось.
+%%%%
+A profound silence falls around you.
+
+Вокруг тебя воцаряется глубокая тишина.
+%%%%
+You can hear again.
+
+Тишина рассеивается.
+%%%%
+You feel your flesh regenerating.
+
+Твои раны начинают быстро затягиваться.
+%%%%
+Your skin stops crawling.
+
+Ускоренная регенерация закончилась.
+%%%%
+You are corroded!
+
+Твоё снаряжение разъедено кислотой!
+%%%%
+You are no longer corroded.
+
+Разъедание кислотой прошло.
+%%%%
+You feel drained.
+
+Ты чувствуешь истощение.
+%%%%
+You feel less drained.
+
+Истощение ослабевает.
+%%%%
+You feel contaminated with residual magic.
+
+Ты чувствуешь магическое заражение.
+%%%%
+You feel less contaminated.
+
+Магическое заражение ослабевает.
+%%%%
+You feel less protected.
+
+Твоя защита ослабевает.
+%%%%
+You feel more protected.
+
+Твоя защита усиливается.
+%%%%
+You feel sick.
+
+Ты чувствуешь недомогание.
+%%%%
+You feel healthier.
+
+Недомогание прошло.
+%%%%
+You feel very weak.
+
+Ты чувствуешь сильную слабость.
+%%%%
+You feel less weak.
+
+Слабость прошла.
+%%%%

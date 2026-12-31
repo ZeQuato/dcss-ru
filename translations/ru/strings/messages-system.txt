@@ -176,3 +176,79 @@ Loading spells and features...
 
 Загрузка заклинаний и объектов...
 %%%%
+Confirm with . or Enter, or press ? or * to list all spells.
+
+Подтверди клавишей . или Enter, либо нажми ? или * для списка заклинаний.
+%%%%
+You can't see any susceptible monsters within range! (Use <white>Z<lightgrey> to cast anyway.)
+
+В радиусе действия нет уязвимых монстров! (Нажми <white>Z<lightgrey>, чтобы сотворить всё равно.)
+%%%%
+Press: ? - help, Shift-Dir - straight line
+
+Клавиши: ? - справка, Shift+направление - прямая линия
+%%%%
+{0} accepts your kill.
+
+{0:tr} принимает твоё убийство.
+%%%%
+Trog says: Kill them all!
+
+Трог говорит: Убей их всех!
+%%%%
+You feel the power of Trog in you as your rage grows.
+
+Ты чувствуешь силу Трога по мере роста ярости.
+%%%%
+{0} is pleased with you.
+
+{0:tr} благоволит тебе.
+%%%%
+{0} is very pleased with you.
+
+{0:tr} очень доволен тобой.
+%%%%
+{0} is most pleased with you.
+
+{0:tr} в восторге от тебя.
+%%%%
+{0} is disappointed with you.
+
+{0:tr} разочарован в тебе.
+%%%%
+{0} is angry with you!
+
+{0:tr} гневается на тебя!
+%%%%
+{0} has a gift for you!
+
+{0:tr} дарует тебе дар!
+%%%%
+You have gained a level of piety!
+
+Твоё благочестие выросло!
+%%%%
+You have lost a level of piety.
+
+Твоё благочестие снизилось.
+%%%%
+You are now a worshipper of {0}.
+
+Теперь ты поклоняешься богу: {0:tr}.
+%%%%
+You have abandoned {0}!
+
+Ты отрекаешься от бога: {0:tr}!
+%%%%
+{0} forgives you.
+
+{0:tr} прощает тебя.
+%%%%
+You pray to {0}.
+
+Ты возносишь молитву ({0:tr}).
+%%%%
+You are not currently worshipping any god.
+
+Ты сейчас не поклоняешься ни одному богу.
+%%%%
