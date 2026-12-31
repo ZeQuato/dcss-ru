@@ -23,6 +23,13 @@ mkdir -p "$pkg" "$out"
 cp "$src/$exe" "$pkg/"
 if [ "$platform" = linux ]; then strip "$pkg/$exe"; fi
 cp -R "$src/dat" "$pkg/dat"
+if [ "$mode" = tiles ] && [ -f "$src/contrib/fonts/DejaVuSans.ttf" ]; then
+    mkdir -p "$pkg/dat/tiles"
+    cp "$src/contrib/fonts/DejaVuSans.ttf" "$src/contrib/fonts/DejaVuSansMono.ttf" "$pkg/dat/tiles/"
+    if [ -f "$ROOT/docs/DEJAVU-LICENSE.txt" ]; then
+        cp "$ROOT/docs/DEJAVU-LICENSE.txt" "$pkg/DEJAVU-LICENSE.txt"
+    fi
+fi
 cp -R "$tree/crawl-ref/docs" "$pkg/docs"
 cp -R "$tree/crawl-ref/settings" "$pkg/settings"
 cp "$tree/crawl-ref/LICENSE" "$tree/crawl-ref/CREDITS.txt" "$pkg/"

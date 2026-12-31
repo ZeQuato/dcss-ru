@@ -311,6 +311,7 @@ func (m *Manager) Launch(r LaunchRequest) error {
 		Args:     []string{"-dir", user, "-rc", rc, "-extra-opt-last", "language=" + r.Lang},
 		Dir:      filepath.Dir(bin),
 		Terminal: r.Mode == Console,
+		LogPath:  filepath.Join(user, "launch.log"),
 	})
 }
 

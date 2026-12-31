@@ -7,6 +7,7 @@ import (
 	"fyne.io/fyne/v2"
 	"fyne.io/fyne/v2/container"
 	"fyne.io/fyne/v2/dialog"
+	"fyne.io/fyne/v2/lang"
 	"fyne.io/fyne/v2/widget"
 
 	"github.com/ZeQuato/dcss-ru/launcher/internal/core"
@@ -38,7 +39,20 @@ type Window struct {
 }
 
 // New строит окно. Первую загрузку списка запускает вызывающий.
+func registerFyneRU() {
+	_ = lang.AddTranslationsForLocale([]byte(`{
+		"(Select one)": "(Выбери)",
+		"OK": "ОК",
+		"Cancel": "Отмена",
+		"Close": "Закрыть",
+		"Error": "Ошибка",
+		"Quit": "Выход",
+		"Select": "Выбрать"
+	}`), fyne.Locale("ru"))
+}
+
 func New(app fyne.App, c core.Core) *Window {
+	registerFyneRU()
 	w := &Window{Win: app.NewWindow("DCSS по-русски")}
 	w.Model = model.New(c, func(v model.View) { fyne.Do(func() { w.render(v) }) })
 	m := w.Model
