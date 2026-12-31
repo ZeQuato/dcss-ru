@@ -69,6 +69,33 @@ SCENARIOS = [
         ],
         "expect_no_cyrillic": True,
     },
+    {
+        "name": "hu_cj_ru",
+        "args": ["-seed", "3", "-name", "GoldMg", "-species", "Hu", "-background", "Cj",
+                 "-extra-opt-last", "language=ru"],
+        "steps": [
+            ("", "start"),
+            ("I", "spells_menu"),
+            ("a", "spell_desc"),
+            (["\x1b", "\x1b", "M"], "memorise_menu"),
+            (["\x1b", "o", "z", "a", "."], "after_cast"),
+            (["\x1b", "m"], "skills"),
+            (["\x1b", "S", "y"], None),
+        ],
+        "expect_no_cyrillic": False,
+    },
+    {
+        "name": "mi_be_ru",
+        "args": ["-seed", "4", "-name", "GoldBe", "-species", "Mi", "-background", "Be",
+                 "-extra-opt-last", "language=ru"],
+        "steps": [
+            ("c", "start"),
+            ("^", "religion_screen"),
+            (["\x1b", "a"], "abilities_menu"),
+            (["\x1b", "S", "y"], None),
+        ],
+        "expect_no_cyrillic": False,
+    },
 ]
 
 
