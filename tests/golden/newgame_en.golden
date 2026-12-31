@@ -1,0 +1,191 @@
+=== startup ===
+Hello, welcome to Dungeon Crawl Stone Soup 0.35.0!
+(c) Copyright 1997-2002 Linley Henzell, 2002-2025 Crawl DevTeam
+
+Enter your name:
+
+Choices:         Dungeon Crawl
+                 Choose Game Seed
+                 Tutorial for Dungeon Crawl
+                 Hints Mode for Dungeon Crawl
+                 Dungeon Sprint
+                 Instructions
+                 The Arena
+                 High Scores
+
+
+[tab] quick-start last combo: Deep Elf Hedge Wizard
+[ctrl-p] view rc file information and log
+
+Dungeon Crawl: The main game: full of monsters, items, gods and danger!
+
+=== species ===
+Welcome. Please select your species.
+
+Simple                      Intermediate            Advanced
+a - Gnoll                   j - Human               s - Gale Centaur
+b - Minotaur                k - Revenant            t - Vine Stalker
+c - Merfolk                 l - Kobold              u - Poltergeist
+d - Gargoyle                m - Demonspawn          v - Demigod
+e - Mountain Dwarf          n - Djinni              w - Formicid
+f - Draconian               o - Oni                 x - Naga
+g - Troll                   p - Spriggan            y - Octopode
+h - Deep Elf                q - Tengu               z - Felid
+i - Barachi                 r - Coglin              A - Mummy
+
+
+Deep Elves have a strong affinity for all kinds of magic, but are very fragile.
+They regenerate magical power rapidly.
+
++ - Recommended species                   * - Random species
+# - Recommended character                 ! - Random character
+% - List aptitudes                    Space - Pick background first
+? - Help                                Tab - Deep Elf Hedge Wizard
+
+=== species_help ===
+------------------------------------------------------------------------
+1.                        LIST OF CHARACTER SPECIES
+------------------------------------------------------------------------
+
+Species are categorised, roughly, by how difficult and complex they are to
+learn how to play, into three categories: *Simple*, *Intermediate*, and
+*Advanced*. These categories do not necessarily align with difficulty for
+an experienced Crawl player, but rather are intended as an indication of to
+what degree a species has unusual or complex mechanics, or requires
+deeper/wider knowledge of how the game works. (For example, Djinn have one
+of the higher win rates of all species, but are classified as
+"Intermediate" because their no-mp/no-books mechanic takes some adapting
+to, and has non-trivial interactions with background and god choice.)
+Despite being the outcome of a discussion among many players, these
+categorizations definitely have a subjective element to them, and you
+shouldn't take them to be limiting!
+
+The order within categories is also, roughly, determined by our best
+judgment about the relative ease of learning to play each species.
+
+Next to each species name, in parentheses, is the canonical abbreviation
+for the species.
+
+Note:  Use 'A' to check for which particular peculiarities a species might
+
+=== class ===
+Welcome, unnamed Draconian. Please select your background.
+
+Warrior               Zealot                    Mage
+a - Fighter           j - Berserker             s - Hedge Wizard
+b - Gladiator         k - Cinder Acolyte        t - Conjurer
+c - Monk              l - Chaos Knight          u - Summoner
+d - Hunter            Adventurer                v - Necromancer
+e - Brigand           m - Artificer             w - Forgewright
+Warrior-mage          n - Wanderer              x - Fire Elementalist
+f - Warper            o - Delver                y - Ice Elementalist
+g - Hexslinger        Metamorph                 z - Air Elementalist
+h - Enchanter         p - Shapeshifter          A - Earth Elementalist
+i - Reaver            q - Stalker               B - Alchemist
+                      r - Mystic
+
+
+Hedge Wizards are magic generalists, good at using a wide variety of tools to
+frustrate their foes and gain an edge in the battlefield.
+
+
++ - Recommended background                * - Random background
+# - Recommended character                 ! - Random character
+% - List aptitudes                    Space - Change species
+? - Help                                Tab - Deep Elf Hedge Wizard
+
+=== class_help ===
+------------------------------------------------------------------------
+2.                      LIST OF CHARACTER BACKGROUNDS
+------------------------------------------------------------------------
+
+In your quest, you play as one of a large number of different types of
+characters. Although each has its own strengths and weaknesses, some are
+definitely easier than others, at least to begin with. The best backgrounds
+for a beginner are probably Gladiators and Berserkers; if you really want
+to play a magician, try a Conjurer or a Hedge Wizard. However, not all
+species are equally well suited for all backgrounds. After you have
+selected a species, the background selection menu will show backgrounds
+generally considered to be more accessible for a species in a brighter
+colour.
+
+Each background starts out with a different set of skills and items, but
+from there you can shape them as you will. Note that due to peculiarities
+of size or body shape, some species-background combinations start with a
+different inventory than described here.
+
+Warrior backgrounds
+===================
+
+Warriors are experienced at using physical weapons and defending
+themselves.
+
+=== aptitudes ===
+Deep Elf          -2  +2  +3  -2   0      +1  +1   0  -20%  +2  -1  +4
+Felid             --  +3  +4  --  -2       0  +1  --  -30%  +1  -1  +6
+Formicid          +1  -1  +3  +3   0      +2  +1   0   +0%   0  +1  +4
+Gargoyle          +1  -2  +2  +1  -3      +1  -1  -1  -20%   0   0  +3
+Gnoll             +8  +8  +8  +8  +8     +10  +8  +8   +0%   0   0  +3
+Kobold            -2  +2  +4  -2  -1      +1  +2  +1  -20%   0  +1  +3
+Merfolk           -3  +3  +2   0  +2      +1   0   0   +0%   0   0  +3
+Minotaur          +2  +1  -1  +2  -3       0  -1   0  +10%  -1  -1  +3
+Mummy             -2  -2  -1  -2  --      -1  -2  -2   +0%   0  -1  +5
+Naga              -1  -2  +5  -1  -1      +1   0  -1  +20%   0   0  +5
+Octopode          --   0  +4   0  -1      +1  +1   0  -10%   0   0  +3
+Oni               -1  -1  -2  -1  -1      +2  -2   0  +30%   0   0  +4
+Poltergeist       --  +1  +5  -1  --      -1  -1  +2  -10%   0   0  +4
+Revenant          -1  -1  +2  -1  --      +1  -2  -1  +10%  +1  -1  +3
+Spriggan          -3  +3  +5  -3  +2       0  +3   0  -30%  +1  -1  +7
+Tengu             +1  +1  +1   0  -2      -1   0   0  -20%  +1   0  +3
+Troll             -2  -2  -5  -1  -1      -1  -3  -1  +30%  -1  -1  +3
+Vine Stalker      -2  -2  +3  -1  -1       0  -1  -1  -30%  +1   0  +5
+----------------------------------------------------------------------
+                 Arm Ddg Sth Shd Shp     Inv Evo Thr    HP  MP Exp  WL
+
+
+                 Fgt     M&F Axs Pla Stv UC    SBl LBl Rng
+----------------------------------------------------------------------
+
+=== weapon ===
+Welcome, unnamed Draconian Fighter.
+
+You have a choice of weapons.
+
+ a - rapier                        (+0 apt)
+ b - flail                         (+0 apt)
+ c - war axe                       (+0 apt)
+ d - trident                       (+0 apt)
+ e - long sword                    (+0 apt)
+ f - unarmed                       (+0 apt)
+
++ - Recommended random choice  * - Random weapon
+% - List aptitudes             Bksp - Return to character menu
+? - Help                       Tab - long sword
+
+=== female_class ===
+Welcome, unnamed Mummy. Please select your background.
+
+Warrior               Zealot                    Mage
+a - Fighter           j - Berserker             q - Hedge Wizard
+b - Gladiator         k - Cinder Acolyte        r - Conjurer
+c - Monk              l - Chaos Knight          s - Summoner
+d - Hunter            Adventurer                t - Necromancer
+e - Brigand           m - Artificer             u - Forgewright
+Warrior-mage          n - Wanderer              v - Fire Elementalist
+f - Warper            o - Delver                w - Ice Elementalist
+g - Hexslinger        Metamorph                 x - Air Elementalist
+h - Enchanter         p - Mystic                y - Earth Elementalist
+i - Reaver                                      z - Alchemist
+
+
+Fighters are equipped with armour and shield, as well as a weapon of their
+choice and potions of might.
+
+
++ - Recommended background                  * - Random background
+# - Recommended character                   ! - Random character
+% - List aptitudes                      Space - Change species
+? - Help                                  Tab - Draconian Fighter
+
+=== exit ===
+clean_exit=True

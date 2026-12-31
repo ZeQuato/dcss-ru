@@ -101,6 +101,47 @@ SCENARIOS = [
 ]
 
 
+# Создание персонажа с запомненной предыдущей комбинацией.
+NEWGAME_PREFS = ("name =\n"
+                 "species = Deep Elf\n"
+                 "background = Hedge Wizard\n"
+                 "weapon = long sword\n"
+                 "fully_random = no\n")
+for _lang in ("ru", "en"):
+    _steps = [
+        ("", "startup"),
+        ("\r", "species"),
+        ("?", "species_help"),
+        (["\x1b", "f"], "class"),
+        ("?", "class_help"),
+        (["\x1b", "%", " ", " ", " "], "aptitudes"),
+        (["\x1b", "a"], "weapon"),
+        (["\x7f", "\x7f", " ", "A"], "female_class"),
+        ("\x11", None),
+    ]
+    SCENARIOS.append({
+        "name": f"newgame_{_lang}",
+        "args": ["-seed", "1", "-extra-opt-last", f"language={_lang}"],
+        "prefs": NEWGAME_PREFS,
+        "steps": _steps,
+        "expect_no_cyrillic": _lang == "en",
+    })
+SCENARIOS.append({
+    "name": "newgame_named_ru",
+    "args": ["-seed", "1", "-name", "Fighter", "-extra-opt-last", "language=ru"],
+    "prefs": NEWGAME_PREFS,
+    "steps": [
+        ("", "species"),
+        (" ", "class_first"),
+        ("a", "class_selected"),
+        ("d", "weapon"),
+        (["\x7f", "\x7f"], "back"),
+        ("\x11", None),
+    ],
+    "expect_no_cyrillic": False,
+})
+
+
 class Screen:
     """Минимальный эмулятор терминала 80x24 для детерминированных снимков."""
 
@@ -259,6 +300,9 @@ class Screen:
 
 def run_scenario(exe, sc):
     with tempfile.TemporaryDirectory() as home:
+        if "prefs" in sc:
+            (pathlib.Path(home) / "saves").mkdir()
+            (pathlib.Path(home) / "saves" / "start-ns.prf").write_text(sc["prefs"], encoding="utf-8")
         env = dict(os.environ, TERM="xterm", LC_ALL="C.UTF-8", HOME=home)
         pid, fd = pty.fork()
         if pid == 0:
