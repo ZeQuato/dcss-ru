@@ -206,6 +206,44 @@ SCENARIOS.append({
 })
 
 
+SCENARIOS.append({
+    "name": "sigmund_speech_ru",
+    "args": ["-seed", "1", "-name", "GoldWiz", "-species", "Mi", "-background", "Fi",
+             "-wizard", "-extra-opt-last", "language=ru"],
+    "steps": [
+        ("c", None),
+        ("&", None),
+        ("wiz\r", None),
+        ("m", None),
+        ("Sigmund\r", None),
+        (" ", "encounter"),
+        ([".", ".", ".", ".", ".", ".", ".", "."], "speech"),
+        ("", "messages"),
+        (["", ""], None),
+    ],
+    "expect_no_cyrillic": False,
+})
+
+SCENARIOS.append({
+    "name": "death_screen_ru",
+    "args": ["-seed", "1", "-name", "GoldWiz", "-species", "Mi", "-background", "Fi",
+             "-wizard", "-extra-opt-last", "language=ru"],
+    "steps": [
+        ("c", None),
+        ("&", None),
+        ("wiz\r", None),
+        ("m", None),
+        ("Sigmund\r", None),
+        (" ", None),
+        (["."] * 20, "die_prompt"),
+        ("Y", None),
+        (" ", "died"),
+        ("", "death_screen"),
+    ],
+    "expect_no_cyrillic": False,
+})
+
+
 class Screen:
     """Минимальный эмулятор терминала 80x24 для детерминированных снимков."""
 
@@ -421,7 +459,10 @@ def run_scenario(exe, sc):
         os.close(fd)
         exit_ok = (not alive) and os.WIFEXITED(status) and os.WEXITSTATUS(status) == 0
         parts.append(f"=== exit ===\nclean_exit={exit_ok}\n")
-        return "\n".join(parts)
+        text = "\n".join(parts)
+        text = re.sub(r"The game lasted \d\d:\d\d:\d\d", "The game lasted HH:MM:SS", text)
+        text = re.sub(r"/tmp/tmp[^/\s]+/", "/tmp/TMP/", text)
+        return text
 
 
 def main():

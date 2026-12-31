@@ -1,0 +1,52 @@
+=== die_prompt ===
+                                     GoldWiz Щитоносец                 *WIZARD*
+                                     Минотавр
+                                     ОЗ:     -3/19     ------------------------
+                                     ОМ:     0/0
+                                     AC:  6 (25%)      Сил: 20
+                                     EV:  8            Инт: 5
+              #####                  SH:  4            Лов: 9
+              #...#                  УР:  1 След:  0%  Место: Подземелье:1
+              +.@@+                  Шум:    0 ------  Время 10.0 (0.0)
+              #...#                  a) боевой топор +0
+              #####                  Колчан пуст
+
+
+                                     @   Sigmund (polearm)
+
+
+
+ [Y]es or [N]o only, please.
+ Die?
+ [Y]es or [N]o only, please.
+ Die?
+ [Y]es or [N]o only, please.
+ Die?
+
+=== died ===
+Снаряжение: 3/52 слотов  (Влево/Вправо/Tab - вкладки)
+Оружие         (к первому: ))
+ a - боевой топор +0 (в руке)
+Броня          (к первому: [)
+ b - чешуйчатый доспех +0 (надето)
+ c - баклер +0 (надето)
+
+=== death_screen ===
+Прощай, GoldWiz.
+
+           0 GoldWiz the Shield-Bearer (level 1, -3/19 HPs) *WIZ*
+             Began as a Minotaur Fighter on Jan 1, 2027.
+             Slain by Sigmund
+             ... wielding a +0 scythe
+              (9 damage)
+             ... on level 1 of the Dungeon.
+             The game lasted HH:MM:SS (10 turns).
+
+Лучшие исследователи - Seeded
+
+
+
+Файл морга лежит в каталоге «/tmp/TMP/morgue/».
+
+=== exit ===
+clean_exit=False
