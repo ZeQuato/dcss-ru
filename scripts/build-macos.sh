@@ -5,7 +5,7 @@ source "$(dirname "$0")/common.sh"
 
 mode="${1:-}"
 case "$mode" in
-    tiles) flags="TILES=y PROPORTIONAL_FONT=DejaVuSans.ttf MONOSPACED_FONT=DejaVuSansMono.ttf" ;;
+    tiles) flags="TILES=y COPY_FONTS= PROPORTIONAL_FONT=DejaVuSans.ttf MONOSPACED_FONT=DejaVuSansMono.ttf" ;;
     console) flags="" ;;
     *) die "использование: build-macos.sh <tiles|console> [tree]" ;; esac
 tree="${2:-$ROOT/dist/tree-macos-$mode}"
