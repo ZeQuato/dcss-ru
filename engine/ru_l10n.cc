@@ -1,186 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
-#include "ru_l10n.h"
-
-#include <cstdio>
-#include <cstdlib>
-#include <cstring>
-#include <fstream>
-#include <regex>
-#include <set>
-#include <sstream>
-#include <unordered_map>
-
-#include "ru_items.h"
-#include "ru_text.h"
-
-namespace ru
-{
-static const char* const FORMAT_LINE = "format 1";
-static const size_t CACHE_LIMIT = 4096;
-
-// Разделители склеенных сообщений, см. message_line::full_text() в 0.35.0.
-static const char* const JOINERS[] = {
-    "<lightgrey> </lightgrey>", "<lightgrey>; </lightgrey>",
-};
-
-struct Translator::Impl
-{
-    Catalog messages;
-    Catalog uicat;
-    NounTable nouns;
-    ItemNamer items;
-    std::vector<std::string> errors;
-    std::string log_path;
-    mutable std::set<std::string> logged;
-    mutable std::unordered_map<std::string, std::string> cache;
-
-    Impl() : messages(true), uicat(false), items(nouns) {}
-
-    const Catalog& catalog(Domain d) const
-    {
-        return d == Domain::Message ? messages : uicat;
-    }
-
-    void miss(Domain d, const char* reason, const std::string& text) const
-    {
-        if (log_path.empty() || !has_ascii_letter(strip_tags(text))
-            || has_cyrillic(text))
-        {
-            return;
-        }
-        const std::string line =
-            std::string(d == Domain::Message ? "message" : "ui") + "\t"
-            + reason + "\t" + escape(text);
-        if (!logged.insert(line).second)
-            return;
-        std::ofstream out(log_path.c_str(), std::ios::app | std::ios::binary);
-        out << line << "\n";
-    }
-
-    bool render(Domain d, const Template& t, const Captures& caps,
-                std::string& out, int depth) const;
-    bool lookup(Domain d, const std::string& text, std::string& out,
-                bool& matched, int depth) const;
-    bool sentence(Domain d, const std::string& text, std::string& out,
-                  bool& matched, int depth) const;
-    std::string fragment(Domain d, const std::string& text) const;
-    bool god_fragment(const std::string& text, std::string& result) const;
-    std::string fragment_extended(Domain d, const std::string& text) const;
-    template <typename F>
-    std::string cached(char tag, const std::string& s, F f) const;
-};
-
-bool Translator::Impl::render(Domain d, const Template& t, const Captures& caps,
-                              std::string& out, int depth) const
-{
-    out.clear();
-    for (size_t i = 0; i < t.value.size(); ++i)
-    {
-        const Piece& p = t.value[i];
-        if (p.capture < 0)
-        {
-            out += p.text;
-            continue;
-        }
-        const std::string& cap = caps[p.capture];
-        if (p.text.empty() || p.text == "raw")
-        {
-            out += cap;
-            continue;
-        }
-        if (p.text == "tr")
-        {
-            std::string sub;
-            bool matched = false;
-            if (depth > 3 || !sentence(d, cap, sub, matched, depth + 1))
-                return false;
-            out += sub;
-            continue;
-        }
-        const std::string plain = strip_tags(cap);
-        if (p.text == "plur" && is_number(plain))
-        {
-            out += p.args[plural_index(std::strtoul(plain.c_str(), nullptr,
-                                                    10))];
-            continue;
-        }
-
-        // Сохраняем крайние или внутренние цветовые теги внутри {N}:
-        // "<darkgrey>a ball python corpse<lightgrey>", "the <red>orc</red>",
-        // "a <darkgrey>kobold</darkgrey> corpse", "2 <blue>potions</blue>".
-        std::string lead, core, tail;
-        peel_tags(cap, lead, core, tail);
-        if (lead.empty())
-        {
-            size_t first_at = std::string::npos, first_len = 0;
-            size_t last_at = std::string::npos, last_len = 0;
-            for (size_t k = 0; k < core.size();)
-            {
-                if (const size_t tl = tag_length(core, k))
-                {
-                    if (first_at == std::string::npos)
-                    {
-                        first_at = k;
-                        first_len = tl;
-                    }
-                    else
-                    {
-                        last_at = k;
-                        last_len = tl;
-                    }
-                    k += tl;
-                }
-                else
-                    ++k;
-            }
-            if (first_at != std::string::npos)
-            {
-                lead = core.substr(first_at, first_len);
-                if (tail.empty() && last_at != std::string::npos)
-                    tail = core.substr(last_at, last_len);
-            }
-        }
-        NounPhrase np;
-        if (!items.parse(core, np))
-            return false;
-        Case c;
-        std::string word;
-        if (parse_case(p.text, c))
-        {
-            word = np.form(c);
-            if (word.empty())
-                return false;
-            out += lead + word + tail;
-            continue;
-        }
-        if (p.text == "plur")
-        {
-            if (np.count < 0)
-                return false;
-            word = p.args[plural_index(np.count)];
-        }
-        else if (p.text == "verb")
-        {
-            const Gender g = np.agreement();
-            if (g == Gender::Player)
-                return false;
-            word = p.args[g == Gender::Pl ? 1 : 0];
-        }
-        else if (!agree(np.agreement(), p.args, word))
-            return false;
-        out += word;
-    }
-    return true;
-}
-
-// Точный ключ, затем шаблоны. matched = шаблон подошёл, но не хватило формы.
-bool Translator::Impl::lookup(Domain d, const std::string& text,
-                              std::string& out, bool& matched, int depth) const
-{
-    const Catalog& cat = catalog(d);
-    if (const Template* t = cat.find_exact(text))
-        return render(d, *t, Captures(10), out, depth);
-    return cat.match(text, [&](const Template& t, const Captures& caps)
+[... earlier output omitted: 185 lines, 5966 characters dropped from the start ...]
     {
         matched = true;
         return render(d, t, caps, out, depth);
@@ -248,6 +66,23 @@ bool Translator::Impl::sentence(Domain d, const std::string& text,
 // Фрагмент с тегами, пробелами по краям и, возможно, из нескольких фраз.
 std::string Translator::Impl::fragment(Domain d, const std::string& text) const
 {
+    if (d == Domain::Ui && has_ascii_letter(text))
+    {
+        std::string lead, core, tail, translated;
+        peel_tags(text, lead, core, tail);
+        const std::string trimmed = trim(core);
+        if ((starts_with(trimmed, "Welcome") || starts_with(trimmed, "You are ")
+             || starts_with(trimmed, "Tab - ")
+             || starts_with(trimmed, "What is your name today?")
+             || starts_with(trimmed, "[tab]</white> ")
+             || trimmed.find(", a level ") != std::string::npos)
+            && newgame_fragment(trimmed, translated))
+        {
+            const size_t begin = core.find(trimmed);
+            return lead + core.substr(0, begin) + translated
+                   + core.substr(begin + trimmed.size()) + tail;
+        }
+    }
     if (d == Domain::Ui && has_ascii_letter(text))
     {
         std::string lead, core, tail, translated;
@@ -730,6 +565,187 @@ bool Translator::Impl::god_fragment(const std::string& text, std::string& result
             }
         }
         return false;
+    }
+    return false;
+}
+
+// Приветствия, предыдущие комбинации и ввод имени при создании персонажа.
+bool Translator::Impl::newgame_fragment(const std::string& text,
+                                        std::string& result) const
+{
+    auto lookup = [&](const NewgameTerm& t) -> std::string
+    {
+        std::string out;
+        const Template* e = uicat.find_exact(t.en);
+        if (e && render(Domain::Ui, *e, Captures(10), out, 0) && !out.empty())
+            return out;
+        return t.ru;
+    };
+
+    if (text == "Welcome.")
+    {
+        result = "Добро пожаловать.";
+        return true;
+    }
+    if (starts_with(text, "Welcome, "))
+    {
+        struct Suffix { const char* en; const char* ru; };
+        static const Suffix suffixes[] = {
+            {".<yellow> Please select your species.", ".<yellow> Выбери вид."},
+            {".<yellow> Please select your background.", ".<yellow> Выбери класс."},
+            {". Please select your species.", ". Выбери вид."},
+            {". Please select your background.", ". Выбери класс."},
+            {".", "."},
+        };
+        for (const Suffix& suf : suffixes)
+        {
+            const std::string end = suf.en;
+            if (!ends_with(text, end) || text.size() <= 9 + end.size())
+                continue;
+            const std::string who = text.substr(9, text.size() - 9 - end.size());
+            // Не захватываем другие многотаговые строки.
+            if (who.find('<') != std::string::npos)
+                continue;
+            std::string translated;
+            NewgameChar c;
+            if (ng_named(who, translated, lookup, false))
+            {
+                // Имя игрока уже сохранено.
+            }
+            else if (starts_with(who, "unnamed ")
+                     && ng_parse(who.substr(8), c, lookup, true))
+            {
+                const std::string first = c.species.empty() ? c.job : c.species;
+                translated = std::string(c.gender == 'f' ? "безымянная " : "безымянный ")
+                             + ng_lower_first(first);
+                if (!c.species.empty() && !c.job.empty())
+                    translated += ", класс: " + c.job;
+            }
+            else
+                translated = who;
+            result = "Добро пожаловать, " + translated + suf.ru;
+            return true;
+        }
+        return false;
+    }
+
+    if (starts_with(text, "You are a ") || starts_with(text, "You are an "))
+    {
+        const size_t begin = starts_with(text, "You are an ") ? 11 : 10;
+        if (ends_with(text, ".") && text.size() > begin + 1)
+        {
+            NewgameChar c;
+            if (ng_parse(text.substr(begin, text.size() - begin - 1), c, lookup, false))
+            {
+                result = "Твой персонаж: " + ng_lower_first(c.species)
+                         + ", класс: " + c.job + ".";
+                return true;
+            }
+        }
+        return false;
+    }
+
+    if (starts_with(text, "Tab - "))
+    {
+        const std::string rest = text.substr(6);
+        std::string out;
+        if (ng_previous(rest, out, lookup))
+        {
+            result = "Tab - " + out;
+            return true;
+        }
+        if (rest == "Random")
+        {
+            result = "Tab - Случайное оружие";
+            return true;
+        }
+        if (rest == "Recommended")
+        {
+            result = "Tab - Рекомендуемое оружие";
+            return true;
+        }
+        return false;
+    }
+
+    if (starts_with(text, "What is your name today? "))
+    {
+        // Введённое имя не переводим, даже если оно совпадает со словом словаря.
+        result = "Как тебя зовут сегодня? " + text.substr(25);
+        return true;
+    }
+
+    if (starts_with(text, "[tab]</white> "))
+    {
+        const std::string rest = text.substr(14);
+        for (int i = 0; i < 2; ++i)
+        {
+            const std::string prefix = i == 0 ? "quick-start last combo: "
+                                              : "quick-load last game: ";
+            if (!starts_with(rest, prefix))
+                continue;
+            const std::string who = rest.substr(prefix.size());
+            std::string out;
+            if (ng_named(who, out, lookup, true) || ng_previous(who, out, lookup))
+            {
+                result = std::string("[tab]</white> ")
+                         + (i == 0 ? "начать с прежней комбинацией: "
+                                   : "загрузить последнюю игру: ") + out;
+                return true;
+            }
+        }
+        return false;
+    }
+
+    // Сохранённая игра: "Ivan, a level 3 Deep Elf Hedge Wizard of Trog".
+    const size_t level = text.find(", a level ");
+    if (level != std::string::npos && text.find('<') == std::string::npos)
+    {
+        const size_t begin = level + 10;
+        const size_t space = text.find(' ', begin);
+        if (space != std::string::npos
+            && is_number(text.substr(begin, space - begin)))
+        {
+            std::string character = text.substr(space + 1);
+            std::string god;
+            const size_t of = character.find(" of ");
+            if (of != std::string::npos)
+            {
+                god = character.substr(of + 4);
+                character = character.substr(0, of);
+            }
+            NewgameChar c;
+            if (ng_parse(character, c, lookup, false))
+            {
+                std::string player = text.substr(0, level);
+                static const char* const modes[][2] = {
+                    {"[Seeded] ", "[Сид] "},
+                    {"[Tutorial] ", "[Обучение] "},
+                    {"[Arena] ", "[Арена] "},
+                    {"[Dungeon Sprint] ", "[Спринт] "},
+                    {"[Dungeon Descent] ", "[Спуск] "},
+                };
+                for (const auto& mode : modes)
+                    if (starts_with(player, mode[0]))
+                    {
+                        player = mode[1] + player.substr(strlen(mode[0]));
+                        break;
+                    }
+                result = player + ", ур. " + text.substr(begin, space - begin)
+                         + ": " + ng_lower_first(c.species) + ", класс: " + c.job;
+                if (!god.empty())
+                {
+                    std::string tr = god;
+                    for (const GodName& g : GOD_NAMES)
+                        if (god == g.en || starts_with(god, std::string(g.en) + " "))
+                        {
+                            tr = g.ru;
+                            break;
+                        }
+                    result += ", бог: " + tr;
+                }
+                return true;
+            }
+        }
     }
     return false;
 }
