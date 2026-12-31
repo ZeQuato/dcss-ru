@@ -139,6 +139,105 @@ def check_textdb(name, text, english):
     return errs
 
 
+
+def _adj_nom_gender(word):
+    """Род прилагательного по окончанию именительного падежа, иначе None."""
+    w = word.lower().strip(".,;:!?«»")
+    if len(w) < 4:
+        return None
+    if w.endswith(("ая", "яя")):
+        return "f"
+    if w.endswith(("ое", "ее")):
+        return "n"
+    if w.endswith(("ый", "ий", "ой")):
+        return "m"
+    return None
+
+
+def check_noun_gender(src):
+    """Явные 12 форм: прилагательные в им. ед. согласованы с родом записи.
+
+    Ловит смесь родов вроде «кровавый святая», «теневая демон»,
+    «соляная столп», «ходячий ледяная фолиант». Для краткой записи
+    сверяет класс главного слова (:m/:f/:f3/:n) с колонкой gender.
+    """
+    import ru_decline
+    errs = []
+    try:
+        rows = build_catalogs.read_tsv(src / "grammar" / "nouns.tsv",
+                                       build_catalogs.NOUN_COLUMNS)
+    except (OSError, ValueError) as e:
+        return [str(e)]
+    by = {r["en"].lower(): r for r in rows}
+    for r in rows:
+        decl = r["decl"]
+        gender = r["gender"]
+        if gender not in ("m", "f", "n"):
+            continue
+        if not decl.startswith("=") and not decl.startswith("@"):
+            heads = []
+            for tok in decl.split():
+                _, _, cls = tok.partition(":")
+                cls = cls.rstrip("!")
+                if cls and cls not in ("a", "p"):
+                    heads.append(cls)
+            if len(heads) == 1:
+                cls = "f" if heads[0] == "f3" else heads[0]
+                if cls != gender:
+                    errs.append(
+                        f"nouns.tsv: {r['en']!r}: класс главного слова {heads[0]} "
+                        f"не совпадает с родом {gender}")
+            continue
+        try:
+            if decl.startswith("@"):
+                forms = build_catalogs.expand_base_ref(decl, by, gender)
+            else:
+                forms = ru_decline.decline(decl, gender, r["animacy"] == "anim")
+        except ru_decline.DeclError:
+            continue
+        nom = forms[0]
+        if not nom or nom == "-":
+            continue
+        # приложение после запятой согласуется само с собой, не с родом базы
+        chunks = [c.strip() for c in nom.split(",")]
+        for ci, chunk in enumerate(chunks):
+            words = [w for w in chunk.split() if w]
+            if len(words) < 2:
+                continue
+            adjs = []
+            for i, w in enumerate(words):
+                g = _adj_nom_gender(w)
+                if not g:
+                    continue
+                if i == len(words) - 1 and not adjs:
+                    continue
+                adjs.append((w, g))
+            expect = gender if ci == 0 else None
+            for w, g in adjs:
+                if expect and g != expect:
+                    errs.append(
+                        f"nouns.tsv: {r['en']!r}: прилагательное {w!r} ({g}) "
+                        f"не согласовано с родом {expect} в форме {nom!r}")
+            genders = {g for _, g in adjs}
+            if len(genders) > 1:
+                errs.append(
+                    f"nouns.tsv: {r['en']!r}: смесь родов прилагательных в форме {nom!r}")
+            if ci > 0 and adjs:
+                head = words[-1]
+                hg = _adj_nom_gender(head)
+                if hg is None and head.lower().endswith(("а", "я")):
+                    hg = "f"
+                elif hg is None and head.lower().endswith(("о", "е")):
+                    hg = "n"
+                if hg:
+                    for w, g in adjs:
+                        if g != hg:
+                            errs.append(
+                                f"nouns.tsv: {r['en']!r}: прилагательное {w!r} ({g}) "
+                                f"не согласовано с {head!r} ({hg}) в форме {nom!r}")
+    return errs
+
+
 def validate(src, upstream=None):
     errs = []
     for f in sorted(src.rglob("*")):
@@ -155,6 +254,7 @@ def validate(src, upstream=None):
             errs.append("strings/ устарел: build_catalogs.py --write")
     except ValueError as x:
         errs.append(str(x))
+    errs += check_noun_gender(src)
     english = extract.textdb_keys(upstream) if upstream else None
     for sub in ("descript", "database"):
         for f in sorted((src / sub).glob("*.txt")):
