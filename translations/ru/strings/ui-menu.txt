@@ -3560,3 +3560,463 @@ Evocables      (select all with }})
 
 Активируемое   (выбрать всё: }})
 %%%%
+Hooves
+
+Копыта
+%%%%
+no weapon
+
+без оружия
+%%%%
+no offhand
+
+левая рука пуста
+%%%%
+no body armour
+
+без доспеха
+%%%%
+no cloak
+
+без плаща
+%%%%
+no helmet
+
+без шлема
+%%%%
+no gloves
+
+без перчаток
+%%%%
+no boots
+
+без сапог
+%%%%
+no amulet
+
+без амулета
+%%%%
+no ring
+
+без кольца
+%%%%
+no barding
+
+без попоны
+%%%%
+no gizmo
+
+без устройства
+%%%%
+no talisman
+
+без талисмана
+%%%%
+weapon unavailable
+
+оружие недоступно
+%%%%
+offhand unavailable
+
+левая рука недоступна
+%%%%
+body armour unavailable
+
+доспех недоступен
+%%%%
+cloak unavailable
+
+плащ недоступен
+%%%%
+helmet unavailable
+
+шлем недоступен
+%%%%
+gloves unavailable
+
+перчатки недоступны
+%%%%
+boots unavailable
+
+сапоги недоступны
+%%%%
+amulet unavailable
+
+амулет недоступен
+%%%%
+ring unavailable
+
+кольцо недоступно
+%%%%
+barding unavailable
+
+попона недоступна
+%%%%
+offhand occupied
+
+левая рука занята
+%%%%
+helmet occupied
+
+шлем занят
+%%%%
+gloves occupied
+
+перчатки заняты
+%%%%
+boots occupied
+
+сапоги заняты
+%%%%
+Innate Abilities, Weirdness & Mutations
+
+Врождённые свойства, особенности и мутации
+%%%%
+You are rather mundane.
+
+У тебя нет особых мутаций.
+%%%%
+Dungeon Overview and Level Annotations
+
+Обзор подземелья и заметки по этажам
+%%%%
+Branches:
+
+Ветки:
+%%%%
+Altars:
+
+Алтари:
+%%%%
+Shops:
+
+Лавки:
+%%%%
+Portals:
+
+Порталы:
+%%%%
+Notes:
+
+Заметки:
+%%%%
+Branches: (press G to reach them and ?/b for more information)
+
+Ветки: (G - перейти, ?/b - справка по веткам)
+%%%%
+Altars: (press _ to reach them and ?/g for information about gods)
+
+Алтари: (_ - перейти, ?/g - справка о богах)
+%%%%
+Shops: (press Ctrl-F to search them)
+
+Лавки: (Ctrl-F - поиск по лавкам)
+%%%%
+Portals: (press G to reach them)
+
+Порталы: (G - перейти)
+%%%%
+Dungeon ({0}/{1})
+
+Подземелье ({0:raw}/{1:raw})
+%%%%
+Movement:
+
+Движение:
+%%%%
+To move in a direction or to attack,
+
+Чтобы идти или атаковать, используй
+%%%%
+use the numpad (try Numlock off and
+
+цифровой блок (с NumLock или без)
+%%%%
+on) or vi keys:
+
+или клавиши vi:
+%%%%
+Rest:
+
+Отдых:
+%%%%
+Health or Magic become full or
+
+пока здоровье и мана не восполнятся
+%%%%
+something is detected. If Health
+
+или не появится враг. Если они уже
+%%%%
+and Magic are already full, stops
+
+полны, ждёт 100 ходов
+%%%%
+when 100 turns over (<w>numpad-5</w>)
+
+(также <w>numpad-5</w>)
+%%%%
+Extended Movement:
+
+Расширенное движение:
+%%%%
+auto-explore
+
+автоисследование
+%%%%
+interlevel travel
+
+переход между этажами
+%%%%
+Find items
+
+поиск предметов
+%%%%
+set Waypoint
+
+поставить путевую точку
+%%%%
+/ Dir., Shift-Dir.: long walk
+
+/ Напр., Shift-Напр.: долгий шаг
+%%%%
+* Dir., Ctrl-Dir. : attack without move
+
+* Напр., Ctrl-Напр. : бить с места
+%%%%
+Autofight:
+
+Автобой:
+%%%%
+Tab          : attack nearest monster,
+
+Tab          : атаковать ближайшего врага,
+%%%%
+moving if necessary
+
+подойдя при необходимости
+%%%%
+Shift-Tab, p : trigger quivered action;
+
+Shift-Tab, p : действие из колчана;
+%%%%
+if targeted, aims at
+
+если нужна цель, наводится на
+%%%%
+nearest monster
+
+ближайшего врага
+%%%%
+Item types (and common commands)
+
+Типы предметов (и основные команды)
+%%%%
+Inventory management:
+
+Управление инвентарём:
+%%%%
+Item Interaction:
+
+Использование предметов:
+%%%%
+Additional help:
+
+Дополнительная справка:
+%%%%
+Open/Close door
+
+открыть/закрыть дверь
+%%%%
+use staircase
+
+использовать лестницу
+%%%%
+in view
+
+в поле зрения
+%%%%
+(press twice for pick up menu)
+
+(дважды - меню подбора)
+%%%%
+O/C    : Open/Close door
+
+O/C    : открыть/закрыть дверь
+%%%%
+&lt;/&gt;    : use staircase
+
+&lt;/&gt;    : использовать лестницу
+%%%%
+</>    : use staircase
+
+</>    : использовать лестницу
+%%%%
+0 : the Orb of Zot
+
+0 : Сфера Зота
+%%%%
+Carry it to the surface and win!
+
+Вынеси её на поверхность для победы!
+%%%%
+list monsters, items, features
+
+список монстров, предметов, объектов
+%%%%
+toggle view layers
+
+переключить слои отображения
+%%%%
+show dungeon Overview
+
+обзор подземелья
+%%%%
+toggle auto-pickup
+
+вкл./выкл. автоподбор
+%%%%
+suppress invisible monster warnings
+
+скрыть предупреждения о невидимках
+%%%%
+mute/unmute sound effects
+
+вкл./выкл. звук
+%%%%
+show Inventory list
+
+показать инвентарь
+%%%%
+pick up items (also <w>g</w>)
+
+подобрать предметы (также <w>g</w>)
+%%%%
+Drop an item
+
+выбросить предмет
+%%%%
+Drop the last item(s) you picked up
+
+выбросить последнее подобранное
+%%%%
+inscribe item
+
+подписать предмет
+%%%%
+Fire the currently quivered action
+
+выстрелить/применить из колчана
+%%%%
+select an item and Fire it
+
+выбрать предмет и метнуть
+%%%%
+select action to be Quivered
+
+выбрать действие в колчан
+%%%%
+swap between most recent quiver actions
+
+переключить последние действия колчана
+%%%%
+Quaff a potion
+
+выпить зелье
+%%%%
+Read a scroll
+
+прочесть свиток
+%%%%
+Wield an item (<w>-</w> for none)
+
+взять предмет в руку (<w>-</w> убрать)
+%%%%
+wield item a, or switch to b
+
+взять предмет a или переключить на b
+%%%%
+attack with wielded item
+
+атаковать оружием в руке
+%%%%
+eVoke wand and miscellaneous item
+
+активировать жезл или предмет
+%%%%
+reassign inventory/spell letters
+
+переназначить буквы предметов/заклинаний
+%%%%
+Talismans (go to first with %)
+
+Талисманы (перейти: %)
+%%%%
+[Up|Down] select  [Esc] exit
+
+[Вверх|Вниз] выбор  [Esc] выход
+%%%%
+[Up|Down] select [Esc] exit
+
+[Вверх|Вниз] выбор [Esc] выход
+%%%%
+[<w>!</w>] equip|wield|wear  [<w>tab</w>] equip|unequip
+
+[<w>!</w>] снарядить|взять|надеть  [<w>tab</w>] надеть|снять
+%%%%
+[<w>!</w>] equip|wield|wear [<w>tab</w>] equip|unequip
+
+[<w>!</w>] снарядить|взять|надеть [<w>tab</w>] надеть|снять
+%%%%
+Armour (go to first with [)
+
+Броня (перейти: [)
+%%%%
+Weapons (go to first with ))
+
+Оружие (перейти: ))
+%%%%
+Missiles (go to first with ()
+
+Снаряды (перейти: ()
+%%%%
+Jewellery (go to first with =)
+
+Бижутерия (перейти: =)
+%%%%
+Wands (go to first with /)
+
+Жезлы (перейти: /)
+%%%%
+Scrolls (go to first with ?)
+
+Свитки (перейти: ?)
+%%%%
+Potions (go to first with !)
+
+Зелья (перейти: !)
+%%%%
+Books (go to first with :)
+
+Книги (перейти: :)
+%%%%
+Staves (go to first with |)
+
+Посохи (перейти: |)
+%%%%
+Evocables (go to first with }})
+
+Активируемое (перейти: }})
+%%%%
+Hand Weapons (go to first with ))
+
+Ручное оружие (перейти: ))
+%%%%
+Ranged Weapons (go to first with ))
+
+Стрелковое оружие (перейти: ))
+%%%%
+Magical Staves (go to first with |)
+
+Магические посохи (перейти: |)
+%%%%

@@ -7530,3 +7530,1011 @@ msgstr "Посохи         (выбрать всё: |)"
 msgctxt "ui/menu"
 msgid "Evocables      (select all with }})"
 msgstr "Активируемое   (выбрать всё: }})"
+
+msgctxt "ui/describe"
+msgid "rFire"
+msgstr "Огонь"
+
+msgctxt "ui/describe"
+msgid "rCold"
+msgstr "Холод"
+
+msgctxt "ui/describe"
+msgid "rNeg"
+msgstr "Негат"
+
+msgctxt "ui/describe"
+msgid "SInv"
+msgstr "ВидНев"
+
+msgctxt "ui/describe"
+msgid "Will"
+msgstr "Воля"
+
+msgctxt "ui/describe"
+msgid "Stlth"
+msgstr "Скрыт"
+
+msgctxt "ui/describe"
+msgid "HPRegen"
+msgstr "РегХП"
+
+msgctxt "ui/describe"
+msgid "MPRegen"
+msgstr "РегМП"
+
+msgctxt "ui/menu"
+msgid "Hooves"
+msgstr "Копыта"
+
+msgctxt "ui/menu"
+msgid "no weapon"
+msgstr "без оружия"
+
+msgctxt "ui/menu"
+msgid "no offhand"
+msgstr "левая рука пуста"
+
+msgctxt "ui/menu"
+msgid "no body armour"
+msgstr "без доспеха"
+
+msgctxt "ui/menu"
+msgid "no cloak"
+msgstr "без плаща"
+
+msgctxt "ui/menu"
+msgid "no helmet"
+msgstr "без шлема"
+
+msgctxt "ui/menu"
+msgid "no gloves"
+msgstr "без перчаток"
+
+msgctxt "ui/menu"
+msgid "no boots"
+msgstr "без сапог"
+
+msgctxt "ui/menu"
+msgid "no amulet"
+msgstr "без амулета"
+
+msgctxt "ui/menu"
+msgid "no ring"
+msgstr "без кольца"
+
+msgctxt "ui/menu"
+msgid "no barding"
+msgstr "без попоны"
+
+msgctxt "ui/menu"
+msgid "no gizmo"
+msgstr "без устройства"
+
+msgctxt "ui/menu"
+msgid "no talisman"
+msgstr "без талисмана"
+
+msgctxt "ui/menu"
+msgid "weapon unavailable"
+msgstr "оружие недоступно"
+
+msgctxt "ui/menu"
+msgid "offhand unavailable"
+msgstr "левая рука недоступна"
+
+msgctxt "ui/menu"
+msgid "body armour unavailable"
+msgstr "доспех недоступен"
+
+msgctxt "ui/menu"
+msgid "cloak unavailable"
+msgstr "плащ недоступен"
+
+msgctxt "ui/menu"
+msgid "helmet unavailable"
+msgstr "шлем недоступен"
+
+msgctxt "ui/menu"
+msgid "gloves unavailable"
+msgstr "перчатки недоступны"
+
+msgctxt "ui/menu"
+msgid "boots unavailable"
+msgstr "сапоги недоступны"
+
+msgctxt "ui/menu"
+msgid "amulet unavailable"
+msgstr "амулет недоступен"
+
+msgctxt "ui/menu"
+msgid "ring unavailable"
+msgstr "кольцо недоступно"
+
+msgctxt "ui/menu"
+msgid "barding unavailable"
+msgstr "попона недоступна"
+
+msgctxt "ui/menu"
+msgid "offhand occupied"
+msgstr "левая рука занята"
+
+msgctxt "ui/menu"
+msgid "helmet occupied"
+msgstr "шлем занят"
+
+msgctxt "ui/menu"
+msgid "gloves occupied"
+msgstr "перчатки заняты"
+
+msgctxt "ui/menu"
+msgid "boots occupied"
+msgstr "сапоги заняты"
+
+msgctxt "ui/menu"
+msgid "Innate Abilities, Weirdness & Mutations"
+msgstr "Врождённые свойства, особенности и мутации"
+
+msgctxt "ui/menu"
+msgid "You are rather mundane."
+msgstr "У тебя нет особых мутаций."
+
+msgctxt "ui/menu"
+msgid "Dungeon Overview and Level Annotations"
+msgstr "Обзор подземелья и заметки по этажам"
+
+msgctxt "ui/menu"
+msgid "Branches:"
+msgstr "Ветки:"
+
+msgctxt "ui/menu"
+msgid "Altars:"
+msgstr "Алтари:"
+
+msgctxt "ui/menu"
+msgid "Shops:"
+msgstr "Лавки:"
+
+msgctxt "ui/menu"
+msgid "Portals:"
+msgstr "Порталы:"
+
+msgctxt "ui/menu"
+msgid "Notes:"
+msgstr "Заметки:"
+
+msgctxt "ui/menu"
+msgid "Branches: (press G to reach them and ?/b for more information)"
+msgstr "Ветки: (G - перейти, ?/b - справка по веткам)"
+
+msgctxt "ui/menu"
+msgid "Altars: (press _ to reach them and ?/g for information about gods)"
+msgstr "Алтари: (_ - перейти, ?/g - справка о богах)"
+
+msgctxt "ui/menu"
+msgid "Shops: (press Ctrl-F to search them)"
+msgstr "Лавки: (Ctrl-F - поиск по лавкам)"
+
+msgctxt "ui/menu"
+msgid "Portals: (press G to reach them)"
+msgstr "Порталы: (G - перейти)"
+
+msgctxt "ui/menu"
+msgid "Dungeon ({0}/{1})"
+msgstr "Подземелье ({0:raw}/{1:raw})"
+
+msgctxt "ui/describe"
+msgid "Your (base) skill: {0}; use (s) to set {1} as a target for {2}."
+msgstr "Твой (баз.) навык: {0:raw}; нажми (s), чтобы задать цель {1:raw} для «{2:raw}»."
+
+msgctxt "ui/describe"
+msgid "Your skill: {0}; use <white>(s)</white> to set {1} as a target for {2}."
+msgstr "Твой навык: {0:raw}; нажми <white>(s)</white>, чтобы задать цель {1:raw} для «{2:raw}»."
+
+msgctxt "ui/describe"
+msgid "Your (base) skill: {0}; use <white>(s)</white> to set {1} as a target for {2}."
+msgstr "Твой (баз.) навык: {0:raw}; нажми <white>(s)</white>, чтобы задать цель {1:raw} для «{2:raw}»."
+
+msgctxt "ui/describe"
+msgid "Wearing a shield would reduce your attack speed with this weapon."
+msgstr "Щит замедлит скорость атаки этим оружием."
+
+msgctxt "ui/describe"
+msgid "Wearing a shield does not reduce your attack speed with this weapon."
+msgstr "Щит не замедляет скорость атаки этим оружием."
+
+msgctxt "ui/describe"
+msgid "Your skills are insufficient to deal any additional {0} damage using this staff."
+msgstr "Твоих навыков недостаточно для дополнительного урона ({0:raw}) этим посохом."
+
+msgctxt "ui/describe"
+msgid "If you switch to wielding this staff:"
+msgstr "Если взять в руки этот посох:"
+
+msgctxt "ui/describe"
+msgid "If you switch to wielding this weapon:"
+msgstr "Если взять в руки это оружие:"
+
+msgctxt "ui/describe"
+msgid "If you switch to wielding this weapon in your main hand:"
+msgstr "Если взять это оружие в основную руку:"
+
+msgctxt "ui/describe"
+msgid "If you switch to wearing this armour:"
+msgstr "Если надеть эту броню:"
+
+msgctxt "ui/describe"
+msgid "If you switch to wearing this shield:"
+msgstr "Если надеть этот щит:"
+
+msgctxt "ui/describe"
+msgid "If you switch to wearing this cloak:"
+msgstr "Если надеть этот плащ:"
+
+msgctxt "ui/describe"
+msgid "If you switch to wearing this helmet:"
+msgstr "Если надеть этот шлем:"
+
+msgctxt "ui/describe"
+msgid "If you switch to wearing this hat:"
+msgstr "Если надеть эту шляпу:"
+
+msgctxt "ui/describe"
+msgid "If you switch to wearing this pair of gloves:"
+msgstr "Если надеть эти перчатки:"
+
+msgctxt "ui/describe"
+msgid "If you switch to wearing this pair of boots:"
+msgstr "Если надеть эти сапоги:"
+
+msgctxt "ui/describe"
+msgid "If you switch to wearing this ring:"
+msgstr "Если надеть это кольцо:"
+
+msgctxt "ui/describe"
+msgid "If you switch to wearing this amulet:"
+msgstr "Если надеть этот амулет:"
+
+msgctxt "ui/describe"
+msgid "If you switch to wearing this talisman:"
+msgstr "Если надеть этот талисман:"
+
+msgctxt "ui/describe"
+msgid "If you switch to wearing this orb:"
+msgstr "Если взять эту сферу:"
+
+msgctxt "ui/describe"
+msgid "If you remove this armour:"
+msgstr "Если снять эту броню:"
+
+msgctxt "ui/describe"
+msgid "If you remove this shield:"
+msgstr "Если снять этот щит:"
+
+msgctxt "ui/describe"
+msgid "If you remove this ring:"
+msgstr "Если снять это кольцо:"
+
+msgctxt "ui/describe"
+msgid "If you remove this amulet:"
+msgstr "Если снять этот амулет:"
+
+msgctxt "ui/describe"
+msgid "If you unwield this weapon:"
+msgstr "Если убрать это оружие:"
+
+msgctxt "ui/describe"
+msgid "If you unwield this staff:"
+msgstr "Если убрать этот посох:"
+
+msgctxt "ui/describe"
+msgid "Your attack delay would increase by {0} ({1} -> {2})."
+msgstr "Задержка атаки вырастет на {0:raw} ({1:raw} -> {2:raw})."
+
+msgctxt "ui/describe"
+msgid "Your attack delay would decrease by {0} ({1} -> {2})."
+msgstr "Задержка атаки уменьшится на {0:raw} ({1:raw} -> {2:raw})."
+
+msgctxt "ui/describe"
+msgid "Your attack delay would not change ({0})."
+msgstr "Задержка атаки не изменится ({0:raw})."
+
+msgctxt "ui/describe"
+msgid "Your AC would increase by {0} ({1} -> {2})."
+msgstr "Твой AC вырастет на {0:raw} ({1:raw} -> {2:raw})."
+
+msgctxt "ui/describe"
+msgid "Your AC would decrease by {0} ({1} -> {2})."
+msgstr "Твой AC уменьшится на {0:raw} ({1:raw} -> {2:raw})."
+
+msgctxt "ui/describe"
+msgid "Your EV would increase by {0} ({1} -> {2})."
+msgstr "Твой EV вырастет на {0:raw} ({1:raw} -> {2:raw})."
+
+msgctxt "ui/describe"
+msgid "Your EV would decrease by {0} ({1} -> {2})."
+msgstr "Твой EV уменьшится на {0:raw} ({1:raw} -> {2:raw})."
+
+msgctxt "ui/describe"
+msgid "Your SH would increase by {0} ({1} -> {2})."
+msgstr "Твой SH вырастет на {0:raw} ({1:raw} -> {2:raw})."
+
+msgctxt "ui/describe"
+msgid "Your SH would decrease by {0} ({1} -> {2})."
+msgstr "Твой SH уменьшится на {0:raw} ({1:raw} -> {2:raw})."
+
+msgctxt "ui/describe"
+msgid "Your stealth would increase."
+msgstr "Твоя скрытность вырастет."
+
+msgctxt "ui/describe"
+msgid "Your stealth would decrease."
+msgstr "Твоя скрытность уменьшится."
+
+msgctxt "ui/describe"
+msgid "It falls into the '{0}' category."
+msgstr "Относится к категории «{0:raw}»."
+
+msgctxt "ui/describe"
+msgid "This weapon falls into the '{0}' category."
+msgstr "Это оружие относится к категории «{0:raw}»."
+
+msgctxt "ui/describe"
+msgid "It is a one-handed weapon."
+msgstr "Одноручное оружие."
+
+msgctxt "ui/describe"
+msgid "It is a two-handed weapon."
+msgstr "Двуручное оружие."
+
+msgctxt "ui/describe"
+msgid "It hits all enemies adjacent to the wielder, dealing less damage to those not targeted."
+msgstr "Бьёт всех врагов вокруг владельца, нанося меньший урон нецелевым."
+
+msgctxt "ui/describe"
+msgid "It can be used to attack enemies up to two tiles away."
+msgstr "Позволяет бить врагов на расстоянии до двух клеток."
+
+msgctxt "ui/describe"
+msgid "You found it on level {0} of {1}."
+msgstr "Найдено на {0:raw} этаже ({1:raw})."
+
+msgctxt "ui/describe"
+msgid "You found it in {0}."
+msgstr "Найдено в локации: {0:raw}."
+
+msgctxt "ui/describe"
+msgid "You bought it in a shop on level {0} of {1}."
+msgstr "Куплено в лавке на {0:raw} этаже ({1:raw})."
+
+msgctxt "ui/describe"
+msgid "You started the game with it."
+msgstr "Было у тебя с начала игры."
+
+msgctxt "ui/describe"
+msgid "It was a gift from {0}."
+msgstr "Дар божества: {0:raw}."
+
+msgctxt "ui/describe"
+msgid "You acquired it on level {0} of {1}."
+msgstr "Получено на {0:raw} этаже ({1:raw})."
+
+msgctxt "ui/describe"
+msgid "It affects your AC ({0})."
+msgstr "Влияет на твой AC ({0:raw})."
+
+msgctxt "ui/describe"
+msgid "It affects your evasion ({0})."
+msgstr "Влияет на твоё уклонение ({0:raw})."
+
+msgctxt "ui/describe"
+msgid "It affects your SH ({0})."
+msgstr "Влияет на твой SH ({0:raw})."
+
+msgctxt "ui/describe"
+msgid "It affects your strength ({0})."
+msgstr "Влияет на твою силу ({0:raw})."
+
+msgctxt "ui/describe"
+msgid "It affects your intelligence ({0})."
+msgstr "Влияет на твой интеллект ({0:raw})."
+
+msgctxt "ui/describe"
+msgid "It affects your dexterity ({0})."
+msgstr "Влияет на твою ловкость ({0:raw})."
+
+msgctxt "ui/describe"
+msgid "It affects your health ({0})."
+msgstr "Влияет на твоё здоровье ({0:raw})."
+
+msgctxt "ui/describe"
+msgid "It affects your magic capacity ({0})."
+msgstr "Влияет на твой запас маны ({0:raw})."
+
+msgctxt "ui/describe"
+msgid "It affects your accuracy & damage with ranged weapons and melee ({0})."
+msgstr "Влияет на точность и урон в ближнем и дальнем бою ({0:raw})."
+
+msgctxt "ui/describe"
+msgid "It insulates you from electricity."
+msgstr "Защищает тебя от электричества (rElec)."
+
+msgctxt "ui/describe"
+msgid "It protects you from poison."
+msgstr "Защищает тебя от яда (rPois)."
+
+msgctxt "ui/describe"
+msgid "It lets you see invisible."
+msgstr "Позволяет видеть невидимое (SInv)."
+
+msgctxt "ui/describe"
+msgid "It lets you turn invisible."
+msgstr "Позволяет становиться невидимым."
+
+msgctxt "ui/describe"
+msgid "It grants you flight."
+msgstr "Дарует полёт."
+
+msgctxt "ui/describe"
+msgid "It lets you blink."
+msgstr "Позволяет делать скачок."
+
+msgctxt "ui/describe"
+msgid "It may make a loud noise when swung."
+msgstr "Может издавать громкий шум при взмахе."
+
+msgctxt "ui/describe"
+msgid "It prevents spellcasting."
+msgstr "Запрещает творить заклинания."
+
+msgctxt "ui/describe"
+msgid "It prevents most forms of teleportation."
+msgstr "Блокирует большинство видов телепортации."
+
+msgctxt "ui/describe"
+msgid "It berserks you when you make melee attacks ({0}% chance)."
+msgstr "Вводит тебя в ярость берсерка при атаках в ближнем бою (шанс {0:raw}%)."
+
+msgctxt "ui/describe"
+msgid "It protects you from confusion, rage, mesmerisation and fear."
+msgstr "Защищает от замешательства, ярости, гипноза и страха."
+
+msgctxt "ui/describe"
+msgid "It causes magical contamination when unequipped."
+msgstr "Вызывает магическое заражение при снятии."
+
+msgctxt "ui/describe"
+msgid "It protects you from missiles."
+msgstr "Защищает тебя от снарядов (rMsl)."
+
+msgctxt "ui/describe"
+msgid "It increases your rate of health regeneration."
+msgstr "Ускоряет восстановление здоровья."
+
+msgctxt "ui/describe"
+msgid "It protects you from acid and corrosion."
+msgstr "Защищает от кислоты и коррозии (rCorr)."
+
+msgctxt "ui/describe"
+msgid "It protects you from mutation."
+msgstr "Защищает от мутаций."
+
+msgctxt "ui/describe"
+msgid "It may corrode you when you take damage."
+msgstr "Может вызвать коррозию при получении урона."
+
+msgctxt "ui/describe"
+msgid "It drains your maximum health when unequipped."
+msgstr "Истощает максимальное здоровье при снятии."
+
+msgctxt "ui/describe"
+msgid "It may slow you when you take damage."
+msgstr "Может замедлить тебя при получении урона."
+
+msgctxt "ui/describe"
+msgid "It will be destroyed if unequipped."
+msgstr "Разрушится при снятии."
+
+msgctxt "ui/describe"
+msgid "It increases damage dealt and taken."
+msgstr "Увеличивает наносимый и получаемый урон."
+
+msgctxt "ui/describe"
+msgid "It increases the power of your magical spells."
+msgstr "Усиливает твои заклинания."
+
+msgctxt "ui/describe"
+msgid "It increases the power of your {0} spells."
+msgstr "Усиливает твои заклинания школы «{0:raw}»."
+
+msgctxt "ui/describe"
+msgid "It protects you from fire."
+msgstr "Защищает тебя от огня (rF+)."
+
+msgctxt "ui/describe"
+msgid "It greatly protects you from fire."
+msgstr "Сильно защищает тебя от огня (rF++)."
+
+msgctxt "ui/describe"
+msgid "It renders you almost immune to fire."
+msgstr "Делает тебя почти неуязвимым к огню (rF+++)."
+
+msgctxt "ui/describe"
+msgid "It makes you vulnerable to fire."
+msgstr "Делает тебя уязвимым к огню (rF-)."
+
+msgctxt "ui/describe"
+msgid "It protects you from cold."
+msgstr "Защищает тебя от холода (rC+)."
+
+msgctxt "ui/describe"
+msgid "It greatly protects you from cold."
+msgstr "Сильно защищает тебя от холода (rC++)."
+
+msgctxt "ui/describe"
+msgid "It renders you almost immune to cold."
+msgstr "Делает тебя почти неуязвимым к холоду (rC+++)."
+
+msgctxt "ui/describe"
+msgid "It makes you vulnerable to cold."
+msgstr "Делает тебя уязвимым к холоду (rC-)."
+
+msgctxt "ui/describe"
+msgid "It protects you from negative energy."
+msgstr "Защищает от негативной энергии (rN+)."
+
+msgctxt "ui/describe"
+msgid "It greatly protects you from negative energy."
+msgstr "Сильно защищает от негативной энергии (rN++)."
+
+msgctxt "ui/describe"
+msgid "It renders you immune to negative energy."
+msgstr "Даёт невосприимчивость к негативной энергии (rN+++)."
+
+msgctxt "ui/describe"
+msgid "It increases your willpower."
+msgstr "Повышает твою Волю (Will+)."
+
+msgctxt "ui/describe"
+msgid "It greatly increases your willpower."
+msgstr "Сильно повышает твою Волю (Will++)."
+
+msgctxt "ui/describe"
+msgid "It decreases your willpower."
+msgstr "Снижает твою Волю (Will-)."
+
+msgctxt "ui/describe"
+msgid "It makes you more stealthy."
+msgstr "Повышает твою скрытность."
+
+msgctxt "ui/describe"
+msgid "It makes you much more stealthy."
+msgstr "Сильно повышает твою скрытность."
+
+msgctxt "ui/describe"
+msgid "It makes you less stealthy."
+msgstr "Снижает твою скрытность."
+
+msgctxt "ui/describe"
+msgid "Max HP"
+msgstr "Макс.HP"
+
+msgctxt "ui/describe"
+msgid "Threat"
+msgstr "Угроза"
+
+msgctxt "ui/describe"
+msgid "Class"
+msgstr "Класс"
+
+msgctxt "ui/describe"
+msgid "Size"
+msgstr "Размер"
+
+msgctxt "ui/describe"
+msgid "Int"
+msgstr "Разум"
+
+msgctxt "ui/describe"
+msgid "Natural"
+msgstr "Живое"
+
+msgctxt "ui/describe"
+msgid "Undead"
+msgstr "Нежить"
+
+msgctxt "ui/describe"
+msgid "Demonic"
+msgstr "Демон"
+
+msgctxt "ui/describe"
+msgid "Nonliv."
+msgstr "Нежив."
+
+msgctxt "ui/describe"
+msgid "Plant"
+msgstr "Раст."
+
+msgctxt "ui/describe"
+msgid "Holy"
+msgstr "Свят."
+
+msgctxt "ui/describe"
+msgid "Tiny"
+msgstr "Крош."
+
+msgctxt "ui/describe"
+msgid "V. Small"
+msgstr "Оч.мал."
+
+msgctxt "ui/describe"
+msgid "Small"
+msgstr "Малый"
+
+msgctxt "ui/describe"
+msgid "Medium"
+msgstr "Средн."
+
+msgctxt "ui/describe"
+msgid "Large"
+msgstr "Крупн."
+
+msgctxt "ui/describe"
+msgid "Giant"
+msgstr "Гигант"
+
+msgctxt "ui/describe"
+msgid "Mindless"
+msgstr "Бездум."
+
+msgctxt "ui/describe"
+msgid "Animal"
+msgstr "Зверь"
+
+msgctxt "ui/describe"
+msgid "Trivial"
+msgstr "Ничтожн."
+
+msgctxt "ui/describe"
+msgid "Easy"
+msgstr "Слабый"
+
+msgctxt "ui/describe"
+msgid "Tough"
+msgstr "Сильный"
+
+msgctxt "ui/describe"
+msgid "Nasty"
+msgstr "Опасный"
+
+msgctxt "ui/describe"
+msgid "Dangerous"
+msgstr "Грозный"
+
+msgctxt "ui/describe"
+msgid "Extremely dangerous"
+msgstr "Смерт.!"
+
+msgctxt "ui/describe"
+msgid "Chance to defeat your Will: {0}%"
+msgstr "Шанс пробить твою Волю: {0:raw}%"
+
+msgctxt "ui/describe"
+msgid "It is immune to {0}."
+msgstr "Невосприимчивость: {0:raw}."
+
+msgctxt "ui/describe"
+msgid "It resists {0}."
+msgstr "Сопротивление: {0:raw}."
+
+msgctxt "ui/describe"
+msgid "It is vulnerable to {0}."
+msgstr "Уязвимость: {0:raw}."
+
+msgctxt "ui/describe"
+msgid "It is extremely resistant to {0}."
+msgstr "Крайне высокое сопротивление: {0:raw}."
+
+msgctxt "ui/describe"
+msgid "It is very resistant to {0}."
+msgstr "Высокое сопротивление: {0:raw}."
+
+msgctxt "ui/menu"
+msgid "Movement:"
+msgstr "Движение:"
+
+msgctxt "ui/menu"
+msgid "To move in a direction or to attack,"
+msgstr "Чтобы идти или атаковать, используй"
+
+msgctxt "ui/menu"
+msgid "use the numpad (try Numlock off and"
+msgstr "цифровой блок (с NumLock или без)"
+
+msgctxt "ui/menu"
+msgid "on) or vi keys:"
+msgstr "или клавиши vi:"
+
+msgctxt "ui/menu"
+msgid "Rest:"
+msgstr "Отдых:"
+
+msgctxt "ui/menu"
+msgid "Health or Magic become full or"
+msgstr "пока здоровье и мана не восполнятся"
+
+msgctxt "ui/menu"
+msgid "something is detected. If Health"
+msgstr "или не появится враг. Если они уже"
+
+msgctxt "ui/menu"
+msgid "and Magic are already full, stops"
+msgstr "полны, ждёт 100 ходов"
+
+msgctxt "ui/menu"
+msgid "when 100 turns over (<w>numpad-5</w>)"
+msgstr "(также <w>numpad-5</w>)"
+
+msgctxt "ui/menu"
+msgid "Extended Movement:"
+msgstr "Расширенное движение:"
+
+msgctxt "ui/menu"
+msgid "auto-explore"
+msgstr "автоисследование"
+
+msgctxt "ui/menu"
+msgid "interlevel travel"
+msgstr "переход между этажами"
+
+msgctxt "ui/menu"
+msgid "Find items"
+msgstr "поиск предметов"
+
+msgctxt "ui/menu"
+msgid "set Waypoint"
+msgstr "поставить путевую точку"
+
+msgctxt "ui/menu"
+msgid "/ Dir., Shift-Dir.: long walk"
+msgstr "/ Напр., Shift-Напр.: долгий шаг"
+
+msgctxt "ui/menu"
+msgid "* Dir., Ctrl-Dir. : attack without move"
+msgstr "* Напр., Ctrl-Напр. : бить с места"
+
+msgctxt "ui/menu"
+msgid "Autofight:"
+msgstr "Автобой:"
+
+msgctxt "ui/menu"
+msgid "Tab          : attack nearest monster,"
+msgstr "Tab          : атаковать ближайшего врага,"
+
+msgctxt "ui/menu"
+msgid "moving if necessary"
+msgstr "подойдя при необходимости"
+
+msgctxt "ui/menu"
+msgid "Shift-Tab, p : trigger quivered action;"
+msgstr "Shift-Tab, p : действие из колчана;"
+
+msgctxt "ui/menu"
+msgid "if targeted, aims at"
+msgstr "если нужна цель, наводится на"
+
+msgctxt "ui/menu"
+msgid "nearest monster"
+msgstr "ближайшего врага"
+
+msgctxt "ui/menu"
+msgid "Item types (and common commands)"
+msgstr "Типы предметов (и основные команды)"
+
+msgctxt "ui/menu"
+msgid "Inventory management:"
+msgstr "Управление инвентарём:"
+
+msgctxt "ui/menu"
+msgid "Item Interaction:"
+msgstr "Использование предметов:"
+
+msgctxt "ui/menu"
+msgid "Additional help:"
+msgstr "Дополнительная справка:"
+
+msgctxt "ui/menu"
+msgid "Open/Close door"
+msgstr "открыть/закрыть дверь"
+
+msgctxt "ui/menu"
+msgid "use staircase"
+msgstr "использовать лестницу"
+
+msgctxt "ui/menu"
+msgid "in view"
+msgstr "в поле зрения"
+
+msgctxt "ui/menu"
+msgid "(press twice for pick up menu)"
+msgstr "(дважды - меню подбора)"
+
+msgctxt "ui/menu"
+msgid "O/C    : Open/Close door"
+msgstr "O/C    : открыть/закрыть дверь"
+
+msgctxt "ui/menu"
+msgid "&lt;/&gt;    : use staircase"
+msgstr "&lt;/&gt;    : использовать лестницу"
+
+msgctxt "ui/menu"
+msgid "</>    : use staircase"
+msgstr "</>    : использовать лестницу"
+
+msgctxt "ui/menu"
+msgid "0 : the Orb of Zot"
+msgstr "0 : Сфера Зота"
+
+msgctxt "ui/menu"
+msgid "Carry it to the surface and win!"
+msgstr "Вынеси её на поверхность для победы!"
+
+msgctxt "ui/menu"
+msgid "list monsters, items, features"
+msgstr "список монстров, предметов, объектов"
+
+msgctxt "ui/menu"
+msgid "toggle view layers"
+msgstr "переключить слои отображения"
+
+msgctxt "ui/menu"
+msgid "show dungeon Overview"
+msgstr "обзор подземелья"
+
+msgctxt "ui/menu"
+msgid "toggle auto-pickup"
+msgstr "вкл./выкл. автоподбор"
+
+msgctxt "ui/menu"
+msgid "suppress invisible monster warnings"
+msgstr "скрыть предупреждения о невидимках"
+
+msgctxt "ui/menu"
+msgid "mute/unmute sound effects"
+msgstr "вкл./выкл. звук"
+
+msgctxt "ui/menu"
+msgid "show Inventory list"
+msgstr "показать инвентарь"
+
+msgctxt "ui/menu"
+msgid "pick up items (also <w>g</w>)"
+msgstr "подобрать предметы (также <w>g</w>)"
+
+msgctxt "ui/menu"
+msgid "Drop an item"
+msgstr "выбросить предмет"
+
+msgctxt "ui/menu"
+msgid "Drop the last item(s) you picked up"
+msgstr "выбросить последнее подобранное"
+
+msgctxt "ui/menu"
+msgid "inscribe item"
+msgstr "подписать предмет"
+
+msgctxt "ui/menu"
+msgid "Fire the currently quivered action"
+msgstr "выстрелить/применить из колчана"
+
+msgctxt "ui/menu"
+msgid "select an item and Fire it"
+msgstr "выбрать предмет и метнуть"
+
+msgctxt "ui/menu"
+msgid "select action to be Quivered"
+msgstr "выбрать действие в колчан"
+
+msgctxt "ui/menu"
+msgid "swap between most recent quiver actions"
+msgstr "переключить последние действия колчана"
+
+msgctxt "ui/menu"
+msgid "Quaff a potion"
+msgstr "выпить зелье"
+
+msgctxt "ui/menu"
+msgid "Read a scroll"
+msgstr "прочесть свиток"
+
+msgctxt "ui/menu"
+msgid "Wield an item (<w>-</w> for none)"
+msgstr "взять предмет в руку (<w>-</w> убрать)"
+
+msgctxt "ui/menu"
+msgid "wield item a, or switch to b"
+msgstr "взять предмет a или переключить на b"
+
+msgctxt "ui/menu"
+msgid "attack with wielded item"
+msgstr "атаковать оружием в руке"
+
+msgctxt "ui/menu"
+msgid "eVoke wand and miscellaneous item"
+msgstr "активировать жезл или предмет"
+
+msgctxt "ui/menu"
+msgid "reassign inventory/spell letters"
+msgstr "переназначить буквы предметов/заклинаний"
+
+msgctxt "ui/menu"
+msgid "Talismans (go to first with %)"
+msgstr "Талисманы (перейти: %)"
+
+msgctxt "ui/menu"
+msgid "[Up|Down] select  [Esc] exit"
+msgstr "[Вверх|Вниз] выбор  [Esc] выход"
+
+msgctxt "ui/menu"
+msgid "[Up|Down] select [Esc] exit"
+msgstr "[Вверх|Вниз] выбор [Esc] выход"
+
+msgctxt "ui/menu"
+msgid "[<w>!</w>] equip|wield|wear  [<w>tab</w>] equip|unequip"
+msgstr "[<w>!</w>] снарядить|взять|надеть  [<w>tab</w>] надеть|снять"
+
+msgctxt "ui/menu"
+msgid "[<w>!</w>] equip|wield|wear [<w>tab</w>] equip|unequip"
+msgstr "[<w>!</w>] снарядить|взять|надеть [<w>tab</w>] надеть|снять"
+
+msgctxt "ui/menu"
+msgid "Armour (go to first with [)"
+msgstr "Броня (перейти: [)"
+
+msgctxt "ui/menu"
+msgid "Weapons (go to first with ))"
+msgstr "Оружие (перейти: ))"
+
+msgctxt "ui/menu"
+msgid "Missiles (go to first with ()"
+msgstr "Снаряды (перейти: ()"
+
+msgctxt "ui/menu"
+msgid "Jewellery (go to first with =)"
+msgstr "Бижутерия (перейти: =)"
+
+msgctxt "ui/menu"
+msgid "Wands (go to first with /)"
+msgstr "Жезлы (перейти: /)"
+
+msgctxt "ui/menu"
+msgid "Scrolls (go to first with ?)"
+msgstr "Свитки (перейти: ?)"
+
+msgctxt "ui/menu"
+msgid "Potions (go to first with !)"
+msgstr "Зелья (перейти: !)"
+
+msgctxt "ui/menu"
+msgid "Books (go to first with :)"
+msgstr "Книги (перейти: :)"
+
+msgctxt "ui/menu"
+msgid "Staves (go to first with |)"
+msgstr "Посохи (перейти: |)"
+
+msgctxt "ui/menu"
+msgid "Evocables (go to first with }})"
+msgstr "Активируемое (перейти: }})"
+
+msgctxt "ui/menu"
+msgid "Hand Weapons (go to first with ))"
+msgstr "Ручное оружие (перейти: ))"
+
+msgctxt "ui/menu"
+msgid "Ranged Weapons (go to first with ))"
+msgstr "Стрелковое оружие (перейти: ))"
+
+msgctxt "ui/menu"
+msgid "Magical Staves (go to first with |)"
+msgstr "Магические посохи (перейти: |)"

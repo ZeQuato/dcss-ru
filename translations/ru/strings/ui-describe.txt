@@ -20,3 +20,551 @@ Your {0} slightly slows your attacks with this weapon.
 
 Твой {0:tr} слегка замедляет атаки этим оружием.
 %%%%
+rFire
+
+Огонь
+%%%%
+rCold
+
+Холод
+%%%%
+rNeg
+
+Негат
+%%%%
+SInv
+
+ВидНев
+%%%%
+Will
+
+Воля
+%%%%
+Stlth
+
+Скрыт
+%%%%
+HPRegen
+
+РегХП
+%%%%
+MPRegen
+
+РегМП
+%%%%
+Your (base) skill: {0}; use (s) to set {1} as a target for {2}.
+
+Твой (баз.) навык: {0:raw}; нажми (s), чтобы задать цель {1:raw} для «{2:raw}».
+%%%%
+Your skill: {0}; use <white>(s)</white> to set {1} as a target for {2}.
+
+Твой навык: {0:raw}; нажми <white>(s)</white>, чтобы задать цель {1:raw} для «{2:raw}».
+%%%%
+Your (base) skill: {0}; use <white>(s)</white> to set {1} as a target for {2}.
+
+Твой (баз.) навык: {0:raw}; нажми <white>(s)</white>, чтобы задать цель {1:raw} для «{2:raw}».
+%%%%
+Wearing a shield would reduce your attack speed with this weapon.
+
+Щит замедлит скорость атаки этим оружием.
+%%%%
+Wearing a shield does not reduce your attack speed with this weapon.
+
+Щит не замедляет скорость атаки этим оружием.
+%%%%
+Your skills are insufficient to deal any additional {0} damage using this staff.
+
+Твоих навыков недостаточно для дополнительного урона ({0:raw}) этим посохом.
+%%%%
+If you switch to wielding this staff:
+
+Если взять в руки этот посох:
+%%%%
+If you switch to wielding this weapon:
+
+Если взять в руки это оружие:
+%%%%
+If you switch to wielding this weapon in your main hand:
+
+Если взять это оружие в основную руку:
+%%%%
+If you switch to wearing this armour:
+
+Если надеть эту броню:
+%%%%
+If you switch to wearing this shield:
+
+Если надеть этот щит:
+%%%%
+If you switch to wearing this cloak:
+
+Если надеть этот плащ:
+%%%%
+If you switch to wearing this helmet:
+
+Если надеть этот шлем:
+%%%%
+If you switch to wearing this hat:
+
+Если надеть эту шляпу:
+%%%%
+If you switch to wearing this pair of gloves:
+
+Если надеть эти перчатки:
+%%%%
+If you switch to wearing this pair of boots:
+
+Если надеть эти сапоги:
+%%%%
+If you switch to wearing this ring:
+
+Если надеть это кольцо:
+%%%%
+If you switch to wearing this amulet:
+
+Если надеть этот амулет:
+%%%%
+If you switch to wearing this talisman:
+
+Если надеть этот талисман:
+%%%%
+If you switch to wearing this orb:
+
+Если взять эту сферу:
+%%%%
+If you remove this armour:
+
+Если снять эту броню:
+%%%%
+If you remove this shield:
+
+Если снять этот щит:
+%%%%
+If you remove this ring:
+
+Если снять это кольцо:
+%%%%
+If you remove this amulet:
+
+Если снять этот амулет:
+%%%%
+If you unwield this weapon:
+
+Если убрать это оружие:
+%%%%
+If you unwield this staff:
+
+Если убрать этот посох:
+%%%%
+Your attack delay would increase by {0} ({1} -> {2}).
+
+Задержка атаки вырастет на {0:raw} ({1:raw} -> {2:raw}).
+%%%%
+Your attack delay would decrease by {0} ({1} -> {2}).
+
+Задержка атаки уменьшится на {0:raw} ({1:raw} -> {2:raw}).
+%%%%
+Your attack delay would not change ({0}).
+
+Задержка атаки не изменится ({0:raw}).
+%%%%
+Your AC would increase by {0} ({1} -> {2}).
+
+Твой AC вырастет на {0:raw} ({1:raw} -> {2:raw}).
+%%%%
+Your AC would decrease by {0} ({1} -> {2}).
+
+Твой AC уменьшится на {0:raw} ({1:raw} -> {2:raw}).
+%%%%
+Your EV would increase by {0} ({1} -> {2}).
+
+Твой EV вырастет на {0:raw} ({1:raw} -> {2:raw}).
+%%%%
+Your EV would decrease by {0} ({1} -> {2}).
+
+Твой EV уменьшится на {0:raw} ({1:raw} -> {2:raw}).
+%%%%
+Your SH would increase by {0} ({1} -> {2}).
+
+Твой SH вырастет на {0:raw} ({1:raw} -> {2:raw}).
+%%%%
+Your SH would decrease by {0} ({1} -> {2}).
+
+Твой SH уменьшится на {0:raw} ({1:raw} -> {2:raw}).
+%%%%
+Your stealth would increase.
+
+Твоя скрытность вырастет.
+%%%%
+Your stealth would decrease.
+
+Твоя скрытность уменьшится.
+%%%%
+It falls into the '{0}' category.
+
+Относится к категории «{0:raw}».
+%%%%
+This weapon falls into the '{0}' category.
+
+Это оружие относится к категории «{0:raw}».
+%%%%
+It is a one-handed weapon.
+
+Одноручное оружие.
+%%%%
+It is a two-handed weapon.
+
+Двуручное оружие.
+%%%%
+It hits all enemies adjacent to the wielder, dealing less damage to those not targeted.
+
+Бьёт всех врагов вокруг владельца, нанося меньший урон нецелевым.
+%%%%
+It can be used to attack enemies up to two tiles away.
+
+Позволяет бить врагов на расстоянии до двух клеток.
+%%%%
+You found it on level {0} of {1}.
+
+Найдено на {0:raw} этаже ({1:raw}).
+%%%%
+You found it in {0}.
+
+Найдено в локации: {0:raw}.
+%%%%
+You bought it in a shop on level {0} of {1}.
+
+Куплено в лавке на {0:raw} этаже ({1:raw}).
+%%%%
+You started the game with it.
+
+Было у тебя с начала игры.
+%%%%
+It was a gift from {0}.
+
+Дар божества: {0:raw}.
+%%%%
+You acquired it on level {0} of {1}.
+
+Получено на {0:raw} этаже ({1:raw}).
+%%%%
+It affects your AC ({0}).
+
+Влияет на твой AC ({0:raw}).
+%%%%
+It affects your evasion ({0}).
+
+Влияет на твоё уклонение ({0:raw}).
+%%%%
+It affects your SH ({0}).
+
+Влияет на твой SH ({0:raw}).
+%%%%
+It affects your strength ({0}).
+
+Влияет на твою силу ({0:raw}).
+%%%%
+It affects your intelligence ({0}).
+
+Влияет на твой интеллект ({0:raw}).
+%%%%
+It affects your dexterity ({0}).
+
+Влияет на твою ловкость ({0:raw}).
+%%%%
+It affects your health ({0}).
+
+Влияет на твоё здоровье ({0:raw}).
+%%%%
+It affects your magic capacity ({0}).
+
+Влияет на твой запас маны ({0:raw}).
+%%%%
+It affects your accuracy & damage with ranged weapons and melee ({0}).
+
+Влияет на точность и урон в ближнем и дальнем бою ({0:raw}).
+%%%%
+It insulates you from electricity.
+
+Защищает тебя от электричества (rElec).
+%%%%
+It protects you from poison.
+
+Защищает тебя от яда (rPois).
+%%%%
+It lets you see invisible.
+
+Позволяет видеть невидимое (SInv).
+%%%%
+It lets you turn invisible.
+
+Позволяет становиться невидимым.
+%%%%
+It grants you flight.
+
+Дарует полёт.
+%%%%
+It lets you blink.
+
+Позволяет делать скачок.
+%%%%
+It may make a loud noise when swung.
+
+Может издавать громкий шум при взмахе.
+%%%%
+It prevents spellcasting.
+
+Запрещает творить заклинания.
+%%%%
+It prevents most forms of teleportation.
+
+Блокирует большинство видов телепортации.
+%%%%
+It berserks you when you make melee attacks ({0}% chance).
+
+Вводит тебя в ярость берсерка при атаках в ближнем бою (шанс {0:raw}%).
+%%%%
+It protects you from confusion, rage, mesmerisation and fear.
+
+Защищает от замешательства, ярости, гипноза и страха.
+%%%%
+It causes magical contamination when unequipped.
+
+Вызывает магическое заражение при снятии.
+%%%%
+It protects you from missiles.
+
+Защищает тебя от снарядов (rMsl).
+%%%%
+It increases your rate of health regeneration.
+
+Ускоряет восстановление здоровья.
+%%%%
+It protects you from acid and corrosion.
+
+Защищает от кислоты и коррозии (rCorr).
+%%%%
+It protects you from mutation.
+
+Защищает от мутаций.
+%%%%
+It may corrode you when you take damage.
+
+Может вызвать коррозию при получении урона.
+%%%%
+It drains your maximum health when unequipped.
+
+Истощает максимальное здоровье при снятии.
+%%%%
+It may slow you when you take damage.
+
+Может замедлить тебя при получении урона.
+%%%%
+It will be destroyed if unequipped.
+
+Разрушится при снятии.
+%%%%
+It increases damage dealt and taken.
+
+Увеличивает наносимый и получаемый урон.
+%%%%
+It increases the power of your magical spells.
+
+Усиливает твои заклинания.
+%%%%
+It increases the power of your {0} spells.
+
+Усиливает твои заклинания школы «{0:raw}».
+%%%%
+It protects you from fire.
+
+Защищает тебя от огня (rF+).
+%%%%
+It greatly protects you from fire.
+
+Сильно защищает тебя от огня (rF++).
+%%%%
+It renders you almost immune to fire.
+
+Делает тебя почти неуязвимым к огню (rF+++).
+%%%%
+It makes you vulnerable to fire.
+
+Делает тебя уязвимым к огню (rF-).
+%%%%
+It protects you from cold.
+
+Защищает тебя от холода (rC+).
+%%%%
+It greatly protects you from cold.
+
+Сильно защищает тебя от холода (rC++).
+%%%%
+It renders you almost immune to cold.
+
+Делает тебя почти неуязвимым к холоду (rC+++).
+%%%%
+It makes you vulnerable to cold.
+
+Делает тебя уязвимым к холоду (rC-).
+%%%%
+It protects you from negative energy.
+
+Защищает от негативной энергии (rN+).
+%%%%
+It greatly protects you from negative energy.
+
+Сильно защищает от негативной энергии (rN++).
+%%%%
+It renders you immune to negative energy.
+
+Даёт невосприимчивость к негативной энергии (rN+++).
+%%%%
+It increases your willpower.
+
+Повышает твою Волю (Will+).
+%%%%
+It greatly increases your willpower.
+
+Сильно повышает твою Волю (Will++).
+%%%%
+It decreases your willpower.
+
+Снижает твою Волю (Will-).
+%%%%
+It makes you more stealthy.
+
+Повышает твою скрытность.
+%%%%
+It makes you much more stealthy.
+
+Сильно повышает твою скрытность.
+%%%%
+It makes you less stealthy.
+
+Снижает твою скрытность.
+%%%%
+Max HP
+
+Макс.HP
+%%%%
+Threat
+
+Угроза
+%%%%
+Class
+
+Класс
+%%%%
+Size
+
+Размер
+%%%%
+Int
+
+Разум
+%%%%
+Natural
+
+Живое
+%%%%
+Undead
+
+Нежить
+%%%%
+Demonic
+
+Демон
+%%%%
+Nonliv.
+
+Нежив.
+%%%%
+Plant
+
+Раст.
+%%%%
+Holy
+
+Свят.
+%%%%
+Tiny
+
+Крош.
+%%%%
+V. Small
+
+Оч.мал.
+%%%%
+Small
+
+Малый
+%%%%
+Medium
+
+Средн.
+%%%%
+Large
+
+Крупн.
+%%%%
+Giant
+
+Гигант
+%%%%
+Mindless
+
+Бездум.
+%%%%
+Animal
+
+Зверь
+%%%%
+Trivial
+
+Ничтожн.
+%%%%
+Easy
+
+Слабый
+%%%%
+Tough
+
+Сильный
+%%%%
+Nasty
+
+Опасный
+%%%%
+Dangerous
+
+Грозный
+%%%%
+Extremely dangerous
+
+Смерт.!
+%%%%
+Chance to defeat your Will: {0}%
+
+Шанс пробить твою Волю: {0:raw}%
+%%%%
+It is immune to {0}.
+
+Невосприимчивость: {0:raw}.
+%%%%
+It resists {0}.
+
+Сопротивление: {0:raw}.
+%%%%
+It is vulnerable to {0}.
+
+Уязвимость: {0:raw}.
+%%%%
+It is extremely resistant to {0}.
+
+Крайне высокое сопротивление: {0:raw}.
+%%%%
+It is very resistant to {0}.
+
+Высокое сопротивление: {0:raw}.
+%%%%

@@ -1,0 +1,473 @@
+dcss-ru: перевод таблицы обзора персонажа (%), заголовков справки (? -> ?) и таблицы характеристик монстра
+
+--- a/crawl-ref/source/output.cc
++++ b/crawl-ref/source/output.cc
+@@ -2114,7 +2114,7 @@
+     string bar;
+     //no colouring
+     bar += _determine_colour_string(0, 5);
+-    bar += chop_string("Stlth", label_length);
++    bar += chop_string(ru::hook_text("Stlth"), label_length);
+ 
+     const int unadjusted_pips = stealth_pips();
+     const int bar_len = 10;
+@@ -2152,8 +2152,8 @@
+                     "<w>%c</w> - <%s>%s%s</%s>",
+                     equip_char,
+                     colname.c_str(),
+-                    melded ? "melded " : "",
+-                    chop_string(item.name(DESC_PLAIN, true),
++                    melded ? (ru::hook_active() ? "слит. " : "melded ") : "",
++                    chop_string(ru::hook_text(item.name(DESC_PLAIN, true)),
+                             melded ? sw - 32 : sw - 25, false).c_str(),
+                     colname.c_str());
+     equip_chars.push_back(equip_char);
+@@ -2188,18 +2188,18 @@
+             {
+                 // Some special-cased messages:
+                 if (slot == SLOT_WEAPON && i == 0)
+-                    str = "  - " + you.unarmed_attack_name();
++                    str = "  - " + ru::hook_text(you.unarmed_attack_name());
+                 else if (slot_melded)
+-                    str = "<darkgrey>(" + slot_name_lwr + " unavailable)</darkgrey>";
++                    str = "<darkgrey>(" + ru::hook_text(slot_name_lwr + " unavailable") + ")</darkgrey>";
+                 else
+-                    str = "<darkgrey>(no " + slot_name_lwr + ")</darkgrey>";
++                    str = "<darkgrey>(" + ru::hook_text("no " + slot_name_lwr) + ")</darkgrey>";
+ 
+                 cols.add_formatted(1, str, false);
+                 continue;
+             }
+             else if (equipped[i].is_overflow)
+             {
+-                str = "  <darkgrey>[" + slot_name_lwr + " occupied]</darkgrey>";
++                str = "  <darkgrey>[" + ru::hook_text(slot_name_lwr + " occupied") + "]</darkgrey>";
+                 cols.add_formatted(1, str, false);
+                 continue;
+             }
+@@ -2219,14 +2219,14 @@
+ 
+ static string _overview_screen_title(int sw)
+ {
+-    string title = player_title() + " ";
++    string title = ru::hook_text(player_title()) + " ";
+ 
+     string species_job = make_stringf("(%s %s)",
+-                                      species::name(you.species).c_str(),
+-                                      get_job_name(you.char_class));
++                                      ru::hook_text(species::name(you.species)).c_str(),
++                                      ru::hook_text(get_job_name(you.char_class)).c_str());
+ 
+     handle_real_time();
+-    string time_turns = make_stringf(" Turns: %d, Time: ", you.num_turns)
++    string time_turns = make_stringf(ru::hook_active() ? " Ходов: %d, Время: " : " Turns: %d, Time: ", you.num_turns)
+                       + make_time_string(you.real_time(), true);
+ 
+     const int char_width = strwidth(species_job);
+@@ -2355,7 +2355,7 @@
+     if (player_drained())
+         entry.cprintf("HP:   ");
+     else
+-        entry.cprintf("Health: ");
++        entry.cprintf(ru::hook_active() ? "Здоров: " : "Health: ");
+ 
+     if (_boosted_hp())
+         entry.textcolour(LIGHTBLUE);
+@@ -2375,7 +2375,7 @@
+         if (player_drained())
+             entry.cprintf("MP:   ");
+         else
+-            entry.cprintf("Magic:  ");
++            entry.cprintf(ru::hook_active() ? "Мана:   " : "Magic:  ");
+ 
+         if (_boosted_mp())
+             entry.textcolour(LIGHTBLUE);
+@@ -2397,9 +2397,9 @@
+ 
+     entry.textcolour(HUD_CAPTION_COLOUR);
+     if (player_drained())
+-        entry.cprintf("Gold: ");
++        entry.cprintf(ru::hook_active() ? "Золот:" : "Gold: ");
+     else
+-        entry.cprintf("Gold:   ");
++        entry.cprintf(ru::hook_active() ? "Золото: " : "Gold:   ");
+ 
+     entry.textcolour(HUD_VALUE_COLOUR);
+ 
+@@ -2439,7 +2439,7 @@
+     entry.clear();
+ 
+     entry.textcolour(HUD_CAPTION_COLOUR);
+-    entry.cprintf("Str: ");
++    entry.cprintf(ru::hook_active() ? "Сил: " : "Str: ");
+ 
+     entry.textcolour(_get_stat_colour(STAT_STR));
+ 
+@@ -2449,7 +2449,7 @@
+     entry.clear();
+ 
+     entry.textcolour(HUD_CAPTION_COLOUR);
+-    entry.cprintf("Int: ");
++    entry.cprintf(ru::hook_active() ? "Инт: " : "Int: ");
+ 
+     entry.textcolour(_get_stat_colour(STAT_INT));
+ 
+@@ -2459,7 +2459,7 @@
+     entry.clear();
+ 
+     entry.textcolour(HUD_CAPTION_COLOUR);
+-    entry.cprintf("Dex: ");
++    entry.cprintf(ru::hook_active() ? "Лов: " : "Dex: ");
+ 
+     entry.textcolour(_get_stat_colour(STAT_DEX));
+ 
+@@ -2469,7 +2469,7 @@
+     entry.clear();
+ 
+     entry.textcolour(HUD_CAPTION_COLOUR);
+-    entry.cprintf("XL:     ");
++    entry.cprintf(ru::hook_active() ? "Ур:     " : "XL:     ");
+ 
+     entry.textcolour(HUD_VALUE_COLOUR);
+     entry.cprintf("%d", you.experience_level);
+@@ -2477,7 +2477,7 @@
+     if (you.experience_level < you.get_max_xl())
+     {
+         entry.textcolour(HUD_CAPTION_COLOUR);
+-        entry.cprintf("   Next: ");
++        entry.cprintf(ru::hook_active() ? "   След: " : "   Next: ");
+ 
+         entry.textcolour(HUD_VALUE_COLOUR);
+         entry.cprintf("%d%%", get_exp_progress());
+@@ -2487,7 +2487,7 @@
+     entry.clear();
+ 
+     entry.textcolour(HUD_CAPTION_COLOUR);
+-    entry.cprintf("God:    ");
++    entry.cprintf(ru::hook_active() ? "Бог:    " : "God:    ");
+ 
+     entry.textcolour(HUD_VALUE_COLOUR);
+ 
+@@ -2504,10 +2504,10 @@
+     if (!you.has_mutation(MUT_INNATE_CASTER))
+     {
+         entry.textcolour(HUD_CAPTION_COLOUR);
+-        entry.cprintf("Spells: ");
++        entry.cprintf(ru::hook_active() ? "Закл:   " : "Spells: ");
+ 
+         entry.textcolour(HUD_VALUE_COLOUR);
+-        entry.cprintf("%d/%d levels left",
++        entry.cprintf(ru::hook_active() ? "ост. %d/%d ур." : "%d/%d levels left",
+                       player_spell_levels(), player_total_spell_levels());
+ 
+         cols.add_formatted(3, entry.to_colour_string(), false);
+@@ -2517,13 +2517,13 @@
+     if (you.has_mutation(MUT_MULTILIVED))
+     {
+         entry.textcolour(HUD_CAPTION_COLOUR);
+-        entry.cprintf("Lives:  ");
++        entry.cprintf(ru::hook_active() ? "Жизни:  " : "Lives:  ");
+ 
+         entry.textcolour(HUD_VALUE_COLOUR);
+         entry.cprintf("%d", you.lives);
+ 
+         entry.textcolour(HUD_CAPTION_COLOUR);
+-        entry.cprintf("   Deaths: ");
++        entry.cprintf(ru::hook_active() ? "   Смерт: " : "   Deaths: ");
+ 
+         entry.textcolour(HUD_VALUE_COLOUR);
+         entry.cprintf("%d", you.deaths);
+@@ -2619,50 +2619,50 @@
+     string out;
+ 
+     const int rfire = player_res_fire(false);
+-    out += _resist_composer("rFire", cwidth, rfire, 3, MR_RES_FIRE) + "\n";
++    out += _resist_composer(ru::hook_text("rFire").c_str(), cwidth, rfire, 3, MR_RES_FIRE) + "\n";
+ 
+     const int rcold = player_res_cold(false);
+-    out += _resist_composer("rCold", cwidth, rcold, 3, MR_RES_COLD) + "\n";
++    out += _resist_composer(ru::hook_text("rCold").c_str(), cwidth, rcold, 3, MR_RES_COLD) + "\n";
+ 
+     const int rlife = player_prot_life(false);
+-    out += _resist_composer("rNeg", cwidth, rlife, 3, MR_RES_NEG) + "\n";
++    out += _resist_composer(ru::hook_text("rNeg").c_str(), cwidth, rlife, 3, MR_RES_NEG) + "\n";
+ 
+     const int rpois = player_res_poison(false);
+-    out += _resist_composer("rPois", cwidth, rpois, 1, MR_RES_POISON) + "\n";
++    out += _resist_composer(ru::hook_text("rPois").c_str(), cwidth, rpois, 1, MR_RES_POISON) + "\n";
+ 
+     const int relec = player_res_electricity(false);
+-    out += _resist_composer("rElec", cwidth, relec, 1, MR_RES_ELEC) + "\n";
++    out += _resist_composer(ru::hook_text("rElec").c_str(), cwidth, relec, 1, MR_RES_ELEC) + "\n";
+ 
+     const int rcorr = player_res_corrosion(false);
+-    out += _resist_composer("rCorr", cwidth, rcorr, 1, MR_RES_CORR) + "\n";
++    out += _resist_composer(ru::hook_text("rCorr").c_str(), cwidth, rcorr, 1, MR_RES_CORR) + "\n";
+ 
+     const int sinv = you.can_see_invisible();
+-    out += _resist_composer("SInv", cwidth, sinv) + "\n";
++    out += _resist_composer(ru::hook_text("SInv").c_str(), cwidth, sinv) + "\n";
+ 
+     const int rmagi = player_willpower() / WL_PIP;
+-    out += _resist_composer("Will", cwidth, rmagi, MAX_WILL_PIPS) + "\n";
++    out += _resist_composer(ru::hook_text("Will").c_str(), cwidth, rmagi, MAX_WILL_PIPS) + "\n";
+ 
+     out += _stealth_bar(cwidth, 20) + "\n";
+ 
+     const int regen = player_regen() + (player_indomitable_regen_rate() * 10); // round up
+-    out += chop_string("HPRegen", cwidth);
+-    out += make_stringf("%s%d.%02d%s/turn\n",
++    out += chop_string(ru::hook_text("HPRegen"), cwidth);
++    out += make_stringf(ru::hook_active() ? "%s%d.%02d%s/ход\n" : "%s%d.%02d%s/turn\n",
+                             you.duration[DUR_INDOMITABLE] ? "<lightblue>" : "",
+                             regen/100, regen%100,
+                             you.duration[DUR_INDOMITABLE] ? "</lightblue>" : "");
+ 
+     if (!you.has_mutation(MUT_HP_CASTING))
+     {
+-        out += chop_string("MPRegen", cwidth);
++        out += chop_string(ru::hook_text("MPRegen"), cwidth);
+ #if TAG_MAJOR_VERSION == 34
+         const bool etheric = you.unrand_equipped(UNRAND_ETHERIC_CAGE);
+         const int mp_regen = player_mp_regen() //round up
+                             + (etheric ? 50 : 0); // on average
+-        out += make_stringf("%d.%02d/turn%s\n", mp_regen / 100, mp_regen % 100,
++        out += make_stringf(ru::hook_active() ? "%d.%02d/ход%s\n" : "%d.%02d/turn%s\n", mp_regen / 100, mp_regen % 100,
+                             etheric ? "*" : "");
+ #else
+         const int mp_regen = player_mp_regen(); // round up
+-        out += make_stringf("%d.%02d/turn\n", mp_regen / 100, mp_regen % 100);
++        out += make_stringf(ru::hook_active() ? "%d.%02d/ход\n" : "%d.%02d/turn\n", mp_regen / 100, mp_regen % 100);
+ #endif
+     }
+ 
+--- a/crawl-ref/source/command.cc
++++ b/crawl-ref/source/command.cc
+@@ -952,12 +952,10 @@
+ 
+ static void _add_formatted_keyhelp(column_composer &cols)
+ {
+-    cols.add_formatted(
+-            0,
+-            "<h>Movement:\n"
++    cols.add_formatted(0, ru::hook_text("<h>Movement:\n"
+             "To move in a direction or to attack, \n"
+             "use the numpad (try Numlock off and \n"
+-            "on) or vi keys:\n");
++            "on) or vi keys:\n"));
+ 
+     _add_insert_commands(cols, 0, "                 <w>7 8 9      % % %",
+                          { CMD_MOVE_UP_LEFT, CMD_MOVE_UP, CMD_MOVE_UP_RIGHT });
+@@ -970,47 +968,35 @@
+                          { CMD_MOVE_DOWN_LEFT, CMD_MOVE_DOWN,
+                            CMD_MOVE_DOWN_RIGHT });
+ 
+-    cols.add_formatted(
+-            0,
+-            "<h>Rest:\n");
++    cols.add_formatted(0, ru::hook_text("<h>Rest:\n"));
+ 
+     _add_command(cols, 0, CMD_WAIT, "wait a turn (also <w>s</w>, <w>Del</w>)", 2);
+     _add_command(cols, 0, CMD_REST, "rest and long wait; stops when", 2);
+-    cols.add_formatted(
+-            0,
+-            "    Health or Magic become full or\n"
++    cols.add_formatted(0, ru::hook_text("    Health or Magic become full or\n"
+             "    something is detected. If Health\n"
+             "    and Magic are already full, stops\n"
+-            "    when 100 turns over (<w>numpad-5</w>)\n",
++            "    when 100 turns over (<w>numpad-5</w>)\n"),
+             false);
+ 
+-    cols.add_formatted(
+-            0,
+-            "<h>Extended Movement:\n");
++    cols.add_formatted(0, ru::hook_text("<h>Extended Movement:\n"));
+ 
+     _add_command(cols, 0, CMD_EXPLORE, "auto-explore");
+     _add_command(cols, 0, CMD_INTERLEVEL_TRAVEL, "interlevel travel");
+     _add_command(cols, 0, CMD_SEARCH_STASHES, "Find items");
+     _add_command(cols, 0, CMD_FIX_WAYPOINT, "set Waypoint");
+ 
+-    cols.add_formatted(
+-            0,
+-            "<w>/ Dir.</w>, <w>Shift-Dir.</w>: long walk\n"
+-            "<w>* Dir.</w>, <w>Ctrl-Dir.</w> : attack without move \n",
++    cols.add_formatted(0, ru::hook_text("<w>/ Dir.</w>, <w>Shift-Dir.</w>: long walk\n"
++            "<w>* Dir.</w>, <w>Ctrl-Dir.</w> : attack without move \n"),
+             false);
+ 
+-    cols.add_formatted(
+-            0,
+-            "<h>Autofight:\n"
++    cols.add_formatted(0, ru::hook_text("<h>Autofight:\n"
+             "<w>Tab</w>          : attack nearest monster,\n"
+             "               moving if necessary\n"
+             "<w>Shift-Tab</w>, <w>p</w> : trigger quivered action;\n"
+             "               if targeted, aims at\n"
+-            "               nearest monster\n");
++            "               nearest monster\n"));
+ 
+-    cols.add_formatted(
+-            0,
+-            "<h>Item types (and common commands)\n");
++    cols.add_formatted(0, ru::hook_text("<h>Item types (and common commands)\n"));
+ 
+     _add_insert_commands(cols, 0, "<cyan>)</cyan> : hand weapons (<w>%</w>ield)",
+                          { CMD_WIELD_WEAPON });
+@@ -1048,15 +1034,11 @@
+     _add_insert_commands(cols, 0, "<yellow>$</yellow> : gold (<w>%</w> counts gold)",
+                          { CMD_LIST_GOLD });
+ 
+-    cols.add_formatted(
+-            0,
+-            "<lightmagenta>0</lightmagenta> : the Orb of Zot\n"
+-            "    Carry it to the surface and win!\n",
++    cols.add_formatted(0, ru::hook_text("<lightmagenta>0</lightmagenta> : the Orb of Zot\n"
++            "    Carry it to the surface and win!\n"),
+             false);
+ 
+-    cols.add_formatted(
+-            0,
+-            "<h>Other Gameplay Actions:\n");
++    cols.add_formatted(0, ru::hook_text("<h>Other Gameplay Actions:\n"));
+ 
+     _add_insert_commands(cols, 0, 2, CMD_USE_ABILITY,
+                          "use special Ability (<w>%!</w> for help)",
+@@ -1072,9 +1054,7 @@
+     _add_command(cols, 0, CMD_PREV_CMD_AGAIN, "re-do previous command", 2);
+     _add_command(cols, 0, CMD_REPEAT_CMD, "repeat next command # of times", 2);
+ 
+-    cols.add_formatted(
+-            0,
+-            "<h>Non-Gameplay Commands / Info\n");
++    cols.add_formatted(0, ru::hook_text("<h>Non-Gameplay Commands / Info\n"));
+ 
+     _add_command(cols, 0, CMD_GAME_MENU, "game menu", 2);
+     _add_command(cols, 0, CMD_REPLAY_MESSAGES, "show Previous messages");
+@@ -1094,7 +1074,7 @@
+ #ifdef USE_TILE_WEB
+     if (tiles.is_controlled_from_web())
+     {
+-        cols.add_formatted(0, "<w>F12</w> : read messages (online play only)",
++        cols.add_formatted(0, ru::hook_text("<w>F12</w> : read messages (online play only)"),
+                            false);
+     }
+     else
+@@ -1102,19 +1082,15 @@
+     _add_command(cols, 0, CMD_READ_MESSAGES, "read messages (online play only)", 2);
+ #endif
+ 
+-    cols.add_formatted(
+-            1,
+-            "<h>Game Saving and Quitting:\n");
++    cols.add_formatted(1, ru::hook_text("<h>Game Saving and Quitting:\n"));
+ 
+     _add_command(cols, 1, CMD_SAVE_GAME, "Save game and exit");
+     _add_command(cols, 1, CMD_SAVE_GAME_NOW, "Save and exit without query");
+     _add_command(cols, 1, CMD_QUIT, "Abandon the current character");
+-    cols.add_formatted(1, "         and quit the game\n",
++    cols.add_formatted(1, ru::hook_text("         and quit the game\n"),
+                        false);
+ 
+-    cols.add_formatted(
+-            1,
+-            "<h>Player Character Information:\n");
++    cols.add_formatted(1, ru::hook_text("<h>Player Character Information:\n"));
+ 
+     _add_command(cols, 1, CMD_DISPLAY_CHARACTER_STATUS, "display character status", 2);
+     _add_command(cols, 1, CMD_DISPLAY_SKILLS, "show skill screen", 2);
+@@ -1129,9 +1105,7 @@
+     _add_command(cols, 1, CMD_LIST_GOLD, "display gold in possession", 2);
+     _add_command(cols, 1, CMD_EXPERIENCE_CHECK, "display experience info", 2);
+ 
+-    cols.add_formatted(
+-            1,
+-            "<h>Dungeon Interaction and Information:\n");
++    cols.add_formatted(1, ru::hook_text("<h>Dungeon Interaction and Information:\n"));
+ 
+     _add_insert_commands(cols, 1, "<w>%</w>/<w>%</w>    : Open/Close door",
+                          { CMD_OPEN_DOOR, CMD_CLOSE_DOOR });
+@@ -1139,7 +1113,7 @@
+                          { CMD_GO_UPSTAIRS, CMD_GO_DOWNSTAIRS });
+ 
+     _add_command(cols, 1, CMD_INSPECT_FLOOR, "examine occupied tile and");
+-    cols.add_formatted(1, "         pickup part of a single stack\n",
++    cols.add_formatted(1, ru::hook_text("         pickup part of a single stack\n"),
+                        false);
+ 
+     _add_command(cols, 1, CMD_LOOK_AROUND, "eXamine surroundings/targets");
+@@ -1147,7 +1121,7 @@
+                          "eXamine level map (<w>%?</w> for help)",
+                          { CMD_DISPLAY_MAP });
+     _add_command(cols, 1, CMD_FULL_VIEW, "list monsters, items, features");
+-    cols.add_formatted(1, "         in view\n",
++    cols.add_formatted(1, ru::hook_text("         in view\n"),
+                        false);
+     _add_command(cols, 1, CMD_SHOW_TERRAIN, "toggle view layers");
+     _add_command(cols, 1, CMD_DISPLAY_OVERMAP, "show dungeon Overview");
+@@ -1161,15 +1135,11 @@
+                         { CMD_ZOOM_OUT, CMD_ZOOM_IN });
+ #endif
+ 
+-    cols.add_formatted(
+-            1,
+-            "<h>Inventory management:\n");
++    cols.add_formatted(1, ru::hook_text("<h>Inventory management:\n"));
+ 
+     _add_command(cols, 1, CMD_DISPLAY_INVENTORY, "show Inventory list", 2);
+     _add_command(cols, 1, CMD_PICKUP, "pick up items (also <w>g</w>)", 2);
+-    cols.add_formatted(
+-            1,
+-            "    (press twice for pick up menu)\n",
++    cols.add_formatted(1, ru::hook_text("    (press twice for pick up menu)\n"),
+             false);
+ 
+     _add_command(cols, 1, CMD_DROP, "Drop an item", 2);
+@@ -1177,9 +1147,7 @@
+                          { CMD_DROP });
+     _add_command(cols, 1, CMD_DROP_LAST, "Drop the last item(s) you picked up", 2);
+ 
+-    cols.add_formatted(
+-            1,
+-            "<h>Item Interaction:\n");
++    cols.add_formatted(1, ru::hook_text("<h>Item Interaction:\n"));
+ 
+     _add_command(cols, 1, CMD_INSCRIBE_ITEM, "inscribe item", 2);
+     _add_command(cols, 1, CMD_FIRE, "Fire the currently quivered action", 2);
+@@ -1204,9 +1172,7 @@
+     _add_insert_commands(cols, 1, "<w>%</w>/<w>%</w> : Put on or Remove jewellery",
+                          { CMD_WEAR_JEWELLERY, CMD_REMOVE_JEWELLERY });
+ 
+-    cols.add_formatted(
+-            1,
+-            "<h>Additional help:\n");
++    cols.add_formatted(1, ru::hook_text("<h>Additional help:\n"));
+ 
+     string text =
+             "Many commands have context sensitive "
+@@ -1223,7 +1189,7 @@
+     linebreak_string(text, 40);
+ 
+     cols.add_formatted(
+-            1, text,
++            1, ru::hook_text(text),
+             false);
+ }
+ 
+--- a/crawl-ref/source/describe.cc
++++ b/crawl-ref/source/describe.cc
+@@ -6810,6 +6810,13 @@
+     {
+         if (fixed_column_num > 0 && (int)rows[rows.size() - 1].size() >= fixed_column_num)
+             AddRow();
++        if (ru::hook_active())
++        {
++            if (!label.empty())
++                label = ru::hook_text(label);
++            if (!value.empty())
++                value = ru::hook_text(value);
++        }
+         rows[rows.size() - 1].push_back({label, value, colour});
+     }
+ 
