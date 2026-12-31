@@ -235,6 +235,42 @@ def check_noun_gender(src):
                             errs.append(
                                 f"nouns.tsv: {r['en']!r}: прилагательное {w!r} ({g}) "
                                 f"не согласовано с {head!r} ({hg}) в форме {nom!r}")
+        # Проверка винительного падежа против рода и одушевлённости
+        anim = r["animacy"]
+        note = r.get("note", "")
+        if anim == "inan":
+            if gender in ("m", "n") and forms[3] and forms[0] and forms[3] != forms[0]:
+                errs.append(
+                    f"nouns.tsv: {r['en']!r}: вин. ед. неодуш. {forms[3]!r} != им. {forms[0]!r}")
+            if forms[9] and forms[6] and forms[9] != forms[6] and "вин. мн. одушевлённый" not in note:
+                errs.append(
+                    f"nouns.tsv: {r['en']!r}: вин. мн. неодуш. {forms[9]!r} != им. мн. {forms[6]!r}")
+        else:
+            if gender == "m" and forms[3] and forms[1] and forms[3] != forms[1]:
+                last = nom.split(",")[0].split()[-1].lower()
+                if not last.endswith(("а", "я")):
+                    errs.append(
+                        f"nouns.tsv: {r['en']!r}: вин. ед. одуш. м.р. {forms[3]!r} != род. {forms[1]!r}")
+            if forms[9] and forms[7] and forms[9] != forms[7]:
+                errs.append(
+                    f"nouns.tsv: {r['en']!r}: вин. мн. одуш. {forms[9]!r} != род. мн. {forms[7]!r}")
+
+        # Согласование мн. ч.: прилагательные в им. мн. не в ед. ч. и главное слово просклонялось
+        nom_pl = forms[6]
+        if nom_pl and nom_pl != "-":
+            sg_head = nom.split(",")[0].split()
+            pl_head = nom_pl.split(",")[0].split()
+            if len(pl_head) >= 2:
+                for w in pl_head[:-1]:
+                    if _adj_nom_gender(w):
+                        errs.append(
+                            f"nouns.tsv: {r['en']!r}: прилагательное в ед. ч. {w!r} в им. мн. {nom_pl!r}")
+                if (len(sg_head) == len(pl_head) == 2
+                        and pl_head[0].lower().endswith(("ые", "ие"))
+                        and pl_head[-1] == sg_head[-1]
+                        and pl_head[-1][-1].lower() not in "аяеёиоуыэюяь"):
+                    errs.append(
+                        f"nouns.tsv: {r['en']!r}: существительное не просклонялось в им. мн. {nom_pl!r}")
     return errs
 
 
