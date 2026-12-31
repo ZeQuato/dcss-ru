@@ -798,3 +798,334 @@ closed door		f	inan	закрытый:a дверь:f3	местность
 broken door		f	inan	сломанный:a дверь:f3	местность	
 runed door		f	inan	рунический:a дверь:f3	местность	
 sealed door		f	inan	запечатанный:a дверь:f3	местность	
+Goji	-	m	anim	=Годжи|Годжи|Годжи|Годжи|Годжи|Годжи|-|-|-|-|-|-	уникальный	
+Lodul	-	m	anim	Лодул:m	уникальный	
+Mlioglotl	-	m	anim	Млиоглотль:m	уникальный	
+Nobody	-	m	anim	=Никто|Никого|Никому|Никого|Никем|Ником|-|-|-|-|-|-	уникальный	
+Parghit	-	m	anim	Паргит:m	уникальный	
+Pargi	-	m	anim	=Парги|Парги|Парги|Парги|Парги|Парги|-|-|-|-|-|-	уникальный	
+Sprozz	-	m	anim	Спрозз:m	уникальный	
+Vv	-	f	anim	=Вв|Вв|Вв|Вв|Вв|Вв|-|-|-|-|-|-	уникальный	
+Xak'krixis	-	m	anim	Ксак'криксис:m	уникальный	
+ancestor		m	anim	предок/предк:m	монстр	
+ancient zyme		f	anim	древний:a зима:f	монстр	
+armour echo		n	inan	=эхо доспеха|эхо доспеха|эхо доспеха|эхо доспеха|эхо доспеха|эхо доспеха|эхо доспеха|эхо доспеха|эхо доспеха|эхо доспеха|эхо доспеха|эхо доспеха	монстр	
+aspiring flesh		f	inan	алчущий:a плоть:f3	монстр	
+bes kemwar		m	anim	бес:m кемвар	монстр	
+blazeheart core		n	inan	пылающий:a ядро:n	монстр	
+blazeheart golem		m	anim	пылающий:a голем:m	монстр	
+bomblet		f	inan	бомбочка/бомбочек:f	монстр	
+boundless tesseract		m	inan	безграничный:a тессеракт:m	монстр	
+caustic sporangium		m	inan	едкий:a спорангий:m	монстр	
+chaos battleshape		m	anim	боевой:a облик:m хаоса	монстр	
+chonchon		m	anim	чончон:m	монстр	
+clockroach		m	anim	часовой:a таракан:m	монстр	
+Cloud Mage		m	anim	маг:m облаков	монстр	
+cognitogaunt		m	anim	когнитогаунт:m	монстр	
+crawling flesh cage		f	inan	ползучий:a клетка/клеток:f из плоти	монстр	
+creeping inferno		n	inan	ползучий:a пекло:n	монстр	
+creeping plasmodium		m	anim	ползучий:a плазмодий:m	монстр	
+culicivora		f	anim	кулицивора:f	монстр	
+demonic crawler		m	anim	демонический:a ползун:m	монстр	
+drude		f	anim	друда:f	монстр	
+eleionoma		f	anim	элейонома:f	монстр	
+elemental wellspring		m	inan	источник:m стихий	монстр	
+erythrospite		m	anim	эритроспайт:m	монстр	
+fravashi		m	anim	=фраваши|фраваши|фраваши|фраваши|фраваши|фраваши|фраваши|фраваши|фраваши|фраваши|фраваши|фраваши	монстр	
+globe of annihilation		f	inan	сфера:f аннигиляции	монстр	
+glowmurk ghast		m	anim	=светящийся упырь|светящегося упыря|светящемуся упырю|светящегося упыря|светящимся упырём|светящемся упыре|светящиеся упыри|светящихся упырей|светящимся упырям|светящихся упырей|светящимися упырями|светящихся упырях	монстр	
+god wrath avatar		m	anim	аватар:m божьего гнева	монстр	
+Head Instructor		m	anim	главный:a наставник:m	монстр	
+hypnotail		m	anim	гипнохвост:m	монстр	
+inugami		m	anim	=инугами|инугами|инугами|инугами|инугами|инугами|инугами|инугами|инугами|инугами|инугами|инугами	монстр	
+airy jade		m	inan	воздушный:a нефрит:m	монстр	
+earthen jade		m	inan	земляной:a нефрит:m	монстр	
+fiery jade		m	inan	огненный:a нефрит:m	монстр	
+icy jade		m	inan	ледяной:a нефрит:m	монстр	
+living spell		n	anim	живой:a заклинание:n	монстр	
+malarious merfolk avatar		m	anim	болотный:a аватар:m морского народа	монстр	
+marrowcuda		f	anim	костяной:a барракуда:f	монстр	
+meteoran		m	anim	метеорянин/метеорян:m	монстр	
+monarch bomb		f	inan	бомба:f монарх	монстр	
+mountainshell		m	anim	горнопанцирник:m	монстр	
+nargun		m	anim	наргун:m	монстр	
+nascent plasmodium		m	anim	=зарождающийся плазмодий|зарождающегося плазмодия|зарождающемуся плазмодию|зарождающегося плазмодия|зарождающимся плазмодием|зарождающемся плазмодии|зарождающиеся плазмодии|зарождающихся плазмодиев|зарождающимся плазмодиям|зарождающихся плазмодиев|зарождающимися плазмодиями|зарождающихся плазмодиях	монстр	
+nekomata		f	anim	нэкомата:f	монстр	
+neqoxec		m	anim	некоксек:m	монстр	
+platinum paragon		m	anim	платиновый:a эталон:m	монстр	
+polterguardian		m	anim	полтерстраж:m	монстр	
+protean progenitor		m	anim	изменчивый:a прародитель:m	монстр	
+putrid mouth		f	inan	гнилой:a пасть:f3	монстр	
+radroach		m	anim	радтаракан:m	монстр	
+ragged hierophant		m	anim	оборванный:a иерофант:m	монстр	
+raiju		m	anim	=райдзю|райдзю|райдзю|райдзю|райдзю|райдзю|райдзю|райдзю|райдзю|райдзю|райдзю|райдзю	монстр	
+rending blade		m	inan	рассекающий:a клинок/клинк:m	монстр	
+roaming sludgefish		f	anim	бродячий:a илорыба:f	монстр	
+rusted inspector		m	anim	ржавый:a инспектор:m	монстр	
+saltling		m	anim	солевик:m	монстр	
+scrapshell chimera		f	anim	хламопанцирный:a химера:f	монстр	
+screaming refraction		n	inan	кричащий:a преломление:n	монстр	
+searing wretch		m	anim	обжигающий:a бедолага:m	монстр	
+easy sensed monster		m	anim	слабый:a ощущаемый:a монстр:m	монстр	
+friendly sensed monster		m	anim	дружелюбный:a ощущаемый:a монстр:m	монстр	
+nasty sensed monster		m	anim	опасный:a ощущаемый:a монстр:m	монстр	
+tough sensed monster		m	anim	сильный:a ощущаемый:a монстр:m	монстр	
+trivial sensed monster		m	anim	ничтожный:a ощущаемый:a монстр:m	монстр	
+sensed monster		m	anim	ощущаемый:a монстр:m	монстр	
+servant of whispers		m	anim	слуга:m шёпота	монстр	
+sewage sovereign		m	anim	владыка:m стоков	монстр	
+shadow prism		f	inan	теневой:a призма:f	монстр	
+shadow puppet		f	anim	теневой:a марионетка/марионеток:f	монстр	
+shadow turret		f	inan	теневой:a турель:f3	монстр	
+shadowghast		m	anim	теневой:a упырь:m	монстр	
+shooting star		f	inan	падающий:a звезда:f	монстр	
+sickly merfolk siren		f	anim	болезненный:a сирена:f морского народа	монстр	
+sixfirhy		m	anim	=сиксфирхи|сиксфирхи|сиксфирхи|сиксфирхи|сиксфирхи|сиксфирхи|сиксфирхи|сиксфирхи|сиксфирхи|сиксфирхи|сиксфирхи|сиксфирхи	монстр	
+slymdra		f	anim	слизедра:f	монстр	
+solar ember		m	inan	солнечный:a уголёк/угольк:m	монстр	
+spectator		m	anim	наблюдатель:m	монстр	
+spellspark servitor		m	anim	искровой:a сервитор:m	монстр	
+splinterfrost barricade		f	inan	ледоосколочный:a баррикада:f	монстр	
+starflower		m	inan	звездоцвет:m	монстр	
+stoker		m	anim	кочегар:m	монстр	
+telencephalon		m	inan	теленцефалон:m	монстр	
+thermic dynamo		n	inan	=термодинамо|термодинамо|термодинамо|термодинамо|термодинамо|термодинамо|термодинамо|термодинамо|термодинамо|термодинамо|термодинамо|термодинамо	монстр	
+toenail golem		m	anim	ногтевой:a голем:m	монстр	
+undying armoury		f	inan	=неумирающая оружейная|неумирающей оружейной|неумирающей оружейной|неумирающую оружейную|неумирающей оружейной|неумирающей оружейной|неумирающие оружейные|неумирающих оружейных|неумирающим оружейным|неумирающие оружейные|неумирающими оружейными|неумирающих оружейных	монстр	
+wyrmhole		f	inan	червоточина:f	монстр	
+ynoxinul		m	anim	иноксинул:m	монстр	
+zykzyl		m	anim	зикзил:m	монстр	
+Dungeon	-	n	inan	Подземелье:n	ветка	
+the Dungeon	-	n	inan	Подземелье:n	ветка	
+Temple	-	m	inan	Храм:m	ветка	
+the Ecumenical Temple	-	m	inan	Вселенский:a Храм:m	ветка	
+Orcish Mines	-	pl	inan	=Орочьи копи|Орочьих копей|Орочьим копям|Орочьи копи|Орочьими копями|Орочьих копях|-|-|-|-|-|-	ветка	
+the Orcish Mines	-	pl	inan	=Орочьи копи|Орочьих копей|Орочьим копям|Орочьи копи|Орочьими копями|Орочьих копях|-|-|-|-|-|-	ветка	
+Elven Halls	-	pl	inan	=Эльфийские чертоги|Эльфийских чертогов|Эльфийским чертогам|Эльфийские чертоги|Эльфийскими чертогами|Эльфийских чертогах|-|-|-|-|-|-	ветка	
+the Elven Halls	-	pl	inan	=Эльфийские чертоги|Эльфийских чертогов|Эльфийским чертогам|Эльфийские чертоги|Эльфийскими чертогами|Эльфийских чертогах|-|-|-|-|-|-	ветка	
+Dwarven Hall	-	m	inan	Дварфийский:a чертог:m	ветка	
+the Dwarven Hall	-	m	inan	Дварфийский:a чертог:m	ветка	
+Lair	-	n	inan	Логово:n	ветка	
+the Lair of Beasts	-	n	inan	Логово:n Зверей	ветка	
+Swamp	-	n	inan	Болото:n	ветка	
+the Swamp	-	n	inan	Болото:n	ветка	
+Shoals	-	pl	inan	=Отмели|Отмелей|Отмелям|Отмели|Отмелями|Отмелях|-|-|-|-|-|-	ветка	
+the Shoals	-	pl	inan	=Отмели|Отмелей|Отмелям|Отмели|Отмелями|Отмелях|-|-|-|-|-|-	ветка	
+Snake Pit	-	n	inan	Змеиный:a логово:n	ветка	
+the Snake Pit	-	n	inan	Змеиный:a логово:n	ветка	
+Spider Nest	-	n	inan	Паучий:p гнездо:n	ветка	
+the Spider Nest	-	n	inan	Паучий:p гнездо:n	ветка	
+Slime Pits	-	pl	inan	=Ямы Слизи|Ям Слизи|Ямам Слизи|Ямы Слизи|Ямами Слизи|Ямах Слизи|-|-|-|-|-|-	ветка	
+the Pits of Slime	-	pl	inan	=Ямы Слизи|Ям Слизи|Ямам Слизи|Ямы Слизи|Ямами Слизи|Ямах Слизи|-|-|-|-|-|-	ветка	
+Vaults	-	pl	inan	=Своды|Сводов|Сводам|Своды|Сводами|Сводах|-|-|-|-|-|-	ветка	
+the Vaults	-	pl	inan	=Своды|Сводов|Сводам|Своды|Сводами|Сводах|-|-|-|-|-|-	ветка	
+Hall of Blades	-	m	inan	Зал:m Клинков	ветка	
+the Hall of Blades	-	m	inan	Зал:m Клинков	ветка	
+Crypt	-	m	inan	Склеп:m	ветка	
+the Crypt	-	m	inan	Склеп:m	ветка	
+Tomb	-	f	inan	Гробница:f	ветка	
+the Tomb of the Ancients	-	f	inan	Гробница:f Древних	ветка	
+Depths	-	pl	inan	=Глубины|Глубин|Глубинам|Глубины|Глубинами|Глубинах|-|-|-|-|-|-	ветка	
+the Depths	-	pl	inan	=Глубины|Глубин|Глубинам|Глубины|Глубинами|Глубинах|-|-|-|-|-|-	ветка	
+Hell	-	m	inan	Ад:m	ветка	
+the Vestibule of Hell	-	n	inan	Преддверие:n Ада	ветка	
+Dis	-	m	inan	Дис:m	ветка	
+the Iron City of Dis	-	m	inan	Железный:a город:m Дис	ветка	
+Gehenna	-	f	inan	Геенна:f	ветка	
+Cocytus	-	m	inan	Коцит:m	ветка	
+Tartarus	-	m	inan	Тартар:m	ветка	
+Zot	-	m	inan	Зот:m	ветка	
+the Realm of Zot	-	n	inan	Царство:n Зота	ветка	
+Abyss	-	f	inan	Бездна:f	ветка	
+the Abyss	-	f	inan	Бездна:f	ветка	
+Pandemonium	-	m	inan	Пандемониум:m	ветка	
+Forest	-	m	inan	Зачарованный:a лес:m	ветка	
+the Enchanted Forest	-	m	inan	Зачарованный:a лес:m	ветка	
+Ziggurat	-	m	inan	Зиккурат:m	ветка	
+a ziggurat	-	m	inan	зиккурат:m	ветка	
+Bazaar	-	m	inan	Базар:m	ветка	
+Sewer	-	f	inan	Канализация:f	ветка	
+Ossuary	-	m	inan	Оссуарий:m	ветка	
+Bailey	-	m	inan	Форт:m	ветка	
+Ice Cave	-	f	inan	Ледяной:a пещера:f	ветка	
+Volcano	-	m	inan	Вулкан:m	ветка	
+Wizard's Laboratory	-	f	inan	Лаборатория:f мага	ветка	
+Desolation of Salt	-	f	inan	Соляной:a пустошь:f3	ветка	
+the Desolation of Salt	-	f	inan	Соляной:a пустошь:f3	ветка	
+Gauntlet	-	f	inan	Арена:f испытаний	ветка	
+Treasure Trove	-	f	inan	Сокровищница:f	ветка	
+Trove	-	f	inan	Сокровищница:f	ветка	
+Necropolis	-	m	inan	Некрополь:m	ветка	
+iron rune of Zot		f	inan	железный:a руна:f Зота	предмет	
+obsidian rune of Zot		f	inan	обсидиановый:a руна:f Зота	предмет	
+icy rune of Zot		f	inan	ледяной:a руна:f Зота	предмет	
+bone rune of Zot		f	inan	костяной:a руна:f Зота	предмет	
+slimy rune of Zot		f	inan	слизистый:a руна:f Зота	предмет	
+silver rune of Zot		f	inan	серебряный:a руна:f Зота	предмет	
+serpentine rune of Zot		f	inan	змеиный:a руна:f Зота	предмет	
+elven rune of Zot		f	inan	эльфийский:a руна:f Зота	предмет	
+golden rune of Zot		f	inan	золотой:a руна:f Зота	предмет	
+decaying rune of Zot		f	inan	гнилой:a руна:f Зота	предмет	
+barnacled rune of Zot		f	inan	ракушечный:a руна:f Зота	предмет	
+gossamer rune of Zot		f	inan	паутинный:a руна:f Зота	предмет	
+mossy rune of Zot		f	inan	мшистый:a руна:f Зота	предмет	
+demonic rune of Zot		f	inan	демонический:a руна:f Зота	предмет	
+abyssal rune of Zot		f	inan	бездны руна:f Зота	предмет	
+glowing rune of Zot		f	inan	сияющий:a руна:f Зота	предмет	
+magical rune of Zot		f	inan	магический:a руна:f Зота	предмет	
+fiery rune of Zot		f	inan	огненный:a руна:f Зота	предмет	
+dark rune of Zot		f	inan	тёмный:a руна:f Зота	предмет	
+Singing Sword	-	m	inan	Поющий:a меч:m!	артефакт	
+Sulking Sword	-	m	inan	Угрюмый:a меч:m!	артефакт	
+Screaming Sword	-	m	inan	Вопящий:a меч:m!	артефакт	
+Wrath of Trog	-	m	inan	Гнев:m Трога	артефакт	
+mace of Variability	-	f	inan	булава:f Изменчивости	артефакт	
+partisan of Prune	-	m	inan	протазан:m Чернослива	артефакт	
+staff of Olgreb	-	m	inan	посох:m Олгреба	артефакт	
+crystal ball of Wucad Mu	-	m	inan	хрустальный:a шар:m Вукад Му	артефакт	
+Vampire's Tooth	-	m	inan	Клык:m Вампира	артефакт	
+scythe of Curses	-	f	inan	коса:f Проклятий	артефакт	
+sceptre of Torment	-	m	inan	скипетр:m Мучений	артефакт	
+sword of Cerebov	-	m	inan	меч:m! Церебова	артефакт	
+orb of Dispater	-	f	inan	сфера:f Диспатера	артефакт	
+sceptre of Asmodeus	-	m	inan	скипетр:m Асмодея	артефакт	
+faerie dragon scales	-	f	inan	чешуя:f волшебного дракона	артефакт	
+demon blade "Bloodbane"	-	m	inan	демонический:a клинок/клинк:m «Кровогуб»	артефакт	
+scimitar of Flaming Death	-	m	inan	ятаган:m Пламенной Смерти	артефакт	
+eveningstar "Brilliance"	-	m	inan	моргенштерн:m «Сияние»	артефакт	
+demon blade "Leech"	-	m	inan	демонический:a клинок/клинк:m «Пиявка»	артефакт	
+dagger of Chilly Death	-	m	inan	кинжал:m Ледяной Смерти	артефакт	
+dagger "Morg"	-	m	inan	кинжал:m «Морг»	артефакт	
+scythe "Finisher"	-	f	inan	коса:f «Добиватель»	артефакт	
+greatsling "Punk"	-	f	inan	большой:a праща:f «Панк»	артефакт	
+longbow "Zephyr"	-	m	inan	длинный:a лук:m «Зефир»	артефакт	
+giant club "Skullcrusher"	-	f	inan	гигантский:a дубина:f «Череполом»	артефакт	
+glaive of the Guard	-	f	inan	глефа:f Стража	артефакт	
+zealot's sword	-	m	inan	меч:m! фанатика	артефакт	
+arbalest "Damnation"	-	m	inan	арбалет:m «Проклятие»	артефакт	
+sword of the Dread Knight	-	m	inan	меч:m! Рыцаря Ужаса	артефакт	
+morningstar "Eos"	-	m	inan	моргенштерн:m «Эос»	артефакт	
+spear of the Botono	-	n	inan	копьё:n Ботоно	артефакт	
+trident of the Octopus King	-	m	inan	трезубец/трезубц:m Короля Осьминогов	артефакт	
+mithril axe "Arga"	-	m	inan	мифриловый:a топор:m «Арга»	артефакт	
+Elemental Staff	-	m	inan	Посох:m Стихий	артефакт	
+heavy crossbow "Sniper"	-	m	inan	тяжёлый:a арбалет:m «Снайпер»	артефакт	
+longbow "Piercer"	-	m	inan	длинный:a лук:m «Пронзатель»	артефакт	
+blowgun of the Assassin	-	f	inan	духовой:a трубка/трубок:f Убийцы	артефакт	
+lance "Wyrmbane"	-	n	inan	копьё:n «Драконобой»	артефакт	
+Spriggan's Knife	-	m	inan	Нож:m! Сприггана	артефакт	
+plutonium sword	-	m	inan	плутониевый:a меч:m!	артефакт	
+great mace "Undeadhunter"	-	f	inan	большой:a булава:f «Охотник на нежить»	артефакт	
+whip "Snakebite"	-	m	inan	кнут:m «Укус Змеи»	артефакт	
+knife of Accuracy	-	m	inan	нож:m! Точности	артефакт	
+Lehudib's crystal spear	-	n	inan	кристальный:a копьё:n Лехудиба	артефакт	
+captain's cutlass	-	m	inan	капитанский:a кортик:m	артефакт	
+storm bow	-	m	inan	штормовой:a лук:m	артефакт	
+tower shield of Ignorance	-	m	inan	башенный:a щит:m Невежества	артефакт	
+robe of Augmentation	-	f	inan	мантия:f Усиления	артефакт	
+cloak of the Thief	-	m	inan	плащ:m! Вора	артефакт	
+tower shield "Bullseye"	-	m	inan	башенный:a щит:m «Яблочко»	артефакт	
+crown of Dyrovepreva	-	f	inan	корона:f Дировепревы	артефакт	
+hat of the Bear Spirit	-	f	inan	шляпа:f Духа Медведя	артефакт	
+robe of Misfortune	-	f	inan	мантия:f Неудачи	артефакт	
+cloak of Flash	-	m	inan	плащ:m! Вспышки	артефакт	
+hood of the Assassin	-	m	inan	капюшон:m Убийцы	артефакт	
+Lear's hauberk	-	f	inan	кольчуга:f Лира	артефакт	
+skin of Zhor	-	f	inan	шкура:f Жора	артефакт	
+salamander hide armour	-	m	inan	доспех:m из шкуры саламандры	артефакт	
+gauntlets of War	-	pl	inan	=латные рукавицы Войны|латных рукавиц Войны|латным рукавицам Войны|латные рукавицы Войны|латными рукавицами Войны|латных рукавицах Войны|-|-|-|-|-|-	артефакт	
+shield of Resistance	-	m	inan	щит:m Сопротивления	артефакт	
+robe of Folly	-	f	inan	мантия:f Безумия	артефакт	
+Maxwell's patent armour	-	m	inan	патентованный:a доспех:m Максвелла	артефакт	
+mask of the Dragon	-	f	inan	маска/масок:f Дракона	артефакт	
+robe of Night	-	f	inan	мантия:f Ночи	артефакт	
+scales of the Dragon King	-	f	inan	чешуя:f Короля Драконов	артефакт	
+hat of the Alchemist	-	f	inan	шляпа:f Алхимика	артефакт	
+fencer's gloves	-	pl	inan	=перчатки фехтовальщика|перчаток фехтовальщика|перчаткам фехтовальщика|перчатки фехтовальщика|перчатками фехтовальщика|перчатках фехтовальщика|-|-|-|-|-|-	артефакт	
+cloak of Starlight	-	m	inan	плащ:m! Звёздного Света	артефакт	
+ratskin cloak	-	m	inan	плащ:m! из крысиных шкурок	артефакт	
+shield of the Gong	-	m	inan	щит:m Гонга	артефакт	
+amulet of the Air	-	m	inan	амулет:m Воздуха	артефакт	
+ring of Shadows	-	n	inan	кольцо/колец:n Теней	артефакт	
+amulet of Cekugob	-	m	inan	амулет:m Цекугоба	артефакт	
+amulet of Tranquillity	-	m	inan	амулет:m Покоя	артефакт	
+necklace of Bloodlust	-	n	inan	ожерелье/ожерелий:n Жажды Крови	артефакт	
+ring of the Hare	-	n	inan	кольцо/колец:n Зайца	артефакт	
+ring of the Tortoise	-	n	inan	кольцо/колец:n Черепахи	артефакт	
+ring of the Mage	-	n	inan	кольцо/колец:n Мага	артефакт	
+brooch of Shielding	-	f	inan	брошь:f3 Защиты	артефакт	
+robe of Clouds	-	f	inan	мантия:f Облаков	артефакт	
+hat of Pondering	-	f	inan	шляпа:f Раздумий	артефакт	
+obsidian axe	-	m	inan	обсидиановый:a топор:m	артефакт	
+consecrated labrys	-	m	inan	освящённый:a лабрис:m	артефакт	
+lightning scales	-	f	inan	грозовой:a чешуя:f	артефакт	
+Black Knight's barding	-	m	inan	конский:a доспех:m Чёрного Рыцаря	артефакт	
+amulet of Vitality	-	m	inan	амулет:m Живучести	артефакт	
+autumn katana	-	f	inan	осенний:a катана:f	артефакт	
+shillelagh "Devastator"	-	f	inan	дубинка/дубинок:f «Опустошитель»	артефакт	
+dragonskin cloak	-	m	inan	плащ:m! из драконьей кожи	артефакт	
+ring of the Octopus King	-	n	inan	кольцо/колец:n Короля Осьминогов	артефакт	
+Axe of Woe	-	m	inan	Топор:m Горя	артефакт	
+moon troll leather armour	-	m	inan	кожаный:a доспех:m лунного тролля	артефакт	
+macabre finger necklace	-	n	inan	жуткий:a ожерелье/ожерелий:n из пальцев	артефакт	
+boots of the spider	-	pl	inan	=сапоги паука|сапог паука|сапогам паука|сапоги паука|сапогами паука|сапогах паука|-|-|-|-|-|-	артефакт	
+dark maul	-	m	inan	тёмный:a молот:m	артефакт	
+hat of the High Council	-	f	inan	шляпа:f Высшего Совета	артефакт	
+arc blade	-	m	inan	дуговой:a клинок/клинк:m	артефакт	
+demon whip "Spellbinder"	-	m	inan	демонический:a кнут:m «Пленитель Чар»	артефакт	
+lajatang of Order	-	m	inan	ладжатанг:m Порядка	артефакт	
+great mace "Firestarter"	-	f	inan	большой:a булава:f «Поджигатель»	артефакт	
+orange crystal plate armour	-	m	inan	оранжевый:a кристальный:a латный:a доспех:m	артефакт	
+Majin-Bo	-	m	inan	=Мадзин-Бо|Мадзин-Бо|Мадзин-Бо|Мадзин-Бо|Мадзин-Бо|Мадзин-Бо|-|-|-|-|-|-	артефакт	
+pair of quick blades "Gyre" and "Gimble"	-	f	inan	пара:f быстрых клинков «Гайр» и «Гимбл»	артефакт	
+Maxwell's etheric cage	-	f	inan	эфирный:a клетка/клеток:f Максвелла	артефакт	
+crown of Eternal Torment	-	f	inan	корона:f Вечных Мук	артефакт	
+robe of Vines	-	f	inan	мантия:f Лоз	артефакт	
+Kryia's mail coat	-	f	inan	кольчуга:f Крии	артефакт	
+frozen axe "Frostbite"	-	m	inan	ледяной:a топор:m «Обморожение»	артефакт	
+armour of Talos	-	m	inan	доспех:m Талоса	артефакт	
+warlock's mirror	-	n	inan	зеркало:n чернокнижника	артефакт	
+amulet of invisibility	-	m	inan	амулет:m невидимости	артефакт	
+scarf of invisibility	-	m	inan	шарф:m невидимости	артефакт	
+Maxwell's thermic engine	-	m	inan	тепловой:a двигатель:m Максвелла	артефакт	
+demon trident "Rift"	-	m	inan	демонический:a трезубец/трезубц:m «Разлом»	артефакт	
+sphere of Battle	-	f	inan	сфера:f Битвы	артефакт	
+Cigotuvi's embrace	-	n	inan	объятие:n Циготуви	артефакт	
+seven-league boots	-	pl	inan	=семимильные сапоги|семимильных сапог|семимильным сапогам|семимильные сапоги|семимильными сапогами|семимильных сапогах|-|-|-|-|-|-	артефакт	
+Mad Mage's Maulers	-	pl	inan	=рукавицы Безумного Мага|рукавиц Безумного Мага|рукавицам Безумного Мага|рукавицы Безумного Мага|рукавицами Безумного Мага|рукавицах Безумного Мага|-|-|-|-|-|-	артефакт	
+dreamdust necklace	-	n	inan	ожерелье/ожерелий:n сонной пыли	артефакт	
+dreamshard necklace	-	n	inan	ожерелье/ожерелий:n осколка сна	артефакт	
+Delatra's gloves	-	pl	inan	=перчатки Делатры|перчаток Делатры|перчаткам Делатры|перчатки Делатры|перчатками Делатры|перчатках Делатры|-|-|-|-|-|-	артефакт	
+woodcutter's axe	-	m	inan	топор:m дровосека	артефакт	
+Throatcutter	-	m	inan	Горлорез:m	артефакт	
+staff of the Meek	-	m	inan	посох:m Кротких	артефакт	
+trishula "Condemnation"	-	f	inan	тришула:f «Осуждение»	артефакт	
+amulet of Elemental Vulnerability	-	m	inan	амулет:m Стихийной Уязвимости	артефакт	
+mountain boots	-	pl	inan	=горные сапоги|горных сапог|горным сапогам|горные сапоги|горными сапогами|горных сапогах|-|-|-|-|-|-	артефакт	
+Lochaber axe	-	m	inan	лохаберский:a топор:m	артефакт	
+Hermit's pendant	-	m	inan	кулон:m Отшельника	артефакт	
+slick slippers	-	pl	inan	=скользкие туфли|скользких туфель|скользким туфлям|скользкие туфли|скользкими туфлями|скользких туфлях|-|-|-|-|-|-	артефакт	
+Force Lance	-	n	inan	Силовой:a копьё:n	артефакт	
+toga "Victory"	-	f	inan	тога:f «Победа»	артефакт	
+Storm Queen's Shield	-	m	inan	Щит:m Королевы Бурь	артефакт	
+hand cannon "Mule"	-	f	inan	ручной:a пушка/пушек:f «Мул»	артефакт	
+gloves of the gadgeteer	-	pl	inan	=перчатки изобретателя|перчаток изобретателя|перчаткам изобретателя|перчатки изобретателя|перчатками изобретателя|перчатках изобретателя|-|-|-|-|-|-	артефакт	
+Charlatan's Orb	-	f	inan	Сфера:f Шарлатана	артефакт	
+justicar's regalia	-	pl	inan	=регалии юстициара|регалий юстициара|регалиям юстициара|регалии юстициара|регалиями юстициара|регалиях юстициара|-|-|-|-|-|-	артефакт	
+skull of Zonguldrok	-	m	inan	череп:m Зонгулдрока	артефакт	
+fungal fisticloak	-	m	inan	грибной:a кулакоплащ:m!	артефакт	
+crown of vainglory	-	f	inan	корона:f тщеславия	артефакт	
+ghost crab claws	-	pl	inan	=клешни призрачного краба|клешней призрачного краба|клешням призрачного краба|клешни призрачного краба|клешнями призрачного краба|клешнях призрачного краба|-|-|-|-|-|-	артефакт	
+swamp witch's dragon scales	-	f	inan	драконий:p чешуя:f болотной ведьмы	артефакт	
+athame "Fimbulwinter"	-	m	inan	атам:m «Фимбульвинтер»	артефакт	
+fire dragon occultist's scales	-	f	inan	чешуя:f оккультиста огненного дракона	артефакт	
+ice dragon arcanist's scales	-	f	inan	чешуя:f арканиста ледяного дракона	артефакт	
+giant spiked club "Carina at Dusk"	-	f	inan	гигантский:a шипастый:a дубина:f «Карина на закате»	артефакт	
+coolibah bardiche	-	m	inan	бердыш:m! из кулибы	артефакт	
+staff of Five Virtues	-	m	inan	посох:m Пяти Добродетелей	артефакт	
+Stagehand's Sword	-	m	inan	Меч:m! Рабочего Сцены	артефакт	
+Hana's Scimitar	-	m	inan	Ятаган:m Ханы	артефакт	
+arcane splint mail	-	m	inan	тайный:a пластинчатый:a доспех:m	артефакт	
+bone dragon armour	-	m	inan	доспех:m костяного дракона	артефакт	
+Forgewarden's cuirass	-	f	inan	кираса:f Хранителя Кузни	артефакт	
+boreal bulwark	-	m	inan	северный:a бастион:m	артефакт	
