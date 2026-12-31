@@ -35,5 +35,17 @@ int main(int argc, char** argv)
         }
         CHECK_CASE(t.message(col[0]), col[1], col[2] + ": " + col[0]);
     }
+    const char* const god_cases[][2] = {
+        {"Trog forbids you from casting or memorising spells, training magic skills or using magical staves or other wizardly items.",
+         "Трог запрещает применять или запоминать заклинания, обучаться магическим навыкам или использовать магические посохи или другие волшебные предметы."},
+        {"Trog's wrath lasts for a relatively long duration.",
+         "Трог: гнев длится относительно долго."},
+        {"Zin dislikes it when you attack allies or you attack neutral beings.",
+         "Зин не одобряет, когда ты атакуешь союзников или ты атакуешь нейтральных существ."},
+        {"Trog likes it when you unknown action.",
+         "Trog likes it when you unknown action."},
+    };
+    for (const auto& c : god_cases)
+        CHECK_CASE(t.ui(c[0]), std::string(c[1]), std::string("описание бога: ") + c[0]);
     return report("phrases");
 }

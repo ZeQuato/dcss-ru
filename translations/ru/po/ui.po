@@ -5010,3 +5010,159 @@ msgstr "Без оружия"
 msgctxt "ui/menu"
 msgid "The species aptitude is in <white>white</white>."
 msgstr "Склонность вида к навыку показана <white>белым</white>."
+
+msgctxt "ui/gods"
+msgid "you attack non-hostile holy beings"
+msgstr "ты атакуешь невраждебных святых существ"
+
+msgctxt "ui/gods"
+msgid "you kill non-hostile holy beings"
+msgstr "ты убиваешь невраждебных святых существ"
+
+msgctxt "ui/gods"
+msgid "you attack neutral beings"
+msgstr "ты атакуешь нейтральных существ"
+
+msgctxt "ui/gods"
+msgid "you attack allies"
+msgstr "ты атакуешь союзников"
+
+msgctxt "ui/gods"
+msgid "you attack non-hostile orcs"
+msgstr "ты атакуешь невраждебных орков"
+
+msgctxt "ui/gods"
+msgid "you attack your followers"
+msgstr "ты атакуешь своих последователей"
+
+msgctxt "ui/gods"
+msgid "you destroy the undead"
+msgstr "ты уничтожаешь нежить"
+
+msgctxt "ui/gods"
+msgid "you kill demons"
+msgstr "ты убиваешь демонов"
+
+msgctxt "ui/gods"
+msgid "you kill holy beings"
+msgstr "ты убиваешь святых существ"
+
+msgctxt "ui/gods"
+msgid "you destroy nonliving beings"
+msgstr "ты уничтожаешь неживых существ"
+
+msgctxt "ui/gods"
+msgid "you kill living beings"
+msgstr "ты убиваешь живых существ"
+
+msgctxt "ui/gods"
+msgid "you explore the world"
+msgstr "ты исследуешь мир"
+
+msgctxt "ui/gods"
+msgid "you kill unclean or chaotic beings"
+msgstr "ты убиваешь нечистых или хаотических существ"
+
+msgctxt "ui/gods"
+msgid "you kill the undead"
+msgstr "ты убиваешь нежить"
+
+msgctxt "ui/gods"
+msgid "you kill evil beings"
+msgstr "ты убиваешь злых существ"
+
+msgctxt "ui/gods"
+msgid "you encounter other hostile creatures"
+msgstr "ты встречаешь других враждебных существ"
+
+msgctxt "ui/gods"
+msgid "you kill wizards and other users of magic"
+msgstr "ты убиваешь волшебников и других обладателей магии"
+
+msgctxt "ui/gods"
+msgid "you banish creatures to the Abyss"
+msgstr "ты изгоняешь существ в Бездну"
+
+msgctxt "ui/gods"
+msgid "you kill the priests of other religions"
+msgstr "ты убиваешь жрецов других религий"
+
+msgctxt "ui/gods"
+msgid "you explore the world outside of the Slime Pits"
+msgstr "ты исследуешь мир за пределами Слизистых ям"
+
+msgctxt "ui/gods"
+msgid "you kill non-sluggish things"
+msgstr "ты убиваешь недостаточно медлительных существ"
+
+msgctxt "ui/gods"
+msgid "you hurt your foes; however, effects that cause damage over time do not interest Uskayaw"
+msgstr "ты ранишь врагов; однако периодический урон не интересует Ускаяв"
+
+msgctxt "ui/gods"
+msgid "you bind yourself with curses"
+msgstr "ты связываешь себя проклятиями"
+
+msgctxt "ui/gods"
+msgid "you collect gold"
+msgstr "ты собираешь золото"
+
+msgctxt "ui/gods"
+msgid "you make personal sacrifices"
+msgstr "ты приносишь личные жертвы"
+
+msgctxt "ui/gods"
+msgid "you kill living or demonic beings while their torch is lit"
+msgstr "ты убиваешь живых существ или демонов, пока горит их факел"
+
+msgctxt "ui/gods"
+msgid "you kill holy or unique beings while their torch is lit"
+msgstr "ты убиваешь святых или уникальных существ, пока горит их факел"
+
+msgctxt "ui/gods"
+msgid "you donate money"
+msgstr "ты жертвуешь деньги"
+
+msgctxt "ui/gods"
+msgid "you kill challenging foes"
+msgstr "ты убиваешь сильных врагов"
+
+msgctxt "ui/gods"
+msgid "using evil magic or items"
+msgstr "использовать злую магию или предметы"
+
+msgctxt "ui/gods"
+msgid "using chaotic magic or items"
+msgstr "использовать хаотическую магию или предметы"
+
+msgctxt "ui/gods"
+msgid "mutating or transforming yourself or others"
+msgstr "изменять или превращать себя или других"
+
+msgctxt "ui/gods"
+msgid "using holy magic or items"
+msgstr "использовать святую магию или предметы"
+
+msgctxt "ui/gods"
+msgid "casting or memorising spells"
+msgstr "применять или запоминать заклинания"
+
+msgctxt "ui/gods"
+msgid "training magic skills"
+msgstr "обучаться магическим навыкам"
+
+msgctxt "ui/gods"
+msgid "using magical staves or other wizardly items"
+msgstr "использовать магические посохи или другие волшебные предметы"
+
+msgctxt "ui/gods"
+msgid "hastening yourself or using unnaturally quick items"
+msgstr "ускорять себя или использовать предметы сверхъестественного ускорения"
+
+msgctxt "ui/gods"
+msgid "Martial attacks:"
+msgstr "Боевые приёмы:"
+
+msgctxt "ui/gods"
+msgid "Decks of power:"
+msgstr "Колоды силы:"

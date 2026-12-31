@@ -91,6 +91,8 @@ SCENARIOS = [
         "steps": [
             ("c", "start"),
             ("^", "religion_screen"),
+            ("!", "religion_powers"),
+            ("!", "religion_wrath"),
             (["\x1b", "a"], "abilities_menu"),
             (["\x1b", "S", "y"], None),
         ],

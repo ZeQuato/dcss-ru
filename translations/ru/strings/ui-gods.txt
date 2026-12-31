@@ -1624,3 +1624,159 @@ You can memorise {0}.
 
 Ты можешь запомнить заклинание: {0:tr}.
 %%%%
+you attack non-hostile holy beings
+
+ты атакуешь невраждебных святых существ
+%%%%
+you kill non-hostile holy beings
+
+ты убиваешь невраждебных святых существ
+%%%%
+you attack neutral beings
+
+ты атакуешь нейтральных существ
+%%%%
+you attack allies
+
+ты атакуешь союзников
+%%%%
+you attack non-hostile orcs
+
+ты атакуешь невраждебных орков
+%%%%
+you attack your followers
+
+ты атакуешь своих последователей
+%%%%
+you destroy the undead
+
+ты уничтожаешь нежить
+%%%%
+you kill demons
+
+ты убиваешь демонов
+%%%%
+you kill holy beings
+
+ты убиваешь святых существ
+%%%%
+you destroy nonliving beings
+
+ты уничтожаешь неживых существ
+%%%%
+you kill living beings
+
+ты убиваешь живых существ
+%%%%
+you explore the world
+
+ты исследуешь мир
+%%%%
+you kill unclean or chaotic beings
+
+ты убиваешь нечистых или хаотических существ
+%%%%
+you kill the undead
+
+ты убиваешь нежить
+%%%%
+you kill evil beings
+
+ты убиваешь злых существ
+%%%%
+you encounter other hostile creatures
+
+ты встречаешь других враждебных существ
+%%%%
+you kill wizards and other users of magic
+
+ты убиваешь волшебников и других обладателей магии
+%%%%
+you banish creatures to the Abyss
+
+ты изгоняешь существ в Бездну
+%%%%
+you kill the priests of other religions
+
+ты убиваешь жрецов других религий
+%%%%
+you explore the world outside of the Slime Pits
+
+ты исследуешь мир за пределами Слизистых ям
+%%%%
+you kill non-sluggish things
+
+ты убиваешь недостаточно медлительных существ
+%%%%
+you hurt your foes; however, effects that cause damage over time do not interest Uskayaw
+
+ты ранишь врагов; однако периодический урон не интересует Ускаяв
+%%%%
+you bind yourself with curses
+
+ты связываешь себя проклятиями
+%%%%
+you collect gold
+
+ты собираешь золото
+%%%%
+you make personal sacrifices
+
+ты приносишь личные жертвы
+%%%%
+you kill living or demonic beings while their torch is lit
+
+ты убиваешь живых существ или демонов, пока горит их факел
+%%%%
+you kill holy or unique beings while their torch is lit
+
+ты убиваешь святых или уникальных существ, пока горит их факел
+%%%%
+you donate money
+
+ты жертвуешь деньги
+%%%%
+you kill challenging foes
+
+ты убиваешь сильных врагов
+%%%%
+using evil magic or items
+
+использовать злую магию или предметы
+%%%%
+using chaotic magic or items
+
+использовать хаотическую магию или предметы
+%%%%
+mutating or transforming yourself or others
+
+изменять или превращать себя или других
+%%%%
+using holy magic or items
+
+использовать святую магию или предметы
+%%%%
+casting or memorising spells
+
+применять или запоминать заклинания
+%%%%
+training magic skills
+
+обучаться магическим навыкам
+%%%%
+using magical staves or other wizardly items
+
+использовать магические посохи или другие волшебные предметы
+%%%%
+hastening yourself or using unnaturally quick items
+
+ускорять себя или использовать предметы сверхъестественного ускорения
+%%%%
+Martial attacks:
+
+Боевые приёмы:
+%%%%
+Decks of power:
+
+Колоды силы:
+%%%%

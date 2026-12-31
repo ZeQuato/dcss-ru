@@ -3,6 +3,7 @@
 
 #include <cstdio>
 #include <cstdlib>
+#include <cstring>
 #include <fstream>
 #include <regex>
 #include <set>
@@ -63,6 +64,7 @@ struct Translator::Impl
     bool sentence(Domain d, const std::string& text, std::string& out,
                   bool& matched, int depth) const;
     std::string fragment(Domain d, const std::string& text) const;
+    bool god_fragment(const std::string& text, std::string& result) const;
     std::string fragment_extended(Domain d, const std::string& text) const;
     template <typename F>
     std::string cached(char tag, const std::string& s, F f) const;
@@ -246,6 +248,28 @@ bool Translator::Impl::sentence(Domain d, const std::string& text,
 // Фрагмент с тегами, пробелами по краям и, возможно, из нескольких фраз.
 std::string Translator::Impl::fragment(Domain d, const std::string& text) const
 {
+    if (d == Domain::Ui && has_ascii_letter(text))
+    {
+        std::string lead, core, tail, translated;
+        peel_tags(text, lead, core, tail);
+        const std::string trimmed = trim(core);
+        bool maybe = false;
+        static const char* const markers[] = {
+            " it when ", " forbids you from ", " wrath ", " powers are ",
+            " abandonment", " towards you", " forgive your sins",
+            " remembers your sins"
+        };
+        for (const char* marker : markers)
+            if (trimmed.find(marker) != std::string::npos)
+                maybe = true;
+        if (maybe && god_fragment(trimmed, translated))
+        {
+            const size_t begin = core.find(trimmed);
+            const size_t end = begin + trimmed.size();
+            return lead + core.substr(0, begin) + translated + core.substr(end) + tail;
+        }
+    }
+
     std::string lead, core, tail;
     peel_tags(text, lead, core, tail);
     size_t b = 0, e = core.size();
@@ -393,6 +417,321 @@ std::string Translator::Impl::fragment_extended(Domain d, const std::string& tex
         }
     }
     return fragment(d, text);
+}
+
+namespace
+{
+struct GodName { const char* en; const char* ru; };
+const GodName GOD_NAMES[] = {
+    {"Ashenzari", "Ашензари"},
+    {"Beogh", "Беог"},
+    {"Cheibriados", "Хейбриадос"},
+    {"Dithmenos", "Дитменос"},
+    {"Elyvilon", "Эливилон"},
+    {"Fedhas", "Федхас"},
+    {"Gozag", "Гозаг"},
+    {"Hepliaklqana", "Хеплиаклкана"},
+    {"Ignis", "Игнис"},
+    {"Jiyva", "Джайва"},
+    {"Kikubaaqudgha", "Кикубаакудха"},
+    {"Lugonu", "Лугону"},
+    {"Makhleb", "Махлеб"},
+    {"Nemelex Xobeh", "Немелекс Ксобех"},
+    {"Okawaru", "Окавару"},
+    {"Qazlal", "Казлал"},
+    {"Ru", "Ру"},
+    {"Sif Muna", "Сиф Муна"},
+    {"The Shining One", "Сияющий"},
+    {"Trog", "Трог"},
+    {"Uskayaw", "Ускаяв"},
+    {"Vehumet", "Вехумет"},
+    {"Wu Jian", "У Цзянь"},
+    {"Xom", "Ксом"},
+    {"Yredelemnul", "Иределемнул"},
+    {"Zin", "Зин"}
+};
+
+const char* const GOD_CONDUCTS[] = {
+    "you hurt your foes; however, effects that cause damage over time do not interest Uskayaw",
+    "you kill living or demonic beings while their torch is lit",
+    "you kill holy or unique beings while their torch is lit",
+    "hastening yourself or using unnaturally quick items",
+    "you explore the world outside of the Slime Pits",
+    "using magical staves or other wizardly items",
+    "mutating or transforming yourself or others",
+    "you kill wizards and other users of magic",
+    "you kill the priests of other religions",
+    "you encounter other hostile creatures",
+    "you attack non-hostile holy beings",
+    "you kill unclean or chaotic beings",
+    "you banish creatures to the Abyss",
+    "you kill non-hostile holy beings",
+    "you bind yourself with curses",
+    "you destroy nonliving beings",
+    "you kill non-sluggish things",
+    "you make personal sacrifices",
+    "using chaotic magic or items",
+    "casting or memorising spells",
+    "you attack non-hostile orcs",
+    "you attack neutral beings",
+    "you attack your followers",
+    "you kill challenging foes",
+    "using evil magic or items",
+    "using holy magic or items",
+    "you destroy the undead",
+    "you kill living beings",
+    "you explore the world",
+    "training magic skills",
+    "you kill holy beings",
+    "you kill evil beings",
+    "you kill the undead",
+    "you attack allies",
+    "you collect gold",
+    "you donate money",
+    "you kill demons"
+};
+
+}
+
+// Составные описания правил богов на экране религии.
+bool Translator::Impl::god_fragment(const std::string& text, std::string& result) const
+{
+    for (const GodName& g : GOD_NAMES)
+    {
+        const std::string en = g.en;
+        if (!starts_with(text, en) || text.size() <= en.size()
+            || (text[en.size()] != ' ' && text[en.size()] != '\''))
+            continue;
+
+        const std::string ru = g.ru;
+        std::string rest = text.substr(en.size());
+        bool possessive = false;
+        if (starts_with(rest, "'s "))
+        {
+            rest = rest.substr(2);
+            possessive = true;
+        }
+        else if (starts_with(rest, "' "))
+        {
+            rest = rest.substr(1);
+            possessive = true;
+        }
+
+        const auto exact_ui = [&](const std::string& key, std::string& out)
+        {
+            bool matched = false;
+            return lookup(Domain::Ui, key, out, matched, 0);
+        };
+
+        struct Conduct { const char* marker; const char* prefix; bool prohib; };
+        static const Conduct conducts[] = {
+            {" likes it when ", " одобряет, когда ", false},
+            {" especially likes it when ", " особенно одобряет, когда ", false},
+            {" dislikes it when ", " не одобряет, когда ", false},
+            {" strongly dislikes it when ", " крайне не одобряет, когда ", false},
+            {" forbids you from ", " запрещает ", true},
+        };
+        if (!possessive)
+        {
+            for (const Conduct& c : conducts)
+            {
+                if (!starts_with(rest, c.marker))
+                    continue;
+                std::string remaining = rest.substr(strlen(c.marker));
+                std::string out = ru + c.prefix;
+                for (;;)
+                {
+                    std::string found;
+                    for (const char* key : GOD_CONDUCTS)
+                    {
+                        const std::string k = key;
+                        if (!starts_with(remaining, k))
+                            continue;
+                        const std::string after = remaining.substr(k.size());
+                        if (starts_with(after, ".") || starts_with(after, ", ")
+                            || starts_with(after, " and ") || starts_with(after, " or "))
+                        {
+                            found = k;
+                            break;
+                        }
+                    }
+                    std::string tr;
+                    if (found.empty() || !exact_ui(found, tr))
+                        return false;
+                    out += tr;
+                    remaining.erase(0, found.size());
+                    if (remaining == ".")
+                    {
+                        result = out + ".";
+                        return true;
+                    }
+                    const std::string next = ". " + en + " especially likes it when ";
+                    if (starts_with(remaining, next))
+                    {
+                        out += ". " + ru + " особенно одобряет, когда ";
+                        remaining.erase(0, next.size());
+                        continue;
+                    }
+                    bool separated = false;
+                    const char* const separators[] = {", ", " and ", " or "};
+                    const char* const replacements[] = {", ", " и ", " или "};
+                    for (int i = 0; i < 3; ++i)
+                    {
+                        if (starts_with(remaining, separators[i]))
+                        {
+                            out += replacements[i];
+                            remaining.erase(0, strlen(separators[i]));
+                            separated = true;
+                            break;
+                        }
+                    }
+                    if (!separated)
+                        return false;
+                }
+            }
+        }
+
+        const auto god_list = [&](const std::string& list, std::string& out)
+        {
+            out.clear();
+            size_t pos = 0;
+            while (pos < list.size())
+            {
+                const GodName* found = nullptr;
+                for (const GodName& n : GOD_NAMES)
+                {
+                    const std::string name = n.en;
+                    if (list.compare(pos, name.size(), name) == 0
+                        && (pos + name.size() == list.size() || list[pos + name.size()] == ','
+                            || list[pos + name.size()] == ' '))
+                    {
+                        found = &n;
+                        break;
+                    }
+                }
+                if (!found)
+                    return false;
+                out += found->ru;
+                pos += strlen(found->en);
+                if (pos == list.size())
+                    return true;
+                const std::string tail = list.substr(pos);
+                if (starts_with(tail, ", "))
+                {
+                    out += ", ";
+                    pos += 2;
+                }
+                else if (starts_with(tail, " and "))
+                {
+                    out += " и ";
+                    pos += 5;
+                }
+                else
+                    return false;
+            }
+            return false;
+        };
+
+        if (possessive)
+        {
+            if (rest == " wrath lasts for a relatively long duration.")
+            {
+                result = ru + ": гнев длится относительно долго.";
+                return true;
+            }
+            if (rest == " wrath lasts for a relatively short duration.")
+            {
+                result = ru + ": гнев длится относительно недолго.";
+                return true;
+            }
+            if (rest == " wrath is upon you!")
+            {
+                result = "На тебя обрушился гнев божества " + ru + "!";
+                return true;
+            }
+            if (rest == " wrath is beginning to fade.")
+            {
+                result = "Гнев божества " + ru + " начинает ослабевать.";
+                return true;
+            }
+            if (rest == " wrath will not burn much longer.")
+            {
+                result = "Гнев божества " + ru + " уже скоро угаснет.";
+                return true;
+            }
+            if (rest == " powers are not affected by the Invocations skill.")
+            {
+                result = ru + ": силы не зависят от навыка «Воззвание».";
+                return true;
+            }
+            const std::string based = " powers are based on ";
+            const std::string instead = " instead of Invocations skill.";
+            if (starts_with(rest, based) && ends_with(rest, instead))
+            {
+                const std::string skill = rest.substr(based.size(),
+                    rest.size() - based.size() - instead.size());
+                std::string tr;
+                if (exact_ui(skill, tr))
+                {
+                    result = ru + ": силы зависят от навыка «" + tr
+                             + "», а не от навыка «Воззвание».";
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        struct Simple { const char* en; const char* ru; };
+        static const Simple simple[] = {
+            {" does not appreciate abandonment, and will call down fearful punishments on disloyal followers!",
+             " не прощает отступничества и обрушит страшные кары на неверных последователей!"},
+            {" is ambivalent towards you.", ": отношение к тебе неоднозначное."},
+            {" is almost ready to forgive your sins.", " уже почти не гневается: прощение близко."},
+            {" well remembers your sins.", " хорошо помнит твои грехи."},
+            {" is neutral towards you.", ": нейтральное отношение к тебе."},
+        };
+        for (const Simple& s : simple)
+        {
+            if (rest == s.en)
+            {
+                result = ru + s.ru;
+                return true;
+            }
+        }
+
+        const std::string evil = " forgives followers for abandonment; however, those who later take up the worship of an evil god will be punished. (";
+        const std::string chaos = " forgives followers for abandonment; however, those who later take up the worship of an evil or chaotic god will be scourged. (";
+        if (starts_with(rest, evil) && ends_with(rest, " are evil gods.)"))
+        {
+            const std::string end = " are evil gods.)";
+            const std::string list = rest.substr(evil.size(), rest.size()-evil.size()-end.size());
+            std::string translated;
+            if (god_list(list, translated))
+            {
+                result = ru + " прощает отступничество, но накажет тех, кто затем начнёт поклоняться злому богу. (Злые боги: "
+                         + translated + ".)";
+                return true;
+            }
+        }
+        if (starts_with(rest, chaos) && ends_with(rest, " are chaotic.)"))
+        {
+            const std::string body = rest.substr(chaos.size(), rest.size()-chaos.size()-strlen(" are chaotic.)"));
+            const size_t split_at = body.find(" are evil, and ");
+            if (split_at != std::string::npos)
+            {
+                std::string a, b;
+                if (god_list(body.substr(0, split_at), a)
+                    && god_list(body.substr(split_at + strlen(" are evil, and ")), b))
+                {
+                    result = ru + " прощает отступничество, но покарает тех, кто затем начнёт поклоняться злому или хаотическому богу. (Злые боги: "
+                             + a + ". Хаотические боги: " + b + ".)";
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+    return false;
 }
 
 template <typename F>
