@@ -55,18 +55,6 @@ msgid "Gd"
 msgstr "Зл"
 
 msgctxt "ui/status"
-msgid "AC:"
-msgstr "КБ:"
-
-msgctxt "ui/status"
-msgid "EV:"
-msgstr "Ук:"
-
-msgctxt "ui/status"
-msgid "SH:"
-msgstr "Щт:"
-
-msgctxt "ui/status"
 msgid "Str:"
 msgstr "Сил:"
 
