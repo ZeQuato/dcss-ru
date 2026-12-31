@@ -220,3 +220,11 @@ You feel less weak.
 
 Слабость прошла.
 %%%%
+You feel heavily drained.
+
+Ты чувствуешь сильное истощение.
+%%%%
+You feel slightly drained.
+
+Ты чувствуешь лёгкое истощение.
+%%%%

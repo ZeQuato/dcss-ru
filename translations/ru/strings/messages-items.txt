@@ -96,3 +96,19 @@ a scroll labelled {0}
 
 свиток с надписью {0}
 %%%%
+As you read {0}, it crumbles to dust.
+
+Когда ты читаешь {0:acc}, он рассыпается в прах.
+%%%%
+It is {0}.
+
+Это {0:nom}.
+%%%%
+Found {0} and {1}.
+
+Найдено: {0:nom} и {1:nom}.
+%%%%
+Found {0}, {1} and {2}.
+
+Найдено: {0:nom}, {1:nom} и {2:nom}.
+%%%%

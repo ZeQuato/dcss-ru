@@ -5,6 +5,7 @@ messages messages-items.txt
 messages messages-magic.txt
 messages messages-status.txt
 messages messages-system.txt
+ui ui-describe.txt
 ui ui-gods.txt
 ui ui-menu.txt
 ui ui-newgame.txt

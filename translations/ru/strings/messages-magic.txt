@@ -452,3 +452,27 @@ astonishingly dangerous
 
 чудовищно опасно
 %%%%
+Aiming: {0} ({1} risk of failure)
+
+Прицел: {0:tr} (риск срыва {1:raw})
+%%%%
+Aiming: {0}
+
+Прицел: {0:tr}
+%%%%
+Aiming: {0} ({1}; {2} risk of failure)
+
+Прицел: {0:tr} ({1:tr}; риск срыва {2:raw})
+%%%%
+Casting: {0} ({1}; {2} risk of failure)
+
+Чтение: {0:tr} ({1:tr}; риск срыва {2:raw})
+%%%%
+Casting: {0} ({1} risk of failure)
+
+Чтение: {0:tr} (риск срыва {1:raw})
+%%%%
+Casting: {0}
+
+Чтение: {0:tr}
+%%%%

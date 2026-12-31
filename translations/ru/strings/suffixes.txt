@@ -78,7 +78,7 @@ teleportation
 %%%%
 blinking
 
-мерцания
+скачка
 %%%%
 enchant armour
 
@@ -395,4 +395,84 @@ archery
 shadows
 
 теней
+%%%%
+air
+
+воздуха
+%%%%
+cold
+
+холода
+%%%%
+earth
+
+земли
+%%%%
+alchemy
+
+алхимии
+%%%%
+necromancy
+
+некромантии
+%%%%
+nothing
+
+пустоты
+%%%%
+mist
+
+тумана
+%%%%
+expedience
+
+стремительности
+%%%%
+berserk sage
+
+яростного мудреца
+%%%%
+frog
+
+лягушки
+%%%%
+plinking
+
+камешков
+%%%%
+death
+
+смерти
+%%%%
+beasts
+
+зверей
+%%%%
+floods
+
+потопов
+%%%%
+spiders
+
+пауков
+%%%%
+tremorstones
+
+дрожащих камней
+%%%%
+clear blue water
+
+чистой голубой воды
+%%%%
+sparkling water
+
+искрящейся воды
+%%%%
+blood
+
+крови
+%%%%
+eyes
+
+глаз
 %%%%

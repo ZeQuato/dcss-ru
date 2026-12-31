@@ -1,0 +1,22 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/po
+%%%%
+At current training ({0}%) you reach {1} in about {2} XLs.
+
+При текущем обучении ({0:raw}%) ты достигнешь {1:raw} примерно за {2:raw} ур.
+%%%%
+Current attack delay: {0}.
+
+Текущая задержка атаки: {0:raw}.
+%%%%
+Your skill: {0}; use (s) to set {1} as a target for {2}.
+
+Твой навык: {0:raw}; нажми (s), чтобы задать цель {1:raw} для «{2:tr}».
+%%%%
+Damage rating: {0} (Base {1} x {2}% (Str) x {3}% (Skill)).
+
+Рейтинг урона: {0:raw} (база {1:raw} x {2:raw}% (Сил) x {3:raw}% (Навык)).
+%%%%
+Your {0} slightly slows your attacks with this weapon.
+
+Твой {0:tr} слегка замедляет атаки этим оружием.
+%%%%

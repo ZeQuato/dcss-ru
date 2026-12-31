@@ -1216,3 +1216,2347 @@ The species aptitude is in <white>white</white>.
 
 Склонность вида к навыку показана <white>белым</white>.
 %%%%
+Trooper
+
+Солдат
+%%%%
+the Fighter
+
+Боец
+%%%%
+the Warrior
+
+Воин
+%%%%
+the Slayer
+
+Истребитель
+%%%%
+the Conqueror
+
+Завоеватель
+%%%%
+Conqueror
+
+Завоеватель
+%%%%
+the Cutter
+
+Резак
+%%%%
+the Slicer
+
+Кромсатель
+%%%%
+Slicer
+
+Кромсатель
+%%%%
+the Swashbuckler
+
+Бретёр
+%%%%
+Swashbuckler
+
+Бретёр
+%%%%
+the Cutthroat
+
+Головорез
+%%%%
+Cutthroat
+
+Головорез
+%%%%
+the Politician
+
+Политик
+%%%%
+Politician
+
+Политик
+%%%%
+the Slasher
+
+Рубака
+%%%%
+Slasher
+
+Рубака
+%%%%
+the Carver
+
+Резчик
+%%%%
+Carver
+
+Резчик
+%%%%
+the Fencer
+
+Фехтовальщик
+%%%%
+Fencer
+
+Фехтовальщик
+%%%%
+the Swordmaster
+
+Мастер меча
+%%%%
+Swordmaster
+
+Мастер меча
+%%%%
+the Chopper
+
+Дровосек
+%%%%
+the Cleaver
+
+Мясник
+%%%%
+the Severer
+
+Отсекатель
+%%%%
+Severer
+
+Отсекатель
+%%%%
+the Executioner
+
+Палач
+%%%%
+Executioner
+
+Палач
+%%%%
+the Axe Maniac
+
+Маньяк с топором
+%%%%
+Axe Maniac
+
+Маньяк с топором
+%%%%
+the Cudgeller
+
+Дубинщик
+%%%%
+Cudgeller
+
+Дубинщик
+%%%%
+the Basher
+
+Колотушка
+%%%%
+Basher
+
+Колотушка
+%%%%
+the Bludgeoner
+
+Крушитель
+%%%%
+Bludgeoner
+
+Крушитель
+%%%%
+the Shatterer
+
+Дробитель
+%%%%
+Shatterer
+
+Дробитель
+%%%%
+the Skullcrusher
+
+Череполом
+%%%%
+Skullcrusher
+
+Череполом
+%%%%
+the Poker
+
+Копейщик
+%%%%
+Poker
+
+Копейщик
+%%%%
+the Spear-Bearer
+
+Копьеносец
+%%%%
+Spear-Bearer
+
+Копьеносец
+%%%%
+the Impaler
+
+Пронзатель
+%%%%
+the Phalangite
+
+Фалангист
+%%%%
+Phalangite
+
+Фалангист
+%%%%
+the Twirler
+
+Вертун
+%%%%
+Twirler
+
+Вертун
+%%%%
+the Cruncher
+
+Хрустун
+%%%%
+Cruncher
+
+Хрустун
+%%%%
+the Stickfighter
+
+Боец с шестом
+%%%%
+Stickfighter
+
+Боец с шестом
+%%%%
+the Pulveriser
+
+Размалыватель
+%%%%
+Pulveriser
+
+Размалыватель
+%%%%
+the Chief of Staff
+
+Глава посоха
+%%%%
+Chief of Staff
+
+Глава посоха
+%%%%
+the Shooter
+
+Стрелок
+%%%%
+Shooter
+
+Стрелок
+%%%%
+the Skirmisher
+
+Застрельщик
+%%%%
+the Crack Shot
+
+Меткий стрелок
+%%%%
+Crack Shot
+
+Меткий стрелок
+%%%%
+the Chucker
+
+Метатель
+%%%%
+Chucker
+
+Метатель
+%%%%
+the Thrower
+
+Швырятель
+%%%%
+Thrower
+
+Швырятель
+%%%%
+the Deadly Accurate
+
+Смертельно меткий
+%%%%
+Deadly Accurate
+
+Смертельно меткий
+%%%%
+the Hawkeye
+
+Соколиный глаз
+%%%%
+Hawkeye
+
+Соколиный глаз
+%%%%
+the Covered
+
+Прикрытый
+%%%%
+Covered
+
+Прикрытый
+%%%%
+the Protected
+
+Защищённый
+%%%%
+Protected
+
+Защищённый
+%%%%
+the Tortoise
+
+Черепаха
+%%%%
+Tortoise
+
+Черепаха
+%%%%
+the Impregnable
+
+Неприступный
+%%%%
+Impregnable
+
+Неприступный
+%%%%
+the Invulnerable
+
+Неуязвимый
+%%%%
+Invulnerable
+
+Неуязвимый
+%%%%
+the Ducker
+
+Увёртливый
+%%%%
+Ducker
+
+Увёртливый
+%%%%
+the Nimble
+
+Проворный
+%%%%
+Nimble
+
+Проворный
+%%%%
+the Spry
+
+Шустрый
+%%%%
+Spry
+
+Шустрый
+%%%%
+the Acrobat
+
+Акробат
+%%%%
+Acrobat
+
+Акробат
+%%%%
+the Intangible
+
+Неуловимый
+%%%%
+Intangible
+
+Неуловимый
+%%%%
+the Sneak
+
+Тихоня
+%%%%
+the Covert
+
+Скрытный
+%%%%
+Covert
+
+Скрытный
+%%%%
+the Unseen
+
+Незримый
+%%%%
+Unseen
+
+Незримый
+%%%%
+the Imperceptible
+
+Незаметный
+%%%%
+Imperceptible
+
+Незаметный
+%%%%
+the Ninja
+
+Ниндзя
+%%%%
+Ninja
+
+Ниндзя
+%%%%
+the Shield-Bearer
+
+Щитоносец
+%%%%
+the Blocker
+
+Заслон
+%%%%
+Blocker
+
+Заслон
+%%%%
+the Peltast
+
+Пельтаст
+%%%%
+Peltast
+
+Пельтаст
+%%%%
+the Hoplite
+
+Гоплит
+%%%%
+Hoplite
+
+Гоплит
+%%%%
+the Ruffian
+
+Хулиган
+%%%%
+the Grappler
+
+Борец
+%%%%
+Grappler
+
+Борец
+%%%%
+the Brawler
+
+Драчун
+%%%%
+the Wrestler
+
+Силач
+%%%%
+Wrestler
+
+Силач
+%%%%
+the Insei
+
+Ученик
+%%%%
+Insei
+
+Ученик
+%%%%
+the Martial Artist
+
+Мастер единоборств
+%%%%
+Martial Artist
+
+Мастер единоборств
+%%%%
+the Black Belt
+
+Чёрный пояс
+%%%%
+Black Belt
+
+Чёрный пояс
+%%%%
+the Sensei
+
+Сэнсэй
+%%%%
+Sensei
+
+Сэнсэй
+%%%%
+the Grand Master
+
+Грандмастер
+%%%%
+Grand Master
+
+Грандмастер
+%%%%
+the Scratcher
+
+Царапатель
+%%%%
+Scratcher
+
+Царапатель
+%%%%
+the Gouger
+
+Рватель
+%%%%
+Gouger
+
+Рватель
+%%%%
+the Ripper
+
+Потрошитель
+%%%%
+Ripper
+
+Потрошитель
+%%%%
+the Eviscerator
+
+Выпотрошитель
+%%%%
+Eviscerator
+
+Выпотрошитель
+%%%%
+the Sabretooth
+
+Саблезубый
+%%%%
+Sabretooth
+
+Саблезубый
+%%%%
+the Magician
+
+Маг
+%%%%
+Magician
+
+Маг
+%%%%
+the Thaumaturge
+
+Тауматург
+%%%%
+Thaumaturge
+
+Тауматург
+%%%%
+the Eclecticist
+
+Эклектик
+%%%%
+Eclecticist
+
+Эклектик
+%%%%
+the Sorcerer
+
+Чародей
+%%%%
+Sorcerer
+
+Чародей
+%%%%
+the Archmage
+
+Архимаг
+%%%%
+Archmage
+
+Архимаг
+%%%%
+the Conjurer
+
+Колдун
+%%%%
+the Destroyer
+
+Разрушитель
+%%%%
+Destroyer
+
+Разрушитель
+%%%%
+the Devastator
+
+Опустошитель
+%%%%
+Devastator
+
+Опустошитель
+%%%%
+the Ruinous
+
+Сокрушительный
+%%%%
+Ruinous
+
+Сокрушительный
+%%%%
+the Annihilator
+
+Аннигилятор
+%%%%
+Annihilator
+
+Аннигилятор
+%%%%
+the Vexing
+
+Досаждающий
+%%%%
+Vexing
+
+Досаждающий
+%%%%
+the Jinx
+
+Сглаз
+%%%%
+Jinx
+
+Сглаз
+%%%%
+the Bewitcher
+
+Околдователь
+%%%%
+Bewitcher
+
+Околдователь
+%%%%
+the Maledictor
+
+Проклинатель
+%%%%
+Maledictor
+
+Проклинатель
+%%%%
+the Spellbinder
+
+Заклинатель
+%%%%
+Spellbinder
+
+Заклинатель
+%%%%
+the Caller
+
+Зовущий
+%%%%
+the Summoner
+
+Призыватель
+%%%%
+the Convoker
+
+Созыватель
+%%%%
+Convoker
+
+Созыватель
+%%%%
+the Worldbinder
+
+Связывающий миры
+%%%%
+Worldbinder
+
+Связывающий миры
+%%%%
+the Planerender
+
+Разрывающий планы
+%%%%
+Planerender
+
+Разрывающий планы
+%%%%
+the Grave Robber
+
+Расхититель могил
+%%%%
+Grave Robber
+
+Расхититель могил
+%%%%
+the Reanimator
+
+Реаниматор
+%%%%
+Reanimator
+
+Реаниматор
+%%%%
+the Necromancer
+
+Некромант
+%%%%
+the Thanatomancer
+
+Танатомант
+%%%%
+Thanatomancer
+
+Танатомант
+%%%%
+the Grasshopper
+
+Кузнечик
+%%%%
+Grasshopper
+
+Кузнечик
+%%%%
+the Blinker
+
+Скакун
+%%%%
+Blinker
+
+Скакун
+%%%%
+the Portalist
+
+Порталист
+%%%%
+Portalist
+
+Порталист
+%%%%
+the Tinkerer
+
+Жестянщик
+%%%%
+Tinkerer
+
+Жестянщик
+%%%%
+the Fabricator
+
+Фабрикатор
+%%%%
+Fabricator
+
+Фабрикатор
+%%%%
+the Mechanist
+
+Механик
+%%%%
+Mechanist
+
+Механик
+%%%%
+the Siegecrafter
+
+Осадник
+%%%%
+Siegecrafter
+
+Осадник
+%%%%
+the Architect of Ages
+
+Зодчий веков
+%%%%
+Architect of Ages
+
+Зодчий веков
+%%%%
+the Firebug
+
+Поджигатель
+%%%%
+Firebug
+
+Поджигатель
+%%%%
+the Arsonist
+
+Пироман
+%%%%
+Arsonist
+
+Пироман
+%%%%
+the Scorcher
+
+Опалитель
+%%%%
+Scorcher
+
+Опалитель
+%%%%
+the Pyromancer
+
+Пиромант
+%%%%
+the Infernalist
+
+Инферналист
+%%%%
+Infernalist
+
+Инферналист
+%%%%
+the Chiller
+
+Холодильщик
+%%%%
+Chiller
+
+Холодильщик
+%%%%
+the Frost Mage
+
+Маг мороза
+%%%%
+Frost Mage
+
+Маг мороза
+%%%%
+the Gelid
+
+Ледяной
+%%%%
+Gelid
+
+Ледяной
+%%%%
+the Cryomancer
+
+Криомант
+%%%%
+the Englaciator
+
+Оледенитель
+%%%%
+Englaciator
+
+Оледенитель
+%%%%
+the Gusty
+
+Ветреный
+%%%%
+Gusty
+
+Ветреный
+%%%%
+the Zephyrmancer
+
+Зефиромант
+%%%%
+Zephyrmancer
+
+Зефиромант
+%%%%
+the Stormcaller
+
+Зовущий бурю
+%%%%
+Stormcaller
+
+Зовущий бурю
+%%%%
+the Cloud Mage
+
+Маг облаков
+%%%%
+Cloud Mage
+
+Маг облаков
+%%%%
+the Meteorologist
+
+Метеоролог
+%%%%
+Meteorologist
+
+Метеоролог
+%%%%
+the Digger
+
+Копатель
+%%%%
+Digger
+
+Копатель
+%%%%
+the Geomancer
+
+Геомант
+%%%%
+the Earth Mage
+
+Маг земли
+%%%%
+Earth Mage
+
+Маг земли
+%%%%
+the Metallomancer
+
+Металломант
+%%%%
+Metallomancer
+
+Металломант
+%%%%
+the Petrodigitator
+
+Камнеплёт
+%%%%
+Petrodigitator
+
+Камнеплёт
+%%%%
+the Apothecary
+
+Аптекарь
+%%%%
+Apothecary
+
+Аптекарь
+%%%%
+the Toxicologist
+
+Токсиколог
+%%%%
+Toxicologist
+
+Токсиколог
+%%%%
+the Hermetic
+
+Герметик
+%%%%
+Hermetic
+
+Герметик
+%%%%
+the Philosopher
+
+Философ
+%%%%
+Philosopher
+
+Философ
+%%%%
+the Quintessent
+
+Квинтэссент
+%%%%
+Quintessent
+
+Квинтэссент
+%%%%
+the Unbeliever
+
+Неверующий
+%%%%
+the Agnostic
+
+Агностик
+%%%%
+Agnostic
+
+Агностик
+%%%%
+the Dissident
+
+Диссидент
+%%%%
+Dissident
+
+Диссидент
+%%%%
+the Heretic
+
+Еретик
+%%%%
+Heretic
+
+Еретик
+%%%%
+the Apostate
+
+Отступник
+%%%%
+Apostate
+
+Отступник
+%%%%
+the Charlatan
+
+Шарлатан
+%%%%
+Charlatan
+
+Шарлатан
+%%%%
+the Prestidigitator
+
+Фокусник
+%%%%
+Prestidigitator
+
+Фокусник
+%%%%
+the Fetichist
+
+Фетишист
+%%%%
+Fetichist
+
+Фетишист
+%%%%
+the Evocator
+
+Активатор
+%%%%
+Evocator
+
+Активатор
+%%%%
+the Ex Machina
+
+Из машины
+%%%%
+Ex Machina
+
+Из машины
+%%%%
+the Changeling
+
+Подменыш
+%%%%
+Changeling
+
+Подменыш
+%%%%
+the Metamorph
+
+Метаморф
+%%%%
+the Talismancer
+
+Талисмант
+%%%%
+Talismancer
+
+Талисмант
+%%%%
+the Protean
+
+Многоликий
+%%%%
+Protean
+
+Многоликий
+%%%%
+the Adventurer
+
+Искатель приключений
+%%%%
+Pois
+
+Яд
+%%%%
+Fast
+
+Ускор.
+%%%%
+Conf
+
+Замеш.
+%%%%
+Para
+
+Паралич
+%%%%
+Petr
+
+Камень
+%%%%
+Sil
+
+Тишина
+%%%%
+Invis
+
+Невид.
+%%%%
+Regen
+
+Реген.
+%%%%
+Agi
+
+Ловк.
+%%%%
+Brill
+
+Озар.
+%%%%
+Flight
+
+Полёт
+%%%%
+Fly
+
+Полёт
+%%%%
+Corr
+
+Корр.
+%%%%
+Corr ({0})
+
+Корр. ({0:raw})
+%%%%
+Shield ({0})
+
+Щит ({0:raw})
+%%%%
+Flay ({0})
+
+Содр. ({0:raw})
+%%%%
+Liquid
+
+Жидк.
+%%%%
+Sticky
+
+Липк. огонь
+%%%%
+Hero
+
+Героизм
+%%%%
+Swift
+
+Стремит.
+%%%%
+Tele
+
+Телепорт
+%%%%
+Weak
+
+Слабость
+%%%%
+Sick
+
+Болезнь
+%%%%
+Blind
+
+Слепота
+%%%%
+Mark
+
+Метка
+%%%%
+Exh
+
+Устал.
+%%%%
+Vit
+
+Живуч.
+%%%%
+DChan
+
+Канал
+%%%%
+Resist
+
+Сопр.
+%%%%
+Slime
+
+Слизь
+%%%%
+Ooze
+
+Тина
+%%%%
+DDoor
+
+Врата см.
+%%%%
+Quad
+
+Квад
+%%%%
+Fear
+
+Страх
+%%%%
+Vortex
+
+Вихрь
+%%%%
+Pray
+
+Молитва
+%%%%
+Shackles
+
+Оковы
+%%%%
+Disjoin
+
+Разрыв
+%%%%
+Fugue
+
+Фуга
+%%%%
+Vainglory
+
+Тщесл.
+%%%%
+Will+
+
+Воля+
+%%%%
+Toxic
+
+Токсин
+%%%%
+Barbs
+
+Шипы
+%%%%
+Frozen
+
+Замор.
+%%%%
+Bullseye
+
+Яблочко
+%%%%
+Forest
+
+Лес
+%%%%
+Dragoncall
+
+Зов драк.
+%%%%
+Horr
+
+Ужас
+%%%%
+Ambros
+
+Амброзия
+%%%%
+Channel
+
+Поток
+%%%%
+Howl
+
+Вой
+%%%%
+Vertigo
+
+Голов.
+%%%%
+Blood
+
+Кровь
+%%%%
+Attr
+
+Притяж.
+%%%%
+Elixir
+
+Эликсир
+%%%%
+Sap
+
+Истощ. маг.
+%%%%
+Rise
+
+Восст.
+%%%%
+Reap
+
+Жатва
+%%%%
+Nightfall
+
+Ночь
+%%%%
+Ruin
+
+Погибель
+%%%%
+Legion
+
+Легион
+%%%%
+Destr
+
+Разруш.
+%%%%
+Unstable
+
+Нестаб.
+%%%%
+Shroud
+
+Покров
+%%%%
+Slay
+
+Убийство
+%%%%
+Devious
+
+Коварство
+%%%%
+Insubst
+
+Бестел.
+%%%%
+Reach+
+
+Дальн.+
+%%%%
+Irate
+
+Гнев
+%%%%
+Plink
+
+Камешки
+%%%%
+Disguised
+
+Маскир.
+%%%%
+Bog
+
+Трясина
+%%%%
+Ramparts
+
+Лёд. вал
+%%%%
+Crippled
+
+Искалеч.
+%%%%
+Torch
+
+Факел
+%%%%
+Net
+
+Сеть
+%%%%
+Web
+
+Паутина
+%%%%
+Held
+
+Удерж.
+%%%%
+Constr
+
+Сжатие
+%%%%
+Mesm
+
+Гипноз
+%%%%
+Afraid
+
+Испуг
+%%%%
+Glow
+
+Свечение
+%%%%
+Halo
+
+Нимб
+%%%%
+Umbra
+
+Мрак
+%%%%
+Water
+
+Вода
+%%%%
+Lava
+
+Лава
+%%%%
+Dim
+
+Тускл.
+%%%%
+Touch
+
+Касание
+%%%%
+Stone
+
+Камень
+%%%%
+Vexed
+
+Досада
+%%%%
+Fragile
+
+Хрупк.
+%%%%
+Tree
+
+Дерево
+%%%%
+Statue
+
+Статуя
+%%%%
+Dragon
+
+Дракон
+%%%%
+Serpent
+
+Змей
+%%%%
+Blade
+
+Клинки
+%%%%
+Maw
+
+Пасть
+%%%%
+Flux
+
+Поток
+%%%%
+Quill
+
+Иглы
+%%%%
+Spider
+
+Паук
+%%%%
+Spore
+
+Споры
+%%%%
+Rimehorn
+
+Як
+%%%%
+Scarab
+
+Скарабей
+%%%%
+Medusa
+
+Медуза
+%%%%
+Lupine
+
+Волк
+%%%%
+Vampire
+
+Вампир
+%%%%
+Sphinx
+
+Сфинкс
+%%%%
+Crab
+
+Краб
+%%%%
+Hive
+
+Улей
+%%%%
+Mist
+
+Туман
+%%%%
+Gecko
+
+Геккон
+%%%%
+Jade
+
+Нефрит
+%%%%
+Vision
+
+Взор
+%%%%
+Eel
+
+Угорь
+%%%%
+Inkwell
+
+Чернила
+%%%%
+Wellspring
+
+Вода
+%%%%
+Death
+
+Смерть
+%%%%
+Lock
+
+Заперто
+%%%%
+It can be dug through.
+
+Эту стену можно прокопать.
+%%%%
+A suitable weapon or spell can reach past it.
+
+Подходящее оружие или заклинание достанет сквозь неё.
+%%%%
+Some spells can be cast through it.
+
+Некоторые заклинания можно читать сквозь неё.
+%%%%
+You are here.
+
+Ты здесь.
+%%%%
+With your current stats and equipment, training {0} to {1} would reduce your failure rate to {2}. This would take about {3} XLs.
+
+С текущими характеристиками и снаряжением прокачка навыка «{0:tr}» до {1:raw} снизит риск срыва до {2:raw}. Это займёт около {3:raw} ур. опыта.
+%%%%
+With your current stats and equipment, training {0} to {1} would reduce your failure rate to {2}. This would take less than 0.1 XLs.
+
+С текущими характеристиками и снаряжением прокачка навыка «{0:tr}» до {1:raw} снизит риск срыва до {2:raw}. Это займёт менее 0,1 ур. опыта.
+%%%%
+You can sustain at most one creature summoned by this spell.
+
+Ты можешь поддерживать не более одного существа, призванного этим заклинанием.
+%%%%
+You can sustain at most {0} creatures summoned by this spell.
+
+Ты можешь поддерживать не более {0:raw} существ, призванных этим заклинанием.
+%%%%
+You aren't experienced enough to cast this spell.
+
+Не хватает опыта для чтения этого заклинания.
+%%%%
+You aren't experienced enough to memorise this spell.
+
+Не хватает опыта для изучения этого заклинания.
+%%%%
+Base accuracy: {0}  Base damage: {1}  Base attack delay: {2}
+
+Баз. точность: {0:raw}  Баз. урон: {1:raw}  Баз. задержка атаки: {2:raw}
+%%%%
+This weapon's minimum attack delay ({0}) is reached at skill level {1}.
+
+Минимальная задержка атаки этого оружия ({0:raw}) достигается на {1:raw} уровне навыка.
+%%%%
+This projectile's minimum attack delay ({0}) is reached at skill level {1}.
+
+Минимальная задержка атаки этого снаряда ({0:raw}) достигается на {1:raw} уровне навыка.
+%%%%
+Your skill: {0}
+
+Твой навык: {0:raw}
+%%%%
+At 100% training you would reach {0} in about {1} XLs.
+
+При 100% обучении ты достигнешь {0:raw} примерно за {1:raw} ур. опыта.
+%%%%
+At 100% training you would reach {0} in less than 0.1 XLs.
+
+При 100% обучении ты достигнешь {0:raw} менее чем за 0,1 ур. опыта.
+%%%%
+Base armour rating: {0}  Encumbrance rating: {1}
+
+Баз. броня: {0:raw}  Сковывание: {1:raw}
+%%%%
+Base shield rating: {0}
+
+Баз. защита щита: {0:raw}
+%%%%
+It can be maximally enchanted to {0}.
+
+Максимальное зачарование: {0:raw}.
+%%%%
+It cannot be enchanted.
+
+Нельзя зачаровать.
+%%%%
+If you take off this armour:
+
+Если снять эту броню:
+%%%%
+If you put on this armour:
+
+Если надеть эту броню:
+%%%%
+If you wear this armour:
+
+Если надеть эту броню:
+%%%%
+Your EV would remain unchanged.
+
+Твоё EV не изменится.
+%%%%
+Your EV would change from {0} to {1}.
+
+Твоё EV изменится с {0:raw} на {1:raw}.
+%%%%
+Your AC would change from {0} to {1}.
+
+Твой AC изменится с {0:raw} на {1:raw}.
+%%%%
+Your SH would change from {0} to {1}.
+
+Твой SH изменится с {0:raw} на {1:raw}.
+%%%%
+Menu/colouring prefixes: {0}
+
+Префиксы меню/цвета: {0:raw}
+%%%%
+Stash search prefixes: {0}
+
+Префиксы поиска тайников: {0:raw}
+%%%%
+(t)ake off, (d)rop, (=)adjust, or (i)nscribe.
+
+(t) снять, (d) выбросить, (=) переназначить, (i) подписать.
+%%%%
+(u)nwield, (d)rop, (=)adjust, (s)kill target, or (i)nscribe.
+
+(u) убрать, (d) выбросить, (=) переназначить, (s) цель навыка, (i) подписать.
+%%%%
+(w)ield, (d)rop, (=)adjust, or (i)nscribe.
+
+(w) взять в руку, (d) выбросить, (=) переназначить, (i) подписать.
+%%%%
+(w)ield, (d)rop, (=)adjust, (s)kill target, or (i)nscribe.
+
+(w) взять в руку, (d) выбросить, (=) переназначить, (s) цель навыка, (i) подписать.
+%%%%
+(W)ear, (d)rop, (=)adjust, or (i)nscribe.
+
+(W) надеть, (d) выбросить, (=) переназначить, (i) подписать.
+%%%%
+(q)uaff, (d)rop, (=)adjust, or (i)nscribe.
+
+(q) выпить, (d) выбросить, (=) переназначить, (i) подписать.
+%%%%
+(r)ead, (d)rop, (=)adjust, or (i)nscribe.
+
+(r) прочесть, (d) выбросить, (=) переназначить, (i) подписать.
+%%%%
+(e)voke, (d)rop, (=)adjust, or (i)nscribe.
+
+(e) активировать, (d) выбросить, (=) переназначить, (i) подписать.
+%%%%
+(P)ut on, (d)rop, (=)adjust, or (i)nscribe.
+
+(P) надеть, (d) выбросить, (=) переназначить, (i) подписать.
+%%%%
+(R)emove, (d)rop, (=)adjust, or (i)nscribe.
+
+(R) снять, (d) выбросить, (=) переназначить, (i) подписать.
+%%%%
+(f)ire, (Q)uiver, (d)rop, (=)adjust, or (i)nscribe.
+
+(f) метнуть, (Q) в колчан, (d) выбросить, (=) переназначить, (i) подписать.
+%%%%
+(e)quip, (d)rop, (=)adjust, or (i)nscribe.
+
+(e) надеть, (d) выбросить, (=) переназначить, (i) подписать.
+%%%%
+(e)quip, (d)rop, (=)adjust, (s)kill target, or (i)nscribe.
+
+(e) надеть, (d) выбросить, (=) переназначить, (s) цель навыка, (i) подписать.
+%%%%
+(u)nequip, (d)rop, (=)adjust, or (i)nscribe.
+
+(u) снять, (d) выбросить, (=) переназначить, (i) подписать.
+%%%%
+safe
+
+безопасно
+%%%%
+unsafe
+
+опасно
+%%%%
+dangerous
+
+опасно
+%%%%
+very dangerous
+
+крайне опасно
+%%%%
+Identify which item? (\\ to view known items)
+
+Какой предмет опознать? (\\ - известные предметы)
+%%%%
+Equip which item?
+
+Какой предмет экипировать?
+%%%%
+Unequip which item?
+
+Какой предмет снять?
+%%%%
+Wear or take off which item?
+
+Какую броню надеть или снять?
+%%%%
+Take off which item?
+
+Какую броню снять?
+%%%%
+Drink which item?
+
+Какое зелье выпить?
+%%%%
+Quaff which item?
+
+Какое зелье выпить?
+%%%%
+Read which item?
+
+Какой свиток прочесть?
+%%%%
+Zap which item?
+
+Какой жезл применить?
+%%%%
+Drop which item?
+
+Какой предмет выбросить?
+%%%%
+Adjust which item?
+
+Какому предмету сменить букву?
+%%%%
+Inscribe which item?
+
+Какой предмет подписать?
+%%%%
+Enchant which item?
+
+Какой предмет зачаровать?
+%%%%
+Quiver which item? (- for none)
+
+Что положить в колчан? (- - ничего)
+%%%%
+Quiver which item?
+
+Что положить в колчан?
+%%%%
+Fire/use which item?
+
+Чем выстрелить или воспользоваться?
+%%%%
+Bind which item? (Esc to abort)
+
+Какой предмет связать? (Esc - отмена)
+%%%%
+Unbind and destroy which item?
+
+Какой предмет отвязать и уничтожить?
+%%%%
+Unarmed (current attack)
+
+Без оружия (текущая атака)
+%%%%
+- - Unarmed (current attack)
+
+- - Без оружия (текущая атака)
+%%%%
+[!] equip|wield|wear  [tab] equip|unequip
+
+[!] надеть | в руку | броня  [Tab] надеть | снять
+%%%%
+[!] training|cost|targets
+
+[!] обучение | цена | цели
+%%%%
+Scrolls       (select first with ?)
+
+Свитки        (первый - ?)
+%%%%
+Potions       (select first with !)
+
+Зелья         (первое - !)
+%%%%
+Hand Weapons  (select first with ))
+
+Оружие        (первое - ))
+%%%%
+Armour        (select first with [)
+
+Броня         (первая - [)
+%%%%
+Jewellery     (select first with =)
+
+Бижутерия     (первая - =)
+%%%%
+Wands         (select first with /)
+
+Жезлы         (первый - /)
+%%%%
+Magical Staves (select first with |)
+
+Посохи        (первый - |)
+%%%%
+Talismans     (select first with %)
+
+Талисманы     (первый - %)
+%%%%
+Evocables     (select first with }})
+
+Активируемое  (первое - }})
+%%%%
+Missiles      (select first with ()
+
+Снаряды       (первый - ()
+%%%%
+%: no passive effects
+
+%: нет пассивных эффектов
+%%%%
+@: no status effects
+
+@: нет активных эффектов
+%%%%
+(no boots)
+
+(без сапог)
+%%%%
+(no amulet)
+
+(без амулета)
+%%%%
+(no offhand)
+
+(вторая рука пуста)
+%%%%
+(no gloves)
+
+(без перчаток)
+%%%%
+(no cloak)
+
+(без плаща)
+%%%%
+(no helmet)
+
+(без шлема)
+%%%%
+(no armour)
+
+(без брони)
+%%%%
+(no ring)
+
+(без кольца)
+%%%%
+(no weapon)
+
+(без оружия)
+%%%%
+MPRegen {0}/turn
+
+Рег. ОМ {0:raw}/ход
+%%%%
+HPRegen {0}/turn
+
+Рег. ОЗ {0:raw}/ход
+%%%%
+[L-Click] Travel
+
+[ЛКМ] Идти сюда
+%%%%
+[R-Click] Describe
+
+[ПКМ] Описать
+%%%%
+[L-Click] Pick up ({0})
+
+[ЛКМ] Подобрать ({0:raw})
+%%%%
+[L-Click] Pick up items ({0})
+
+[ЛКМ] Подобрать предметы ({0:raw})
+%%%%
+[L-Click] Move
+
+[ЛКМ] Шагнуть
+%%%%
+[L-Click] Move towards
+
+[ЛКМ] Идти к цели
+%%%%
+[L-Click] Attack
+
+[ЛКМ] Атаковать
+%%%%
+[L-Click] Open door ({0})
+
+[ЛКМ] Открыть дверь ({0:raw})
+%%%%
+[L-Click] Use stairs ({0})
+
+[ЛКМ] По лестнице ({0:raw})
+%%%%
+[L-Click] Pray at altar ({0})
+
+[ЛКМ] Молиться у алтаря ({0:raw})
+%%%%
+[L-Click] Wait one turn ({0})
+
+[ЛКМ] Ждать ход ({0:raw})
+%%%%
+[R-Click] Overview ({0})
+
+[ПКМ] Обзор ({0:raw})
+%%%%
+[L-Click] Use ({0})
+
+[ЛКМ] Применить ({0:raw})
+%%%%
+[L-Click] Cast ({0})
+
+[ЛКМ] Колдовать ({0:raw})
+%%%%
+[R-Click] Describe ({0})
+
+[ПКМ] Описать ({0:raw})
+%%%%
+[L-Click] Memorise ({0})
+
+[ЛКМ] Запомнить ({0:raw})
+%%%%
+[L-Click] Browse message history
+
+[ЛКМ] История сообщений
+%%%%
+[L-Click] Travel / [R-Click] View
+
+[ЛКМ] Идти / [ПКМ] Осмотр
+%%%%
+[L-Click] Toggle tab icons
+
+[ЛКМ] Переключить вкладки
+%%%%
+Next page
+
+Следующая страница
+%%%%
+[L-Click] Show next page of items
+
+[ЛКМ] Следующая страница предметов
+%%%%
+Previous page
+
+Предыдущая страница
+%%%%
+[L-Click] Show previous page of items
+
+[ЛКМ] Предыдущая страница предметов
+%%%%
+[L-Click] Wield ({0})
+
+[ЛКМ] Взять в руки ({0:raw})
+%%%%
+[L-Click] Unwield ({0})
+
+[ЛКМ] Убрать оружие ({0:raw})
+%%%%
+[L-Click] Wear ({0})
+
+[ЛКМ] Надеть ({0:raw})
+%%%%
+[L-Click] Take off ({0})
+
+[ЛКМ] Снять ({0:raw})
+%%%%
+[L-Click] Put on ({0})
+
+[ЛКМ] Надеть ({0:raw})
+%%%%
+[L-Click] Remove ({0})
+
+[ЛКМ] Снять ({0:raw})
+%%%%
+[L-Click] Quaff ({0})
+
+[ЛКМ] Выпить ({0:raw})
+%%%%
+[L-Click] Read ({0})
+
+[ЛКМ] Прочесть ({0:raw})
+%%%%
+[L-Click] Evoke ({0})
+
+[ЛКМ] Активировать ({0:raw})
+%%%%
+[L-Click] Drop ({0})
+
+[ЛКМ] Выбросить ({0:raw})
+%%%%
+[L-Click] Fire ({0})
+
+[ЛКМ] Метнуть ({0:raw})
+%%%%
+[L-Click] Quiver ({0})
+
+[ЛКМ] В колчан ({0:raw})
+%%%%
+[L-Click] Equip ({0})
+
+[ЛКМ] Экипировать ({0:raw})
+%%%%
+[L-Click] Unequip ({0})
+
+[ЛКМ] Снять ({0:raw})
+%%%%
+Game Saving and Quitting:
+
+Сохранение и выход:
+%%%%
+Player Character Information:
+
+Информация о персонаже:
+%%%%
+Dungeon Interaction and Information:
+
+Взаимодействие с подземельем:
+%%%%
+Other Gameplay Actions:
+
+Прочие игровые действия:
+%%%%
+Non-Gameplay Commands / Info
+
+Служебные команды и справка
+%%%%
+Save game and exit
+
+Сохранить игру и выйти
+%%%%
+Save and exit without query
+
+Сохранить и выйти без вопроса
+%%%%
+Abandon the current character
+
+Бросить текущего персонажа
+%%%%
+display character status
+
+показать статусы персонажа
+%%%%
+show skill screen
+
+открыть экран навыков
+%%%%
+character overview
+
+обзор персонажа
+%%%%
+show character overview
+
+показать обзор персонажа
+%%%%
+show religion screen
+
+открыть экран религии
+%%%%
+show Abilities/mutations
+
+показать способности и мутации
+%%%%
+show item knowledge
+
+показать известные предметы
+%%%%
+show your spell library
+
+открыть библиотеку заклинаний
+%%%%
+show runes collected
+
+показать собранные руны
+%%%%
+display worn armour
+
+показать надетую броню
+%%%%
+display worn jewellery
+
+показать надетую бижутерию
+%%%%
+display gold in possession
+
+показать запас золота
+%%%%
+display experience info
+
+показать данные об опыте
+%%%%
+cast spell, abort without targets
+
+читать заклинание (отмена без цели)
+%%%%
+cast spell, no matter what
+
+читать заклинание в любом случае
+%%%%
+list all memorised spells
+
+список запомненных заклинаний
+%%%%
+Memorise a spell from your library
+
+Запомнить заклинание из библиотеки
+%%%%
+re-do previous command
+
+повторить предыдущую команду
+%%%%
+repeat next command # of times
+
+повторить следующую команду N раз
+%%%%
+game menu
+
+игровое меню
+%%%%
+show Previous messages
+
+история сообщений
+%%%%
+Redraw screen
+
+перерисовать экран
+%%%%
+Clear main and level maps
+
+очистить карты
+%%%%
+quick add macro
+
+быстро добавить макрос
+%%%%
+edit macros
+
+настройка макросов
+%%%%
+annotate the dungeon level
+
+заметка для этажа
+%%%%
+dump character to file
+
+сохранить дамп персонажа в файл
+%%%%
+eXamine surroundings/targets
+
+осмотреть окрестности и цели
+%%%%
+edit player doll
+
+настроить облик персонажа
+%%%%
+[<w>?</w>] describe selected
+
+[<w>?</w>] описание выбранного
+%%%%
+no passive effects
+
+нет пассивных эффектов
+%%%%
+no status effects
+
+нет активных эффектов
+%%%%
+wait a turn (also s, Del)
+
+ждать ход (также s, Del)
+%%%%
+rest and long wait; stops when
+
+отдых и долгое ожидание
+%%%%
+examine occupied tile and
+
+осмотреть свою клетку и
+%%%%
+pickup part of a single stack
+
+взять часть стопки
+%%%%
+and quit the game
+
+и выйти из игры
+%%%%
+long walk
+
+долгий шаг
+%%%%
+[!] equip|wield|wear [tab] equip|unequip
+
+[!] снарядить|взять|надеть [tab] надеть|снять
+%%%%
+Armour        (select all with [)
+
+Броня         (выбрать всё: [)
+%%%%
+Weapons       (select all with ))
+
+Оружие        (выбрать всё: ))
+%%%%
+Missiles      (select all with ()
+
+Снаряды       (выбрать всё: ()
+%%%%
+Jewellery     (select all with =)
+
+Бижутерия     (выбрать всё: =)
+%%%%
+Wands         (select all with /)
+
+Жезлы         (выбрать всё: /)
+%%%%
+Scrolls       (select all with ?)
+
+Свитки        (выбрать всё: ?)
+%%%%
+Potions       (select all with !)
+
+Зелья         (выбрать всё: !)
+%%%%
+Talismans     (select all with *)
+
+Талисманы     (выбрать всё: *)
+%%%%
+Books         (select all with :)
+
+Книги         (выбрать всё: :)
+%%%%
+Staves        (select all with |)
+
+Посохи        (выбрать всё: |)
+%%%%
+Evocables     (select all with }})
+
+Активируемое  (выбрать всё: }})
+%%%%
+Armour (select all with [)
+
+Броня (выбрать всё: [)
+%%%%
+Wield or unwield which item (- for none)?
+
+Взять или убрать какой предмет (- для пустых рук)?
+%%%%
+Drop what? (Left/Right/Tab to switch category) {0}/{1} gear slots (_ for help)
+
+Что выбросить? (Влево/Вправо/Tab - категория) {0:raw}/{1:raw} слотов (_ - справка)
+%%%%
+Hand Weapons   (select all with ))
+
+Ручное оружие  (выбрать всё: ))
+%%%%
+Armour         (select all with [)
+
+Броня          (выбрать всё: [)
+%%%%
+Missiles       (select all with ()
+
+Снаряды        (выбрать всё: ()
+%%%%
+Jewellery      (select all with =)
+
+Бижутерия      (выбрать всё: =)
+%%%%
+Wands          (select all with /)
+
+Жезлы          (выбрать всё: /)
+%%%%
+Scrolls        (select all with ?)
+
+Свитки         (выбрать всё: ?)
+%%%%
+Potions        (select all with !)
+
+Зелья          (выбрать всё: !)
+%%%%
+Talismans      (select all with *)
+
+Талисманы      (выбрать всё: *)
+%%%%
+Books          (select all with :)
+
+Книги          (выбрать всё: :)
+%%%%
+Staves         (select all with |)
+
+Посохи         (выбрать всё: |)
+%%%%
+Evocables      (select all with }})
+
+Активируемое   (выбрать всё: }})
+%%%%

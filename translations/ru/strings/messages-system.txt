@@ -252,3 +252,35 @@ You are not currently worshipping any god.
 
 Ты сейчас не поклоняешься ни одному богу.
 %%%%
+Will you prevail where others failed? Will you find the Orb of Zot?
+
+Сумеешь ли ты победить там, где пали другие? Найдёшь ли Сферу Зота?
+%%%%
+It is said that the Orb of Zot exists deep within this dungeon.
+
+Говорят, Сфера Зота скрыта глубоко в этом подземелье.
+%%%%
+Everyone else who sought the Orb of Zot has failed. Will you be different?
+
+Все, кто искал Сферу Зота до тебя, потерпели неудачу. Станешь ли ты исключением?
+%%%%
+They say the Orb of Zot lies within this dungeon, but they say a lot of things.
+
+Говорят, Сфера Зота лежит в этом подземелье, но мало ли что говорят.
+%%%%
+Below lies the Orb of Zot, rumoured to be powerful enough to resurrect a god...
+
+В глубинах лежит Сфера Зота, способная, по слухам, воскресить даже бога...
+%%%%
+The Orb of Zot is coveted for many reasons. Will you seize it for your own?
+
+Многие жаждут заполучить Сферу Зота. Сумеешь ли ты завладеть ею?
+%%%%
+A smirking vizier told you that the Orb of Zot is just within this dungeon.
+
+Ухмыляющийся визирь шепнул тебе, что Сфера Зота спрятана прямо в этом подземелье.
+%%%%
+If you return without finding the Orb of Zot, so far below, it's all over!
+
+Если вернёшься без Сферы Зота из этих глубин, всё кончено!
+%%%%
