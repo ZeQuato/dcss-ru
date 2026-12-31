@@ -1,49 +1,137 @@
 name: release
-# Тег вида 0.35.0-ru1. Публикует черновик, человек проверяет и открывает его.
+# Тег вида v0.35.0-ru1 или ручной запуск workflow_dispatch на main.
 on:
   push:
-    tags: ["*-ru*"]
+    tags: ["v*-ru*", "*-ru*"]
+  workflow_dispatch:
 
 permissions:
   contents: write
   actions: read
 
 jobs:
-  release:
+  linux:
     runs-on: ubuntu-latest
     container: debian:12
-    env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+    strategy:
+      fail-fast: false
+      matrix: {mode: [console, tiles]}
     steps:
       - run: |
           apt-get update
-          apt-get install -y git curl xz-utils ca-certificates build-essential pkg-config gh \
+          apt-get install -y git curl xz-utils ca-certificates build-essential pkg-config \
             libncursesw5-dev bison flex libsqlite3-dev libz-dev python3 python3-yaml \
             python-is-python3 libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev \
             libfreetype6-dev libpng-dev
       - uses: actions/checkout@v4
-      - name: Тег совпадает с upstream.lock
+      - run: bash scripts/fetch-upstream.sh
+      - run: bash scripts/build-linux.sh ${{ matrix.mode }}
+      - if: matrix.mode == 'console'
+        run: python3 scripts/smoke.py dist/tree-linux-console/crawl-ref/source/crawl
+      - if: matrix.mode == 'console'
+        run: python3 scripts/golden.py dist/tree-linux-console/crawl-ref/source/crawl
+      - run: bash scripts/package.sh linux ${{ matrix.mode }} dist/tree-linux-${{ matrix.mode }}
+      - uses: actions/upload-artifact@v4
+        with: {name: "release-linux-${{ matrix.mode }}", path: dist/release/*.zip}
+
+  windows:
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix: {mode: [console, tiles]}
+    defaults: {run: {shell: "msys2 {0}"}}
+    steps:
+      - run: git config --global core.autocrlf false
+        shell: bash
+      - uses: actions/checkout@v4
+      - uses: msys2/setup-msys2@v2
+        with:
+          msystem: MINGW64
+          install: >-
+            git make bison flex perl python python-yaml curl
+            mingw-w64-x86_64-gcc mingw-w64-x86_64-pkgconf
+      - run: bash scripts/fetch-upstream.sh
+      - run: bash scripts/build-windows.sh ${{ matrix.mode }}
+      - run: bash scripts/package.sh windows ${{ matrix.mode }} dist/tree-windows-${{ matrix.mode }}
+      - uses: actions/upload-artifact@v4
+        with: {name: "release-windows-${{ matrix.mode }}", path: dist/release/*.zip}
+
+  macos:
+    runs-on: macos-latest
+    strategy:
+      fail-fast: false
+      matrix: {mode: [console, tiles]}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --break-system-packages pyyaml
+      - run: bash scripts/fetch-upstream.sh
+      - run: bash scripts/build-macos.sh ${{ matrix.mode }}
+      - run: bash scripts/package.sh macos ${{ matrix.mode }} dist/tree-macos-${{ matrix.mode }}
+      - uses: actions/upload-artifact@v4
+        with: {name: "release-macos-${{ matrix.mode }}", path: dist/release/*.zip}
+
+  launcher:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-latest, suffix: linux-amd64, ext: ""}
+          - {os: windows-latest, suffix: windows-amd64, ext: ".exe"}
+          - {os: macos-latest, suffix: macos-arm64, ext: ""}
+    runs-on: ${{ matrix.os }}
+    defaults: {run: {working-directory: launcher, shell: bash}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with: {go-version: stable, cache: false}
+      - if: runner.os == 'Linux'
+        run: >-
+          sudo apt-get update && sudo apt-get install -y libgl-dev libegl-dev libx11-dev
+          libxcursor-dev libxrandr-dev libxinerama-dev libxi-dev libxxf86vm-dev
+          libxkbcommon-dev libwayland-dev
+      - run: go vet ./...
+      - run: go test ./...
+      - run: |
+          mkdir -p ../dist/release
+          go build -o "../dist/release/dcss-ru-${{ matrix.suffix }}${{ matrix.ext }}" ./cmd/dcss-ru
+          go build -o "../dist/release/dcss-ru-cli-${{ matrix.suffix }}${{ matrix.ext }}" ./cmd/dcss-ru-cli
+      - uses: actions/upload-artifact@v4
+        with: {name: "release-launcher-${{ matrix.suffix }}", path: dist/release/dcss-ru*}
+
+  publish:
+    needs: [linux, windows, macos, launcher]
+    runs-on: ubuntu-latest
+    env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Проверить тег по upstream.lock
         run: |
           . scripts/common.sh
-          test "$GITHUB_REF_NAME" = "$(lock version)-ru$(lock ru_revision)"
+          TAG="v$(lock version)-ru$(lock ru_revision)"
+          if [ "$GITHUB_REF_TYPE" = "tag" ]; then
+            test "$GITHUB_REF_NAME" = "$TAG" -o "$GITHUB_REF_NAME" = "$(lock version)-ru$(lock ru_revision)"
+            TAG="$GITHUB_REF_NAME"
+          fi
+          echo "RELEASE_TAG=$TAG" >> "$GITHUB_ENV"
         shell: bash
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: release-*
+          path: dist/release
+          merge-multiple: true
+      - run: ls -la dist/release
       - run: bash scripts/fetch-upstream.sh
       - run: python3 tools/validate.py --src translations/ru --upstream upstream
-      - run: |
-          for mode in console tiles; do
-            bash scripts/build-linux.sh "$mode"
-            bash scripts/package.sh linux "$mode" "dist/tree-linux-$mode"
-          done
-        shell: bash
-      - run: python3 scripts/smoke.py dist/tree-linux-console/crawl-ref/source/crawl
-      # TODO(team): забрать zip Windows и macOS и бинарники лаунчера из
-      # соответствующих заданий, когда R8, R9 и R12 будут готовы.
       - name: История версий из прошлого манифеста
         run: |
-          mkdir -p dist
-          if gh release download --pattern manifest.json --output dist/previous.json; then
+          if gh release download --pattern manifest.json --output dist/previous.json 2>/dev/null; then
             echo "DCSS_RU_PREVIOUS_MANIFEST=$PWD/dist/previous.json" >> "$GITHUB_ENV"
           fi
         shell: bash
       - run: bash scripts/release.sh
-      - run: gh release create "$GITHUB_REF_NAME" --draft --title "$GITHUB_REF_NAME" --notes-file docs/RELEASE_NOTES.md dist/release/*
+      - run: ls -la dist/release && cat dist/release/SHA256SUMS
+      - name: Опубликовать релиз на GitHub
+        run: |
+          gh release create "$RELEASE_TAG" --target "$GITHUB_SHA" \
+            --title "$RELEASE_TAG" --notes-file docs/RELEASE_NOTES.md dist/release/*
         shell: bash
