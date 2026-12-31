@@ -7,6 +7,7 @@ messages messages-status.txt
 messages messages-system.txt
 ui ui-gods.txt
 ui ui-menu.txt
+ui ui-newgame.txt
 ui ui-spells.txt
 ui ui-status.txt
 nouns nouns.txt

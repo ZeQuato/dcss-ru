@@ -1,0 +1,306 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/po
+%%%%
+Picks a random recommended background based on your current species choice.
+
+Выбирает случайный рекомендуемый класс для выбранного вида.
+%%%%
+Picks a random recommended species based on your current background choice.
+
+Выбирает случайный рекомендуемый вид для выбранного класса.
+%%%%
+Shuffles through random recommended character combinations until you accept one.
+
+Предлагает случайные рекомендуемые сочетания вида и класса, пока ты не примешь одно из них.
+%%%%
+Shuffles through random character combinations until you accept one.
+
+Предлагает случайные сочетания вида и класса, пока ты не примешь одно из них.
+%%%%
+Lets you change your background choice.
+
+Позволяет изменить выбранный класс.
+%%%%
+Lets you pick your species first.
+
+Позволяет сначала выбрать вид.
+%%%%
+Play a new game with your previous choice.
+
+Начать новую игру с прежним выбором.
+%%%%
+Do you want to play this combination? [Y/n/q]
+
+Играть этой комбинацией? [Y/n/q]
+%%%%
+Esc - Quit
+
+Esc - Выход
+%%%%
+That's a silly name!
+
+Неподходящее имя!
+%%%%
+You have an existing game under this name; really overwrite? [Y/n]
+
+Под этим именем уже есть сохранение; перезаписать его? [Y/n]
+%%%%
+Picks a random recommended weapon
+
+Выбирает случайное рекомендуемое оружие.
+%%%%
+Picks a random weapon
+
+Выбирает случайное оружие.
+%%%%
+Lets you return back to Character choice menu
+
+Возвращает в меню создания персонажа.
+%%%%
+Select your old weapon
+
+Выбрать прежнее оружие.
+%%%%
+claws
+
+когти
+%%%%
+Play a game with a custom seed for version {0}.
+
+Игра с заданным сидом для версии {0}.
+%%%%
+Choose 0 for a random seed. [Tab]/[Shift-Tab] to cycle input focus.
+
+Выбери 0 для случайного сида. [Tab]/[Shift-Tab] переключают между элементами.
+%%%%
+Seed:
+
+Сид:
+%%%%
+Press [p] or [ctrl-v] to paste a seed from the clipboard
+
+Нажми [p] или [ctrl-v], чтобы вставить сид из буфера обмена
+%%%%
+(overwriting the current value).
+
+(текущее значение будет заменено).
+%%%%
+The seed will determine the dungeon layout, monsters, and items
+
+Сид определяет устройство подземелья, монстров и предметы,
+%%%%
+that you discover, relative to this version of crawl. Upgrading
+
+которые встретятся в этой версии игры. При обновлении
+%%%%
+mid-game may affect seeding. (See the manual for more details.)
+
+во время игры генерация может измениться. (Подробности в руководстве.)
+%%%%
+Warning: your build of crawl does not support stable seeding!
+
+Внимание: эта сборка игры не поддерживает стабильную генерацию по сиду!
+%%%%
+Levels may differ from 'official' seeded games.
+
+Уровни могут отличаться от уровней в «официальных» играх с тем же сидом.
+%%%%
+Fully pregenerate the dungeon
+
+Создать всё подземелье заранее
+%%%%
+Hello, welcome to Dungeon Crawl Stone Soup {0}!
+
+Привет, добро пожаловать в Dungeon Crawl Stone Soup {0}!
+%%%%
+Choices:
+
+Варианты:
+%%%%
+Saved games:
+
+Сохранённые игры:
+%%%%
+Dungeon Crawl: The main game: full of monsters, items, gods and danger!
+
+Основная игра: монстры, предметы, боги и опасности!
+%%%%
+Choose Game Seed
+
+Выбрать сид игры
+%%%%
+Play with a chosen custom dungeon seed.
+
+Играть в подземелье с выбранным сидом.
+%%%%
+Tutorial that covers the basics of Dungeon Crawl survival.
+
+Обучение основам выживания в Dungeon Crawl.
+%%%%
+A mostly normal game that provides more advanced hints than the tutorial.
+
+Почти обычная игра с подсказками для дальнейшего прохождения.
+%%%%
+Dungeon Descent
+
+Спуск в подземелье
+%%%%
+Mode with a branching, one-way path through the Dungeon.
+
+Режим с разветвлённым путём через подземелье, без возврата назад.
+%%%%
+Hard, fixed single level game mode.
+
+Сложный режим на одном заранее заданном уровне.
+%%%%
+Instructions
+
+Инструкции
+%%%%
+Help menu.
+
+Меню справки.
+%%%%
+The Arena
+
+Арена
+%%%%
+Pit computer controlled teams versus each other!
+
+Битва команд под управлением компьютера!
+%%%%
+High Scores
+
+Рекорды
+%%%%
+View the high score list.
+
+Посмотреть список рекордов.
+%%%%
+Loading databases...
+
+Загрузка баз данных...
+%%%%
+Picks a random sprint map
+
+Выбирает случайную карту спринта.
+%%%%
+Select your previous sprint map and character
+
+Выбрать прежнюю карту и персонажа для спринта.
+%%%%
+You have a choice of lessons:
+
+Выбери урок:
+%%%%
+You have a choice of maps:
+
+Выбери карту:
+%%%%
+Custom seed: {0:num}
+
+Заданный сид: {0}
+%%%%
+Lesson 1: Movement and Exploration
+
+Урок 1: Передвижение и исследование
+%%%%
+Lesson 2: Monsters and Combat
+
+Урок 2: Монстры и бой
+%%%%
+Lesson 3: Items and Inventory
+
+Урок 3: Предметы и инвентарь
+%%%%
+Lesson 4: Magic and Spellcasting
+
+Урок 4: Магия и заклинания
+%%%%
+Lesson 5: Gods and Divine Abilities
+
+Урок 5: Боги и божественные способности
+%%%%
+Sprint I: "Red Sonja"
+
+Спринт I: «Рыжая Соня»
+%%%%
+Sprint II: "The Violet Keep of Menkaure"
+
+Спринт II: «Фиолетовая крепость Менкаура»
+%%%%
+Sprint III: "The Ten Rune Challenge"
+
+Спринт III: «Испытание десяти рун»
+%%%%
+Sprint IV: "Fedhas' Mad Dash"
+
+Спринт IV: «Безумная гонка Федхаса»
+%%%%
+Sprint V: "Ziggurat Sprint"
+
+Спринт V: «Спринт в зиккурате»
+%%%%
+Sprint VI: "Thunderdome"
+
+Спринт VI: «Купол грома»
+%%%%
+Sprint VII: "The Pits"
+
+Спринт VII: «Ямы»
+%%%%
+Sprint VIII: "Arena of Blood"
+
+Спринт VIII: «Кровавая арена»
+%%%%
+Sprint IX: "|||||||||||||||||||||||||||||"
+
+Спринт IX: «|||||||||||||||||||||||||||||»
+%%%%
+Random map
+
+Случайная карта
+%%%%
+Random name
+
+Случайное имя
+%%%%
+[ctrl-p]</white> view rc file information and log
+
+[ctrl-p]</white> показать сведения о файле настроек и журнал
+%%%%
+[ctrl-p]</white> view rc file information and log (<red>Errors during initialization!</red>)
+
+[ctrl-p]</white> показать сведения о файле настроек и журнал (<red>Ошибки при запуске!</red>)
+%%%%
+Dungeon Crawl Help: Manual
+
+Справка Dungeon Crawl: Руководство
+%%%%
+Dungeon Crawl Help: Aptitudes
+
+Справка Dungeon Crawl: Склонности
+%%%%
+Dungeon Crawl Help: Quickstart
+
+Справка Dungeon Crawl: Быстрый старт
+%%%%
+Dungeon Crawl Help: Macros
+
+Справка Dungeon Crawl: Макросы
+%%%%
+Dungeon Crawl Help: Options
+
+Справка Dungeon Crawl: Настройки
+%%%%
+Dungeon Crawl Help: Tiles
+
+Справка Dungeon Crawl: Графика
+%%%%
+Dungeon Crawl Help: Key help
+
+Справка Dungeon Crawl: Управление
+%%%%
+Dungeon Crawl Help
+
+Справка Dungeon Crawl
+%%%%

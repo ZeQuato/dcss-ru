@@ -1,0 +1,311 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: dcss-ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+
+msgctxt "ui/newgame"
+msgid "Picks a random recommended background based on your current species choice."
+msgstr "Выбирает случайный рекомендуемый класс для выбранного вида."
+
+msgctxt "ui/newgame"
+msgid "Picks a random recommended species based on your current background choice."
+msgstr "Выбирает случайный рекомендуемый вид для выбранного класса."
+
+msgctxt "ui/newgame"
+msgid "Shuffles through random recommended character combinations until you accept one."
+msgstr "Предлагает случайные рекомендуемые сочетания вида и класса, пока ты не примешь одно из них."
+
+msgctxt "ui/newgame"
+msgid "Shuffles through random character combinations until you accept one."
+msgstr "Предлагает случайные сочетания вида и класса, пока ты не примешь одно из них."
+
+msgctxt "ui/newgame"
+msgid "Lets you change your background choice."
+msgstr "Позволяет изменить выбранный класс."
+
+msgctxt "ui/newgame"
+msgid "Lets you pick your species first."
+msgstr "Позволяет сначала выбрать вид."
+
+msgctxt "ui/newgame"
+msgid "Play a new game with your previous choice."
+msgstr "Начать новую игру с прежним выбором."
+
+msgctxt "ui/newgame"
+msgid "Do you want to play this combination? [Y/n/q]"
+msgstr "Играть этой комбинацией? [Y/n/q]"
+
+msgctxt "ui/newgame"
+msgid "Esc - Quit"
+msgstr "Esc - Выход"
+
+msgctxt "ui/newgame"
+msgid "That's a silly name!"
+msgstr "Неподходящее имя!"
+
+msgctxt "ui/newgame"
+msgid "You have an existing game under this name; really overwrite? [Y/n]"
+msgstr "Под этим именем уже есть сохранение; перезаписать его? [Y/n]"
+
+msgctxt "ui/newgame"
+msgid "Picks a random recommended weapon"
+msgstr "Выбирает случайное рекомендуемое оружие."
+
+msgctxt "ui/newgame"
+msgid "Picks a random weapon"
+msgstr "Выбирает случайное оружие."
+
+msgctxt "ui/newgame"
+msgid "Lets you return back to Character choice menu"
+msgstr "Возвращает в меню создания персонажа."
+
+msgctxt "ui/newgame"
+msgid "Select your old weapon"
+msgstr "Выбрать прежнее оружие."
+
+msgctxt "ui/newgame"
+msgid "claws"
+msgstr "когти"
+
+msgctxt "ui/newgame"
+msgid "Play a game with a custom seed for version {0}."
+msgstr "Игра с заданным сидом для версии {0}."
+
+msgctxt "ui/newgame"
+msgid "Choose 0 for a random seed. [Tab]/[Shift-Tab] to cycle input focus."
+msgstr "Выбери 0 для случайного сида. [Tab]/[Shift-Tab] переключают между элементами."
+
+msgctxt "ui/newgame"
+msgid "Seed:"
+msgstr "Сид:"
+
+msgctxt "ui/newgame"
+msgid "Press [p] or [ctrl-v] to paste a seed from the clipboard"
+msgstr "Нажми [p] или [ctrl-v], чтобы вставить сид из буфера обмена"
+
+msgctxt "ui/newgame"
+msgid "(overwriting the current value)."
+msgstr "(текущее значение будет заменено)."
+
+msgctxt "ui/newgame"
+msgid "The seed will determine the dungeon layout, monsters, and items"
+msgstr "Сид определяет устройство подземелья, монстров и предметы,"
+
+msgctxt "ui/newgame"
+msgid "that you discover, relative to this version of crawl. Upgrading"
+msgstr "которые встретятся в этой версии игры. При обновлении"
+
+msgctxt "ui/newgame"
+msgid "mid-game may affect seeding. (See the manual for more details.)"
+msgstr "во время игры генерация может измениться. (Подробности в руководстве.)"
+
+msgctxt "ui/newgame"
+msgid "Warning: your build of crawl does not support stable seeding!"
+msgstr "Внимание: эта сборка игры не поддерживает стабильную генерацию по сиду!"
+
+msgctxt "ui/newgame"
+msgid "Levels may differ from 'official' seeded games."
+msgstr "Уровни могут отличаться от уровней в «официальных» играх с тем же сидом."
+
+msgctxt "ui/newgame"
+msgid "Fully pregenerate the dungeon"
+msgstr "Создать всё подземелье заранее"
+
+msgctxt "ui/newgame"
+msgid "Hello, welcome to Dungeon Crawl Stone Soup {0}!"
+msgstr "Привет, добро пожаловать в Dungeon Crawl Stone Soup {0}!"
+
+msgctxt "ui/newgame"
+msgid "Choices:"
+msgstr "Варианты:"
+
+msgctxt "ui/newgame"
+msgid "Saved games:"
+msgstr "Сохранённые игры:"
+
+msgctxt "ui/newgame"
+msgid "Dungeon Crawl: The main game: full of monsters, items, gods and danger!"
+msgstr "Основная игра: монстры, предметы, боги и опасности!"
+
+msgctxt "ui/newgame"
+msgid "Choose Game Seed"
+msgstr "Выбрать сид игры"
+
+msgctxt "ui/newgame"
+msgid "Play with a chosen custom dungeon seed."
+msgstr "Играть в подземелье с выбранным сидом."
+
+msgctxt "ui/newgame"
+msgid "Tutorial that covers the basics of Dungeon Crawl survival."
+msgstr "Обучение основам выживания в Dungeon Crawl."
+
+msgctxt "ui/newgame"
+msgid "A mostly normal game that provides more advanced hints than the tutorial."
+msgstr "Почти обычная игра с подсказками для дальнейшего прохождения."
+
+msgctxt "ui/newgame"
+msgid "Dungeon Descent"
+msgstr "Спуск в подземелье"
+
+msgctxt "ui/newgame"
+msgid "Mode with a branching, one-way path through the Dungeon."
+msgstr "Режим с разветвлённым путём через подземелье, без возврата назад."
+
+msgctxt "ui/newgame"
+msgid "Hard, fixed single level game mode."
+msgstr "Сложный режим на одном заранее заданном уровне."
+
+msgctxt "ui/newgame"
+msgid "Instructions"
+msgstr "Инструкции"
+
+msgctxt "ui/newgame"
+msgid "Help menu."
+msgstr "Меню справки."
+
+msgctxt "ui/newgame"
+msgid "The Arena"
+msgstr "Арена"
+
+msgctxt "ui/newgame"
+msgid "Pit computer controlled teams versus each other!"
+msgstr "Битва команд под управлением компьютера!"
+
+msgctxt "ui/newgame"
+msgid "High Scores"
+msgstr "Рекорды"
+
+msgctxt "ui/newgame"
+msgid "View the high score list."
+msgstr "Посмотреть список рекордов."
+
+msgctxt "ui/newgame"
+msgid "Loading databases..."
+msgstr "Загрузка баз данных..."
+
+msgctxt "ui/newgame"
+msgid "Picks a random sprint map"
+msgstr "Выбирает случайную карту спринта."
+
+msgctxt "ui/newgame"
+msgid "Select your previous sprint map and character"
+msgstr "Выбрать прежнюю карту и персонажа для спринта."
+
+msgctxt "ui/newgame"
+msgid "You have a choice of lessons:"
+msgstr "Выбери урок:"
+
+msgctxt "ui/newgame"
+msgid "You have a choice of maps:"
+msgstr "Выбери карту:"
+
+msgctxt "ui/newgame"
+msgid "Custom seed: {0:num}"
+msgstr "Заданный сид: {0}"
+
+msgctxt "ui/newgame"
+msgid "Lesson 1: Movement and Exploration"
+msgstr "Урок 1: Передвижение и исследование"
+
+msgctxt "ui/newgame"
+msgid "Lesson 2: Monsters and Combat"
+msgstr "Урок 2: Монстры и бой"
+
+msgctxt "ui/newgame"
+msgid "Lesson 3: Items and Inventory"
+msgstr "Урок 3: Предметы и инвентарь"
+
+msgctxt "ui/newgame"
+msgid "Lesson 4: Magic and Spellcasting"
+msgstr "Урок 4: Магия и заклинания"
+
+msgctxt "ui/newgame"
+msgid "Lesson 5: Gods and Divine Abilities"
+msgstr "Урок 5: Боги и божественные способности"
+
+msgctxt "ui/newgame"
+msgid "Sprint I: \"Red Sonja\""
+msgstr "Спринт I: «Рыжая Соня»"
+
+msgctxt "ui/newgame"
+msgid "Sprint II: \"The Violet Keep of Menkaure\""
+msgstr "Спринт II: «Фиолетовая крепость Менкаура»"
+
+msgctxt "ui/newgame"
+msgid "Sprint III: \"The Ten Rune Challenge\""
+msgstr "Спринт III: «Испытание десяти рун»"
+
+msgctxt "ui/newgame"
+msgid "Sprint IV: \"Fedhas' Mad Dash\""
+msgstr "Спринт IV: «Безумная гонка Федхаса»"
+
+msgctxt "ui/newgame"
+msgid "Sprint V: \"Ziggurat Sprint\""
+msgstr "Спринт V: «Спринт в зиккурате»"
+
+msgctxt "ui/newgame"
+msgid "Sprint VI: \"Thunderdome\""
+msgstr "Спринт VI: «Купол грома»"
+
+msgctxt "ui/newgame"
+msgid "Sprint VII: \"The Pits\""
+msgstr "Спринт VII: «Ямы»"
+
+msgctxt "ui/newgame"
+msgid "Sprint VIII: \"Arena of Blood\""
+msgstr "Спринт VIII: «Кровавая арена»"
+
+msgctxt "ui/newgame"
+msgid "Sprint IX: \"|||||||||||||||||||||||||||||\""
+msgstr "Спринт IX: «|||||||||||||||||||||||||||||»"
+
+msgctxt "ui/newgame"
+msgid "Random map"
+msgstr "Случайная карта"
+
+msgctxt "ui/newgame"
+msgid "Random name"
+msgstr "Случайное имя"
+
+msgctxt "ui/newgame"
+msgid "[ctrl-p]</white> view rc file information and log"
+msgstr "[ctrl-p]</white> показать сведения о файле настроек и журнал"
+
+msgctxt "ui/newgame"
+msgid "[ctrl-p]</white> view rc file information and log (<red>Errors during initialization!</red>)"
+msgstr "[ctrl-p]</white> показать сведения о файле настроек и журнал (<red>Ошибки при запуске!</red>)"
+
+msgctxt "ui/newgame"
+msgid "Dungeon Crawl Help: Manual"
+msgstr "Справка Dungeon Crawl: Руководство"
+
+msgctxt "ui/newgame"
+msgid "Dungeon Crawl Help: Aptitudes"
+msgstr "Справка Dungeon Crawl: Склонности"
+
+msgctxt "ui/newgame"
+msgid "Dungeon Crawl Help: Quickstart"
+msgstr "Справка Dungeon Crawl: Быстрый старт"
+
+msgctxt "ui/newgame"
+msgid "Dungeon Crawl Help: Macros"
+msgstr "Справка Dungeon Crawl: Макросы"
+
+msgctxt "ui/newgame"
+msgid "Dungeon Crawl Help: Options"
+msgstr "Справка Dungeon Crawl: Настройки"
+
+msgctxt "ui/newgame"
+msgid "Dungeon Crawl Help: Tiles"
+msgstr "Справка Dungeon Crawl: Графика"
+
+msgctxt "ui/newgame"
+msgid "Dungeon Crawl Help: Key help"
+msgstr "Справка Dungeon Crawl: Управление"
+
+msgctxt "ui/newgame"
+msgid "Dungeon Crawl Help"
+msgstr "Справка Dungeon Crawl"
