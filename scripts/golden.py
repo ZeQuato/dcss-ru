@@ -462,6 +462,7 @@ def run_scenario(exe, sc):
         text = "\n".join(parts)
         text = re.sub(r"The game lasted \d\d:\d\d:\d\d", "The game lasted HH:MM:SS", text)
         text = re.sub(r"/tmp/tmp[^/\s]+/", "/tmp/TMP/", text)
+        text = re.sub(r"Began as (.+) on [A-Z][a-z]{2} \d{1,2}, \d{4}\.", r"Began as \1 on DATE.", text)
         return text
 
 
