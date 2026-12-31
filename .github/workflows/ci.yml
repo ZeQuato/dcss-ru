@@ -100,8 +100,6 @@ jobs:
           sudo apt-get update && sudo apt-get install -y libgl-dev libegl-dev libx11-dev
           libxcursor-dev libxrandr-dev libxinerama-dev libxi-dev libxxf86vm-dev
           libxkbcommon-dev libwayland-dev
-      # Нужен, пока в репозитории нет go.sum (docs/ROADMAP.md, R1).
-      - run: go mod tidy
       - run: go vet ./...
       - run: go test ./...
       - run: mkdir -p ../dist && go build -o ../dist/ ./cmd/dcss-ru ./cmd/dcss-ru-cli
