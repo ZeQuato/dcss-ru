@@ -112,3 +112,171 @@ Found {0}, {1} and {2}.
 
 Найдено: {0:nom}, {1:nom} и {2:nom}.
 %%%%
+You pick up the {0} rune and feel its power.
+
+Ты подбираешь руну ({0:raw}) и чувствуешь её мощь.
+%%%%
+You have identified the last potion.
+
+Опознано последнее неизвестное зелье.
+%%%%
+You have identified the last scroll.
+
+Опознан последний неизвестный свиток.
+%%%%
+You have identified the last ring.
+
+Опознано последнее неизвестное кольцо.
+%%%%
+You have identified the last amulet.
+
+Опознан последний неизвестный амулет.
+%%%%
+You have identified the last wand.
+
+Опознан последний неизвестный жезл.
+%%%%
+You have identified the last {0}.
+
+Опознан последний предмет типа: {0:raw}.
+%%%%
+You aren't carrying any scrolls.
+
+У тебя нет свитков.
+%%%%
+You aren't carrying any potions.
+
+У тебя нет зелий.
+%%%%
+You aren't carrying any wands.
+
+У тебя нет жезлов.
+%%%%
+You aren't carrying any evocables.
+
+У тебя нет активируемых предметов.
+%%%%
+You aren't carrying any weapons.
+
+У тебя нет оружия.
+%%%%
+You aren't carrying any armour.
+
+У тебя нет брони.
+%%%%
+You aren't carrying any jewellery.
+
+У тебя нет бижутерии.
+%%%%
+You aren't carrying anything.
+
+Твой инвентарь пуст.
+%%%%
+You aren't carrying any items that can be equipped.
+
+У тебя нет предметов, которые можно надеть.
+%%%%
+You aren't wearing any armour.
+
+На тебе нет брони.
+%%%%
+You aren't wearing any jewellery.
+
+На тебе нет бижутерии.
+%%%%
+You aren't wielding anything.
+
+У тебя ничего нет в руках.
+%%%%
+You wield {0}.
+
+Ты берёшь в руки {0:acc}.
+%%%%
+You start putting on {0}.
+
+Ты начинаешь надевать {0:acc}.
+%%%%
+You finish putting on {0}.
+
+Ты надеваешь {0:acc}.
+%%%%
+You start taking off {0}.
+
+Ты начинаешь снимать {0:acc}.
+%%%%
+You finish taking off {0}.
+
+Ты снимаешь {0:acc}.
+%%%%
+You stop putting on {0}.
+
+Ты перестаёшь надевать {0:acc}.
+%%%%
+You stop taking off {0}.
+
+Ты перестаёшь снимать {0:acc}.
+%%%%
+You feel a rush of knowledge.
+
+Тебя охватывает прилив знаний.
+%%%%
+You feel your health recovering.
+
+Твоё здоровье восстанавливается.
+%%%%
+You feel your magical power returning.
+
+Твоя мана возвращается.
+%%%%
+Magic surges through your body!
+
+Магия наполняет твоё тело!
+%%%%
+You feel very mighty all of a sudden.
+
+Тебя внезапно наполняет огромная мощь.
+%%%%
+You feel very agile all of a sudden.
+
+Тебя внезапно охватывает удивительная ловкость.
+%%%%
+You feel agile all of a sudden.
+
+Тебя внезапно охватывает ловкость.
+%%%%
+You feel a surge of divine vigour.
+
+Тебя наполняет божественная стойкость.
+%%%%
+Your surroundings suddenly seem different.
+
+Окружение внезапно меняется!
+%%%%
+You feel a sense of dread.
+
+Тебя охватывает предчувствие беды.
+%%%%
+You feel very buoyant.
+
+Ты легко паришь над землёй.
+%%%%
+You feel more buoyant.
+
+Ты чувствуешь необычайную лёгкость.
+%%%%
+You pick up {0}, but it has nothing more to teach you.
+
+Ты подбираешь {0:acc}, но там уже нечему учиться.
+%%%%
+You pick up {0}. Unfortunately, it's quite useless to you.
+
+Ты подбираешь {0:acc}, но для тебя это бесполезно.
+%%%%
+You pick up {0} and begin reading...
+
+Ты подбираешь {0:acc} и начинаешь читать...
+%%%%
+You have {0} gold pieces.
+
+У тебя {0:raw} зол.
+%%%%

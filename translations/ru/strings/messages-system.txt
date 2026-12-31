@@ -284,3 +284,191 @@ If you return without finding the Orb of Zot, so far below, it's all over!
 
 Если вернёшься без Сферы Зота из этих глубин, всё кончено!
 %%%%
+You pick up the Orb of Zot!
+
+Сфера Зота у тебя в руках!
+%%%%
+The Orb lets out an agonising shriek!
+
+Сфера испускает душераздирающий вопль!
+%%%%
+The Orb lets out a furious burst of light!
+
+Сфера вспыхивает яростным светом!
+%%%%
+The lords of Pandemonium are not amused. Beware!
+
+Владыки Пандемониума недовольны. Берегись!
+%%%%
+You have escaped!
+
+Тебе удалось выбраться из Подземелья!
+%%%%
+You have escaped with the Orb!
+
+Победа! Тебе удалось выбраться со Сферой Зота!
+%%%%
+You have won!
+
+Победа!
+%%%%
+Rest in Peace...
+
+Покойся с миром...
+%%%%
+You enter the Abyss!
+
+Ты попадаешь в Бездну!
+%%%%
+You enter Pandemonium!
+
+Ты попадаешь в Пандемониум!
+%%%%
+The world spins around you as you enter the gateway.
+
+Мир закружился вокруг тебя, когда ты шагаешь в врата.
+%%%%
+You have passed through the Ziggurat. Zot will hunt you nevermore.
+
+Зиккурат пройден. Зот больше не будет охотиться за тобой.
+%%%%
+The runic seal fades away.
+
+Руническая печать рассеивается.
+%%%%
+Welcome back to {0}!
+
+С возвращением: {0:nom}!
+%%%%
+You enter {0}!
+
+Ты входишь в локацию: {0:nom}!
+%%%%
+You can't go up here!
+
+Здесь нельзя подняться!
+%%%%
+You can't go down here!
+
+Здесь нельзя спуститься!
+%%%%
+You cannot ascend from here.
+
+Отсюда нельзя подняться.
+%%%%
+You cannot descend from here.
+
+Отсюда нельзя спуститься.
+%%%%
+You fall through a shaft!
+
+Ты проваливаешься в шахту!
+%%%%
+You hear a deep rumble.
+
+Раздаётся глухой гул.
+%%%%
+You hear a splash.
+
+Слышен всплеск.
+%%%%
+The portal closes; {0} is severed.
+
+Портал закрывается; {0:nom} отрезан.
+%%%%
+You sense the presence of a nearby portal.
+
+Поблизости ощущается портал.
+%%%%
+A distant portal begins to fade.
+
+Далёкий портал начинает угасать.
+%%%%
+A distant portal vanishes!
+
+Далёкий портал исчезает!
+%%%%
+You feel a ghostly presence.
+
+Ты чувствуешь присутствие призрака.
+%%%%
+There is no door there.
+
+Там нет двери.
+%%%%
+You can't close that door.
+
+Эту дверь нельзя закрыть.
+%%%%
+You can't open that door.
+
+Эту дверь нельзя открыть.
+%%%%
+The door is sealed shut!
+
+Дверь намертво запечатана!
+%%%%
+You break the seal on the runed door.
+
+Ты снимаешь печать с рунической двери.
+%%%%
+You trigger {0}!
+
+Срабатывает {0:nom}!
+%%%%
+You step onto a teleport trap!
+
+Ты наступаешь на ловушку телепортации!
+%%%%
+You step onto an alarm trap!
+
+Срабатывает сигнальная ловушка!
+%%%%
+You step onto a Zot trap!
+
+Срабатывает ловушка Зота!
+%%%%
+You step onto a dispersal trap!
+
+Срабатывает ловушка рассеивания!
+%%%%
+You step onto a net trap!
+
+Ты попадаешь в сеть-ловушку!
+%%%%
+You step onto a web!
+
+Ты влипаешь в паутину!
+%%%%
+You break free from the web.
+
+Тебе удаётся вырваться из паутины.
+%%%%
+You break free from the net.
+
+Тебе удаётся выбраться из сети.
+%%%%
+You are caught in a web!
+
+Ты в паутине!
+%%%%
+You are caught in a net!
+
+Ты в сети!
+%%%%
+Could not explore.
+
+Не удалось продолжить исследование.
+%%%%
+Nothing to explore here.
+
+Здесь нечего исследовать.
+%%%%
+You have reached experience level {0}!
+
+Достигнут {0:raw} уровень опыта!
+%%%%
+Continue anyway?
+
+Всё равно продолжить?
+%%%%

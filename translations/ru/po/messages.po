@@ -1906,3 +1906,579 @@ msgstr "Чтение: {0:tr} (риск срыва {1:raw})"
 msgctxt "messages/magic"
 msgid "Casting: {0}"
 msgstr "Чтение: {0:tr}"
+
+msgctxt "messages/system"
+msgid "You pick up the Orb of Zot!"
+msgstr "Сфера Зота у тебя в руках!"
+
+msgctxt "messages/system"
+msgid "The Orb lets out an agonising shriek!"
+msgstr "Сфера испускает душераздирающий вопль!"
+
+msgctxt "messages/system"
+msgid "The Orb lets out a furious burst of light!"
+msgstr "Сфера вспыхивает яростным светом!"
+
+msgctxt "messages/system"
+msgid "The lords of Pandemonium are not amused. Beware!"
+msgstr "Владыки Пандемониума недовольны. Берегись!"
+
+msgctxt "messages/items"
+msgid "You pick up the {0} rune and feel its power."
+msgstr "Ты подбираешь руну ({0:raw}) и чувствуешь её мощь."
+
+msgctxt "messages/system"
+msgid "You have escaped!"
+msgstr "Тебе удалось выбраться из Подземелья!"
+
+msgctxt "messages/system"
+msgid "You have escaped with the Orb!"
+msgstr "Победа! Тебе удалось выбраться со Сферой Зота!"
+
+msgctxt "messages/system"
+msgid "You have won!"
+msgstr "Победа!"
+
+msgctxt "messages/system"
+msgid "Rest in Peace..."
+msgstr "Покойся с миром..."
+
+msgctxt "messages/system"
+msgid "You enter the Abyss!"
+msgstr "Ты попадаешь в Бездну!"
+
+msgctxt "messages/system"
+msgid "You enter Pandemonium!"
+msgstr "Ты попадаешь в Пандемониум!"
+
+msgctxt "messages/system"
+msgid "The world spins around you as you enter the gateway."
+msgstr "Мир закружился вокруг тебя, когда ты шагаешь в врата."
+
+msgctxt "messages/system"
+msgid "You have passed through the Ziggurat. Zot will hunt you nevermore."
+msgstr "Зиккурат пройден. Зот больше не будет охотиться за тобой."
+
+msgctxt "messages/system"
+msgid "The runic seal fades away."
+msgstr "Руническая печать рассеивается."
+
+msgctxt "messages/system"
+msgid "Welcome back to {0}!"
+msgstr "С возвращением: {0:nom}!"
+
+msgctxt "messages/system"
+msgid "You enter {0}!"
+msgstr "Ты входишь в локацию: {0:nom}!"
+
+msgctxt "messages/system"
+msgid "You can't go up here!"
+msgstr "Здесь нельзя подняться!"
+
+msgctxt "messages/system"
+msgid "You can't go down here!"
+msgstr "Здесь нельзя спуститься!"
+
+msgctxt "messages/system"
+msgid "You cannot ascend from here."
+msgstr "Отсюда нельзя подняться."
+
+msgctxt "messages/system"
+msgid "You cannot descend from here."
+msgstr "Отсюда нельзя спуститься."
+
+msgctxt "messages/system"
+msgid "You fall through a shaft!"
+msgstr "Ты проваливаешься в шахту!"
+
+msgctxt "messages/system"
+msgid "You hear a deep rumble."
+msgstr "Раздаётся глухой гул."
+
+msgctxt "messages/system"
+msgid "You hear a splash."
+msgstr "Слышен всплеск."
+
+msgctxt "messages/system"
+msgid "The portal closes; {0} is severed."
+msgstr "Портал закрывается; {0:nom} отрезан."
+
+msgctxt "messages/system"
+msgid "You sense the presence of a nearby portal."
+msgstr "Поблизости ощущается портал."
+
+msgctxt "messages/system"
+msgid "A distant portal begins to fade."
+msgstr "Далёкий портал начинает угасать."
+
+msgctxt "messages/system"
+msgid "A distant portal vanishes!"
+msgstr "Далёкий портал исчезает!"
+
+msgctxt "messages/system"
+msgid "You feel a ghostly presence."
+msgstr "Ты чувствуешь присутствие призрака."
+
+msgctxt "messages/system"
+msgid "There is no door there."
+msgstr "Там нет двери."
+
+msgctxt "messages/system"
+msgid "You can't close that door."
+msgstr "Эту дверь нельзя закрыть."
+
+msgctxt "messages/system"
+msgid "You can't open that door."
+msgstr "Эту дверь нельзя открыть."
+
+msgctxt "messages/system"
+msgid "The door is sealed shut!"
+msgstr "Дверь намертво запечатана!"
+
+msgctxt "messages/system"
+msgid "You break the seal on the runed door."
+msgstr "Ты снимаешь печать с рунической двери."
+
+msgctxt "messages/system"
+msgid "You trigger {0}!"
+msgstr "Срабатывает {0:nom}!"
+
+msgctxt "messages/system"
+msgid "You step onto a teleport trap!"
+msgstr "Ты наступаешь на ловушку телепортации!"
+
+msgctxt "messages/system"
+msgid "You step onto an alarm trap!"
+msgstr "Срабатывает сигнальная ловушка!"
+
+msgctxt "messages/system"
+msgid "You step onto a Zot trap!"
+msgstr "Срабатывает ловушка Зота!"
+
+msgctxt "messages/system"
+msgid "You step onto a dispersal trap!"
+msgstr "Срабатывает ловушка рассеивания!"
+
+msgctxt "messages/system"
+msgid "You step onto a net trap!"
+msgstr "Ты попадаешь в сеть-ловушку!"
+
+msgctxt "messages/system"
+msgid "You step onto a web!"
+msgstr "Ты влипаешь в паутину!"
+
+msgctxt "messages/system"
+msgid "You break free from the web."
+msgstr "Тебе удаётся вырваться из паутины."
+
+msgctxt "messages/system"
+msgid "You break free from the net."
+msgstr "Тебе удаётся выбраться из сети."
+
+msgctxt "messages/system"
+msgid "You are caught in a web!"
+msgstr "Ты в паутине!"
+
+msgctxt "messages/system"
+msgid "You are caught in a net!"
+msgstr "Ты в сети!"
+
+msgctxt "messages/system"
+msgid "Could not explore."
+msgstr "Не удалось продолжить исследование."
+
+msgctxt "messages/system"
+msgid "Nothing to explore here."
+msgstr "Здесь нечего исследовать."
+
+msgctxt "messages/system"
+msgid "You have reached experience level {0}!"
+msgstr "Достигнут {0:raw} уровень опыта!"
+
+msgctxt "messages/system"
+msgid "Continue anyway?"
+msgstr "Всё равно продолжить?"
+
+msgctxt "messages/items"
+msgid "You have identified the last potion."
+msgstr "Опознано последнее неизвестное зелье."
+
+msgctxt "messages/items"
+msgid "You have identified the last scroll."
+msgstr "Опознан последний неизвестный свиток."
+
+msgctxt "messages/items"
+msgid "You have identified the last ring."
+msgstr "Опознано последнее неизвестное кольцо."
+
+msgctxt "messages/items"
+msgid "You have identified the last amulet."
+msgstr "Опознан последний неизвестный амулет."
+
+msgctxt "messages/items"
+msgid "You have identified the last wand."
+msgstr "Опознан последний неизвестный жезл."
+
+msgctxt "messages/items"
+msgid "You have identified the last {0}."
+msgstr "Опознан последний предмет типа: {0:raw}."
+
+msgctxt "messages/items"
+msgid "You aren't carrying any scrolls."
+msgstr "У тебя нет свитков."
+
+msgctxt "messages/items"
+msgid "You aren't carrying any potions."
+msgstr "У тебя нет зелий."
+
+msgctxt "messages/items"
+msgid "You aren't carrying any wands."
+msgstr "У тебя нет жезлов."
+
+msgctxt "messages/items"
+msgid "You aren't carrying any evocables."
+msgstr "У тебя нет активируемых предметов."
+
+msgctxt "messages/items"
+msgid "You aren't carrying any weapons."
+msgstr "У тебя нет оружия."
+
+msgctxt "messages/items"
+msgid "You aren't carrying any armour."
+msgstr "У тебя нет брони."
+
+msgctxt "messages/items"
+msgid "You aren't carrying any jewellery."
+msgstr "У тебя нет бижутерии."
+
+msgctxt "messages/items"
+msgid "You aren't carrying anything."
+msgstr "Твой инвентарь пуст."
+
+msgctxt "messages/items"
+msgid "You aren't carrying any items that can be equipped."
+msgstr "У тебя нет предметов, которые можно надеть."
+
+msgctxt "messages/items"
+msgid "You aren't wearing any armour."
+msgstr "На тебе нет брони."
+
+msgctxt "messages/items"
+msgid "You aren't wearing any jewellery."
+msgstr "На тебе нет бижутерии."
+
+msgctxt "messages/items"
+msgid "You aren't wielding anything."
+msgstr "У тебя ничего нет в руках."
+
+msgctxt "messages/items"
+msgid "You wield {0}."
+msgstr "Ты берёшь в руки {0:acc}."
+
+msgctxt "messages/items"
+msgid "You start putting on {0}."
+msgstr "Ты начинаешь надевать {0:acc}."
+
+msgctxt "messages/items"
+msgid "You finish putting on {0}."
+msgstr "Ты надеваешь {0:acc}."
+
+msgctxt "messages/items"
+msgid "You start taking off {0}."
+msgstr "Ты начинаешь снимать {0:acc}."
+
+msgctxt "messages/items"
+msgid "You finish taking off {0}."
+msgstr "Ты снимаешь {0:acc}."
+
+msgctxt "messages/items"
+msgid "You stop putting on {0}."
+msgstr "Ты перестаёшь надевать {0:acc}."
+
+msgctxt "messages/items"
+msgid "You stop taking off {0}."
+msgstr "Ты перестаёшь снимать {0:acc}."
+
+msgctxt "messages/items"
+msgid "You feel a rush of knowledge."
+msgstr "Тебя охватывает прилив знаний."
+
+msgctxt "messages/items"
+msgid "You feel your health recovering."
+msgstr "Твоё здоровье восстанавливается."
+
+msgctxt "messages/items"
+msgid "You feel your magical power returning."
+msgstr "Твоя мана возвращается."
+
+msgctxt "messages/items"
+msgid "Magic surges through your body!"
+msgstr "Магия наполняет твоё тело!"
+
+msgctxt "messages/items"
+msgid "You feel very mighty all of a sudden."
+msgstr "Тебя внезапно наполняет огромная мощь."
+
+msgctxt "messages/items"
+msgid "You feel very agile all of a sudden."
+msgstr "Тебя внезапно охватывает удивительная ловкость."
+
+msgctxt "messages/items"
+msgid "You feel agile all of a sudden."
+msgstr "Тебя внезапно охватывает ловкость."
+
+msgctxt "messages/items"
+msgid "You feel a surge of divine vigour."
+msgstr "Тебя наполняет божественная стойкость."
+
+msgctxt "messages/items"
+msgid "Your surroundings suddenly seem different."
+msgstr "Окружение внезапно меняется!"
+
+msgctxt "messages/items"
+msgid "You feel a sense of dread."
+msgstr "Тебя охватывает предчувствие беды."
+
+msgctxt "messages/items"
+msgid "You feel very buoyant."
+msgstr "Ты легко паришь над землёй."
+
+msgctxt "messages/items"
+msgid "You feel more buoyant."
+msgstr "Ты чувствуешь необычайную лёгкость."
+
+msgctxt "messages/items"
+msgid "You pick up {0}, but it has nothing more to teach you."
+msgstr "Ты подбираешь {0:acc}, но там уже нечему учиться."
+
+msgctxt "messages/items"
+msgid "You pick up {0}. Unfortunately, it's quite useless to you."
+msgstr "Ты подбираешь {0:acc}, но для тебя это бесполезно."
+
+msgctxt "messages/items"
+msgid "You pick up {0} and begin reading..."
+msgstr "Ты подбираешь {0:acc} и начинаешь читать..."
+
+msgctxt "messages/items"
+msgid "You have {0} gold pieces."
+msgstr "У тебя {0:raw} зол."
+
+msgctxt "messages/combat"
+msgid "{0} comes into view."
+msgstr "В поле зрения появляется {0:nom}."
+
+msgctxt "messages/combat"
+msgid "{0} is burned terribly!"
+msgstr "{0:nom} получает страшные ожоги!"
+
+msgctxt "messages/combat"
+msgid "{0} is chilled terribly!"
+msgstr "{0:nom} пробирает жуткий холод!"
+
+msgctxt "messages/combat"
+msgid "{0} seems to slow down."
+msgstr "{0:nom} заметно замедляется."
+
+msgctxt "messages/combat"
+msgid "{0} seems to speed up."
+msgstr "{0:nom} заметно ускоряется."
+
+msgctxt "messages/combat"
+msgid "{0} is healed somewhat."
+msgstr "{0:nom} немного исцеляется."
+
+msgctxt "messages/combat"
+msgid "{0} is completely healed."
+msgstr "{0:nom} полностью исцеляется."
+
+msgctxt "messages/combat"
+msgid "{0} falls asleep!"
+msgstr "{0:nom} засыпает!"
+
+msgctxt "messages/combat"
+msgid "{0} is charmed."
+msgstr "{0:nom} под действием чар."
+
+msgctxt "messages/combat"
+msgid "{0} is flash-frozen."
+msgstr "{0:nom} мгновенно замерзает!"
+
+msgctxt "messages/combat"
+msgid "{0} is empowered."
+msgstr "{0:nom} усиливается."
+
+msgctxt "messages/combat"
+msgid "{0} begins to glow."
+msgstr "{0:nom} начинает светиться."
+
+msgctxt "messages/combat"
+msgid "{0} glows dangerously bright."
+msgstr "{0:nom} светится опасно ярко!"
+
+msgctxt "messages/combat"
+msgid "{0} is confused!"
+msgstr "{0:nom} в замешательстве!"
+
+msgctxt "messages/combat"
+msgid "{0} is poisoned!"
+msgstr "{0:nom} отравлен!"
+
+msgctxt "messages/combat"
+msgid "{0} is more poisoned!"
+msgstr "{0:nom} получает новую дозу яда!"
+
+msgctxt "messages/combat"
+msgid "{0} is paralysed!"
+msgstr "{0:nom} парализован!"
+
+msgctxt "messages/combat"
+msgid "{0} is petrified!"
+msgstr "{0:nom} обращается в камень!"
+
+msgctxt "messages/combat"
+msgid "{0} is blinded!"
+msgstr "{0:nom} ослеплён!"
+
+msgctxt "messages/combat"
+msgid "{0} turns to flee!"
+msgstr "{0:nom} обращается в бегство!"
+
+msgctxt "messages/combat"
+msgid "{0} goes berserk!"
+msgstr "{0:nom} впадает в ярость берсерка!"
+
+msgctxt "messages/combat"
+msgid "{0} blinks!"
+msgstr "{0:nom} совершает скачок!"
+
+msgctxt "messages/combat"
+msgid "{0} hisses!"
+msgstr "{0:nom} шипит!"
+
+msgctxt "messages/combat"
+msgid "{0} howls!"
+msgstr "{0:nom} воет!"
+
+msgctxt "messages/combat"
+msgid "{0} laughs!"
+msgstr "{0:nom} смеётся!"
+
+msgctxt "messages/combat"
+msgid "{0} cackles!"
+msgstr "{0:nom} хихикает!"
+
+msgctxt "messages/combat"
+msgid "{0} bellows!"
+msgstr "{0:nom} громогласно ревёт!"
+
+msgctxt "messages/status"
+msgid "You are encased in ice."
+msgstr "Тебя сковывает лёд."
+
+msgctxt "messages/status"
+msgid "An unnatural silence engulfs you."
+msgstr "Тебя окутывает неестественная тишина."
+
+msgctxt "messages/status"
+msgid "You feel your silence will last longer."
+msgstr "Твоя тишина продлится дольше."
+
+msgctxt "messages/status"
+msgid "You feel as though you will be slow longer."
+msgstr "Замедление продлится дольше."
+
+msgctxt "messages/status"
+msgid "You feel as though your hastened speed will last longer."
+msgstr "Ускорение продлится дольше."
+
+msgctxt "messages/status"
+msgid "You feel less invigorated."
+msgstr "Прилив сил ослабевает."
+
+msgctxt "messages/status"
+msgid "You feel ill."
+msgstr "Тебе нездоровится."
+
+msgctxt "messages/status"
+msgid "You feel momentarily confused."
+msgstr "На миг тебя охватывает замешательство."
+
+msgctxt "messages/status"
+msgid "You feel strangely conspicuous."
+msgstr "Ты чувствуешь, что тебя слишком легко заметить."
+
+msgctxt "messages/status"
+msgid "You feel overwhelmed by frustration!"
+msgstr "Тебя захлёстывает бессильная ярость!"
+
+msgctxt "messages/status"
+msgid "You feel your attacks grow feeble."
+msgstr "Твои удары слабеют."
+
+msgctxt "messages/status"
+msgid "You feel as though you will be weak longer."
+msgstr "Слабость продлится дольше."
+
+msgctxt "messages/status"
+msgid "You feel your spells grow feeble."
+msgstr "Твои заклинания слабеют."
+
+msgctxt "messages/status"
+msgid "You feel as though your spells will be weakened for longer."
+msgstr "Ослабление заклинаний продлится дольше."
+
+msgctxt "messages/status"
+msgid "You feel your power leaking away."
+msgstr "Твоя магическая сила утекает."
+
+msgctxt "messages/status"
+msgid "You feel your fragility will last longer."
+msgstr "Твоя хрупкость продлится дольше."
+
+msgctxt "messages/status"
+msgid "You feel power welling in your lungs."
+msgstr "Ты чувствуешь, как в груди копится сила дыхания."
+
+msgctxt "messages/status"
+msgid "You feel the doom around you dissipate."
+msgstr "Обречённость вокруг тебя рассеивается."
+
+msgctxt "messages/status"
+msgid "You feel a momentary urge to oink."
+msgstr "На миг тебе хочется хрюкнуть."
+
+msgctxt "messages/status"
+msgid "You feel your muscles stiffening."
+msgstr "Твои мышцы каменеют."
+
+msgctxt "messages/status"
+msgid "Your vision clears."
+msgstr "Зрение проясняется."
+
+msgctxt "messages/status"
+msgid "You feel yourself return to normal speed."
+msgstr "Твоя скорость возвращается в норму."
+
+msgctxt "messages/status"
+msgid "You feel less vulnerable to poison."
+msgstr "Уязвимость к яду проходит."
+
+msgctxt "messages/status"
+msgid "You feel your strength returning."
+msgstr "Сила возвращается к тебе."
+
+msgctxt "messages/status"
+msgid "You feel your intelligence returning."
+msgstr "Интеллект возвращается к тебе."
+
+msgctxt "messages/status"
+msgid "You feel your dexterity returning."
+msgstr "Ловкость возвращается к тебе."
+
+msgctxt "messages/gods"
+msgid "You feel more pious."
+msgstr "Твоя набожность растёт."
+
+msgctxt "messages/gods"
+msgid "You feel less pious."
+msgstr "Твоя набожность падает."

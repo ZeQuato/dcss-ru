@@ -624,3 +624,111 @@ You feel stable again.
 
 {0:nom} {0:verb:исчезает|исчезают} в клубах дыма!
 %%%%
+{0} comes into view.
+
+В поле зрения появляется {0:nom}.
+%%%%
+{0} is burned terribly!
+
+{0:nom} получает страшные ожоги!
+%%%%
+{0} is chilled terribly!
+
+{0:nom} пробирает жуткий холод!
+%%%%
+{0} seems to slow down.
+
+{0:nom} заметно замедляется.
+%%%%
+{0} seems to speed up.
+
+{0:nom} заметно ускоряется.
+%%%%
+{0} is healed somewhat.
+
+{0:nom} немного исцеляется.
+%%%%
+{0} is completely healed.
+
+{0:nom} полностью исцеляется.
+%%%%
+{0} falls asleep!
+
+{0:nom} засыпает!
+%%%%
+{0} is charmed.
+
+{0:nom} под действием чар.
+%%%%
+{0} is flash-frozen.
+
+{0:nom} мгновенно замерзает!
+%%%%
+{0} is empowered.
+
+{0:nom} усиливается.
+%%%%
+{0} begins to glow.
+
+{0:nom} начинает светиться.
+%%%%
+{0} glows dangerously bright.
+
+{0:nom} светится опасно ярко!
+%%%%
+{0} is confused!
+
+{0:nom} в замешательстве!
+%%%%
+{0} is poisoned!
+
+{0:nom} отравлен!
+%%%%
+{0} is more poisoned!
+
+{0:nom} получает новую дозу яда!
+%%%%
+{0} is paralysed!
+
+{0:nom} парализован!
+%%%%
+{0} is petrified!
+
+{0:nom} обращается в камень!
+%%%%
+{0} is blinded!
+
+{0:nom} ослеплён!
+%%%%
+{0} turns to flee!
+
+{0:nom} обращается в бегство!
+%%%%
+{0} goes berserk!
+
+{0:nom} впадает в ярость берсерка!
+%%%%
+{0} blinks!
+
+{0:nom} совершает скачок!
+%%%%
+{0} hisses!
+
+{0:nom} шипит!
+%%%%
+{0} howls!
+
+{0:nom} воет!
+%%%%
+{0} laughs!
+
+{0:nom} смеётся!
+%%%%
+{0} cackles!
+
+{0:nom} хихикает!
+%%%%
+{0} bellows!
+
+{0:nom} громогласно ревёт!
+%%%%

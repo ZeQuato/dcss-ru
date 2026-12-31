@@ -100,3 +100,11 @@ Your finesse fades.
 
 Твоя искусность угасает.
 %%%%
+You feel more pious.
+
+Твоя набожность растёт.
+%%%%
+You feel less pious.
+
+Твоя набожность падает.
+%%%%

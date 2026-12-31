@@ -228,3 +228,107 @@ You feel slightly drained.
 
 Ты чувствуешь лёгкое истощение.
 %%%%
+You are encased in ice.
+
+Тебя сковывает лёд.
+%%%%
+An unnatural silence engulfs you.
+
+Тебя окутывает неестественная тишина.
+%%%%
+You feel your silence will last longer.
+
+Твоя тишина продлится дольше.
+%%%%
+You feel as though you will be slow longer.
+
+Замедление продлится дольше.
+%%%%
+You feel as though your hastened speed will last longer.
+
+Ускорение продлится дольше.
+%%%%
+You feel less invigorated.
+
+Прилив сил ослабевает.
+%%%%
+You feel ill.
+
+Тебе нездоровится.
+%%%%
+You feel momentarily confused.
+
+На миг тебя охватывает замешательство.
+%%%%
+You feel strangely conspicuous.
+
+Ты чувствуешь, что тебя слишком легко заметить.
+%%%%
+You feel overwhelmed by frustration!
+
+Тебя захлёстывает бессильная ярость!
+%%%%
+You feel your attacks grow feeble.
+
+Твои удары слабеют.
+%%%%
+You feel as though you will be weak longer.
+
+Слабость продлится дольше.
+%%%%
+You feel your spells grow feeble.
+
+Твои заклинания слабеют.
+%%%%
+You feel as though your spells will be weakened for longer.
+
+Ослабление заклинаний продлится дольше.
+%%%%
+You feel your power leaking away.
+
+Твоя магическая сила утекает.
+%%%%
+You feel your fragility will last longer.
+
+Твоя хрупкость продлится дольше.
+%%%%
+You feel power welling in your lungs.
+
+Ты чувствуешь, как в груди копится сила дыхания.
+%%%%
+You feel the doom around you dissipate.
+
+Обречённость вокруг тебя рассеивается.
+%%%%
+You feel a momentary urge to oink.
+
+На миг тебе хочется хрюкнуть.
+%%%%
+You feel your muscles stiffening.
+
+Твои мышцы каменеют.
+%%%%
+Your vision clears.
+
+Зрение проясняется.
+%%%%
+You feel yourself return to normal speed.
+
+Твоя скорость возвращается в норму.
+%%%%
+You feel less vulnerable to poison.
+
+Уязвимость к яду проходит.
+%%%%
+You feel your strength returning.
+
+Сила возвращается к тебе.
+%%%%
+You feel your intelligence returning.
+
+Интеллект возвращается к тебе.
+%%%%
+You feel your dexterity returning.
+
+Ловкость возвращается к тебе.
+%%%%
