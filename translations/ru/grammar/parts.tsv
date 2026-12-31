@@ -61,7 +61,7 @@ suffix	penetration	пробивания	бренд
 suffix	foul flame	скверного пламени	бренд
 suffix	identify	идентификации	свиток
 suffix	teleportation	телепортации	свиток
-suffix	blinking	мерцания	свиток
+suffix	blinking	скачка	свиток
 suffix	enchant armour	зачарования брони	свиток
 suffix	enchant weapon	зачарования оружия	свиток
 suffix	brand weapon	клеймения оружия	свиток
@@ -144,4 +144,141 @@ suffix	shadows	теней	броня
 note	(worn)	(надето)	
 note	(weapon)	(в руке)	
 note	(in hand)	(в руке)	
-note	(quivered)	(наготове)	
+note	(quivered)	(наготове)
+adj	sedimented	осадочный:a	зелье
+adj	metallic	металлический:a	зелье
+adj	gluggy	тягучий:a	зелье
+adj	oily	маслянистый:a	зелье
+adj	slimy	слизистый:a	зелье
+adj	emulsified	эмульгированный:a	зелье
+adj	silvery	серебристый:a	зелье
+adj	inky	чернильный:a	зелье
+adj	grey	серый:a	зелье
+adj	coppery	медный:a	зелье
+adj	dark	тёмный:a	зелье
+adj	puce	буро-лиловый:a	зелье
+adj	amethyst	аметистовый:a	зелье
+adj	sapphire	сапфировый:a	зелье
+adj	encrusted	инкрустированный:a	бижутерия
+adj	tubular	трубчатый:a	бижутерия
+adj	blackened	почерневший:a	бижутерия
+adj	scratched	поцарапанный:a	бижутерия
+adj	small	маленький:a	бижутерия
+adj	large	большой:a	бижутерия
+adj	twisted	витой:a	бижутерия
+adj	notched	зазубренный:a	бижутерия
+adj	knobbly	узловатый:a	бижутерия
+adj	dented	помятый:a	бижутерия
+adj	square	квадратный:a	бижутерия
+adj	thick	толстый:a	бижутерия
+adj	thin	тонкий:a	бижутерия
+adj	tiny	крошечный:a	бижутерия
+adj	triangular	треугольный:a	бижутерия
+adj	wooden	деревянный:a	бижутерия
+adj	iron	железный:a	бижутерия
+adj	steel	стальной:a	бижутерия
+adj	tourmaline	турмалиновый:a	бижутерия
+adj	brass	латунный:a	бижутерия
+adj	copper	медный:a	бижутерия
+adj	granite	гранитный:a	бижутерия
+adj	ivory	костяной:a	бижутерия
+adj	marble	мраморный:a	бижутерия
+adj	jade	нефритовый:a	бижутерия
+adj	glass	стеклянный:a	бижутерия
+adj	agate	агатовый:a	бижутерия
+adj	bone	костяной:a	бижутерия
+adj	diamond	алмазный:a	бижутерия
+adj	peridot	хризолитовый:a	бижутерия
+adj	garnet	гранатовый:a	бижутерия
+adj	opal	опаловый:a	бижутерия
+adj	pearl	жемчужный:a	бижутерия
+adj	coral	коралловый:a	бижутерия
+adj	cabochon	гладкий:a	бижутерия
+adj	gilded	позолоченный:a	бижутерия
+adj	onyx	ониксовый:a	бижутерия
+adj	bronze	бронзовый:a	бижутерия
+adj	moonstone	лунный:a	бижутерия
+adj	zirconium	циркониевый:a	бижутерия
+adj	citrine	цитриновый:a	бижутерия
+adj	platinum	платиновый:a	бижутерия
+adj	fluorescent	флуоресцентный:a	бижутерия
+adj	cameo	резной:a	бижутерия
+adj	jasper	яшмовый:a	бижутерия
+adj	malachite	малахитовый:a	бижутерия
+adj	soapstone	тальковый:a	бижутерия
+adj	lapis lazuli	лазуритовый:a	бижутерия
+adj	filigree	филигранный:a	бижутерия
+adj	beryl	берилловый:a	бижутерия
+adj	obsidian	обсидиановый:a	руна
+adj	icy	ледяной:a	руна
+adj	serpentine	змеиный:a	руна
+adj	decaying	тленный:a	руна
+adj	barnacled	ракушечный:a	руна
+adj	gossamer	паутинный:a	руна
+adj	mossy	мшистый:a	руна
+adj	demonic	демонический:a	руна
+adj	abyssal	безднный:a	руна
+adj	magical	магический:a	руна
+adj	fiery	огненный:a	руна
+adj	azure	лазурный:a	самоцвет
+adj	earthy	земляной:a	самоцвет
+adj	midnight	полуночный:a	самоцвет
+adj	milky-white	молочно-белый:a	самоцвет
+adj	prismatic	призматический:a	самоцвет
+adj	sanguine	кровавый:a	самоцвет
+adj	shining	сияющий:a	самоцвет
+adj	shimmering	мерцающий:a	самоцвет
+adj	starry	звёздный:a	самоцвет
+adj	protean	изменчивый:a	талисман
+adj	lupine	волчий:a	талисман
+adj	rimehorn	инейный:a	талисман
+adj	serpent	змеиный:a	талисман
+adj	spider	паучий:a	талисман
+adj	spore	споровый:a	талисман
+adj	storm	грозовой:a	талисман
+adj	wellspring	родниковый:a	талисман
+adj	vision	зрительный:a	талисман
+adj	inkwell	чернильный:a	талисман
+adj	fortress	крепостной:a	талисман
+adj	gecko	гекконий:p	талисман
+adj	hive	ульевой:a	талисман
+adj	mist	туманный:a	талисман
+adj	medusa	медузий:p	талисман
+adj	maw	пастистый:a	талисман
+adj	quill	иглистый:a	талисман
+adj	riddle	загадочный:a	талисман
+adj	scarab	скарабейный:a	талисман
+adj	blade	клинковый:a	талисман
+adj	dragon-coil	драконий:p	талисман
+adj	eel	угрёвый:a	талисман
+suffix	air	воздуха	посох
+suffix	cold	холода	посох
+suffix	earth	земли	посох
+suffix	alchemy	алхимии	посох
+suffix	necromancy	некромантии	посох
+suffix	nothing	пустоты	амулет
+suffix	mist	тумана	зелье
+suffix	expedience	стремительности	зелье
+suffix	berserk sage	яростного мудреца	зелье
+suffix	frog	лягушки	свиток
+suffix	plinking	камешков	свиток
+suffix	death	смерти	талисман
+suffix	beasts	зверей	книга/шкатулка
+suffix	floods	потопов	сосуд
+suffix	spiders	пауков	мешок
+suffix	tremorstones	дрожащих камней	жестянка
+suffix	clear blue water	чистой голубой воды	фонтан
+suffix	sparkling water	искрящейся воды	фонтан
+suffix	blood	крови	фонтан
+suffix	eyes	глаз	фонтан
+note	(on left hand)	(на левой руке)	
+note	(on right hand)	(на правой руке)	
+note	(around neck)	(на шее)	
+note	(in off-hand)	(во второй руке)	
+note	(melded)	(слито)	
+note	(in quiver)	(в колчане)	
+note	(unidentified)	(не опознано)	
+note	(useless)	(бесполезно)	
+note	(current)	(текущее)	
+note	(active)	(активно)	
+note	(inert)	(неактивно)	

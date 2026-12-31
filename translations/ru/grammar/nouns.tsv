@@ -781,3 +781,20 @@ iron shot		m	inan	железный:a снаряд:m	предмет	снаряд 
 crystal spear		n	inan	кристальный:a копьё:n	предмет	снаряд заклинания
 stone arrow		f	inan	каменный:a стрела:f	предмет	снаряд заклинания
 poison arrow		f	inan	ядовитый:a стрела:f	предмет	снаряд заклинания
+bauble		m	inan	шарик:m	предмет	
+phial of floods		m	inan	сосуд:m потопов	предмет	
+sack of spiders		m	inan	мешок/мешк:m пауков	предмет	
+figurine of a ziggurat		f	inan	фигурка/фигурок:f зиккурата	предмет	
+rune of Zot	runes of Zot	f	inan	руна:f Зота	предмет	
+tree		n	inan	дерево:n	местность	
+fountain		m	inan	фонтан:m	местность	
+rock wall		f	inan	каменный:a стена:f	местность	
+stone wall		f	inan	прочный:a каменный:a стена:f	местность	
+metal wall		f	inan	металлический:a стена:f	местность	
+crystal wall		f	inan	хрустальный:a стена:f	местность	
+floor		m	inan	пол:m	местность	
+open door		f	inan	открытый:a дверь:f3	местность	
+closed door		f	inan	закрытый:a дверь:f3	местность	
+broken door		f	inan	сломанный:a дверь:f3	местность	
+runed door		f	inan	рунический:a дверь:f3	местность	
+sealed door		f	inan	запечатанный:a дверь:f3	местность	

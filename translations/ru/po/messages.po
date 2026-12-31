@@ -1824,3 +1824,85 @@ msgstr "весьма опасно"
 msgctxt "messages/magic"
 msgid "astonishingly dangerous"
 msgstr "чудовищно опасно"
+
+msgctxt "messages/magic"
+msgid "Aiming: {0} ({1} risk of failure)"
+msgstr "Прицел: {0:tr} (риск срыва {1:raw})"
+
+msgctxt "messages/magic"
+msgid "Aiming: {0}"
+msgstr "Прицел: {0:tr}"
+
+msgctxt "messages/status"
+msgid "You feel heavily drained."
+msgstr "Ты чувствуешь сильное истощение."
+
+msgctxt "messages/status"
+msgid "You feel slightly drained."
+msgstr "Ты чувствуешь лёгкое истощение."
+
+msgctxt "messages/items"
+msgid "As you read {0}, it crumbles to dust."
+msgstr "Когда ты читаешь {0:acc}, он рассыпается в прах."
+
+msgctxt "messages/items"
+msgid "It is {0}."
+msgstr "Это {0:nom}."
+
+msgctxt "messages/items"
+msgid "Found {0} and {1}."
+msgstr "Найдено: {0:nom} и {1:nom}."
+
+msgctxt "messages/items"
+msgid "Found {0}, {1} and {2}."
+msgstr "Найдено: {0:nom}, {1:nom} и {2:nom}."
+
+msgctxt "messages/system"
+msgid "Will you prevail where others failed? Will you find the Orb of Zot?"
+msgstr "Сумеешь ли ты победить там, где пали другие? Найдёшь ли Сферу Зота?"
+
+msgctxt "messages/system"
+msgid "It is said that the Orb of Zot exists deep within this dungeon."
+msgstr "Говорят, Сфера Зота скрыта глубоко в этом подземелье."
+
+msgctxt "messages/system"
+msgid "Everyone else who sought the Orb of Zot has failed. Will you be different?"
+msgstr "Все, кто искал Сферу Зота до тебя, потерпели неудачу. Станешь ли ты исключением?"
+
+msgctxt "messages/system"
+msgid "They say the Orb of Zot lies within this dungeon, but they say a lot of things."
+msgstr "Говорят, Сфера Зота лежит в этом подземелье, но мало ли что говорят."
+
+msgctxt "messages/system"
+msgid "Below lies the Orb of Zot, rumoured to be powerful enough to resurrect a god..."
+msgstr "В глубинах лежит Сфера Зота, способная, по слухам, воскресить даже бога..."
+
+msgctxt "messages/system"
+msgid "The Orb of Zot is coveted for many reasons. Will you seize it for your own?"
+msgstr "Многие жаждут заполучить Сферу Зота. Сумеешь ли ты завладеть ею?"
+
+msgctxt "messages/system"
+msgid "A smirking vizier told you that the Orb of Zot is just within this dungeon."
+msgstr "Ухмыляющийся визирь шепнул тебе, что Сфера Зота спрятана прямо в этом подземелье."
+
+msgctxt "messages/system"
+msgid "If you return without finding the Orb of Zot, so far below, it's all over!"
+msgstr "Если вернёшься без Сферы Зота из этих глубин, всё кончено!"
+
+msgctxt "messages/magic"
+msgid "Aiming: {0} ({1}; {2} risk of failure)"
+msgstr "Прицел: {0:tr} ({1:tr}; риск срыва {2:raw})"
+
+
+msgctxt "messages/magic"
+msgid "Casting: {0} ({1}; {2} risk of failure)"
+msgstr "Чтение: {0:tr} ({1:tr}; риск срыва {2:raw})"
+
+
+msgctxt "messages/magic"
+msgid "Casting: {0} ({1} risk of failure)"
+msgstr "Чтение: {0:tr} (риск срыва {1:raw})"
+
+msgctxt "messages/magic"
+msgid "Casting: {0}"
+msgstr "Чтение: {0:tr}"
