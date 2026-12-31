@@ -1,0 +1,14 @@
+%%%%
+dream sheep flee
+
+w:30
+@The_monster@ испуганно блеет.
+
+VISUAL:@The_monster@ в панике!
+
+VISUAL:@The_monster@ в панике обращается в бегство.
+
+VISUAL:Испуганный @monster@ отпрыгивает прочь.
+
+VISUAL:@The_monster@ бросается наутёк.
+%%%%

@@ -1,0 +1,529 @@
+%%%%
+__BUGGY
+
+SOUND:Слышно что-то странное!
+%%%%
+__BUGGY says
+
+странно говорит
+%%%%
+__BUGGY speaking
+
+странно говоря
+%%%%
+__SILENT says
+
+говорит
+%%%%
+__SILENT speaking
+
+торжественно произнося
+%%%%
+__SHOUT
+
+SOUND:Слышен крик!
+%%%%
+__SHOUT seen
+
+SOUND:@The_monster@ кричит!
+%%%%
+__SHOUT says
+
+кричит
+%%%%
+__SHOUT speaking
+
+крича
+%%%%
+__BARK unseen
+
+SOUND:Слышен лай!
+%%%%
+__BARK seen
+
+SOUND:@The_monster@ лает!
+%%%%
+__BARK says
+
+лает
+%%%%
+__BARK speaking
+
+лая
+%%%%
+__HOWL unseen
+
+SOUND:Слышен вой!
+%%%%
+__HOWL seen
+
+SOUND:@The_monster@ воет!
+%%%%
+__HOWL says
+
+воет
+%%%%
+__HOWL speaking
+
+воя
+%%%%
+__TWO_SHOUTS unseen
+
+SOUND:Слышны два крика!
+%%%%
+__TWO_SHOUTS seen
+
+SOUND:@The_monster@ кричит в два голоса!
+%%%%
+__TWO_SHOUTS says
+
+кричит
+%%%%
+__TWO_SHOUTS speaking
+
+крича в два голоса
+%%%%
+__ROAR unseen
+
+SOUND:Слышен рёв!
+%%%%
+__ROAR seen
+
+SOUND:@The_monster@ ревёт!
+%%%%
+__ROAR says
+
+ревёт
+%%%%
+__ROAR speaking
+
+ревя
+%%%%
+__SCREAM unseen
+
+SOUND:Слышен жуткий визг!
+%%%%
+__SCREAM seen
+
+SOUND:@The_monster@ издаёт жуткий визг!
+%%%%
+__SCREAM says
+
+визжит
+%%%%
+__SCREAM speaking
+
+визжа
+%%%%
+__BELLOW unseen
+
+SOUND:Слышен громогласный рёв!
+%%%%
+__BELLOW seen
+
+SOUND:@The_monster@ громогласно ревёт!
+%%%%
+__BELLOW says
+
+ревёт
+%%%%
+__BELLOW speaking
+
+ревя
+%%%%
+__BLEAT unseen
+
+SOUND:Слышно блеяние!
+%%%%
+__BLEAT seen
+
+SOUND:@The_monster@ блеет!
+%%%%
+__BLEAT says
+
+блеет
+%%%%
+__BLEAT speaking
+
+блея
+%%%%
+__TRUMPET unseen
+
+SOUND:Слышен трубный клич!
+%%%%
+__TRUMPET seen
+
+SOUND:@The_monster@ трубит!
+%%%%
+__TRUMPET says
+
+трубит
+%%%%
+__TRUMPET speaking
+
+трубя
+%%%%
+__SCREECH unseen
+
+SOUND:Слышен пронзительный крик!
+%%%%
+__SCREECH seen
+
+SOUND:@The_monster@ пронзительно кричит!
+%%%%
+__SCREECH says
+
+кричит
+%%%%
+__SCREECH speaking
+
+крича
+%%%%
+__BUZZ unseen
+
+SOUND:Слышно злобное жужжание.
+%%%%
+__BUZZ seen
+
+SOUND:@The_monster@ злобно жужжит.
+%%%%
+__BUZZ says
+
+жужжит
+%%%%
+__BUZZ speaking
+
+жужжа
+%%%%
+__MOAN unseen
+
+SOUND:Слышен леденящий стон.
+%%%%
+__MOAN seen
+
+SOUND:@The_monster@ издаёт леденящий стон.
+%%%%
+__MOAN says
+
+стонет
+%%%%
+__MOAN speaking
+
+леденяще стеная
+%%%%
+__GURGLE unseen
+
+SOUND:Слышно жуткое бульканье!
+%%%%
+__GURGLE seen
+
+SOUND:@The_monster@ жутко булькает!
+%%%%
+__GURGLE says
+
+булькает
+%%%%
+__GURGLE speaking
+
+булькая
+%%%%
+__CROAK unseen
+
+SOUND:Слышно громкое кваканье!
+
+SOUND:Слышно кваканье.
+%%%%
+__CROAK seen
+
+SOUND:@The_monster@ громко квакает!
+
+SOUND:@The_monster@ квакает.
+%%%%
+__CROAK says
+
+квакает
+%%%%
+__CROAK speaking
+
+квакая
+%%%%
+__GROWL unseen
+
+SOUND:Слышно злобное рычание.
+%%%%
+__GROWL seen
+
+SOUND:@The_monster@ злобно рычит.
+%%%%
+__GROWL says
+
+рычит
+%%%%
+__GROWL speaking
+
+рыча
+%%%%
+__HISS unseen
+
+SOUND:Слышно злобное шипение.
+%%%%
+__HISS seen
+
+SOUND:@The_monster@ злобно шипит.
+%%%%
+__HISS says
+
+шипит
+%%%%
+__HISS speaking
+
+шипя
+%%%%
+__SKITTER unseen
+
+SOUND:Слышен дробный топот лапок.
+%%%%
+__SKITTER seen
+
+SOUND:@The_monster@ дробно перебирает лапками.
+%%%%
+__SKITTER says
+
+стрекочет
+%%%%
+__SKITTER speaking
+
+плетя паутину
+%%%%
+__FAINT_SKITTER unseen
+
+SOUND:Слышен тихий топот лапок.
+%%%%
+__FAINT_SKITTER seen
+
+SOUND:@The_monster@ тихо перебирает лапками.
+%%%%
+__FAINT_SKITTER says
+
+тихо стрекочет
+%%%%
+__FAINT_SKITTER speaking
+
+тихо плетя паутину
+%%%%
+__DEMON_TAUNT
+
+@The_monster@ @says@: «@demon_taunt@»
+%%%%
+__DEMON_TAUNT says
+
+усмехается
+%%%%
+__DEMON_TAUNT speaking
+
+усмехаясь
+%%%%
+__CHERUB unseen
+
+SOUND:Слышен крик.
+
+SOUND:Слышен клекот.
+
+SOUND:Слышен рёв.
+
+SOUND:Слышно мычание.
+%%%%
+__CHERUB seen
+
+SOUND:Орлиная голова (@The_monster@) пронзительно кричит!
+
+SOUND:Львиная голова (@The_monster@) ревёт!
+
+SOUND:Бычья голова (@The_monster@) мычит!
+
+SOUND:Человеческая голова (@The_monster@) кричит!
+%%%%
+__CHERUB says
+
+говорит
+%%%%
+__CHERUB speaking
+
+говоря
+%%%%
+__SQUEAL unseen
+
+SOUND:Слышен злобный визг.
+%%%%
+__SQUEAL seen
+
+SOUND:@The_monster@ злобно визжит.
+%%%%
+__SQUEAL says
+
+визжит
+%%%%
+__SQUEAL speaking
+
+визжа
+%%%%
+__LOUD_ROAR unseen
+
+SOUND:Слышен оглушительный рёв!
+%%%%
+__LOUD_ROAR seen
+
+SOUND:@The_monster@ оглушительно ревёт!
+%%%%
+__LOUD_ROAR says
+
+ревёт
+%%%%
+__LOUD ROAR speaking
+
+ревя
+%%%%
+__RUSTLE unseen
+
+SOUND:Слышен громкий шелест.
+%%%%
+__RUSTLE seen
+
+SOUND:Страницы (@The_monster@) громко шелестят.
+%%%%
+__RUSTLE says
+
+шелестит
+%%%%
+__RUSTLE speaking
+
+шелестя
+%%%%
+__SQUEAK unseen
+
+SOUND:Слышен громкий писк.
+%%%%
+__SQUEAK seen
+
+SOUND:@The_monster@ громко пищит.
+%%%%
+__SQUEAK says
+
+пищит
+%%%%
+__SQUEAK speaking
+
+пища
+%%%%
+__CAW unseen
+
+SOUND:Слышно громкое карканье.
+%%%%
+__CAW seen
+
+SOUND:@The_monster@ каркает.
+%%%%
+__CAW says
+
+каркает
+%%%%
+__CAW speaking
+
+каркая
+%%%%
+__LAUGH unseen
+
+SOUND:Слышен безумный хохот.
+%%%%
+__LAUGH seen
+
+SOUND:@The_monster@ безумно хохочет.
+%%%%
+__LAUGH says
+
+хохочет
+%%%%
+__LAUGH speaking
+
+безумно хохоча
+%%%%
+player ghost
+
+VISUAL:@The_monster@ обращает к тебе свой злобный взгляд.
+%%%%
+Fighter player ghost
+
+@player ghost@
+%%%%
+Hedge Wizard player ghost
+
+@player ghost@
+%%%%
+Gladiator player ghost
+
+@player ghost@
+%%%%
+Necromancer player ghost
+
+@player ghost@
+%%%%
+Brigand player ghost
+
+@player ghost@
+%%%%
+Berserker player ghost
+
+@player ghost@
+%%%%
+Hunter player ghost
+
+@player ghost@
+%%%%
+Conjurer player ghost
+
+@player ghost@
+%%%%
+Enchanter player ghost
+
+@player ghost@
+%%%%
+Fire Elementalist player ghost
+
+@player ghost@
+%%%%
+Ice Elementalist player ghost
+
+@player ghost@
+%%%%
+Summoner player ghost
+
+@player ghost@
+%%%%
+Air Elementalist player ghost
+
+@player ghost@
+%%%%
+Earth Elementalist player ghost
+
+@player ghost@
+%%%%
+Alchemist player ghost
+
+@player ghost@
+%%%%
+Chaos Knight player ghost
+
+@player ghost@
+%%%%
+Shapeshifter player ghost
+
+@player ghost@
+%%%%
+Monk player ghost
+
+@player ghost@
+%%%%
+Warper player ghost
+
+@player ghost@
+%%%%
