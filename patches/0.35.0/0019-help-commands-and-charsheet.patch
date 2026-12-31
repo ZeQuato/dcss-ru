@@ -24,7 +24,7 @@ diff --git a/crawl-ref/source/command.cc b/crawl-ref/source/command.cc
 diff --git a/crawl-ref/source/output.cc b/crawl-ref/source/output.cc
 --- a/crawl-ref/source/output.cc
 +++ b/crawl-ref/source/output.cc
-@@ -2875,7 +2875,7 @@ static string _extra_passive_effects()
+@@ -2880,7 +2880,7 @@
  {
      const vector<string> passives = player_passive_effects();
      if (passives.empty())
@@ -33,7 +33,7 @@ diff --git a/crawl-ref/source/output.cc b/crawl-ref/source/output.cc
      else
          return comma_separated_line(passives.begin(), passives.end(),
                                      ", ", ", ");
-@@ -2916,7 +2916,7 @@ static string _status_mut_rune_list(int sw)
+@@ -2917,7 +2917,7 @@
      }
  
      if (status.empty())
