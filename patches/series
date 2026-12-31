@@ -6,3 +6,4 @@
 0005-status-hook.patch
 0006-default-language.patch
 0007-skill-menu-hook.patch
+0008-wrapcprint-utf8.patch

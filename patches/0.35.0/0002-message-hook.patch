@@ -1,7 +1,7 @@
 dcss-ru: перевод сообщений при показе, буфер и сохранение остаются английскими
 
 diff --git a/crawl-ref/source/message.cc b/crawl-ref/source/message.cc
-index fbd2ff1..f4d0c26 100644
+index fbd2ff1..4d5d83e 100644
 --- a/crawl-ref/source/message.cc
 +++ b/crawl-ref/source/message.cc
 @@ -24,6 +24,7 @@
@@ -12,7 +12,16 @@ index fbd2ff1..f4d0c26 100644
  #include "scroller.h"
  #include "sound.h"
  #include "state.h"
-@@ -227,6 +228,14 @@ struct message_line
+@@ -181,7 +182,7 @@ struct message_line
+         {
+             // "; " or " "?
+             const int seplen = last_msg().needs_semicolon() ? 2 : 1;
+-            const int total_len = pure_len() + seplen + other.pure_len();
++            const int total_len = display_len() + seplen + other.display_len();
+             if (total_len > (int)msgwin_line_length())
+                 return false;
+ 
+@@ -227,6 +228,19 @@ struct message_line
          return text;
      }
  
@@ -24,10 +33,15 @@ index fbd2ff1..f4d0c26 100644
 +                                             || channel == MSGCH_DIAGNOSTICS);
 +    }
 +
++    int display_len() const
++    {
++        return formatted_string::parse_string(display_text()).width();
++    }
++
      string pure_text_with_repeats() const
      {
          return formatted_string::parse_string(full_text()).tostring();
-@@ -725,10 +734,10 @@ public:
+@@ -725,10 +739,10 @@ public:
                      more_str += "or click ";
                  more_str += "to continue. You can later reread messages with "
                              "Ctrl-P.";
@@ -40,7 +54,7 @@ index fbd2ff1..f4d0c26 100644
  
              readkey_more(user);
          }
-@@ -822,7 +831,7 @@ public:
+@@ -822,7 +836,7 @@ public:
          unwind_bool dontsend(send_ignore_one, true);
  #endif
          if (crawl_state.io_inited && crawl_state.game_started)
@@ -49,7 +63,7 @@ index fbd2ff1..f4d0c26 100644
      }
  
      void roll_back()
-@@ -882,7 +891,7 @@ public:
+@@ -882,7 +896,7 @@ public:
          unwind_bool dontsend(send_ignore_one, true);
  #endif
          for (int i = 0; i < msgs_to_print; i++)
@@ -58,7 +72,7 @@ index fbd2ff1..f4d0c26 100644
      }
  
      void clear()
-@@ -2265,7 +2274,7 @@ static void _replay_messages_core(formatted_scroller &hist)
+@@ -2265,7 +2279,7 @@ static void _replay_messages_core(formatted_scroller &hist)
      for (int i = 0; i < msgs.size(); ++i)
          if (channel_message_history(msgs[i].channel))
          {

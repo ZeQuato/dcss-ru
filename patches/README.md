@@ -19,3 +19,4 @@
 UNVERIFIED: часть 0001 для MSVC применяется, но сборка в Visual Studio не запускалась. Проверить: проект открывается, шесть файлов `ru_*.cc` компилируются.
 
 Как изменить патч: подготовить дерево `scripts/prepare.sh dist/work`, положить рядом чистую копию файла, получить diff с путями `a/crawl-ref/...` и `b/crawl-ref/...`, заменить файл патча, снова выполнить `scripts/prepare.sh`.
+- `0008-wrapcprint-utf8.patch` - фикс `wrapcprint_skipping` в `cio.cc`: сравнение экранной ширины `strwidth(line)` вместо байтовой длины UTF-8.

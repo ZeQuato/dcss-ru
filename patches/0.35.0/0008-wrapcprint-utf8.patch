@@ -1,0 +1,15 @@
+dcss-ru: wrapcprint_skipping должен сравнивать экранную ширину strwidth(line), а не байты UTF-8
+
+diff --git a/crawl-ref/source/cio.cc b/crawl-ref/source/cio.cc
+index fcd5c1c..04d662c 100644
+--- a/crawl-ref/source/cio.cc
++++ b/crawl-ref/source/cio.cc
+@@ -290,7 +290,7 @@ static void wrapcprint_skipping(int skiplines, int wrapcol, const string &buf)
+                     cprintf("%s", line.c_str());
+ 
+                 linebreak = skiplines == 0
+-                            && line.length() >= static_cast<unsigned int>(avail);
++                            && strwidth(line) >= avail;
+             }
+         }
+         else
