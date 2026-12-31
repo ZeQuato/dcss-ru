@@ -1,61 +1,4 @@
-[... earlier output omitted: 185 lines, 5966 characters dropped from the start ...]
-    {
-        matched = true;
-        return render(d, t, caps, out, depth);
-    });
-}
-
-// Одно предложение без крайних тегов и пробелов.
-bool Translator::Impl::sentence(Domain d, const std::string& text,
-                                std::string& out, bool& matched,
-                                int depth) const
-{
-    bool ok = lookup(d, text, out, matched, depth);
-
-    size_t body = text.size();
-    while (body > 0 && text[body - 1] == '!')
-        --body;
-    const std::string bangs = text.substr(body);
-    const std::string stem = text.substr(0, body);
-
-    // Сила удара кодируется числом '!': ключ хранится с точкой или одним '!'.
-    if (!ok && !bangs.empty()
-        && lookup(d, stem + ".", out, matched, depth) && ends_with(out, "."))
-    {
-        out = out.substr(0, out.size() - 1) + bangs;
-        ok = true;
-    }
-    if (!ok && bangs.size() > 1
-        && lookup(d, stem + "!", out, matched, depth) && ends_with(out, "!"))
-    {
-        out = out.substr(0, out.size() - 1) + bangs;
-        ok = true;
-    }
-    // Нет конечного знака: пробуем ключ с точкой.
-    if (!ok && bangs.empty() && !text.empty()
-        && std::string(".?:;,").find(text[text.size() - 1])
-           == std::string::npos
-        && lookup(d, text + ".", out, matched, depth) && ends_with(out, "."))
-    {
-        out.erase(out.size() - 1);
-        ok = true;
-    }
-    // Вся строка это имя: списки предметов на полу, заголовки описаний.
-    if (!ok)
-    {
-        const bool dot = ends_with(text, ".") && !ends_with(text, "..");
-        NounPhrase np;
-        if (items.parse(dot ? text.substr(0, text.size() - 1) : text, np)
-            && np.noun.gender != Gender::Player)
-        {
-            out = np.form(Case::Nom);
-            ok = !out.empty();
-            if (dot)
-                out += ".";
-        }
-    }
-    if (ok && first_letter_upper(strip_tags(text)))
-    {
+[... earlier output omitted: 242 lines, 7845 characters dropped from the start ...]
         std::string lead, core, tail;
         peel_tags(out, lead, core, tail);
         out = lead + capitalise(core) + tail;
@@ -74,7 +17,8 @@ std::string Translator::Impl::fragment(Domain d, const std::string& text) const
         if ((starts_with(trimmed, "Welcome") || starts_with(trimmed, "You are ")
              || starts_with(trimmed, "Tab - ")
              || starts_with(trimmed, "What is your name today?")
-             || starts_with(trimmed, "[tab]</white> ")
+             || starts_with(trimmed, "[tab]<")
+             || starts_with(trimmed, "[ctrl-p]<")
              || trimmed.find(", a level ") != std::string::npos)
             && newgame_fragment(trimmed, translated))
         {
@@ -582,6 +526,22 @@ bool Translator::Impl::newgame_fragment(const std::string& text,
         return t.ru;
     };
 
+    if (text == "Welcome.<yellow> Please select your species."
+        || text == "Welcome. Please select your species.")
+    {
+        result = "Добро пожаловать."
+                 + std::string(text.find('<') == std::string::npos ? "" : "<yellow>")
+                 + " Выбери вид.";
+        return true;
+    }
+    if (text == "Welcome.<yellow> Please select your background."
+        || text == "Welcome. Please select your background.")
+    {
+        result = "Добро пожаловать."
+                 + std::string(text.find('<') == std::string::npos ? "" : "<yellow>")
+                 + " Выбери класс.";
+        return true;
+    }
     if (text == "Welcome.")
     {
         result = "Добро пожаловать.";
@@ -672,6 +632,46 @@ bool Translator::Impl::newgame_fragment(const std::string& text,
         // Введённое имя не переводим, даже если оно совпадает со словом словаря.
         result = "Как тебя зовут сегодня? " + text.substr(25);
         return true;
+    }
+
+    // Игра записывает закрывающие теги как фактический цвет, например
+    // "[tab]<lightgrey> ...": цвет зависит от консоли или графики.
+    const bool tab = starts_with(text, "[tab]<");
+    const bool ctrl = starts_with(text, "[ctrl-p]<");
+    if (((tab && !starts_with(text, "[tab]</white> ")) || ctrl))
+    {
+        const size_t open = text.find('<');
+        const size_t n = tag_length(text, open);
+        if (n && open + n < text.size() && text[open + n] == ' ')
+        {
+            std::string rest = text.substr(open + n + 1);
+            const std::string head = text.substr(0, open + n + 1);
+            if (ctrl)
+            {
+                const std::string base = "view rc file information and log";
+                if (starts_with(rest, base))
+                {
+                    std::string suffix = rest.substr(base.size());
+                    if (suffix.empty()
+                        || suffix == " (<red>Errors during initialization!</red>)")
+                    {
+                        if (!suffix.empty())
+                            suffix = " (<red>Ошибки при запуске!</red>)";
+                        result = head + "показать сведения о файле настроек и журнал"
+                                 + suffix;
+                        return true;
+                    }
+                }
+                return false;
+            }
+            const std::string original = "[tab]</white> " + rest;
+            if (newgame_fragment(original, result) && starts_with(result, "[tab]"))
+            {
+                result = head + result.substr(std::string("[tab]</white> ").size());
+                return true;
+            }
+            return false;
+        }
     }
 
     if (starts_with(text, "[tab]</white> "))
