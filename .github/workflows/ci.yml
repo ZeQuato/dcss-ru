@@ -47,11 +47,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: {name: "game-linux-${{ matrix.mode }}", path: dist/release/*.zip}
 
-  # UNVERIFIED: сборки Windows и macOS не запускались. Убрать continue-on-error,
-  # когда станут зелёными (docs/ROADMAP.md, R8 и R9).
   windows:
     runs-on: windows-latest
-    continue-on-error: true
     strategy:
       fail-fast: false
       matrix: {mode: [console, tiles]}
@@ -74,7 +71,6 @@ jobs:
 
   macos:
     runs-on: macos-latest
-    continue-on-error: true
     strategy:
       fail-fast: false
       matrix: {mode: [console, tiles]}
