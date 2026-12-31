@@ -1,0 +1,43 @@
+=== char_sheet ===
+GoldCS Щитоносец (Минотавр Боец)                      Ходов: 0, Время: 00:00:00
+Здоров: 19/19      AC:  6    Сил: 20    Ур:     1   След: 0%
+Мана:   0/0        EV:  8    Инт:  5    Бог:
+Золото: 0          SH:  4    Лов:  9    Закл:   ост. 0/0 ур.
+
+Огонь   . . .  (100%)   a - боевой топор +0
+Холод   . . .  (100%)   c - баклер +0
+Негат   . . .  (100%)   b - чешуйчатый доспех +0
+Яд      .      (100%)   (без шлема)
+Электр  .      (100%)   (без плаща)
+Корроз  .      (100%)   (без перчаток)
+ВидНев  .               (без сапог)
+Воля    .....           (без амулета)
+Скрыт                   (без кольца)
+РегХП   0.23/ход        (без кольца)
+РегМП   0.07/ход
+
+%: нет пассивных эффектов
+@: нет активных эффектов
+A: horns 2, retaliatory headbutt
+
+=== mutations ===
+Врождённые свойства, особенности и мутации
+ a - You have a pair of horns on your head.
+ b - You reflexively headbutt those who attack you in melee.
+
+=== overview ===
+Обзор подземелья и заметки по этажам
+
+Ветки: (G - перейти, ?/b - справка по веткам)
+Подземелье (1/15)
+
+Алтари: (_ - перейти, ?/g - справка о богах)
+Ashenzari          Cheibriados            Dithmenos           Elyvilon
+Fedhas             Gozag ($18)            Hepliaklqana        Kikubaaqudgha
+Makhleb            Nemelex Xobeh          Okawaru             Qazlal
+Ru                 Sif Muna               Trog                Uskayaw
+Vehumet            Wu Jian                Xom                 Yredelemnul
+Zin                The Shining One
+
+=== exit ===
+clean_exit=True

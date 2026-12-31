@@ -346,11 +346,11 @@ rC
 %%%%
 rElec
 
-rElec
+Электр
 %%%%
 rPois
 
-rPois
+Яд
 %%%%
 rN
 
@@ -358,7 +358,7 @@ rN
 %%%%
 rCorr
 
-rCorr
+Корроз
 %%%%
 Chance
 

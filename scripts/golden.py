@@ -191,6 +191,20 @@ SCENARIOS.append({
     "expect_no_cyrillic": False,
 })
 
+SCENARIOS.append({
+    "name": "charsheet_ru",
+    "args": ["-seed", "1", "-name", "GoldCS", "-species", "Mi", "-background", "Fi",
+             "-extra-opt-last", "language=ru"],
+    "steps": [
+        ("c", None),
+        ("%", "char_sheet"),
+        (["\x1b", "A"], "mutations"),
+        (["\x1b", "\x0f"], "overview"),
+        (["\x1b", "S", "y"], None),
+    ],
+    "expect_no_cyrillic": False,
+})
+
 
 class Screen:
     """Минимальный эмулятор терминала 80x24 для детерминированных снимков."""

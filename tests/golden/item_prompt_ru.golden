@@ -51,30 +51,30 @@
 Letters toggle    [.|Space] toggle selected                               [top]
 
 === help_commands ===
-Movement:                                Game Saving and Quitting:
-To move in a direction or to attack,     S      : Сохранить игру и выйти
-use the numpad (try Numlock off and      Ctrl-S : Сохранить и выйти без вопроса
-on) or vi keys:                          Ctrl-Q : Бросить текущего персонажа
-                 7 8 9      y k u                 and quit the game
+Движение:                                Сохранение и выход:
+Чтобы идти или атаковать, используй      S      : Сохранить игру и выйти
+цифровой блок (с NumLock или без)        Ctrl-S : Сохранить и выйти без вопроса
+или клавиши vi:                          Ctrl-Q : Бросить текущего персонажа
+                 7 8 9      y k u                 и выйти из игры
                   \|/        \|/
-                 4-5-6      h-.-l        Player Character Information:
+                 4-5-6      h-.-l        Информация о персонаже:
                   /|\        /|\         @ : показать статусы персонажа
                  1 2 3      b j n        m : открыть экран навыков
                                          % : обзор персонажа
-Rest:                                    ^ : открыть экран религии
+Отдых:                                   ^ : открыть экран религии
 . : ждать ход (также s, Del)             A : показать способности и мутации
 5 : отдых и долгое ожидание              \ : показать известные предметы
-    Health or Magic become full or       M : открыть библиотеку заклинаний
-    something is detected. If Health     } : показать собранные руны
-    and Magic are already full, stops    [ : показать надетую броню
-    when 100 turns over (numpad-5)       " : показать надетую бижутерию
+    Пока здоровье и мана не восполнятся  M : открыть библиотеку заклинаний
+    или не появится враг. Если они уже   } : показать собранные руны
+    полны, ждёт 100 ходов                [ : показать надетую броню
+    (также numpad-5)                     " : показать надетую бижутерию
                                          $ : показать запас золота
-Extended Movement:                       E : показать данные об опыте
-o      : auto-explore
-G      : interlevel travel               Dungeon Interaction and Information:
-Ctrl-F : Find items                      O/C    : Open/Close door
-Ctrl-W : set Waypoint                    </>    : use staircase
-/ Dir., Shift-Dir.: long walk            ;      : осмотреть свою клетку и
+Расширенное движение:                    E : показать данные об опыте
+o      : автоисследование
+G      : переход между этажами           Взаимодействие с подземельем:
+Ctrl-F : Поиск предметов                 O/C    : открыть/закрыть дверь
+Ctrl-W : поставить путевую точку         </>    : use staircase
+/ Напр., Shift-Напр.: долгий шаг         ;      : осмотреть свою клетку и
 
 === exit ===
 clean_exit=True

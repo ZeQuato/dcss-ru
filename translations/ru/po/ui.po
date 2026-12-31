@@ -1640,11 +1640,11 @@ msgstr "rC"
 
 msgctxt "ui/spells"
 msgid "rElec"
-msgstr "rElec"
+msgstr "Электр"
 
 msgctxt "ui/spells"
 msgid "rPois"
-msgstr "rPois"
+msgstr "Яд"
 
 msgctxt "ui/spells"
 msgid "rN"
@@ -1652,7 +1652,7 @@ msgstr "rN"
 
 msgctxt "ui/spells"
 msgid "rCorr"
-msgstr "rCorr"
+msgstr "Корроз"
 
 msgctxt "ui/spells"
 msgid "Chance"
