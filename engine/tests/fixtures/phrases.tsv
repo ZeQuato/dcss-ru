@@ -58,7 +58,7 @@ The ball python is heavily wounded.	Королевский питон тяжел
 You block the ball python's attack.	Ты блокируешь атаку королевского питона.	реальный лог: родительный
 You kill the ball python!	Королевский питон убит!	реальный лог: нейтральный род игрока
 Found <lightblue>a green potion<lightgrey>.	Найдено: <lightblue>зелёное зелье<lightgrey>.	реальный лог: тег внутри
-You see here <darkgrey>a hobgoblin corpse<lightgrey>.	You see here <darkgrey>a hobgoblin corpse<lightgrey>.	реальный лог: трупы ещё не разбираются
-message	You see here <darkgrey>a ball python corpse<lightgrey>.	Здесь лежит <darkgrey>труп королевского питона<lightgrey>.
-message	You see here a <darkgrey>kobold</darkgrey> corpse.	Здесь лежит <darkgrey>труп кобольда</darkgrey>.
-message	You pick up <darkgrey>an orc corpse<lightgrey>.	Ты подбираешь <darkgrey>труп орка<lightgrey>.
+You see here <darkgrey>a hobgoblin corpse<lightgrey>.	Здесь лежит <darkgrey>труп хобгоблина<lightgrey>.	реальный лог: труп и инлайн-теги цвета
+You see here <darkgrey>a ball python corpse<lightgrey>.	Здесь лежит <darkgrey>труп королевского питона<lightgrey>.	инлайн-теги цвета вокруг трупа
+You see here a <darkgrey>kobold</darkgrey> corpse.	Здесь лежит труп <darkgrey>кобольда</darkgrey>.	инлайн-теги цвета внутри фразы
+You pick up <darkgrey>an orc corpse<lightgrey>.	Ты подбираешь <darkgrey>труп орка<lightgrey>.	труп в винительном падеже с тегами
