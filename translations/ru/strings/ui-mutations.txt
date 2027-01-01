@@ -1,0 +1,642 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/po
+%%%%
+Suppressed.
+
+Подавлено.
+%%%%
+Transient mutations.
+
+Временные мутации.
+%%%%
+Gained at a future XL.
+
+Откроется на более высоком уровне.
+%%%%
+Armour fits poorly on your strangely shaped body.
+
+Броня плохо сидит на твоём необычном теле.
+%%%%
+It takes a long time for you to wield or remove held weapons.
+
+Смена оружия в руках занимает у тебя много времени.
+%%%%
+One of the Four Winds will empower you as you Stampede.
+
+Один из Четырёх Ветров усиливает тебя во время Натиска.
+%%%%
+Potions cannot restore your health.
+
+Зелья не восстанавливают твоё здоровье.
+%%%%
+When badly injured, your tail breaks off to distract enemies.
+
+При тяжёлом ранении твой хвост отрывается, отвлекая врагов.
+%%%%
+When hurt, damage is shared between your health and your magic reserves.
+
+При ранении урон делится между здоровьем и запасом магии.
+%%%%
+Whenever you drink a potion, you attack all enemies around you.
+
+Выпивая зелье, ты атакуешь всех врагов вокруг себя.
+%%%%
+You are a hypnotic gecko-hybrid.
+
+Ты гибрид гипнотического геккона.
+%%%%
+You are amphibious.
+
+Ты земноводное.
+%%%%
+You are camouflaged when in or above water. (Stealth+)
+
+Ты сливаешься с окружением в воде и над водой. (Скрытность+)
+%%%%
+You are cold resistant. (rC+)
+
+У тебя есть сопротивление холоду. (rC+)
+%%%%
+You are cold-blooded and may be slowed by cold attacks.
+
+Ты хладнокровное существо и можешь замедлиться от атак холодом.
+%%%%
+You are completely attuned to the shadows.
+
+Ты в полном единении с тенями.
+%%%%
+You are covered in fur. (AC +1)
+
+Твоё тело покрыто мехом. (AC +1)
+%%%%
+You are covered in sharp quills.
+
+Твоё тело покрыто острыми иглами.
+%%%%
+You are flying.
+
+Ты летаешь.
+%%%%
+You are immune to negative energy. (rN+++)
+
+У тебя иммунитет к негативной энергии. (rN+++)
+%%%%
+You are immune to unholy pain and torment.
+
+У тебя иммунитет к нечестивой боли и мукам.
+%%%%
+You are in touch with the powers of death.
+
+Ты соприкасаешься с силами смерти.
+%%%%
+You are incapable of wielding weapons or throwing items.
+
+Ты не можешь держать оружие и метать предметы.
+%%%%
+You are insubstantial and cannot be petrified, ensnared, or set on fire.
+
+Твоё тело бестелесно: тебя нельзя окаменить, опутать или поджечь.
+%%%%
+You are resistant to electric shocks. (rElec)
+
+У тебя сопротивление электричеству. (rElec)
+%%%%
+You are resistant to poisons. (rPois)
+
+У тебя сопротивление ядам. (rPois)
+%%%%
+You are resistant to unholy torment.
+
+У тебя сопротивление нечестивым мукам.
+%%%%
+You are small and have problems with some larger weapons.
+
+Ты малого роста и с трудом управляешься с крупным оружием.
+%%%%
+You are stealthy.
+
+Ты двигаешься скрытно.
+%%%%
+You are too large for most types of armour.
+
+Ты слишком крупный для большинства доспехов.
+%%%%
+You are too small for most types of armour.
+
+Ты слишком мал для большинства доспехов.
+%%%%
+You are undead, granting you many immunities and vulnerabilities.
+
+Ты нежить, что даёт множество иммунитетов и уязвимостей.
+%%%%
+You are very heat resistant. (rF++)
+
+У тебя сильное сопротивление огню. (rF++)
+%%%%
+You are very nimble when in or above water. (Stealth+, EV+, Speed+++)
+
+Ты необычайно проворно движешься в воде и над водой. (Скрытность+, EV+, Скорость+++)
+%%%%
+You are very small and have problems with some larger weapons.
+
+Ты совсем малого роста и с трудом управляешься с крупным оружием.
+%%%%
+You are vulnerable to cold. (rC-)
+
+Ты уязвим к холоду. (rC-)
+%%%%
+You are vulnerable to heat. (rF-)
+
+Ты уязвим к огню. (rF-)
+%%%%
+You can dig through walls and to a lower floor.
+
+Ты можешь прорывать стены и проваливаться этажом ниже.
+%%%%
+You can equip up to 6 pieces of aux armour in any combination.
+
+Ты можешь носить до 6 предметов вспомогательной брони в любом сочетании.
+%%%%
+You can hop short distances, but move slowly.
+
+Ты можешь прыгать на короткие расстояния, но ходишь медленно.
+%%%%
+You can magically evade attacks while moving or waiting.
+
+Ты магически уклоняешься от атак при движении или ожидании.
+%%%%
+You can spit poison.
+
+Ты можешь плеваться ядом.
+%%%%
+You can use scrolls of enchantment on lesser artefacts.
+
+Ты можешь применять свитки зачарования к малым артефактам.
+%%%%
+You can weaponise the residue left behind from casting spells.
+
+Ты можешь обращать в оружие остаточную энергию своих заклинаний.
+%%%%
+You can wear up to eight rings at the same time.
+
+Ты можешь носить до восьми колец одновременно.
+%%%%
+You can wield a second weapon in your off-hand.
+
+Ты можешь держать второе оружие во второй руке.
+%%%%
+You cannot be hasted, slowed, berserked, paralysed or teleported.
+
+Тебя нельзя ускорить, замедлить, ввести в берсерк, парализовать или телепортировать.
+%%%%
+You cannot drink.
+
+Ты не можешь пить.
+%%%%
+You cannot equip rings or amulets.
+
+Ты не можешь носить кольца и амулеты.
+%%%%
+You cannot fit into any form of body armour or wear helmets.
+
+Ты не можешь носить нагрудные доспехи и шлемы.
+%%%%
+You cannot wear armour.
+
+Ты не можешь носить броню.
+%%%%
+You cannot wear most types of armour.
+
+Ты не можешь носить большинство доспехов.
+%%%%
+You float through the air rather than walking.
+
+Ты паришь над землёй, а не ходишь.
+%%%%
+You gain AC when you inflict magical misfortune on nearby enemies.
+
+Ты получаешь AC, накладывая магические напасти на ближайших врагов.
+%%%%
+You gain doubled healing and magic from potions.
+
+Зелья восстанавливают тебе вдвое больше здоровья и магии.
+%%%%
+You gain extra lives every three experience levels.
+
+Ты получаешь дополнительную жизнь каждые три уровня.
+%%%%
+You have a beak for a mouth.
+
+Вместо рта у тебя клюв.
+%%%%
+You have a higher chance of stabbing distracted enemies.
+
+У тебя повышенный шанс удара в спину по отвлечённым врагам.
+%%%%
+You have a pair of horns on your head.
+
+На твоей голове пара рогов.
+%%%%
+You have a pair of large antennae on your head. (SInv)
+
+На твоей голове пара крупных усиков. (SInv)
+%%%%
+You have a pair of small horns on your head.
+
+На твоей голове пара небольших рогов.
+%%%%
+You have a special connection with the divine. (Faith)
+
+У тебя особая связь с божественным. (Вера)
+%%%%
+You have an armoured tail.
+
+У тебя бронированный хвост.
+%%%%
+You have an extended range of vision and can be seen from far away.
+
+У тебя увеличенный обзор, но и тебя видно издалека.
+%%%%
+You have an increased reservoir of magic. (+10% MP)
+
+У тебя увеличенный запас магии. (+10% ОМ)
+%%%%
+You have an uncanny knack for detecting items.
+
+У тебя удивительное чутьё на предметы.
+%%%%
+You have claws for feet.
+
+На твоих ногах когти.
+%%%%
+You have claws for hands.
+
+На твоих руках когти.
+%%%%
+You have extremely sharp teeth.
+
+У тебя исключительно острые зубы.
+%%%%
+You have hooves in place of feet.
+
+Вместо ступней у тебя копыта.
+%%%%
+You have razor-sharp teeth.
+
+У тебя бритвенно-острые зубы.
+%%%%
+You have sharp claws.
+
+У тебя острые когти.
+%%%%
+You have sharp fingernails.
+
+У тебя острые ногти.
+%%%%
+You have superior vitality. (+4 MHP)
+
+У тебя повышенная живучесть. (+4 макс. ОЗ)
+%%%%
+You have supernaturally acute vision. (SInv)
+
+У тебя сверхъестественно острое зрение. (SInv)
+%%%%
+You have tentacles for arms and can constrict up to eight enemies at once.
+
+Вместо рук у тебя щупальца: можно душить до восьми врагов сразу.
+%%%%
+You have tough skin. (AC +1)
+
+У тебя прочная кожа. (AC +1)
+%%%%
+You have very sharp teeth.
+
+У тебя очень острые зубы.
+%%%%
+You learn spells naturally, not from books.
+
+Ты осваиваешь заклинания от природы, а не из книг.
+%%%%
+You move with supernatural speed. (Speed+++)
+
+Ты движешься со сверхъестественной скоростью. (Скорость+++)
+%%%%
+You perform a melee attack whenever you cast damage-dealing spells.
+
+Всякий раз, творя боевое заклинание, ты наносишь удар в ближнем бою.
+%%%%
+You recover more slowly from Doom and Banes.
+
+Ты медленнее оправляешься от Рока и Проклятий.
+%%%%
+You reflexively headbutt those who attack you in melee.
+
+Ты рефлекторно бодаешь тех, кто атакует тебя в ближнем бою.
+%%%%
+You regain HP and MP as you explore.
+
+Ты восстанавливаешь ОЗ и ОМ по мере исследования.
+%%%%
+You regenerate magic rapidly.
+
+Твоя магия восстанавливается очень быстро.
+%%%%
+You resist negative energy. (rN+)
+
+Ты сопротивляешься негативной энергии. (rN+)
+%%%%
+You shall have no god before yourself.
+
+Для тебя нет бога выше тебя.
+%%%%
+You stampede swiftly towards enemies and can push them backward.
+
+Ты стремительно мчишься на врагов и можешь отталкивать их назад.
+%%%%
+You will be able to burn memories to enhance your damage-dealing spells.
+
+Ты сможешь сжигать воспоминания для усиления боевых заклинаний.
+%%%%
+You will be able to hop long distances, but move slowly.
+
+Ты сможешь прыгать на большие расстояния, но ходить медленно.
+%%%%
+You will be able to unleash your equipped armour.
+
+Ты сможешь высвобождать силу надетой брони.
+%%%%
+You will be covered in thick fur. (AC +2)
+
+Твоё тело покроется густым мехом. (AC +2)
+%%%%
+You will be strongly in touch with the powers of death.
+
+Ты обретёшь глубокую связь с силами смерти.
+%%%%
+You will have razor-sharp teeth.
+
+У тебя вырастут бритвенно-острые зубы.
+%%%%
+Your auxiliary armour is melded.
+
+Твоя вспомогательная броня слита с телом.
+%%%%
+Your bite disrupts and absorbs the magic of your enemies.
+
+Твой укус срывает и поглощает магию врагов.
+%%%%
+Your body armour and gloves are melded.
+
+Твой нагрудный доспех и перчатки слиты с телом.
+%%%%
+Your body armour is melded.
+
+Твой нагрудный доспех слит с телом.
+%%%%
+Your body armour, gloves and barding are melded.
+
+Твой нагрудный доспех, перчатки и бардинг слиты с телом.
+%%%%
+Your body armour, gloves and boots are melded.
+
+Твой нагрудный доспех, перчатки и сапоги слиты с телом.
+%%%%
+Your divine heritage dramatically boosts your attributes as you level up.
+
+Божественное наследие сильно повышает твои характеристики с ростом уровня.
+%%%%
+Your experience applies equally to all skills.
+
+Твой опыт распределяется поровну между всеми навыками.
+%%%%
+Your first few attacks do less damage.
+
+Твои первые несколько ударов наносят меньше урона.
+%%%%
+Your fleshless body is immune to poison, disease, and asphyxiation.
+
+Твоё лишённое плоти тело невосприимчиво к яду, болезням и удушью.
+%%%%
+Your four strong arms can wield two-handed weapons with a shield.
+
+Четыре сильные руки позволяют держать двуручное оружие вместе со щитом.
+%%%%
+Your gloves and boots are melded.
+
+Твои перчатки и сапоги слиты с телом.
+%%%%
+Your gloves and ring are melded.
+
+Твои перчатки и кольцо слиты с телом.
+%%%%
+Your helmet and gloves are melded.
+
+Твой шлем и перчатки слиты с телом.
+%%%%
+Your helmet and ring are melded.
+
+Твой шлем и кольцо слиты с телом.
+%%%%
+Your helmet, gloves and ring are melded.
+
+Твой шлем, перчатки и кольцо слиты с телом.
+%%%%
+Your large and strong wings let you fly.
+
+Большие и сильные крылья позволяют тебе летать.
+%%%%
+Your lower body shifts to a powerful aquatic tail in water.
+
+В воде нижняя часть твоего тела превращается в мощный хвост.
+%%%%
+Your magical capacity is very low. (-20% MP)
+
+Твой запас магии очень мал. (-20% ОМ)
+%%%%
+Your magical flight will help you evade attacks. (EV + 4)
+
+Магический полёт будет помогать уклоняться от атак. (EV +4)
+%%%%
+Your magical power is your life essence.
+
+Твоя магическая сила - это твоя жизненная суть.
+%%%%
+Your natural rate of healing is unusually fast.
+
+Твоё естественное восстановление здоровья необычайно быстро.
+%%%%
+Your paws help you pounce on unaware monsters.
+
+Твои лапы помогают прыгать на застигнутых врасплох врагов.
+%%%%
+Your plain brown scales are hard. (AC +4)
+
+Твоя бурая чешуя крепка. (AC +4)
+%%%%
+Your plant body is immune to sleep, blinding, and asphyxiation.
+
+Твоё растительное тело невосприимчиво ко сну, ослеплению и удушью.
+%%%%
+Your quills sometimes injure those who attack you in melee.
+
+Твои иглы порой ранят тех, кто атакует тебя в ближнем бою.
+%%%%
+Your rubbery body absorbs attacks. (AC +1, EV +1)
+
+Твоё упругое тело поглощает удары. (AC +1, EV +1)
+%%%%
+Your serpentine skin is tough. (AC +0)
+
+Твоя змеиная кожа крепка. (AC +0)
+%%%%
+Your shaggy fur will keep you warm. (AC + 3, rC+)
+
+Густой мех будет согревать тебя. (AC +3, rC+)
+%%%%
+Your skin changes colour to match your surroundings (Stealth+).
+
+Твоя кожа меняет цвет под окружение (Скрытность+).
+%%%%
+Your snake-like lower body moves slowly.
+
+Твоё змеиное тело движется медленно.
+%%%%
+Your spellcasting is much less encumbered by armour.
+
+Броня куда меньше мешает твоему колдовству.
+%%%%
+Your stone body is resiliant and immune to petrification. (AC +2)
+
+Твоё каменное тело прочно и невосприимчиво к окаменению. (AC +2)
+%%%%
+Your tail will grow strong enough to constrict your foes.
+
+Твой хвост окрепнет настолько, что сможет душить врагов.
+%%%%
+Your third eye is open.
+
+Твой третий глаз открыт.
+%%%%
+undead
+
+нежить
+%%%%
+insubstantial
+
+бестелесность
+%%%%
+amphibious
+
+земноводное
+%%%%
+unfitting armour
+
+неудобная броня
+%%%%
+almost no armour
+
+почти без брони
+%%%%
+large
+
+крупный
+%%%%
+small
+
+малый
+%%%%
+very small
+
+очень малый
+%%%%
+cold resistance {0}
+
+защита от холода {0:raw}
+%%%%
+negative energy resistance {0}
+
+защита от негат. энергии {0:raw}
+%%%%
+torment resistance {0}
+
+защита от мук {0:raw}
+%%%%
+heat vulnerability {0}
+
+уязвимость к огню {0:raw}
+%%%%
+cold vulnerability {0}
+
+уязвимость к холоду {0:raw}
+%%%%
+in touch with death {0}
+
+связь со смертью {0:raw}
+%%%%
+formless {0}
+
+бесформенность {0:raw}
+%%%%
+low MP {0}
+
+мало ОМ {0:raw}
+%%%%
+high MP {0}
+
+много ОМ {0:raw}
+%%%%
+armoured tail {0}
+
+бронехвост {0:raw}
+%%%%
+camouflage {0}
+
+камуфляж {0:raw}
+%%%%
+gelatinous body {0}
+
+студенистое тело {0:raw}
+%%%%
+frog-like legs {0}
+
+лягушачьи ноги {0:raw}
+%%%%
+nimble swimmer {0}
+
+ловкий пловец {0:raw}
+%%%%
+(nimble swimmer {0})
+
+(ловкий пловец {0:raw})
+%%%%
+fangs {0}
+
+клыки {0:raw}
+%%%%
+horns {0}
+
+рога {0:raw}
+%%%%
+antennae {0}
+
+усики {0:raw}
+%%%%
+hooves {0}
+
+копыта {0:raw}
+%%%%
+talons {0}
+
+когти ног {0:raw}
+%%%%
+shaggy fur {0}
+
+густой мех {0:raw}
+%%%%
+tough skin {0}
+
+прочная кожа {0:raw}
+%%%%
+wild magic {0}
+
+дикая магия {0:raw}
+%%%%

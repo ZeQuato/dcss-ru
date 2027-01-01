@@ -1780,3 +1780,23 @@ Decks of power:
 
 Колоды силы:
 %%%%
+You are resistant to fire.
+
+У тебя есть сопротивление огню.
+%%%%
+You can armour yourself in flame.
+
+Ты можешь облачиться в доспех из пламени.
+%%%%
+You can call a swarm of foxfires against your foes.
+
+Ты можешь призвать рой блуждающих огней против врагов.
+%%%%
+You can rocket upward and away, once.
+
+Ты можешь один раз взмыть вверх и прочь от опасности.
+%%%%
+A plaything of Xom.
+
+Игрушка Ксома.
+%%%%

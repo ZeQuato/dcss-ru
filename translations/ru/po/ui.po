@@ -10792,3 +10792,719 @@ msgstr "{0:raw}, риск срыва заклинаний снизился бы:
 msgctxt "ui/describe"
 msgid "{0}, your spell failure would worsen:"
 msgstr "{0:raw}, риск срыва заклинаний вырос бы:"
+
+msgctxt "ui/mutations"
+msgid "Suppressed."
+msgstr "Подавлено."
+
+msgctxt "ui/mutations"
+msgid "Transient mutations."
+msgstr "Временные мутации."
+
+msgctxt "ui/mutations"
+msgid "Gained at a future XL."
+msgstr "Откроется на более высоком уровне."
+
+msgctxt "ui/mutations"
+msgid "Armour fits poorly on your strangely shaped body."
+msgstr "Броня плохо сидит на твоём необычном теле."
+
+msgctxt "ui/mutations"
+msgid "It takes a long time for you to wield or remove held weapons."
+msgstr "Смена оружия в руках занимает у тебя много времени."
+
+msgctxt "ui/mutations"
+msgid "One of the Four Winds will empower you as you Stampede."
+msgstr "Один из Четырёх Ветров усиливает тебя во время Натиска."
+
+msgctxt "ui/mutations"
+msgid "Potions cannot restore your health."
+msgstr "Зелья не восстанавливают твоё здоровье."
+
+msgctxt "ui/mutations"
+msgid "When badly injured, your tail breaks off to distract enemies."
+msgstr "При тяжёлом ранении твой хвост отрывается, отвлекая врагов."
+
+msgctxt "ui/mutations"
+msgid "When hurt, damage is shared between your health and your magic reserves."
+msgstr "При ранении урон делится между здоровьем и запасом магии."
+
+msgctxt "ui/mutations"
+msgid "Whenever you drink a potion, you attack all enemies around you."
+msgstr "Выпивая зелье, ты атакуешь всех врагов вокруг себя."
+
+msgctxt "ui/mutations"
+msgid "You are a hypnotic gecko-hybrid."
+msgstr "Ты гибрид гипнотического геккона."
+
+msgctxt "ui/mutations"
+msgid "You are amphibious."
+msgstr "Ты земноводное."
+
+msgctxt "ui/mutations"
+msgid "You are camouflaged when in or above water. (Stealth+)"
+msgstr "Ты сливаешься с окружением в воде и над водой. (Скрытность+)"
+
+msgctxt "ui/mutations"
+msgid "You are cold resistant. (rC+)"
+msgstr "У тебя есть сопротивление холоду. (rC+)"
+
+msgctxt "ui/mutations"
+msgid "You are cold-blooded and may be slowed by cold attacks."
+msgstr "Ты хладнокровное существо и можешь замедлиться от атак холодом."
+
+msgctxt "ui/mutations"
+msgid "You are completely attuned to the shadows."
+msgstr "Ты в полном единении с тенями."
+
+msgctxt "ui/mutations"
+msgid "You are covered in fur. (AC +1)"
+msgstr "Твоё тело покрыто мехом. (AC +1)"
+
+msgctxt "ui/mutations"
+msgid "You are covered in sharp quills."
+msgstr "Твоё тело покрыто острыми иглами."
+
+msgctxt "ui/mutations"
+msgid "You are flying."
+msgstr "Ты летаешь."
+
+msgctxt "ui/mutations"
+msgid "You are immune to negative energy. (rN+++)"
+msgstr "У тебя иммунитет к негативной энергии. (rN+++)"
+
+msgctxt "ui/mutations"
+msgid "You are immune to unholy pain and torment."
+msgstr "У тебя иммунитет к нечестивой боли и мукам."
+
+msgctxt "ui/mutations"
+msgid "You are in touch with the powers of death."
+msgstr "Ты соприкасаешься с силами смерти."
+
+msgctxt "ui/mutations"
+msgid "You are incapable of wielding weapons or throwing items."
+msgstr "Ты не можешь держать оружие и метать предметы."
+
+msgctxt "ui/mutations"
+msgid "You are insubstantial and cannot be petrified, ensnared, or set on fire."
+msgstr "Твоё тело бестелесно: тебя нельзя окаменить, опутать или поджечь."
+
+msgctxt "ui/mutations"
+msgid "You are resistant to electric shocks. (rElec)"
+msgstr "У тебя сопротивление электричеству. (rElec)"
+
+msgctxt "ui/mutations"
+msgid "You are resistant to poisons. (rPois)"
+msgstr "У тебя сопротивление ядам. (rPois)"
+
+msgctxt "ui/mutations"
+msgid "You are resistant to unholy torment."
+msgstr "У тебя сопротивление нечестивым мукам."
+
+msgctxt "ui/mutations"
+msgid "You are small and have problems with some larger weapons."
+msgstr "Ты малого роста и с трудом управляешься с крупным оружием."
+
+msgctxt "ui/mutations"
+msgid "You are stealthy."
+msgstr "Ты двигаешься скрытно."
+
+msgctxt "ui/mutations"
+msgid "You are too large for most types of armour."
+msgstr "Ты слишком крупный для большинства доспехов."
+
+msgctxt "ui/mutations"
+msgid "You are too small for most types of armour."
+msgstr "Ты слишком мал для большинства доспехов."
+
+msgctxt "ui/mutations"
+msgid "You are undead, granting you many immunities and vulnerabilities."
+msgstr "Ты нежить, что даёт множество иммунитетов и уязвимостей."
+
+msgctxt "ui/mutations"
+msgid "You are very heat resistant. (rF++)"
+msgstr "У тебя сильное сопротивление огню. (rF++)"
+
+msgctxt "ui/mutations"
+msgid "You are very nimble when in or above water. (Stealth+, EV+, Speed+++)"
+msgstr "Ты необычайно проворно движешься в воде и над водой. (Скрытность+, EV+, Скорость+++)"
+
+msgctxt "ui/mutations"
+msgid "You are very small and have problems with some larger weapons."
+msgstr "Ты совсем малого роста и с трудом управляешься с крупным оружием."
+
+msgctxt "ui/mutations"
+msgid "You are vulnerable to cold. (rC-)"
+msgstr "Ты уязвим к холоду. (rC-)"
+
+msgctxt "ui/mutations"
+msgid "You are vulnerable to heat. (rF-)"
+msgstr "Ты уязвим к огню. (rF-)"
+
+msgctxt "ui/mutations"
+msgid "You can dig through walls and to a lower floor."
+msgstr "Ты можешь прорывать стены и проваливаться этажом ниже."
+
+msgctxt "ui/mutations"
+msgid "You can equip up to 6 pieces of aux armour in any combination."
+msgstr "Ты можешь носить до 6 предметов вспомогательной брони в любом сочетании."
+
+msgctxt "ui/mutations"
+msgid "You can hop short distances, but move slowly."
+msgstr "Ты можешь прыгать на короткие расстояния, но ходишь медленно."
+
+msgctxt "ui/mutations"
+msgid "You can magically evade attacks while moving or waiting."
+msgstr "Ты магически уклоняешься от атак при движении или ожидании."
+
+msgctxt "ui/mutations"
+msgid "You can spit poison."
+msgstr "Ты можешь плеваться ядом."
+
+msgctxt "ui/mutations"
+msgid "You can use scrolls of enchantment on lesser artefacts."
+msgstr "Ты можешь применять свитки зачарования к малым артефактам."
+
+msgctxt "ui/mutations"
+msgid "You can weaponise the residue left behind from casting spells."
+msgstr "Ты можешь обращать в оружие остаточную энергию своих заклинаний."
+
+msgctxt "ui/mutations"
+msgid "You can wear up to eight rings at the same time."
+msgstr "Ты можешь носить до восьми колец одновременно."
+
+msgctxt "ui/mutations"
+msgid "You can wield a second weapon in your off-hand."
+msgstr "Ты можешь держать второе оружие во второй руке."
+
+msgctxt "ui/mutations"
+msgid "You cannot be hasted, slowed, berserked, paralysed or teleported."
+msgstr "Тебя нельзя ускорить, замедлить, ввести в берсерк, парализовать или телепортировать."
+
+msgctxt "ui/mutations"
+msgid "You cannot drink."
+msgstr "Ты не можешь пить."
+
+msgctxt "ui/mutations"
+msgid "You cannot equip rings or amulets."
+msgstr "Ты не можешь носить кольца и амулеты."
+
+msgctxt "ui/mutations"
+msgid "You cannot fit into any form of body armour or wear helmets."
+msgstr "Ты не можешь носить нагрудные доспехи и шлемы."
+
+msgctxt "ui/mutations"
+msgid "You cannot wear armour."
+msgstr "Ты не можешь носить броню."
+
+msgctxt "ui/mutations"
+msgid "You cannot wear most types of armour."
+msgstr "Ты не можешь носить большинство доспехов."
+
+msgctxt "ui/mutations"
+msgid "You float through the air rather than walking."
+msgstr "Ты паришь над землёй, а не ходишь."
+
+msgctxt "ui/mutations"
+msgid "You gain AC when you inflict magical misfortune on nearby enemies."
+msgstr "Ты получаешь AC, накладывая магические напасти на ближайших врагов."
+
+msgctxt "ui/mutations"
+msgid "You gain doubled healing and magic from potions."
+msgstr "Зелья восстанавливают тебе вдвое больше здоровья и магии."
+
+msgctxt "ui/mutations"
+msgid "You gain extra lives every three experience levels."
+msgstr "Ты получаешь дополнительную жизнь каждые три уровня."
+
+msgctxt "ui/mutations"
+msgid "You have a beak for a mouth."
+msgstr "Вместо рта у тебя клюв."
+
+msgctxt "ui/mutations"
+msgid "You have a higher chance of stabbing distracted enemies."
+msgstr "У тебя повышенный шанс удара в спину по отвлечённым врагам."
+
+msgctxt "ui/mutations"
+msgid "You have a pair of horns on your head."
+msgstr "На твоей голове пара рогов."
+
+msgctxt "ui/mutations"
+msgid "You have a pair of large antennae on your head. (SInv)"
+msgstr "На твоей голове пара крупных усиков. (SInv)"
+
+msgctxt "ui/mutations"
+msgid "You have a pair of small horns on your head."
+msgstr "На твоей голове пара небольших рогов."
+
+msgctxt "ui/mutations"
+msgid "You have a special connection with the divine. (Faith)"
+msgstr "У тебя особая связь с божественным. (Вера)"
+
+msgctxt "ui/mutations"
+msgid "You have an armoured tail."
+msgstr "У тебя бронированный хвост."
+
+msgctxt "ui/mutations"
+msgid "You have an extended range of vision and can be seen from far away."
+msgstr "У тебя увеличенный обзор, но и тебя видно издалека."
+
+msgctxt "ui/mutations"
+msgid "You have an increased reservoir of magic. (+10% MP)"
+msgstr "У тебя увеличенный запас магии. (+10% ОМ)"
+
+msgctxt "ui/mutations"
+msgid "You have an uncanny knack for detecting items."
+msgstr "У тебя удивительное чутьё на предметы."
+
+msgctxt "ui/mutations"
+msgid "You have claws for feet."
+msgstr "На твоих ногах когти."
+
+msgctxt "ui/mutations"
+msgid "You have claws for hands."
+msgstr "На твоих руках когти."
+
+msgctxt "ui/mutations"
+msgid "You have extremely sharp teeth."
+msgstr "У тебя исключительно острые зубы."
+
+msgctxt "ui/mutations"
+msgid "You have hooves in place of feet."
+msgstr "Вместо ступней у тебя копыта."
+
+msgctxt "ui/mutations"
+msgid "You have razor-sharp teeth."
+msgstr "У тебя бритвенно-острые зубы."
+
+msgctxt "ui/mutations"
+msgid "You have sharp claws."
+msgstr "У тебя острые когти."
+
+msgctxt "ui/mutations"
+msgid "You have sharp fingernails."
+msgstr "У тебя острые ногти."
+
+msgctxt "ui/mutations"
+msgid "You have superior vitality. (+4 MHP)"
+msgstr "У тебя повышенная живучесть. (+4 макс. ОЗ)"
+
+msgctxt "ui/mutations"
+msgid "You have supernaturally acute vision. (SInv)"
+msgstr "У тебя сверхъестественно острое зрение. (SInv)"
+
+msgctxt "ui/mutations"
+msgid "You have tentacles for arms and can constrict up to eight enemies at once."
+msgstr "Вместо рук у тебя щупальца: можно душить до восьми врагов сразу."
+
+msgctxt "ui/mutations"
+msgid "You have tough skin. (AC +1)"
+msgstr "У тебя прочная кожа. (AC +1)"
+
+msgctxt "ui/mutations"
+msgid "You have very sharp teeth."
+msgstr "У тебя очень острые зубы."
+
+msgctxt "ui/mutations"
+msgid "You learn spells naturally, not from books."
+msgstr "Ты осваиваешь заклинания от природы, а не из книг."
+
+msgctxt "ui/mutations"
+msgid "You move with supernatural speed. (Speed+++)"
+msgstr "Ты движешься со сверхъестественной скоростью. (Скорость+++)"
+
+msgctxt "ui/mutations"
+msgid "You perform a melee attack whenever you cast damage-dealing spells."
+msgstr "Всякий раз, творя боевое заклинание, ты наносишь удар в ближнем бою."
+
+msgctxt "ui/mutations"
+msgid "You recover more slowly from Doom and Banes."
+msgstr "Ты медленнее оправляешься от Рока и Проклятий."
+
+msgctxt "ui/mutations"
+msgid "You reflexively headbutt those who attack you in melee."
+msgstr "Ты рефлекторно бодаешь тех, кто атакует тебя в ближнем бою."
+
+msgctxt "ui/mutations"
+msgid "You regain HP and MP as you explore."
+msgstr "Ты восстанавливаешь ОЗ и ОМ по мере исследования."
+
+msgctxt "ui/mutations"
+msgid "You regenerate magic rapidly."
+msgstr "Твоя магия восстанавливается очень быстро."
+
+msgctxt "ui/mutations"
+msgid "You resist negative energy. (rN+)"
+msgstr "Ты сопротивляешься негативной энергии. (rN+)"
+
+msgctxt "ui/mutations"
+msgid "You shall have no god before yourself."
+msgstr "Для тебя нет бога выше тебя."
+
+msgctxt "ui/mutations"
+msgid "You stampede swiftly towards enemies and can push them backward."
+msgstr "Ты стремительно мчишься на врагов и можешь отталкивать их назад."
+
+msgctxt "ui/mutations"
+msgid "You will be able to burn memories to enhance your damage-dealing spells."
+msgstr "Ты сможешь сжигать воспоминания для усиления боевых заклинаний."
+
+msgctxt "ui/mutations"
+msgid "You will be able to hop long distances, but move slowly."
+msgstr "Ты сможешь прыгать на большие расстояния, но ходить медленно."
+
+msgctxt "ui/mutations"
+msgid "You will be able to unleash your equipped armour."
+msgstr "Ты сможешь высвобождать силу надетой брони."
+
+msgctxt "ui/mutations"
+msgid "You will be covered in thick fur. (AC +2)"
+msgstr "Твоё тело покроется густым мехом. (AC +2)"
+
+msgctxt "ui/mutations"
+msgid "You will be strongly in touch with the powers of death."
+msgstr "Ты обретёшь глубокую связь с силами смерти."
+
+msgctxt "ui/mutations"
+msgid "You will have razor-sharp teeth."
+msgstr "У тебя вырастут бритвенно-острые зубы."
+
+msgctxt "ui/mutations"
+msgid "Your auxiliary armour is melded."
+msgstr "Твоя вспомогательная броня слита с телом."
+
+msgctxt "ui/mutations"
+msgid "Your bite disrupts and absorbs the magic of your enemies."
+msgstr "Твой укус срывает и поглощает магию врагов."
+
+msgctxt "ui/mutations"
+msgid "Your body armour and gloves are melded."
+msgstr "Твой нагрудный доспех и перчатки слиты с телом."
+
+msgctxt "ui/mutations"
+msgid "Your body armour is melded."
+msgstr "Твой нагрудный доспех слит с телом."
+
+msgctxt "ui/mutations"
+msgid "Your body armour, gloves and barding are melded."
+msgstr "Твой нагрудный доспех, перчатки и бардинг слиты с телом."
+
+msgctxt "ui/mutations"
+msgid "Your body armour, gloves and boots are melded."
+msgstr "Твой нагрудный доспех, перчатки и сапоги слиты с телом."
+
+msgctxt "ui/mutations"
+msgid "Your divine heritage dramatically boosts your attributes as you level up."
+msgstr "Божественное наследие сильно повышает твои характеристики с ростом уровня."
+
+msgctxt "ui/mutations"
+msgid "Your experience applies equally to all skills."
+msgstr "Твой опыт распределяется поровну между всеми навыками."
+
+msgctxt "ui/mutations"
+msgid "Your first few attacks do less damage."
+msgstr "Твои первые несколько ударов наносят меньше урона."
+
+msgctxt "ui/mutations"
+msgid "Your fleshless body is immune to poison, disease, and asphyxiation."
+msgstr "Твоё лишённое плоти тело невосприимчиво к яду, болезням и удушью."
+
+msgctxt "ui/mutations"
+msgid "Your four strong arms can wield two-handed weapons with a shield."
+msgstr "Четыре сильные руки позволяют держать двуручное оружие вместе со щитом."
+
+msgctxt "ui/mutations"
+msgid "Your gloves and boots are melded."
+msgstr "Твои перчатки и сапоги слиты с телом."
+
+msgctxt "ui/mutations"
+msgid "Your gloves and ring are melded."
+msgstr "Твои перчатки и кольцо слиты с телом."
+
+msgctxt "ui/mutations"
+msgid "Your helmet and gloves are melded."
+msgstr "Твой шлем и перчатки слиты с телом."
+
+msgctxt "ui/mutations"
+msgid "Your helmet and ring are melded."
+msgstr "Твой шлем и кольцо слиты с телом."
+
+msgctxt "ui/mutations"
+msgid "Your helmet, gloves and ring are melded."
+msgstr "Твой шлем, перчатки и кольцо слиты с телом."
+
+msgctxt "ui/mutations"
+msgid "Your large and strong wings let you fly."
+msgstr "Большие и сильные крылья позволяют тебе летать."
+
+msgctxt "ui/mutations"
+msgid "Your lower body shifts to a powerful aquatic tail in water."
+msgstr "В воде нижняя часть твоего тела превращается в мощный хвост."
+
+msgctxt "ui/mutations"
+msgid "Your magical capacity is very low. (-20% MP)"
+msgstr "Твой запас магии очень мал. (-20% ОМ)"
+
+msgctxt "ui/mutations"
+msgid "Your magical flight will help you evade attacks. (EV + 4)"
+msgstr "Магический полёт будет помогать уклоняться от атак. (EV +4)"
+
+msgctxt "ui/mutations"
+msgid "Your magical power is your life essence."
+msgstr "Твоя магическая сила - это твоя жизненная суть."
+
+msgctxt "ui/mutations"
+msgid "Your natural rate of healing is unusually fast."
+msgstr "Твоё естественное восстановление здоровья необычайно быстро."
+
+msgctxt "ui/mutations"
+msgid "Your paws help you pounce on unaware monsters."
+msgstr "Твои лапы помогают прыгать на застигнутых врасплох врагов."
+
+msgctxt "ui/mutations"
+msgid "Your plain brown scales are hard. (AC +4)"
+msgstr "Твоя бурая чешуя крепка. (AC +4)"
+
+msgctxt "ui/mutations"
+msgid "Your plant body is immune to sleep, blinding, and asphyxiation."
+msgstr "Твоё растительное тело невосприимчиво ко сну, ослеплению и удушью."
+
+msgctxt "ui/mutations"
+msgid "Your quills sometimes injure those who attack you in melee."
+msgstr "Твои иглы порой ранят тех, кто атакует тебя в ближнем бою."
+
+msgctxt "ui/mutations"
+msgid "Your rubbery body absorbs attacks. (AC +1, EV +1)"
+msgstr "Твоё упругое тело поглощает удары. (AC +1, EV +1)"
+
+msgctxt "ui/mutations"
+msgid "Your serpentine skin is tough. (AC +0)"
+msgstr "Твоя змеиная кожа крепка. (AC +0)"
+
+msgctxt "ui/mutations"
+msgid "Your shaggy fur will keep you warm. (AC + 3, rC+)"
+msgstr "Густой мех будет согревать тебя. (AC +3, rC+)"
+
+msgctxt "ui/mutations"
+msgid "Your skin changes colour to match your surroundings (Stealth+)."
+msgstr "Твоя кожа меняет цвет под окружение (Скрытность+)."
+
+msgctxt "ui/mutations"
+msgid "Your snake-like lower body moves slowly."
+msgstr "Твоё змеиное тело движется медленно."
+
+msgctxt "ui/mutations"
+msgid "Your spellcasting is much less encumbered by armour."
+msgstr "Броня куда меньше мешает твоему колдовству."
+
+msgctxt "ui/mutations"
+msgid "Your stone body is resiliant and immune to petrification. (AC +2)"
+msgstr "Твоё каменное тело прочно и невосприимчиво к окаменению. (AC +2)"
+
+msgctxt "ui/mutations"
+msgid "Your tail will grow strong enough to constrict your foes."
+msgstr "Твой хвост окрепнет настолько, что сможет душить врагов."
+
+msgctxt "ui/mutations"
+msgid "Your third eye is open."
+msgstr "Твой третий глаз открыт."
+
+msgctxt "ui/mutations"
+msgid "undead"
+msgstr "нежить"
+
+msgctxt "ui/mutations"
+msgid "insubstantial"
+msgstr "бестелесность"
+
+msgctxt "ui/mutations"
+msgid "amphibious"
+msgstr "земноводное"
+
+msgctxt "ui/mutations"
+msgid "unfitting armour"
+msgstr "неудобная броня"
+
+msgctxt "ui/mutations"
+msgid "almost no armour"
+msgstr "почти без брони"
+
+msgctxt "ui/mutations"
+msgid "large"
+msgstr "крупный"
+
+msgctxt "ui/mutations"
+msgid "small"
+msgstr "малый"
+
+msgctxt "ui/mutations"
+msgid "very small"
+msgstr "очень малый"
+
+msgctxt "ui/mutations"
+msgid "cold resistance {0}"
+msgstr "защита от холода {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "negative energy resistance {0}"
+msgstr "защита от негат. энергии {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "torment resistance {0}"
+msgstr "защита от мук {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "heat vulnerability {0}"
+msgstr "уязвимость к огню {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "cold vulnerability {0}"
+msgstr "уязвимость к холоду {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "in touch with death {0}"
+msgstr "связь со смертью {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "formless {0}"
+msgstr "бесформенность {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "low MP {0}"
+msgstr "мало ОМ {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "high MP {0}"
+msgstr "много ОМ {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "armoured tail {0}"
+msgstr "бронехвост {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "camouflage {0}"
+msgstr "камуфляж {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "gelatinous body {0}"
+msgstr "студенистое тело {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "frog-like legs {0}"
+msgstr "лягушачьи ноги {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "nimble swimmer {0}"
+msgstr "ловкий пловец {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "(nimble swimmer {0})"
+msgstr "(ловкий пловец {0:raw})"
+
+msgctxt "ui/mutations"
+msgid "fangs {0}"
+msgstr "клыки {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "horns {0}"
+msgstr "рога {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "antennae {0}"
+msgstr "усики {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "hooves {0}"
+msgstr "копыта {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "talons {0}"
+msgstr "когти ног {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "shaggy fur {0}"
+msgstr "густой мех {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "tough skin {0}"
+msgstr "прочная кожа {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "wild magic {0}"
+msgstr "дикая магия {0:raw}"
+
+msgctxt "ui/status"
+msgid "flying"
+msgstr "полёт"
+
+msgctxt "ui/status"
+msgid "acrobat"
+msgstr "акробат"
+
+msgctxt "ui/status"
+msgid "guardian spirit"
+msgstr "дух-хранитель"
+
+msgctxt "ui/menu"
+msgid "Teeth and claws"
+msgstr "Зубы и когти"
+
+msgctxt "ui/skills"
+msgid "The species aptitude is in white. Bonus from skill manuals is in red."
+msgstr "Склонность вида выделена белым. Бонус от руководств - красным."
+
+msgctxt "ui/skills"
+msgid "[!] training|cost"
+msgstr "[!] тренировка|цена"
+
+msgctxt "ui/ability"
+msgid "(about {0}% of your maximum possible piety)"
+msgstr "(около {0:raw}% от макс. веры)"
+
+msgctxt "ui/ability"
+msgid "Instant, Drain"
+msgstr "Мгнов., истощ."
+
+msgctxt "ui/gods"
+msgid "You are resistant to fire."
+msgstr "У тебя есть сопротивление огню."
+
+msgctxt "ui/gods"
+msgid "You can armour yourself in flame."
+msgstr "Ты можешь облачиться в доспех из пламени."
+
+msgctxt "ui/gods"
+msgid "You can call a swarm of foxfires against your foes."
+msgstr "Ты можешь призвать рой блуждающих огней против врагов."
+
+msgctxt "ui/gods"
+msgid "You can rocket upward and away, once."
+msgstr "Ты можешь один раз взмыть вверх и прочь от опасности."
+
+msgctxt "ui/gods"
+msgid "A plaything of Xom."
+msgstr "Игрушка Ксома."
+
+msgctxt "ui/describe"
+msgid "At current training ({0}%) you reach {1} in the equivalent of {2} XLs."
+msgstr "При текущей тренировке ({0:raw}%) цель {1:raw} будет достигнута примерно за {2:raw} ур."
+
+msgctxt "ui/describe"
+msgid "Base damage: {0}  Base attack delay: {1}"
+msgstr "Базовый урон: {0:raw}  Базовая задержка атаки: {1:raw}"
+
+msgctxt "ui/describe"
+msgid "It has a 1/{0} chance to be destroyed on impact."
+msgstr "Шанс разрушиться при попадании: 1/{0:raw}."
+
+msgctxt "ui/describe"
+msgid "It is always destroyed on impact."
+msgstr "Всегда разрушается при попадании."
+
+msgctxt "ui/hiscores"
+msgid "Was a Plaything of Xom."
+msgstr "Игрушка Ксома."
+
+msgctxt "ui/hiscores"
+msgid "Killed from afar by {0} ({1} damage)"
+msgstr "Убит издалека: {0:nom} ({1:raw} урона)"

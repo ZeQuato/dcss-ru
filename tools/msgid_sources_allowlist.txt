@@ -1763,3 +1763,191 @@ ui	Your spell failure would improve trivially.
 ui	Your spell failure would worsen trivially.
 ui	{0}, your spell failure would improve:
 ui	{0}, your spell failure would worsen:
+ui	Suppressed.
+ui	Transient mutations.
+ui	Gained at a future XL.
+ui	Armour fits poorly on your strangely shaped body.
+ui	It takes a long time for you to wield or remove held weapons.
+ui	One of the Four Winds will empower you as you Stampede.
+ui	Potions cannot restore your health.
+ui	When badly injured, your tail breaks off to distract enemies.
+ui	When hurt, damage is shared between your health and your magic reserves.
+ui	Whenever you drink a potion, you attack all enemies around you.
+ui	You are a hypnotic gecko-hybrid.
+ui	You are amphibious.
+ui	You are camouflaged when in or above water. (Stealth+)
+ui	You are cold resistant. (rC+)
+ui	You are cold-blooded and may be slowed by cold attacks.
+ui	You are completely attuned to the shadows.
+ui	You are covered in fur. (AC +1)
+ui	You are covered in sharp quills.
+ui	You are flying.
+ui	You are immune to negative energy. (rN+++)
+ui	You are immune to unholy pain and torment.
+ui	You are in touch with the powers of death.
+ui	You are incapable of wielding weapons or throwing items.
+ui	You are insubstantial and cannot be petrified, ensnared, or set on fire.
+ui	You are resistant to electric shocks. (rElec)
+ui	You are resistant to poisons. (rPois)
+ui	You are resistant to unholy torment.
+ui	You are small and have problems with some larger weapons.
+ui	You are stealthy.
+ui	You are too large for most types of armour.
+ui	You are too small for most types of armour.
+ui	You are undead, granting you many immunities and vulnerabilities.
+ui	You are very heat resistant. (rF++)
+ui	You are very nimble when in or above water. (Stealth+, EV+, Speed+++)
+ui	You are very small and have problems with some larger weapons.
+ui	You are vulnerable to cold. (rC-)
+ui	You are vulnerable to heat. (rF-)
+ui	You can dig through walls and to a lower floor.
+ui	You can equip up to 6 pieces of aux armour in any combination.
+ui	You can hop short distances, but move slowly.
+ui	You can magically evade attacks while moving or waiting.
+ui	You can spit poison.
+ui	You can use scrolls of enchantment on lesser artefacts.
+ui	You can weaponise the residue left behind from casting spells.
+ui	You can wear up to eight rings at the same time.
+ui	You can wield a second weapon in your off-hand.
+ui	You cannot be hasted, slowed, berserked, paralysed or teleported.
+ui	You cannot drink.
+ui	You cannot equip rings or amulets.
+ui	You cannot fit into any form of body armour or wear helmets.
+ui	You cannot wear armour.
+ui	You cannot wear most types of armour.
+ui	You float through the air rather than walking.
+ui	You gain AC when you inflict magical misfortune on nearby enemies.
+ui	You gain doubled healing and magic from potions.
+ui	You gain extra lives every three experience levels.
+ui	You have a beak for a mouth.
+ui	You have a higher chance of stabbing distracted enemies.
+ui	You have a pair of horns on your head.
+ui	You have a pair of large antennae on your head. (SInv)
+ui	You have a pair of small horns on your head.
+ui	You have a special connection with the divine. (Faith)
+ui	You have an armoured tail.
+ui	You have an extended range of vision and can be seen from far away.
+ui	You have an increased reservoir of magic. (+10% MP)
+ui	You have an uncanny knack for detecting items.
+ui	You have claws for feet.
+ui	You have claws for hands.
+ui	You have extremely sharp teeth.
+ui	You have hooves in place of feet.
+ui	You have razor-sharp teeth.
+ui	You have sharp claws.
+ui	You have sharp fingernails.
+ui	You have superior vitality. (+4 MHP)
+ui	You have supernaturally acute vision. (SInv)
+ui	You have tentacles for arms and can constrict up to eight enemies at once.
+ui	You have tough skin. (AC +1)
+ui	You have very sharp teeth.
+ui	You learn spells naturally, not from books.
+ui	You move with supernatural speed. (Speed+++)
+ui	You perform a melee attack whenever you cast damage-dealing spells.
+ui	You recover more slowly from Doom and Banes.
+ui	You reflexively headbutt those who attack you in melee.
+ui	You regain HP and MP as you explore.
+ui	You regenerate magic rapidly.
+ui	You resist negative energy. (rN+)
+ui	You shall have no god before yourself.
+ui	You stampede swiftly towards enemies and can push them backward.
+ui	You will be able to burn memories to enhance your damage-dealing spells.
+ui	You will be able to hop long distances, but move slowly.
+ui	You will be able to unleash your equipped armour.
+ui	You will be covered in thick fur. (AC +2)
+ui	You will be strongly in touch with the powers of death.
+ui	You will have razor-sharp teeth.
+ui	Your auxiliary armour is melded.
+ui	Your bite disrupts and absorbs the magic of your enemies.
+ui	Your body armour and gloves are melded.
+ui	Your body armour is melded.
+ui	Your body armour, gloves and barding are melded.
+ui	Your body armour, gloves and boots are melded.
+ui	Your divine heritage dramatically boosts your attributes as you level up.
+ui	Your experience applies equally to all skills.
+ui	Your first few attacks do less damage.
+ui	Your fleshless body is immune to poison, disease, and asphyxiation.
+ui	Your four strong arms can wield two-handed weapons with a shield.
+ui	Your gloves and boots are melded.
+ui	Your gloves and ring are melded.
+ui	Your helmet and gloves are melded.
+ui	Your helmet and ring are melded.
+ui	Your helmet, gloves and ring are melded.
+ui	Your large and strong wings let you fly.
+ui	Your lower body shifts to a powerful aquatic tail in water.
+ui	Your magical capacity is very low. (-20% MP)
+ui	Your magical flight will help you evade attacks. (EV + 4)
+ui	Your magical power is your life essence.
+ui	Your natural rate of healing is unusually fast.
+ui	Your paws help you pounce on unaware monsters.
+ui	Your plain brown scales are hard. (AC +4)
+ui	Your plant body is immune to sleep, blinding, and asphyxiation.
+ui	Your quills sometimes injure those who attack you in melee.
+ui	Your rubbery body absorbs attacks. (AC +1, EV +1)
+ui	Your serpentine skin is tough. (AC +0)
+ui	Your shaggy fur will keep you warm. (AC + 3, rC+)
+ui	Your skin changes colour to match your surroundings (Stealth+).
+ui	Your snake-like lower body moves slowly.
+ui	Your spellcasting is much less encumbered by armour.
+ui	Your stone body is resiliant and immune to petrification. (AC +2)
+ui	Your tail will grow strong enough to constrict your foes.
+ui	Your third eye is open.
+ui	undead
+ui	insubstantial
+ui	amphibious
+ui	unfitting armour
+ui	almost no armour
+ui	large
+ui	small
+ui	very small
+ui	cold resistance {0}
+ui	negative energy resistance {0}
+ui	torment resistance {0}
+ui	heat vulnerability {0}
+ui	cold vulnerability {0}
+ui	in touch with death {0}
+ui	formless {0}
+ui	low MP {0}
+ui	high MP {0}
+ui	armoured tail {0}
+ui	camouflage {0}
+ui	gelatinous body {0}
+ui	frog-like legs {0}
+ui	nimble swimmer {0}
+ui	(nimble swimmer {0})
+ui	fangs {0}
+ui	horns {0}
+ui	antennae {0}
+ui	hooves {0}
+ui	talons {0}
+ui	shaggy fur {0}
+ui	tough skin {0}
+ui	wild magic {0}
+ui	flying
+ui	guardian spirit
+ui	Teeth and claws
+ui	The species aptitude is in white. Bonus from skill manuals is in red.
+ui	(about {0}% of your maximum possible piety)
+ui	Instant, Drain
+ui	You are resistant to fire.
+ui	You can armour yourself in flame.
+ui	You can call a swarm of foxfires against your foes.
+ui	You can rocket upward and away, once.
+ui	A plaything of Xom.
+ui	At current training ({0}%) you reach {1} in the equivalent of {2} XLs.
+ui	Base damage: {0}  Base attack delay: {1}
+ui	It has a 1/{0} chance to be destroyed on impact.
+ui	It is always destroyed on impact.
+ui	Was a Plaything of Xom.
+ui	Killed from afar by {0} ({1} damage)
+messages	Found two items.
+messages	Found three items.
+messages	Found four items.
+messages	Found five items.
+messages	Found a faded altar of an unknown god.
+messages	Found a transporter.
+messages	Found two escape hatches in the floor.
+messages	Found two stone staircases leading down.
+messages	Found two stone staircases leading up.
+messages	Found a stone staircase leading down and a stone staircase leading up.
+ui	[!] training|cost

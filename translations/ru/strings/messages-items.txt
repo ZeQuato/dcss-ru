@@ -300,3 +300,19 @@ You cannot memorise any of the available spells.
 
 Ты не можешь запомнить ни одно из доступных заклинаний.
 %%%%
+Found two items.
+
+Найдено два предмета.
+%%%%
+Found three items.
+
+Найдено три предмета.
+%%%%
+Found four items.
+
+Найдено четыре предмета.
+%%%%
+Found five items.
+
+Найдено пять предметов.
+%%%%

@@ -836,3 +836,27 @@ The portcullis has been lowered almost to the ground.
 
 Опускная решётка почти опустилась до земли.
 %%%%
+Found a faded altar of an unknown god.
+
+Найден выцветший алтарь неизвестного бога.
+%%%%
+Found a transporter.
+
+Найден телепортатор.
+%%%%
+Found two escape hatches in the floor.
+
+Найдены два аварийных люка в полу.
+%%%%
+Found two stone staircases leading down.
+
+Найдены две каменные лестницы вниз.
+%%%%
+Found two stone staircases leading up.
+
+Найдены две каменные лестницы вверх.
+%%%%
+Found a stone staircase leading down and a stone staircase leading up.
+
+Найдены каменная лестница вниз и каменная лестница вверх.
+%%%%

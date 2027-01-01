@@ -1,0 +1,10 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/po
+%%%%
+Was a Plaything of Xom.
+
+Игрушка Ксома.
+%%%%
+Killed from afar by {0} ({1} damage)
+
+Убит издалека: {0:nom} ({1:raw} урона)
+%%%%

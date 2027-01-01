@@ -6,10 +6,14 @@ messages messages-items.txt
 messages messages-magic.txt
 messages messages-status.txt
 messages messages-system.txt
+ui ui-ability.txt
 ui ui-describe.txt
 ui ui-gods.txt
+ui ui-hiscores.txt
 ui ui-menu.txt
+ui ui-mutations.txt
 ui ui-newgame.txt
+ui ui-skills.txt
 ui ui-spells.txt
 ui ui-status.txt
 nouns nouns.txt

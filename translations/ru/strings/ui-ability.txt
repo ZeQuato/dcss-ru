@@ -1,0 +1,10 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/po
+%%%%
+(about {0}% of your maximum possible piety)
+
+(около {0:raw}% от макс. веры)
+%%%%
+Instant, Drain
+
+Мгнов., истощ.
+%%%%

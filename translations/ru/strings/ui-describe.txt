@@ -556,3 +556,19 @@ Your spell failure would worsen trivially.
 
 {0:raw}, риск срыва заклинаний вырос бы:
 %%%%
+At current training ({0}%) you reach {1} in the equivalent of {2} XLs.
+
+При текущей тренировке ({0:raw}%) цель {1:raw} будет достигнута примерно за {2:raw} ур.
+%%%%
+Base damage: {0}  Base attack delay: {1}
+
+Базовый урон: {0:raw}  Базовая задержка атаки: {1:raw}
+%%%%
+It has a 1/{0} chance to be destroyed on impact.
+
+Шанс разрушиться при попадании: 1/{0:raw}.
+%%%%
+It is always destroyed on impact.
+
+Всегда разрушается при попадании.
+%%%%

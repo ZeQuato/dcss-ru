@@ -1,0 +1,10 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/po
+%%%%
+The species aptitude is in white. Bonus from skill manuals is in red.
+
+Склонность вида выделена белым. Бонус от руководств - красным.
+%%%%
+[!] training|cost
+
+[!] тренировка|цена
+%%%%

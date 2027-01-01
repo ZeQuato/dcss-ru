@@ -3675,3 +3675,43 @@ msgstr "Твоё тело содрогается от бурного выбро�
 msgctxt "messages/status"
 msgid "Casting this now could dangerously contaminate you. Continue?"
 msgstr "Это заклинание сейчас грозит опасным магическим загрязнением. Продолжить?"
+
+msgctxt "messages/items"
+msgid "Found two items."
+msgstr "Найдено два предмета."
+
+msgctxt "messages/items"
+msgid "Found three items."
+msgstr "Найдено три предмета."
+
+msgctxt "messages/items"
+msgid "Found four items."
+msgstr "Найдено четыре предмета."
+
+msgctxt "messages/items"
+msgid "Found five items."
+msgstr "Найдено пять предметов."
+
+msgctxt "messages/system"
+msgid "Found a faded altar of an unknown god."
+msgstr "Найден выцветший алтарь неизвестного бога."
+
+msgctxt "messages/system"
+msgid "Found a transporter."
+msgstr "Найден телепортатор."
+
+msgctxt "messages/system"
+msgid "Found two escape hatches in the floor."
+msgstr "Найдены два аварийных люка в полу."
+
+msgctxt "messages/system"
+msgid "Found two stone staircases leading down."
+msgstr "Найдены две каменные лестницы вниз."
+
+msgctxt "messages/system"
+msgid "Found two stone staircases leading up."
+msgstr "Найдены две каменные лестницы вверх."
+
+msgctxt "messages/system"
+msgid "Found a stone staircase leading down and a stone staircase leading up."
+msgstr "Найдены каменная лестница вниз и каменная лестница вверх."
