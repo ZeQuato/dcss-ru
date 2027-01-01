@@ -225,6 +225,20 @@ SCENARIOS.append({
 })
 
 SCENARIOS.append({
+    "name": "ignis_ability_ru",
+    "args": ["-seed", "7", "-name", "GoldIg", "-species", "MD", "-background", "CA",
+             "-extra-opt-last", "language=ru"],
+    "steps": [
+        ("c", "start"),
+        ("a", "abilities_menu"),
+        ("?", "abilities_desc_mode"),
+        ("a", "foxfire_swarm_desc"),
+        (["\x1b", "\x1b"], "back"),
+        ("\x13", None),
+    ],
+    "expect_no_cyrillic": False,
+})
+SCENARIOS.append({
     "name": "death_screen_ru",
     "args": ["-seed", "1", "-name", "GoldWiz", "-species", "Mi", "-background", "Fi",
              "-wizard", "-extra-opt-last", "language=ru"],
@@ -461,6 +475,7 @@ def run_scenario(exe, sc):
         parts.append(f"=== exit ===\nclean_exit={exit_ok}\n")
         text = "\n".join(parts)
         text = re.sub(r"The game lasted \d\d:\d\d:\d\d", "The game lasted HH:MM:SS", text)
+        text = re.sub(r"Игра длилась \d\d:\d\d:\d\d", "Игра длилась HH:MM:SS", text)
         text = re.sub(r"/tmp/tmp[^/\s]+/", "/tmp/TMP/", text)
         text = re.sub(r"Began as (.+) on [A-Z][a-z]{2} \d{1,2}, \d{4}\.", r"Began as \1 on DATE.", text)
         return text

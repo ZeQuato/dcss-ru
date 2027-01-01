@@ -50,7 +50,7 @@ You have reached level {0}!
 %%%%
 Your {0} skill increases to level {1}!
 
-Навык {0:tr} повышен до уровня {1}!
+Навык «{0:tr}» повышен до уровня {1}!
 %%%%
 A red film seems to cover your vision as you go berserk!
 

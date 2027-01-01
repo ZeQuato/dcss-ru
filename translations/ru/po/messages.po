@@ -3231,3 +3231,279 @@ msgstr "Этаж исследован частично: к части лестн
 msgctxt "messages/core"
 msgid "Partly explored, can't reach some items."
 msgstr "Этаж исследован частично: к части предметов нет пути."
+
+msgctxt "messages/core"
+msgid "Your demonic ancestry asserts itself..."
+msgstr "Твоя демоническая кровь даёт о себе знать..."
+
+msgctxt "messages/core"
+msgid "You feel a strange surge of energy!"
+msgstr "Ты чувствуешь странный прилив энергии!"
+
+msgctxt "messages/core"
+msgid "You feel the presence of a demonic guardian."
+msgstr "Ты чувствуешь присутствие демонического стража."
+
+msgctxt "messages/core"
+msgid "Your demonic guardian grows stronger."
+msgstr "Твой демонический страж становится сильнее."
+
+msgctxt "messages/core"
+msgid "Your demonic guardian is at full strength."
+msgstr "Твой демонический страж обретает полную мощь."
+
+msgctxt "messages/core"
+msgid "A pair of small horns grows on your head."
+msgstr "У тебя на голове вырастает пара небольших рогов."
+
+msgctxt "messages/core"
+msgid "The horns on your head grow some more."
+msgstr "Твои рога становятся ещё больше."
+
+msgctxt "messages/core"
+msgid "The horns on your head grow significantly larger."
+msgstr "Твои рога вырастают до внушительных размеров."
+
+msgctxt "messages/core"
+msgid "Your fingernails lengthen."
+msgstr "Твои ногти удлиняются, превращаясь в когти."
+
+msgctxt "messages/core"
+msgid "Your claws sharpen."
+msgstr "Твои когти становятся острее."
+
+msgctxt "messages/core"
+msgid "Your claws grow razor-sharp."
+msgstr "Твои когти становятся острыми как бритва."
+
+msgctxt "messages/core"
+msgid "Your feet thicken and deform."
+msgstr "Твои ступни грубеют и меняют форму."
+
+msgctxt "messages/core"
+msgid "Your feet have shrunk to hooves."
+msgstr "Твои ступни превращаются в копыта."
+
+msgctxt "messages/core"
+msgid "Your hooves expand and harden."
+msgstr "Твои копыта растут и твердеют."
+
+msgctxt "messages/core"
+msgid "Your feet thicken and turn into talons."
+msgstr "Твои ступни превращаются в когтистые лапы."
+
+msgctxt "messages/core"
+msgid "Your talons sharpen."
+msgstr "Твои когти на ногах становятся острее."
+
+msgctxt "messages/core"
+msgid "Your talons grow razor-sharp."
+msgstr "Твои когти на ногах становятся острыми как бритва."
+
+msgctxt "messages/core"
+msgid "You feel a little more agile."
+msgstr "Ты чувствуешь себя немного проворнее."
+
+msgctxt "messages/core"
+msgid "You feel a little more clever."
+msgstr "Твой разум становится немного острее."
+
+msgctxt "messages/core"
+msgid "You feel a little stronger."
+msgstr "Ты чувствуешь прилив сил."
+
+msgctxt "messages/core"
+msgid "Your skin toughens."
+msgstr "Твоя кожа становится прочнее."
+
+msgctxt "messages/core"
+msgid "You grow a pair of small antennae on your head."
+msgstr "На твоей голове вырастает пара небольших усиков."
+
+msgctxt "messages/core"
+msgid "Your antennae grow longer."
+msgstr "Твои усики удлиняются."
+
+msgctxt "messages/core"
+msgid "Your antennae grow very long."
+msgstr "Твои усики становятся очень длинными."
+
+msgctxt "messages/core"
+msgid "Your body is surrounded by a faint negative aura."
+msgstr "Твоё тело окружает слабая аура негативной энергии."
+
+msgctxt "messages/core"
+msgid "Your skin is covered in thin black scales."
+msgstr "Твою кожу покрывает тонкая чёрная чешуя."
+
+msgctxt "messages/core"
+msgid "Your black scales grow thicker."
+msgstr "Твоя чёрная чешуя становится толще."
+
+msgctxt "messages/core"
+msgid "Your black scales are now heavy and protective."
+msgstr "Твоя чёрная чешуя теперь тяжёлая и надёжная."
+
+msgctxt "messages/core"
+msgid "You feel strangely insulated."
+msgstr "Ты чувствуешь странную защиту от электричества."
+
+msgctxt "messages/core"
+msgid "You feel a sudden warmth."
+msgstr "По телу разливается внезапное тепло."
+
+msgctxt "messages/core"
+msgid "You feel healthy."
+msgstr "Ты чувствуешь прилив здоровья."
+
+msgctxt "messages/core"
+msgid "You feel more resilient."
+msgstr "Ты чувствуешь себя выносливее."
+
+msgctxt "messages/core"
+msgid "Your vision sharpens."
+msgstr "Твоё зрение обостряется."
+
+msgctxt "messages/core"
+msgid "You grow a pair of small wings."
+msgstr "У тебя за спиной вырастает пара небольших крыльев."
+
+msgctxt "messages/core"
+msgid "Your wings grow larger and stronger."
+msgstr "Твои крылья становятся больше и сильнее."
+
+msgctxt "messages/core"
+msgid "You feel the urge to roar."
+msgstr "Тебе хочется издать грозный рёв."
+
+msgctxt "messages/core"
+msgid "Your hands tingle with arcane power."
+msgstr "Твои руки покалывает от тайной силы."
+
+msgctxt "messages/core"
+msgid "You feel the magic within you deepen."
+msgstr "Ты чувствуешь, как магия внутри тебя становится глубже."
+
+msgctxt "messages/core"
+msgid "You feel your blood run hot."
+msgstr "Ты чувствуешь, как закипает твоя кровь."
+
+msgctxt "messages/core"
+msgid "You feel your blood run cold."
+msgstr "Ты чувствуешь, как стынет твоя кровь."
+
+msgctxt "messages/core"
+msgid "Your teeth lengthen into fangs."
+msgstr "Твои зубы вытягиваются в клыки."
+
+msgctxt "messages/core"
+msgid "Your fangs lengthen."
+msgstr "Твои клыки становятся длиннее."
+
+msgctxt "messages/core"
+msgid "Your fangs grow razor-sharp."
+msgstr "Твои клыки становятся острыми как бритва."
+
+msgctxt "messages/core"
+msgid "You grow a tail."
+msgstr "У тебя вырастает хвост."
+
+msgctxt "messages/core"
+msgid "Your tail grows a sharp stinger."
+msgstr "На конце твоего хвоста вырастает острое жало."
+
+msgctxt "messages/core"
+msgid "You feel a dark power surging within you."
+msgstr "Ты чувствуешь, как внутри тебя поднимается тёмная сила."
+
+msgctxt "messages/core"
+msgid "You feel the power of hellfire within you."
+msgstr "Ты чувствуешь внутри себя силу адского пламени."
+
+msgctxt "messages/core"
+msgid "You feel the power of ice within you."
+msgstr "Ты чувствуешь внутри себя силу льда."
+
+msgctxt "messages/core"
+msgid "You feel powered by death."
+msgstr "Ты чувствуешь, как смерть питает тебя силой."
+
+msgctxt "messages/core"
+msgid "You feel the shadows clinging to you."
+msgstr "Ты чувствуешь, как тени льнут к тебе."
+
+msgctxt "messages/core"
+msgid "Your body mutates!"
+msgstr "Твоё тело мутирует!"
+
+msgctxt "messages/core"
+msgid "You mutate!"
+msgstr "Ты мутируешь!"
+
+msgctxt "messages/core"
+msgid "You are exhausted."
+msgstr "Ты выбиваешься из сил."
+
+msgctxt "messages/core"
+msgid "You are no longer exhausted."
+msgstr "Силы возвращаются к тебе."
+
+msgctxt "messages/core"
+msgid "You feel your bloodlust subside."
+msgstr "Твоя жажда крови утихает."
+
+msgctxt "messages/core"
+msgid "You pass out from exhaustion."
+msgstr "Ты падаешь без чувств от изнеможения."
+
+msgctxt "messages/core"
+msgid "You are too exhausted to go berserk."
+msgstr "Ты слишком истощён, чтобы впасть в ярость берсерка."
+
+msgctxt "messages/core"
+msgid "You are too exhausted!"
+msgstr "Ты слишком истощён!"
+
+msgctxt "messages/core"
+msgid "You are frozen."
+msgstr "Ты покрываешься льдом."
+
+msgctxt "messages/core"
+msgid "A demonic guardian appears!"
+msgstr "Является демонический страж!"
+
+msgctxt "messages/core"
+msgid "Your demonic guardian vanishes!"
+msgstr "Твой демонический страж исчезает!"
+
+msgctxt "messages/core"
+msgid "A malevolent force fills {0}... and a teleportation trap spontaneously manifests!"
+msgstr "Злая сила наполняет {0:acc}... и внезапно возникает ловушка телепортации!"
+
+msgctxt "messages/core"
+msgid "A malevolent force fills {0}... and a shaft spontaneously manifests beneath you!"
+msgstr "Злая сила наполняет {0:acc}... и прямо под тобой разверзается шахта!"
+
+msgctxt "messages/core"
+msgid "A malevolent force fills {0}... and an alarm trap spontaneously manifests!"
+msgstr "Злая сила наполняет {0:acc}... и внезапно срабатывает ловушка тревоги!"
+
+msgctxt "messages/core"
+msgid "A malevolent force fills {0}... and a dispersal trap spontaneously manifests!"
+msgstr "Злая сила наполняет {0:acc}... и внезапно возникает ловушка рассеивания!"
+
+msgctxt "messages/core"
+msgid "A malevolent force fills {0}... and a Zot trap spontaneously manifests!"
+msgstr "Злая сила наполняет {0:acc}... и внезапно возникает ловушка Зота!"
+
+msgctxt "messages/core"
+msgid "You are hurled through space towards some monsters!"
+msgstr "Тебя швыряет сквозь пространство прямо к монстрам!"
+
+msgctxt "messages/core"
+msgid "You are hurled through space!"
+msgstr "Тебя швыряет сквозь пространство!"
+
+msgctxt "messages/core"
+msgid "Found {0}, {1}, and {2}."
+msgstr "Найдено: {0:nom}, {1:nom} и {2:nom}."

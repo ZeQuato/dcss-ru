@@ -1450,3 +1450,134 @@ messages	Ancestor HP restored.
 messages	Done exploring.
 messages	Partly explored, can't reach some stairs.
 messages	Partly explored, can't reach some items.
+# ru7: расширенный экран смерти hiscores.cc
+ui	Killed by {0} ({1} damage)
+ui	Killed by {0}
+ui	Slain by {0} ({1} damage)
+ui	Demolished by {0}
+ui	Mangled by {0}
+ui	Blasted by {0}
+ui	Succumbed to {0}
+ui	... on level {0} of {1} on {2}.
+ui	... in {0} on {1}.
+ui	... ignited by their inner flame
+ui	... with {0}
+ui	Best Crawlers -
+ui	Best Crawlers - {0}
+ui	Was a Follower of {0}.
+ui	Was a Believer of {0}.
+ui	Was a Champion of {0}.
+ui	Was a High Priest of {0}.
+ui	Was the {0} of {1} on {2}.
+ui	Began as a {0} on {1}.
+ui	Began as an {0} on {1}.
+# ru7: сообщения получения мутаций (полудемон и виды)
+messages	Your demonic ancestry asserts itself...
+messages	You feel a strange surge of energy!
+messages	You feel the presence of a demonic guardian.
+messages	Your demonic guardian grows stronger.
+messages	Your demonic guardian is at full strength.
+messages	A pair of small horns grows on your head.
+messages	The horns on your head grow some more.
+messages	The horns on your head grow significantly larger.
+messages	Your fingernails lengthen.
+messages	Your claws sharpen.
+messages	Your claws grow razor-sharp.
+messages	Your feet thicken and deform.
+messages	Your feet have shrunk to hooves.
+messages	Your hooves expand and harden.
+messages	Your feet thicken and turn into talons.
+messages	Your talons sharpen.
+messages	Your talons grow razor-sharp.
+messages	You feel a little more agile.
+messages	You feel a little more clever.
+messages	You feel a little stronger.
+messages	Your skin toughens.
+messages	You grow a pair of small antennae on your head.
+messages	Your antennae grow longer.
+messages	Your antennae grow very long.
+messages	Your body is surrounded by a faint negative aura.
+messages	Your skin is covered in thin black scales.
+messages	Your black scales grow thicker.
+messages	Your black scales are now heavy and protective.
+messages	You feel strangely insulated.
+messages	You feel a sudden warmth.
+messages	You feel healthy.
+messages	You feel more resilient.
+messages	Your vision sharpens.
+messages	You grow a pair of small wings.
+messages	Your wings grow larger and stronger.
+messages	You feel the urge to roar.
+messages	Your hands tingle with arcane power.
+messages	You feel the magic within you deepen.
+messages	You feel your blood run hot.
+messages	You feel your blood run cold.
+messages	Your teeth lengthen into fangs.
+messages	Your fangs lengthen.
+messages	Your fangs grow razor-sharp.
+messages	You grow a tail.
+messages	Your tail grows a sharp stinger.
+messages	You feel a dark power surging within you.
+messages	You feel the power of hellfire within you.
+messages	You feel the power of ice within you.
+messages	You feel powered by death.
+messages	You feel the shadows clinging to you.
+messages	Your body mutates!
+messages	You mutate!
+# ru7: статусы-кулдауны (-Berserk и др.) и конец берсерка
+ui	-Berserk
+ui	-Blink
+ui	-Tele
+ui	-Cast
+ui	-Scroll
+ui	-Potion
+ui	-Move
+ui	-Regen
+ui	-Swift
+ui	-Air
+ui	-Fly
+ui	-Breath
+ui	-Haste
+ui	-Finesse
+ui	-Invis
+ui	-Recite
+messages	You are exhausted.
+messages	You are no longer exhausted.
+messages	You feel your bloodlust subside.
+messages	You pass out from exhaustion.
+messages	You are too exhausted to go berserk.
+messages	You are too exhausted!
+# ru7: таблица атак монстра, призыв, frozen/guardian
+ui	Bonus
+ui	Cause corrosion
+ui	Poison
+ui	Burn
+ui	Freeze
+ui	Electrocute
+ui	Drain
+ui	Slow
+ui	Confuse
+ui	Paralyse
+ui	Petrify
+ui	Blind
+ui	Vampiric
+ui	Antimagic
+ui	Acid
+ui	Constrict
+ui	Regen.: {0}/turn
+ui	{0}/turn
+ui	[!]: Description|Statuses
+ui	This monster has been temporarily summoned to this location. If angered it will immediately vanish, and if its summoner dies it will expire.
+ui	This monster has been temporarily summoned to this location.
+messages	You are frozen.
+messages	A demonic guardian appears!
+messages	Your demonic guardian vanishes!
+# ru7: ловушки-проявления и Found X and Y
+messages	A malevolent force fills {0}... and a teleportation trap spontaneously manifests!
+messages	A malevolent force fills {0}... and a shaft spontaneously manifests beneath you!
+messages	A malevolent force fills {0}... and an alarm trap spontaneously manifests!
+messages	A malevolent force fills {0}... and a dispersal trap spontaneously manifests!
+messages	A malevolent force fills {0}... and a Zot trap spontaneously manifests!
+messages	You are hurled through space towards some monsters!
+messages	You are hurled through space!
+messages	Found {0}, {1}, and {2}.

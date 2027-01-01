@@ -8784,19 +8784,19 @@ msgstr "Базовая защита брони: {0:raw}       Уклонение
 
 msgctxt "ui/menu"
 msgid "(w)ield"
-msgstr "(w) взять в руки"
+msgstr "(w) в руки"
 
 msgctxt "ui/menu"
 msgid "(u)nwield"
-msgstr "(u) убрать из рук"
+msgstr "(u) убрать"
 
 msgctxt "ui/menu"
 msgid "(q)uiver"
-msgstr "(q) наготове"
+msgstr "(q) колчан"
 
 msgctxt "ui/menu"
 msgid "qui(v)er"
-msgstr "(v) наготове"
+msgstr "(v) колчан"
 
 msgctxt "ui/menu"
 msgid "(w)ear"
@@ -8812,7 +8812,7 @@ msgstr "(v) применить"
 
 msgctxt "ui/menu"
 msgid "(r)ead"
-msgstr "(r) прочитать"
+msgstr "(r) читать"
 
 msgctxt "ui/menu"
 msgid "(p)ut on"
@@ -8828,7 +8828,7 @@ msgstr "(q) выпить"
 
 msgctxt "ui/menu"
 msgid "(g)et"
-msgstr "(g) подобрать"
+msgstr "(g) взять"
 
 msgctxt "ui/menu"
 msgid "(d)rop"
@@ -8836,19 +8836,19 @@ msgstr "(d) бросить"
 
 msgctxt "ui/menu"
 msgid "(i)nscribe"
-msgstr "(i) надписать"
+msgstr "(i) надпись"
 
 msgctxt "ui/menu"
 msgid "(=)adjust"
-msgstr "(=) сменить букву"
+msgstr "(=) буква"
 
 msgctxt "ui/menu"
 msgid "(s)kill target"
-msgstr "(s) цель навыка"
+msgstr "(s) цель"
 
 msgctxt "ui/menu"
 msgid "(g)o to location"
-msgstr "(g) идти сюда"
+msgstr "(g) идти"
 
 msgctxt "ui/menu"
 msgid "'Of fire resistance':"
@@ -10477,3 +10477,199 @@ msgstr "Нажми букву выше, чтобы открыть описани
 msgctxt "ui/menu"
 msgid "[!]: Description|Quote"
 msgstr "[!]: Описание|Цитата"
+
+msgctxt "ui/menu"
+msgid "Killed by {0} ({1} damage)"
+msgstr "Погиб от: {0:nom} ({1:raw} урона)"
+
+msgctxt "ui/menu"
+msgid "Killed by {0}"
+msgstr "Погиб от: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "Slain by {0} ({1} damage)"
+msgstr "Убит: {0:nom} ({1:raw} урона)"
+
+msgctxt "ui/menu"
+msgid "Demolished by {0}"
+msgstr "Сокрушён: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "Mangled by {0}"
+msgstr "Растерзан: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "Blasted by {0}"
+msgstr "Сражён: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "Succumbed to {0}"
+msgstr "Пал от: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "... on level {0} of {1} on {2}."
+msgstr "... на {0:raw} этаже {1:gen} ({2:raw})."
+
+msgctxt "ui/menu"
+msgid "... in {0} on {1}."
+msgstr "... в {0:loc} ({1:raw})."
+
+msgctxt "ui/menu"
+msgid "... ignited by their inner flame"
+msgstr "... вспыхнувшего от внутреннего пламени"
+
+msgctxt "ui/menu"
+msgid "... with {0}"
+msgstr "... с помощью: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "Best Crawlers -"
+msgstr "Лучшие исследователи -"
+
+msgctxt "ui/menu"
+msgid "Was a Follower of {0}."
+msgstr "Последовал за богом {0:ins}."
+
+msgctxt "ui/menu"
+msgid "Was a Believer of {0}."
+msgstr "Верующий бога {0:gen}."
+
+msgctxt "ui/menu"
+msgid "Was a Champion of {0}."
+msgstr "Поборник бога {0:gen}."
+
+msgctxt "ui/menu"
+msgid "Was a High Priest of {0}."
+msgstr "Верховный жрец бога {0:gen}."
+
+msgctxt "ui/menu"
+msgid "Was the {0} of {1} on {2}."
+msgstr "Поклонялся богу {1:dat} ({0:raw}, {2:raw})."
+
+msgctxt "ui/menu"
+msgid "Began as a {0} on {1}."
+msgstr "Начало пути: {0:nom} ({1:raw})."
+
+msgctxt "ui/menu"
+msgid "Began as an {0} on {1}."
+msgstr "Начало пути: {0:nom} ({1:raw})."
+
+msgctxt "ui/menu"
+msgid "-Berserk"
+msgstr "Без ярости"
+
+msgctxt "ui/menu"
+msgid "-Blink"
+msgstr "Без скачка"
+
+msgctxt "ui/menu"
+msgid "-Tele"
+msgstr "Без телеп."
+
+msgctxt "ui/menu"
+msgid "-Cast"
+msgstr "Без чар"
+
+msgctxt "ui/menu"
+msgid "-Scroll"
+msgstr "Без свитк."
+
+msgctxt "ui/menu"
+msgid "-Potion"
+msgstr "Без зелий"
+
+msgctxt "ui/menu"
+msgid "-Move"
+msgstr "Неподвиж."
+
+msgctxt "ui/menu"
+msgid "-Regen"
+msgstr "Без реген."
+
+msgctxt "ui/menu"
+msgid "-Swift"
+msgstr "Без рывка"
+
+msgctxt "ui/menu"
+msgid "-Air"
+msgstr "Без возд."
+
+msgctxt "ui/menu"
+msgid "-Fly"
+msgstr "Без полёта"
+
+msgctxt "ui/menu"
+msgid "-Breath"
+msgstr "Без дых."
+
+msgctxt "ui/menu"
+msgid "-Haste"
+msgstr "Без ускор."
+
+msgctxt "ui/menu"
+msgid "-Finesse"
+msgstr "Без иск."
+
+msgctxt "ui/menu"
+msgid "-Invis"
+msgstr "Без невид."
+
+msgctxt "ui/menu"
+msgid "-Recite"
+msgstr "Без проповед."
+
+msgctxt "ui/menu"
+msgid "Bonus"
+msgstr "Эффект"
+
+msgctxt "ui/menu"
+msgid "Cause corrosion"
+msgstr "Коррозия"
+
+msgctxt "ui/menu"
+msgid "Poison"
+msgstr "Яд"
+
+msgctxt "ui/menu"
+msgid "Burn"
+msgstr "Ожог"
+
+msgctxt "ui/menu"
+msgid "Electrocute"
+msgstr "Молния"
+
+msgctxt "ui/menu"
+msgid "Vampiric"
+msgstr "Вампиризм"
+
+msgctxt "ui/menu"
+msgid "Antimagic"
+msgstr "Антимагия"
+
+msgctxt "ui/menu"
+msgid "Acid"
+msgstr "Кислота"
+
+msgctxt "ui/menu"
+msgid "Constrict"
+msgstr "Удушение"
+
+msgctxt "ui/menu"
+msgid "Regen.: {0}/turn"
+msgstr "Реген.: {0:raw}/ход"
+
+msgctxt "ui/menu"
+msgid "{0}/turn"
+msgstr "{0:raw}/ход"
+
+msgctxt "ui/menu"
+msgid "[!]: Description|Statuses"
+msgstr "[!]: Описание|Статусы"
+
+msgctxt "ui/menu"
+msgid "This monster has been temporarily summoned to this location. If angered it will immediately vanish, and if its summoner dies it will expire."
+msgstr "Это существо временно призвано сюда. Если его разозлить, оно исчезнет, а после гибели призывателя рассеется."
+
+msgctxt "ui/menu"
+msgid "This monster has been temporarily summoned to this location."
+msgstr "Это существо временно призвано сюда."

@@ -4302,19 +4302,19 @@ Base armour rating: {0}       Evasion: {1}
 %%%%
 (w)ield
 
-(w) взять в руки
+(w) в руки
 %%%%
 (u)nwield
 
-(u) убрать из рук
+(u) убрать
 %%%%
 (q)uiver
 
-(q) наготове
+(q) колчан
 %%%%
 qui(v)er
 
-(v) наготове
+(v) колчан
 %%%%
 (w)ear
 
@@ -4330,7 +4330,7 @@ e(v)oke
 %%%%
 (r)ead
 
-(r) прочитать
+(r) читать
 %%%%
 (p)ut on
 
@@ -4346,7 +4346,7 @@ e(v)oke
 %%%%
 (g)et
 
-(g) подобрать
+(g) взять
 %%%%
 (d)rop
 
@@ -4354,19 +4354,19 @@ e(v)oke
 %%%%
 (i)nscribe
 
-(i) надписать
+(i) надпись
 %%%%
 (=)adjust
 
-(=) сменить букву
+(=) буква
 %%%%
 (s)kill target
 
-(s) цель навыка
+(s) цель
 %%%%
 (g)o to location
 
-(g) идти сюда
+(g) идти
 %%%%
 'Of fire resistance':
 
@@ -5995,4 +5995,200 @@ To read a description, press the key listed above. (AdB) indicates damage (the s
 [!]: Description|Quote
 
 [!]: Описание|Цитата
+%%%%
+Killed by {0} ({1} damage)
+
+Погиб от: {0:nom} ({1:raw} урона)
+%%%%
+Killed by {0}
+
+Погиб от: {0:nom}
+%%%%
+Slain by {0} ({1} damage)
+
+Убит: {0:nom} ({1:raw} урона)
+%%%%
+Demolished by {0}
+
+Сокрушён: {0:nom}
+%%%%
+Mangled by {0}
+
+Растерзан: {0:nom}
+%%%%
+Blasted by {0}
+
+Сражён: {0:nom}
+%%%%
+Succumbed to {0}
+
+Пал от: {0:nom}
+%%%%
+... on level {0} of {1} on {2}.
+
+... на {0:raw} этаже {1:gen} ({2:raw}).
+%%%%
+... in {0} on {1}.
+
+... в {0:loc} ({1:raw}).
+%%%%
+... ignited by their inner flame
+
+... вспыхнувшего от внутреннего пламени
+%%%%
+... with {0}
+
+... с помощью: {0:nom}
+%%%%
+Best Crawlers -
+
+Лучшие исследователи -
+%%%%
+Was a Follower of {0}.
+
+Последовал за богом {0:ins}.
+%%%%
+Was a Believer of {0}.
+
+Верующий бога {0:gen}.
+%%%%
+Was a Champion of {0}.
+
+Поборник бога {0:gen}.
+%%%%
+Was a High Priest of {0}.
+
+Верховный жрец бога {0:gen}.
+%%%%
+Was the {0} of {1} on {2}.
+
+Поклонялся богу {1:dat} ({0:raw}, {2:raw}).
+%%%%
+Began as a {0} on {1}.
+
+Начало пути: {0:nom} ({1:raw}).
+%%%%
+Began as an {0} on {1}.
+
+Начало пути: {0:nom} ({1:raw}).
+%%%%
+-Berserk
+
+Без ярости
+%%%%
+-Blink
+
+Без скачка
+%%%%
+-Tele
+
+Без телеп.
+%%%%
+-Cast
+
+Без чар
+%%%%
+-Scroll
+
+Без свитк.
+%%%%
+-Potion
+
+Без зелий
+%%%%
+-Move
+
+Неподвиж.
+%%%%
+-Regen
+
+Без реген.
+%%%%
+-Swift
+
+Без рывка
+%%%%
+-Air
+
+Без возд.
+%%%%
+-Fly
+
+Без полёта
+%%%%
+-Breath
+
+Без дых.
+%%%%
+-Haste
+
+Без ускор.
+%%%%
+-Finesse
+
+Без иск.
+%%%%
+-Invis
+
+Без невид.
+%%%%
+-Recite
+
+Без проповед.
+%%%%
+Bonus
+
+Эффект
+%%%%
+Cause corrosion
+
+Коррозия
+%%%%
+Poison
+
+Яд
+%%%%
+Burn
+
+Ожог
+%%%%
+Electrocute
+
+Молния
+%%%%
+Vampiric
+
+Вампиризм
+%%%%
+Antimagic
+
+Антимагия
+%%%%
+Acid
+
+Кислота
+%%%%
+Constrict
+
+Удушение
+%%%%
+Regen.: {0}/turn
+
+Реген.: {0:raw}/ход
+%%%%
+{0}/turn
+
+{0:raw}/ход
+%%%%
+[!]: Description|Statuses
+
+[!]: Описание|Статусы
+%%%%
+This monster has been temporarily summoned to this location. If angered it will immediately vanish, and if its summoner dies it will expire.
+
+Это существо временно призвано сюда. Если его разозлить, оно исчезнет, а после гибели призывателя рассеется.
+%%%%
+This monster has been temporarily summoned to this location.
+
+Это существо временно призвано сюда.
 %%%%

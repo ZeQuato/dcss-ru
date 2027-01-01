@@ -1,25 +1,25 @@
 {
   "summary": {
     "descript_all": {
-      "hit": 2915,
+      "hit": 3037,
       "total": 4013,
-      "pct": 72.6
+      "pct": 75.7
     },
     "database_core": {
-      "hit": 1012,
+      "hit": 1510,
       "total": 1553,
-      "pct": 65.2
+      "pct": 97.2
     },
     "database_all": {
-      "hit": 1012,
+      "hit": 1510,
       "total": 2137,
-      "pct": 47.4
+      "pct": 70.7
     },
     "cpp_messages": {
-      "hit": 199,
+      "hit": 216,
       "total": 2998,
       "intentional": 0,
-      "pct": 6.6
+      "pct": 7.2
     },
     "cpp_ui": {
       "hit": 54,
@@ -28,14 +28,14 @@
       "pct": 29.5
     },
     "tables/abilities": {
-      "hit": 133,
+      "hit": 161,
       "total": 161,
-      "pct": 82.6
+      "pct": 100.0
     },
     "tables/spells": {
-      "hit": 430,
+      "hit": 432,
       "total": 524,
-      "pct": 82.1
+      "pct": 82.4
     },
     "tables/monsters": {
       "hit": 681,
@@ -43,19 +43,19 @@
       "pct": 99.9
     },
     "tables/mutations_ui": {
-      "hit": 1,
+      "hit": 7,
       "total": 575,
-      "pct": 0.2
+      "pct": 1.2
     },
     "tables/brands_egos": {
-      "hit": 41,
+      "hit": 88,
       "total": 91,
-      "pct": 45.1
+      "pct": 96.7
     }
   },
   "descript": {
     "descript/ability.txt": {
-      "hit": 34,
+      "hit": 156,
       "total": 156
     },
     "descript/backgrounds.txt": {
@@ -169,7 +169,7 @@
       "total": 23
     },
     "database/godspeak.txt": {
-      "hit": 0,
+      "hit": 215,
       "total": 215
     },
     "database/graffiti.txt": {
@@ -205,7 +205,7 @@
       "total": 740
     },
     "database/monspell.txt": {
-      "hit": 0,
+      "hit": 283,
       "total": 283
     },
     "database/montitle.txt": {

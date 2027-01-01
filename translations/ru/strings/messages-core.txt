@@ -328,3 +328,279 @@ Partly explored, can't reach some items.
 
 Этаж исследован частично: к части предметов нет пути.
 %%%%
+Your demonic ancestry asserts itself...
+
+Твоя демоническая кровь даёт о себе знать...
+%%%%
+You feel a strange surge of energy!
+
+Ты чувствуешь странный прилив энергии!
+%%%%
+You feel the presence of a demonic guardian.
+
+Ты чувствуешь присутствие демонического стража.
+%%%%
+Your demonic guardian grows stronger.
+
+Твой демонический страж становится сильнее.
+%%%%
+Your demonic guardian is at full strength.
+
+Твой демонический страж обретает полную мощь.
+%%%%
+A pair of small horns grows on your head.
+
+У тебя на голове вырастает пара небольших рогов.
+%%%%
+The horns on your head grow some more.
+
+Твои рога становятся ещё больше.
+%%%%
+The horns on your head grow significantly larger.
+
+Твои рога вырастают до внушительных размеров.
+%%%%
+Your fingernails lengthen.
+
+Твои ногти удлиняются, превращаясь в когти.
+%%%%
+Your claws sharpen.
+
+Твои когти становятся острее.
+%%%%
+Your claws grow razor-sharp.
+
+Твои когти становятся острыми как бритва.
+%%%%
+Your feet thicken and deform.
+
+Твои ступни грубеют и меняют форму.
+%%%%
+Your feet have shrunk to hooves.
+
+Твои ступни превращаются в копыта.
+%%%%
+Your hooves expand and harden.
+
+Твои копыта растут и твердеют.
+%%%%
+Your feet thicken and turn into talons.
+
+Твои ступни превращаются в когтистые лапы.
+%%%%
+Your talons sharpen.
+
+Твои когти на ногах становятся острее.
+%%%%
+Your talons grow razor-sharp.
+
+Твои когти на ногах становятся острыми как бритва.
+%%%%
+You feel a little more agile.
+
+Ты чувствуешь себя немного проворнее.
+%%%%
+You feel a little more clever.
+
+Твой разум становится немного острее.
+%%%%
+You feel a little stronger.
+
+Ты чувствуешь прилив сил.
+%%%%
+Your skin toughens.
+
+Твоя кожа становится прочнее.
+%%%%
+You grow a pair of small antennae on your head.
+
+На твоей голове вырастает пара небольших усиков.
+%%%%
+Your antennae grow longer.
+
+Твои усики удлиняются.
+%%%%
+Your antennae grow very long.
+
+Твои усики становятся очень длинными.
+%%%%
+Your body is surrounded by a faint negative aura.
+
+Твоё тело окружает слабая аура негативной энергии.
+%%%%
+Your skin is covered in thin black scales.
+
+Твою кожу покрывает тонкая чёрная чешуя.
+%%%%
+Your black scales grow thicker.
+
+Твоя чёрная чешуя становится толще.
+%%%%
+Your black scales are now heavy and protective.
+
+Твоя чёрная чешуя теперь тяжёлая и надёжная.
+%%%%
+You feel strangely insulated.
+
+Ты чувствуешь странную защиту от электричества.
+%%%%
+You feel a sudden warmth.
+
+По телу разливается внезапное тепло.
+%%%%
+You feel healthy.
+
+Ты чувствуешь прилив здоровья.
+%%%%
+You feel more resilient.
+
+Ты чувствуешь себя выносливее.
+%%%%
+Your vision sharpens.
+
+Твоё зрение обостряется.
+%%%%
+You grow a pair of small wings.
+
+У тебя за спиной вырастает пара небольших крыльев.
+%%%%
+Your wings grow larger and stronger.
+
+Твои крылья становятся больше и сильнее.
+%%%%
+You feel the urge to roar.
+
+Тебе хочется издать грозный рёв.
+%%%%
+Your hands tingle with arcane power.
+
+Твои руки покалывает от тайной силы.
+%%%%
+You feel the magic within you deepen.
+
+Ты чувствуешь, как магия внутри тебя становится глубже.
+%%%%
+You feel your blood run hot.
+
+Ты чувствуешь, как закипает твоя кровь.
+%%%%
+You feel your blood run cold.
+
+Ты чувствуешь, как стынет твоя кровь.
+%%%%
+Your teeth lengthen into fangs.
+
+Твои зубы вытягиваются в клыки.
+%%%%
+Your fangs lengthen.
+
+Твои клыки становятся длиннее.
+%%%%
+Your fangs grow razor-sharp.
+
+Твои клыки становятся острыми как бритва.
+%%%%
+You grow a tail.
+
+У тебя вырастает хвост.
+%%%%
+Your tail grows a sharp stinger.
+
+На конце твоего хвоста вырастает острое жало.
+%%%%
+You feel a dark power surging within you.
+
+Ты чувствуешь, как внутри тебя поднимается тёмная сила.
+%%%%
+You feel the power of hellfire within you.
+
+Ты чувствуешь внутри себя силу адского пламени.
+%%%%
+You feel the power of ice within you.
+
+Ты чувствуешь внутри себя силу льда.
+%%%%
+You feel powered by death.
+
+Ты чувствуешь, как смерть питает тебя силой.
+%%%%
+You feel the shadows clinging to you.
+
+Ты чувствуешь, как тени льнут к тебе.
+%%%%
+Your body mutates!
+
+Твоё тело мутирует!
+%%%%
+You mutate!
+
+Ты мутируешь!
+%%%%
+You are exhausted.
+
+Ты выбиваешься из сил.
+%%%%
+You are no longer exhausted.
+
+Силы возвращаются к тебе.
+%%%%
+You feel your bloodlust subside.
+
+Твоя жажда крови утихает.
+%%%%
+You pass out from exhaustion.
+
+Ты падаешь без чувств от изнеможения.
+%%%%
+You are too exhausted to go berserk.
+
+Ты слишком истощён, чтобы впасть в ярость берсерка.
+%%%%
+You are too exhausted!
+
+Ты слишком истощён!
+%%%%
+You are frozen.
+
+Ты покрываешься льдом.
+%%%%
+A demonic guardian appears!
+
+Является демонический страж!
+%%%%
+Your demonic guardian vanishes!
+
+Твой демонический страж исчезает!
+%%%%
+A malevolent force fills {0}... and a teleportation trap spontaneously manifests!
+
+Злая сила наполняет {0:acc}... и внезапно возникает ловушка телепортации!
+%%%%
+A malevolent force fills {0}... and a shaft spontaneously manifests beneath you!
+
+Злая сила наполняет {0:acc}... и прямо под тобой разверзается шахта!
+%%%%
+A malevolent force fills {0}... and an alarm trap spontaneously manifests!
+
+Злая сила наполняет {0:acc}... и внезапно срабатывает ловушка тревоги!
+%%%%
+A malevolent force fills {0}... and a dispersal trap spontaneously manifests!
+
+Злая сила наполняет {0:acc}... и внезапно возникает ловушка рассеивания!
+%%%%
+A malevolent force fills {0}... and a Zot trap spontaneously manifests!
+
+Злая сила наполняет {0:acc}... и внезапно возникает ловушка Зота!
+%%%%
+You are hurled through space towards some monsters!
+
+Тебя швыряет сквозь пространство прямо к монстрам!
+%%%%
+You are hurled through space!
+
+Тебя швыряет сквозь пространство!
+%%%%
+Found {0}, {1}, and {2}.
+
+Найдено: {0:nom}, {1:nom} и {2:nom}.
+%%%%

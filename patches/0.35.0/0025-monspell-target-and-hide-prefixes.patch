@@ -1,0 +1,39 @@
+dcss-ru: перевод @target@ в mon-cast.cc и скрытие служебных Stash/Menu prefixes в describe.cc
+
+diff -ruN a/crawl-ref/source/describe.cc b/crawl-ref/source/describe.cc
+--- a/crawl-ref/source/describe.cc	2027-01-01 11:20:36.684116995 +0300
++++ b/crawl-ref/source/describe.cc	2027-01-01 11:20:36.708116620 +0300
+@@ -3376,7 +3376,7 @@
+ 
+     // This information is obscure and differs per-item, so looking it up in
+     // a docs file you don't know to exist is tedious.
+-    if (verbose && mode != IDM_MONSTER)
++    if (verbose && mode != IDM_MONSTER && !ru::hook_active())
+     {
+         description << "\n\n" << "Stash search prefixes: "
+                     << userdef_annotate_item(STASH_LUA_SEARCH_ANNOTATE, &item);
+diff -ruN a/crawl-ref/source/mon-cast.cc b/crawl-ref/source/mon-cast.cc
+--- a/crawl-ref/source/mon-cast.cc	2027-01-01 11:20:36.680117057 +0300
++++ b/crawl-ref/source/mon-cast.cc	2027-01-01 11:20:36.704116682 +0300
+@@ -6,6 +6,7 @@
+ #include "AppHdr.h"
+ 
+ #include "mon-cast.h"
++#include "ru_hooks.h"
+ 
+ #include <algorithm>
+ #include <cmath>
+@@ -9332,6 +9333,13 @@
+     if (targeted)
+         _speech_fill_target(targ_prep, target, mons, pbolt, gestured);
+ 
++    if (ru::hook_active() && !target.empty())
++    {
++        if (target == "you")
++            target = "тебя";
++        else
++            target = ru::hook_text(target);
++    }
+     msg = replace_all(msg, "@at@",     targ_prep);
+     msg = replace_all(msg, "@target@", target);
+ 
