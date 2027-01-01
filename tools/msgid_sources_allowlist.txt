@@ -1620,3 +1620,138 @@ messages	{0} smites you!
 messages	You are smitten.
 messages	Your {0} avoids your attack.
 messages	{0} avoids your attack.
+# ru8: титулы навыков для экрана смерти (skills.cc)
+ui	Trooper
+ui	Fighter
+ui	Warrior
+ui	Slayer
+ui	Conqueror
+ui	Cutter
+ui	Slicer
+ui	Swashbuckler
+ui	Cutthroat
+ui	Politician
+ui	Slasher
+ui	Carver
+ui	Fencer
+ui	Swordmaster
+ui	Chopper
+ui	Cleaver
+ui	Severer
+ui	Executioner
+ui	Axe Maniac
+ui	Cudgeller
+ui	Basher
+ui	Bludgeoner
+ui	Shatterer
+ui	Skullcrusher
+ui	Poker
+ui	Spear-Bearer
+ui	Impaler
+ui	Phalangite
+ui	Twirler
+ui	Cruncher
+ui	Stickfighter
+ui	Pulveriser
+ui	Chief of Staff
+ui	Shooter
+ui	Skirmisher
+ui	Crack Shot
+ui	Chucker
+ui	Thrower
+ui	Deadly Accurate
+ui	Hawkeye
+ui	Covered
+ui	Protected
+ui	Tortoise
+ui	Impregnable
+ui	Invulnerable
+ui	Ducker
+ui	Nimble
+ui	Spry
+ui	Acrobat
+ui	Intangible
+ui	Sneak
+ui	Covert
+ui	Unseen
+ui	Imperceptible
+ui	Ninja
+ui	Shield-Bearer
+ui	Blocker
+ui	Peltast
+ui	Hoplite
+ui	Ruffian
+ui	Grappler
+ui	Brawler
+ui	Wrestler
+ui	Magician
+ui	Thaumaturge
+ui	Eclecticist
+ui	Sorcerer
+ui	Archmage
+ui	Conjurer
+ui	Destroyer
+ui	Devastator
+ui	Ruinous
+ui	Annihilator
+ui	Vexing
+ui	Jinx
+ui	Bewitcher
+ui	Maledictor
+ui	Spellbinder
+ui	Caller
+ui	Summoner
+ui	Convoker
+ui	Worldbinder
+ui	Planerender
+ui	Grave Robber
+ui	Reanimator
+ui	Necromancer
+ui	Thanatomancer
+ui	Grasshopper
+ui	Blinker
+ui	Portalist
+ui	Tinkerer
+ui	Fabricator
+ui	Mechanist
+ui	Siegecrafter
+ui	Architect of Ages
+ui	Firebug
+ui	Arsonist
+ui	Scorcher
+ui	Pyromancer
+ui	Infernalist
+ui	Chiller
+ui	Frost Mage
+ui	Gelid
+ui	Cryomancer
+ui	Englaciator
+ui	Gusty
+ui	Zephyrmancer
+ui	Stormcaller
+ui	Cloud Mage
+ui	Meteorologist
+ui	Digger
+ui	Geomancer
+ui	Earth Mage
+ui	Metallomancer
+ui	Tectonic
+ui	Alchemist
+ui	Venom Mage
+ui	Toxicologist
+ui	Plaguebringer
+ui	Transmuter
+ui	Shapeshifter
+ui	Metamorph
+ui	Chameleon
+ui	Protean
+ui	Believer
+ui	Acolyte
+ui	Preacher
+ui	Prophet
+ui	Messiah
+ui	Charlatan
+ui	Trickster
+ui	Evoker
+ui	Artificer
+ui	Wunderkind

@@ -10701,3 +10701,51 @@ msgstr "Убийство этого существа не даёт ни опыт
 msgctxt "ui/menu"
 msgid "Killing this monster yields no experience."
 msgstr "Убийство этого существа не даёт опыта."
+
+msgctxt "ui/menu"
+msgid "Tectonic"
+msgstr "Тектонический"
+
+msgctxt "ui/menu"
+msgid "Venom Mage"
+msgstr "Маг ядов"
+
+msgctxt "ui/menu"
+msgid "Plaguebringer"
+msgstr "Чумной"
+
+msgctxt "ui/menu"
+msgid "Transmuter"
+msgstr "Трансмутатор"
+
+msgctxt "ui/menu"
+msgid "Chameleon"
+msgstr "Хамелеон"
+
+msgctxt "ui/menu"
+msgid "Believer"
+msgstr "Верующий"
+
+msgctxt "ui/menu"
+msgid "Preacher"
+msgstr "Проповедник"
+
+msgctxt "ui/menu"
+msgid "Prophet"
+msgstr "Пророк"
+
+msgctxt "ui/menu"
+msgid "Messiah"
+msgstr "Мессия"
+
+msgctxt "ui/menu"
+msgid "Trickster"
+msgstr "Ловкач"
+
+msgctxt "ui/menu"
+msgid "Evoker"
+msgstr "Вызыватель"
+
+msgctxt "ui/menu"
+msgid "Wunderkind"
+msgstr "Вундеркинд"

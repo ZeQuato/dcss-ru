@@ -1,0 +1,203 @@
+dcss-ru: полный экран смерти и таблица рекордов (hiscores.cc) + списки монстров с 'и' и числительными (player-notices.cc)
+
+diff -ruN a/crawl-ref/source/hiscores.cc b/crawl-ref/source/hiscores.cc
+--- a/crawl-ref/source/hiscores.cc	2027-01-01 12:27:56.038124005 +0300
++++ b/crawl-ref/source/hiscores.cc	2027-01-01 12:27:56.066125096 +0300
+@@ -556,7 +556,7 @@
+ 
+ string hiscores_format_single(const scorefile_entry &se)
+ {
+-    return se.hiscore_line(scorefile_entry::DDV_ONELINE);
++    return ru::hook_text(se.hiscore_line(scorefile_entry::DDV_ONELINE));
+ }
+ 
+ static bool _hiscore_same_day(time_t t1, time_t t2)
+@@ -575,6 +575,14 @@
+ {
+     struct tm *date = TIME_FN(&time);
+ 
++    if (ru::hook_active())
++    {
++        const char *mons_ru[12] = { "янв.", "фев.", "мар.", "апр.", "мая", "июня",
++                                    "июля", "авг.", "сент.", "окт.", "нояб.", "дек." };
++        return make_stringf("%d %s %d", date->tm_mday, mons_ru[date->tm_mon],
++                                        date->tm_year + 1900);
++    }
++
+     const char *mons[12] = { "Jan", "Feb", "Mar", "Apr", "May", "June",
+                              "July", "Aug", "Sept", "Oct", "Nov", "Dec" };
+ 
+@@ -2042,17 +2050,33 @@
+     // Please excuse the following bit of mess in the name of flavour ;)
+     if (verbose)
+     {
+-        desc = make_stringf("%8d %s%s%s (level %d",
+-                  points, name.c_str(),
+-                  player_title_prefix(title).c_str(),
+-                  title.c_str(), lvl);
++        if (ru::hook_active())
++        {
++            string ru_title = ru::hook_text(title);
++            desc = make_stringf("%8d %s, %s (ур. %d",
++                      points, name.c_str(), ru_title.c_str(), lvl);
++        }
++        else
++            desc = make_stringf("%8d %s%s%s (level %d",
++                      points, name.c_str(),
++                      player_title_prefix(title).c_str(),
++                      title.c_str(), lvl);
+     }
+     else
+     {
+-        desc = make_stringf("%8d %s the %s %s (level %d",
+-                  points, name.c_str(),
+-                  _species_name(race).c_str(),
+-                  _job_name(job), lvl);
++        if (ru::hook_active())
++        {
++            string ru_race = ru::hook_text(_species_name(race));
++            string ru_job = ru::hook_text(_job_name(job));
++            desc = make_stringf("%8d %s, %s (%s, ур. %d",
++                      points, name.c_str(),
++                      ru_race.c_str(), ru_job.c_str(), lvl);
++        }
++        else
++            desc = make_stringf("%8d %s the %s %s (level %d",
++                      points, name.c_str(),
++                      _species_name(race).c_str(),
++                      _job_name(job), lvl);
+     }
+ 
+     if (final_max_max_hp > 0)  // as the other two may be negative
+@@ -2062,7 +2086,7 @@
+         if (final_max_hp < final_max_max_hp)
+             desc += make_stringf(" (%d)", final_max_max_hp);
+ 
+-        desc += " HPs";
++        desc += ru::hook_active() ? " ОЗ" : " HPs";
+     }
+ 
+     desc += wiz_mode ? ") *WIZ*" : explore_mode ? ") *EXPLORE*" : ")";
+@@ -2071,17 +2095,29 @@
+     if (verbose)
+     {
+         string srace = _species_name(race);
+-        desc += make_stringf("Began as a%s %s %s",
+-                 is_vowel(srace[0]) ? "n" : "",
+-                 srace.c_str(),
+-                 _job_name(job));
+-
+-        ASSERT(birth_time);
+-        desc += " on ";
+-        desc += _hiscore_date_string(birth_time);
+-        // TODO: show seed here?
++        if (ru::hook_active())
++        {
++            string ru_race = ru::hook_text(srace);
++            string ru_job = ru::hook_text(_job_name(job));
++            ASSERT(birth_time);
++            desc += make_stringf("Начало пути: %s, %s (%s).",
++                     ru_race.c_str(), ru_job.c_str(),
++                     _hiscore_date_string(birth_time).c_str());
++        }
++        else
++        {
++            desc += make_stringf("Began as a%s %s %s",
++                     is_vowel(srace[0]) ? "n" : "",
++                     srace.c_str(),
++                     _job_name(job));
++
++            ASSERT(birth_time);
++            desc += " on ";
++            desc += _hiscore_date_string(birth_time);
++            // TODO: show seed here?
+ 
+-        desc = _append_sentence_delimiter(desc, ".");
++            desc = _append_sentence_delimiter(desc, ".");
++        }
+         desc += _hiscore_newline_string();
+ 
+         if (god != GOD_NO_GOD
+diff -ruN a/crawl-ref/source/player-notices.cc b/crawl-ref/source/player-notices.cc
+--- a/crawl-ref/source/player-notices.cc	2027-01-01 12:27:56.042124161 +0300
++++ b/crawl-ref/source/player-notices.cc	2027-01-01 12:27:56.066125096 +0300
+@@ -31,6 +31,7 @@
+ #include "notes.h"
+ #include "output.h"
+ #include "player-notices.h"
++#include "ru_hooks.h"
+ #include "religion.h"
+ #include "shout.h"
+ #include "spl-transloc.h"
+@@ -318,36 +319,47 @@
+ static string _describe_monsters_from_species(const vector<details> &species,
+                                               bool force_visible = false)
+ {
++    const bool multi_ru = ru::hook_active()
++                          && (species.size() > 1
++                              || (!species.empty() && species[0].count > 1));
+     return comma_separated_fn(species.begin(), species.end(),
+-        [force_visible] (const details &det)
++        [force_visible, multi_ru] (const details &det)
+         {
+             string name = det.name;
+             const monster_type base_type =
+                 det.mon->is_derived() ? det.mon->base_monster
+                                       : det.mon->type;
++            string res;
+             // Treat all monsters with unique base types as named, since zombified
+             // uniques keep their names.
+             if ((det.mon->is_named() || mons_is_unique(base_type)) && det.count == 1)
+             {
+                 string title = getMiscString(det.mon->name(DESC_DBNAME, force_visible) + " title");
+                 if (!title.empty())
+-                    return title;
+-
+-                // Use monster_info to get the monster's full name, so we get
+-                // proper articles for all named monsters as well as proper
+-                // types for all zombified uniques.
+-                monster_info mi(det.mon);
+-                return mi.full_name(DESC_A);
++                    res = title;
++                else
++                {
++                    // Use monster_info to get the monster's full name, so we get
++                    // proper articles for all named monsters as well as proper
++                    // types for all zombified uniques.
++                    monster_info mi(det.mon);
++                    res = mi.full_name(DESC_A);
++                }
+             }
+-            else if (det.count > 1 && det.genus)
++            else
+             {
+-                auto genus = mons_genus(det.mon->type);
+-                name = " "+pluralise(mons_type_name(genus, DESC_PLAIN));
++                if (det.count > 1 && det.genus)
++                {
++                    auto genus = mons_genus(det.mon->type);
++                    name = " "+pluralise(mons_type_name(genus, DESC_PLAIN));
++                }
++                else if (det.count > 1)
++                    name = " "+pluralise(det.name);
++                res = apply_description(DESC_A, name, det.count);
+             }
+-            else if (det.count > 1)
+-                name = " "+pluralise(det.name);
+-            return apply_description(DESC_A, name, det.count);
+-        });
++            return multi_ru ? ru::hook_text(res) : res;
++        },
++        multi_ru ? " и " : " and ", ", ");
+ }
+ 
+ /**
+@@ -446,6 +458,8 @@
+     }
+     else if (sc == SC_LURKER_AMBUSH)
+         out << _describe_monsters_from_species(species) << " ambushes you!";
++    else if (ru::hook_active() && (species.size() > 1 || (!species.empty() && species[0].count > 1)))
++        out << "Тебе встречаются: " << _describe_monsters_from_species(species) << ".";
+     else
+         out << "You encounter " << _describe_monsters_from_species(species) << ".";
+ 
