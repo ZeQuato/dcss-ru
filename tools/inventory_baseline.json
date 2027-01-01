@@ -1,0 +1,244 @@
+{
+  "summary": {
+    "descript_all": {
+      "hit": 2915,
+      "total": 4013,
+      "pct": 72.6
+    },
+    "database_core": {
+      "hit": 1012,
+      "total": 1553,
+      "pct": 65.2
+    },
+    "database_all": {
+      "hit": 1012,
+      "total": 2137,
+      "pct": 47.4
+    },
+    "cpp_messages": {
+      "hit": 199,
+      "total": 2998,
+      "intentional": 0,
+      "pct": 6.6
+    },
+    "cpp_ui": {
+      "hit": 54,
+      "total": 183,
+      "intentional": 3,
+      "pct": 29.5
+    },
+    "tables/abilities": {
+      "hit": 133,
+      "total": 161,
+      "pct": 82.6
+    },
+    "tables/spells": {
+      "hit": 430,
+      "total": 524,
+      "pct": 82.1
+    },
+    "tables/monsters": {
+      "hit": 681,
+      "total": 682,
+      "pct": 99.9
+    },
+    "tables/mutations_ui": {
+      "hit": 1,
+      "total": 575,
+      "pct": 0.2
+    },
+    "tables/brands_egos": {
+      "hit": 41,
+      "total": 91,
+      "pct": 45.1
+    }
+  },
+  "descript": {
+    "descript/ability.txt": {
+      "hit": 34,
+      "total": 156
+    },
+    "descript/backgrounds.txt": {
+      "hit": 28,
+      "total": 28
+    },
+    "descript/branches.txt": {
+      "hit": 38,
+      "total": 38
+    },
+    "descript/cards.txt": {
+      "hit": 24,
+      "total": 24
+    },
+    "descript/clouds.txt": {
+      "hit": 42,
+      "total": 42
+    },
+    "descript/commands.txt": {
+      "hit": 98,
+      "total": 98
+    },
+    "descript/egos.txt": {
+      "hit": 80,
+      "total": 80
+    },
+    "descript/features.txt": {
+      "hit": 300,
+      "total": 300
+    },
+    "descript/gods.txt": {
+      "hit": 82,
+      "total": 82
+    },
+    "descript/hints.txt": {
+      "hit": 21,
+      "total": 217
+    },
+    "descript/items.txt": {
+      "hit": 321,
+      "total": 321
+    },
+    "descript/monstatus.txt": {
+      "hit": 145,
+      "total": 145
+    },
+    "descript/monsters.txt": {
+      "hit": 396,
+      "total": 743
+    },
+    "descript/mutations.txt": {
+      "hit": 265,
+      "total": 265
+    },
+    "descript/passives.txt": {
+      "hit": 20,
+      "total": 20
+    },
+    "descript/quotes.txt": {
+      "hit": 36,
+      "total": 469
+    },
+    "descript/skills.txt": {
+      "hit": 29,
+      "total": 29
+    },
+    "descript/species.txt": {
+      "hit": 27,
+      "total": 27
+    },
+    "descript/spells.txt": {
+      "hit": 411,
+      "total": 411
+    },
+    "descript/status.txt": {
+      "hit": 269,
+      "total": 269
+    },
+    "descript/tutorial.txt": {
+      "hit": 88,
+      "total": 88
+    },
+    "descript/unident.txt": {
+      "hit": 7,
+      "total": 7
+    },
+    "descript/unrand.txt": {
+      "hit": 154,
+      "total": 154
+    }
+  },
+  "database": {
+    "database/FAQ.txt": {
+      "hit": 0,
+      "total": 38
+    },
+    "database/colourname.txt": {
+      "hit": 0,
+      "total": 9
+    },
+    "database/decorlines.txt": {
+      "hit": 0,
+      "total": 132
+    },
+    "database/gizmo.txt": {
+      "hit": 0,
+      "total": 3
+    },
+    "database/godname.txt": {
+      "hit": 0,
+      "total": 23
+    },
+    "database/godspeak.txt": {
+      "hit": 0,
+      "total": 215
+    },
+    "database/graffiti.txt": {
+      "hit": 0,
+      "total": 58
+    },
+    "database/help.txt": {
+      "hit": 0,
+      "total": 13
+    },
+    "database/insult.txt": {
+      "hit": 33,
+      "total": 33
+    },
+    "database/miscast.txt": {
+      "hit": 0,
+      "total": 33
+    },
+    "database/miscname.txt": {
+      "hit": 2,
+      "total": 12
+    },
+    "database/monflee.txt": {
+      "hit": 1,
+      "total": 1
+    },
+    "database/monname.txt": {
+      "hit": 0,
+      "total": 52
+    },
+    "database/monspeak.txt": {
+      "hit": 740,
+      "total": 740
+    },
+    "database/monspell.txt": {
+      "hit": 0,
+      "total": 283
+    },
+    "database/montitle.txt": {
+      "hit": 88,
+      "total": 88
+    },
+    "database/rand_all.txt": {
+      "hit": 0,
+      "total": 18
+    },
+    "database/rand_arm.txt": {
+      "hit": 0,
+      "total": 19
+    },
+    "database/rand_wpn.txt": {
+      "hit": 0,
+      "total": 45
+    },
+    "database/randbook.txt": {
+      "hit": 0,
+      "total": 72
+    },
+    "database/randname.txt": {
+      "hit": 0,
+      "total": 33
+    },
+    "database/shout.txt": {
+      "hit": 148,
+      "total": 148
+    },
+    "database/wpnnoise.txt": {
+      "hit": 0,
+      "total": 69
+    }
+  }
+}

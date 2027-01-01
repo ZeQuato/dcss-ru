@@ -19,6 +19,7 @@ jobs:
       - run: python3 -m unittest discover -s tools/tests -v
       - run: make -C engine test
       - run: python3 tools/coverage.py --src translations/ru --upstream upstream --out reports/coverage.md
+      - run: python3 tools/inventory.py --src translations/ru --upstream upstream --out reports/inventory.md --check-baseline tools/inventory_baseline.json
       - uses: actions/upload-artifact@v4
         with: {name: coverage, path: reports/coverage.md}
 
