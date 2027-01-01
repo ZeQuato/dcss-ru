@@ -260,3 +260,71 @@ You are no longer training {0}.
 
 Ты больше не тренируешь навык «{0:tr}».
 %%%%
+You destroy {0}!
+
+Ты уничтожаешь {0:acc}!
+%%%%
+{0} is lightly damaged.
+
+{0:nom} слегка повреждён.
+%%%%
+{0} is moderately damaged.
+
+{0:nom} заметно повреждён.
+%%%%
+{0} is heavily damaged.
+
+{0:nom} сильно повреждён.
+%%%%
+{0} is severely damaged.
+
+{0:nom} тяжело повреждён.
+%%%%
+{0} is almost destroyed.
+
+{0:nom} почти уничтожен.
+%%%%
+{0} is completely undamaged.
+
+{0:nom} совершенно невредим.
+%%%%
+{0} is slightly wounded.
+
+{0:nom} слегка ранен.
+%%%%
+{0} is badly wounded.
+
+{0:nom} тяжело ранен.
+%%%%
+{0} is uninjured.
+
+{0:nom} невредим.
+%%%%
+Your spells return to their normal power.
+
+Твои заклинания возвращают прежнюю мощь.
+%%%%
+Your spells are dimmed.
+
+Твои заклинания ослаблены.
+%%%%
+Your spells are diminished.
+
+Твои заклинания ослаблены.
+%%%%
+You start resting.
+
+Ты начинаешь отдыхать.
+%%%%
+Ancestor HP restored.
+
+Здоровье предка восстановлено.
+%%%%
+Partly explored, can't reach some stairs.
+
+Этаж исследован частично: к части лестниц нет пути.
+%%%%
+Partly explored, can't reach some items.
+
+Этаж исследован частично: к части предметов нет пути.
+%%%%

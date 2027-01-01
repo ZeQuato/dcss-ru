@@ -2630,7 +2630,7 @@ Lava
 %%%%
 Dim
 
-Тускл.
+Осл.чар
 %%%%
 Touch
 
@@ -5583,4 +5583,416 @@ warmup strikes
 off-hand wielding
 
 оружие во второй руке
+%%%%
+High
+
+Высокая
+%%%%
+Lethal
+
+Смертельная
+%%%%
+Extremely dangerous
+
+Смертельная
+%%%%
+AC: none
+
+AC: нет
+%%%%
+Speed: {0}% (normally travels faster than you)
+
+Скорость: {0:raw}% (обычно быстрее тебя)
+%%%%
+Speed: {0}% (normally travels slower than you)
+
+Скорость: {0:raw}% (обычно медленнее тебя)
+%%%%
+Speed: {0}% (normally travels at the same speed as you)
+
+Скорость: {0:raw}% (обычно как у тебя)
+%%%%
+Speed: {0}% (cannot move)
+
+Скорость: {0:raw}% (неподвижен)
+%%%%
+Speed: {0}% (swim: {1}%)
+
+Скорость: {0:raw}% (в воде: {1:raw}%)
+%%%%
+Speed: {0}%
+
+Скорость: {0:raw}%
+%%%%
+It has about {0}% to hit you.
+
+Шанс попасть по тебе: около {0:raw}%.
+%%%%
+He has about {0}% to hit you.
+
+Шанс попасть по тебе: около {0:raw}%.
+%%%%
+She has about {0}% to hit you.
+
+Шанс попасть по тебе: около {0:raw}%.
+%%%%
+They have about {0}% to hit you.
+
+Шанс попасть по тебе: около {0:raw}%.
+%%%%
+You have about {0}% to hit with your {1}.
+
+Твой шанс попасть ({1:ins}): около {0:raw}%.
+%%%%
+You have about {0}% to hit with your {1} and {2}% to hit with your {3}.
+
+Твой шанс попасть: около {0:raw}% ({1:ins}) и {2:raw}% ({3:ins}).
+%%%%
+Attack
+
+Атака
+%%%%
+Max Damage
+
+Макс. урон
+%%%%
+Bite
+
+Укус
+%%%%
+Hit
+
+Удар
+%%%%
+Claw
+
+Когти
+%%%%
+Kick
+
+Пинок
+%%%%
+Gaze
+
+Взгляд
+%%%%
+Engulf
+
+Поглощение
+%%%%
+Trample
+
+Топот
+%%%%
+Headbutt
+
+Удар рогами
+%%%%
+Tail Slap
+
+Удар хвостом
+%%%%
+Constriction
+
+Удушение
+%%%%
+Spit
+
+Плевок
+%%%%
+Shoot
+
+Выстрел
+%%%%
+It can see invisible.
+
+Видит невидимое.
+%%%%
+He can see invisible.
+
+Видит невидимое.
+%%%%
+She can see invisible.
+
+Видит невидимое.
+%%%%
+They can see invisible.
+
+Видят невидимое.
+%%%%
+It is insubstantial and immune to ensnarement.
+
+Бестелесное и не может быть обездвижено.
+%%%%
+He is insubstantial and immune to ensnarement.
+
+Бестелесный и не может быть обездвижен.
+%%%%
+She is insubstantial and immune to ensnarement.
+
+Бестелесная и не может быть обездвижена.
+%%%%
+They are insubstantial and immune to ensnarement.
+
+Бестелесные и не могут быть обездвижены.
+%%%%
+It is amorphous and immune to ensnarement.
+
+Бесформенное и не может быть обездвижено.
+%%%%
+It can fly.
+
+Умеет летать.
+%%%%
+He can fly.
+
+Умеет летать.
+%%%%
+She can fly.
+
+Умеет летать.
+%%%%
+They can fly.
+
+Умеют летать.
+%%%%
+It can travel through water.
+
+Умеет плавать.
+%%%%
+He can travel through water.
+
+Умеет плавать.
+%%%%
+She can travel through water.
+
+Умеет плавать.
+%%%%
+They can travel through water.
+
+Умеют плавать.
+%%%%
+It can travel through deep water.
+
+Умеет плавать в глубокой воде.
+%%%%
+He can travel through deep water.
+
+Умеет плавать в глубокой воде.
+%%%%
+She can travel through deep water.
+
+Умеет плавать в глубокой воде.
+%%%%
+It cannot move.
+
+Не может двигаться.
+%%%%
+It can open doors.
+
+Умеет открывать двери.
+%%%%
+He can open doors.
+
+Умеет открывать двери.
+%%%%
+She can open doors.
+
+Умеет открывать двери.
+%%%%
+They can open doors.
+
+Умеют открывать двери.
+%%%%
+It is cold-blooded and may be slowed by cold attacks.
+
+Хладнокровное: атаки холодом могут его замедлить.
+%%%%
+He is cold-blooded and may be slowed by cold attacks.
+
+Хладнокровный: атаки холодом могут его замедлить.
+%%%%
+She is cold-blooded and may be slowed by cold attacks.
+
+Хладнокровная: атаки холодом могут её замедлить.
+%%%%
+They are cold-blooded and may be slowed by cold attacks.
+
+Хладнокровные: атаки холодом могут их замедлить.
+%%%%
+It can burrow through diggable terrain.
+
+Умеет прорывать ходы в копаемой породе.
+%%%%
+It can use ranged and thrown weapons in melee range.
+
+Может применять дальнобойное и метательное оружие в ближнем бою.
+%%%%
+He can use ranged and thrown weapons in melee range.
+
+Может применять дальнобойное и метательное оружие в ближнем бою.
+%%%%
+She can use ranged and thrown weapons in melee range.
+
+Может применять дальнобойное и метательное оружие в ближнем бою.
+%%%%
+It is vulnerable to silver and hated by Zin.
+
+Уязвимо к серебру и ненавистно Зину.
+%%%%
+He is vulnerable to silver and hated by Zin.
+
+Уязвим к серебру и ненавистен Зину.
+%%%%
+She is vulnerable to silver and hated by Zin.
+
+Уязвима к серебру и ненавистна Зину.
+%%%%
+It inflicts 1d5 acid damage when struck in melee.
+
+Наносит 1d5 урона кислотой при ударе в ближнем бою.
+%%%%
+He is immune to {0}.
+
+Иммунитет к: {0:raw}.
+%%%%
+She is immune to {0}.
+
+Иммунитет к: {0:raw}.
+%%%%
+They are immune to {0}.
+
+Иммунитет к: {0:raw}.
+%%%%
+He is resistant to {0}.
+
+Сопротивление к: {0:raw}.
+%%%%
+She is resistant to {0}.
+
+Сопротивление к: {0:raw}.
+%%%%
+They are resistant to {0}.
+
+Сопротивление к: {0:raw}.
+%%%%
+It is susceptible to {0}.
+
+Уязвимость к: {0:raw}.
+%%%%
+He is susceptible to {0}.
+
+Уязвимость к: {0:raw}.
+%%%%
+She is susceptible to {0}.
+
+Уязвимость к: {0:raw}.
+%%%%
+They are susceptible to {0}.
+
+Уязвимость к: {0:raw}.
+%%%%
+It possesses the following natural abilities:
+
+Обладает следующими природными способностями:
+%%%%
+He possesses the following natural abilities:
+
+Обладает следующими природными способностями:
+%%%%
+She possesses the following natural abilities:
+
+Обладает следующими природными способностями:
+%%%%
+They possess the following natural abilities:
+
+Обладают следующими природными способностями:
+%%%%
+It possesses the following magical abilities:
+
+Обладает следующими магическими способностями:
+%%%%
+He possesses the following magical abilities:
+
+Обладает следующими магическими способностями:
+%%%%
+She possesses the following magical abilities:
+
+Обладает следующими магическими способностями:
+%%%%
+It possesses the following magical abilities, which are affected by antimagic (but not silence):
+
+Обладает следующими магическими способностями (подвержены антимагии, но не тишине):
+%%%%
+He possesses the following magical abilities, which are affected by antimagic (but not silence):
+
+Обладает следующими магическими способностями (подвержены антимагии, но не тишине):
+%%%%
+She possesses the following magical abilities, which are affected by antimagic (but not silence):
+
+Обладает следующими магическими способностями (подвержены антимагии, но не тишине):
+%%%%
+They possess the following magical abilities, which are affected by antimagic (but not silence):
+
+Обладают следующими магическими способностями (подвержены антимагии, но не тишине):
+%%%%
+It possesses the following priestly abilities, which are affected by silence (but not antimagic):
+
+Обладает следующими жреческими способностями (подвержены тишине, но не антимагии):
+%%%%
+He possesses the following priestly abilities, which are affected by silence (but not antimagic):
+
+Обладает следующими жреческими способностями (подвержены тишине, но не антимагии):
+%%%%
+She possesses the following priestly abilities, which are affected by silence (but not antimagic):
+
+Обладает следующими жреческими способностями (подвержены тишине, но не антимагии):
+%%%%
+It has mastered the following spells, which are affected by both silence and antimagic:
+
+Владеет следующими заклинаниями (подвержены и тишине, и антимагии):
+%%%%
+He has mastered the following spells, which are affected by both silence and antimagic:
+
+Владеет следующими заклинаниями (подвержены и тишине, и антимагии):
+%%%%
+She has mastered the following spells, which are affected by both silence and antimagic:
+
+Владеет следующими заклинаниями (подвержены и тишине, и антимагии):
+%%%%
+It possesses the following wand spells:
+
+Владеет следующими заклинаниями жезлов:
+%%%%
+He possesses the following wand spells:
+
+Владеет следующими заклинаниями жезлов:
+%%%%
+She possesses the following wand spells:
+
+Владеет следующими заклинаниями жезлов:
+%%%%
+It has mastered the following spells:
+
+Владеет следующими заклинаниями:
+%%%%
+He has mastered the following spells:
+
+Владеет следующими заклинаниями:
+%%%%
+She has mastered the following spells:
+
+Владеет следующими заклинаниями:
+%%%%
+To read a description, press the key listed above. (AdB) indicates damage (the sum of A B-sided dice), (x%) indicates the chance to defeat your Will, and (y) indicates the spell range; shown in red if you are in range.
+
+Нажми букву выше, чтобы открыть описание. (AdB) - урон, (x%) - шанс пробить твою Волю, (y) - дальность (красным, если ты в зоне поражения).
+%%%%
+To read a description, press the key listed above. (AdB) indicates damage (the sum of A B-sided dice), (x%) indicates the chance to defeat your Will, and (y) indicates the spell range.
+
+Нажми букву выше, чтобы открыть описание. (AdB) - урон, (x%) - шанс пробить твою Волю, (y) - дальность.
+%%%%
+[!]: Description|Quote
+
+[!]: Описание|Цитата
 %%%%

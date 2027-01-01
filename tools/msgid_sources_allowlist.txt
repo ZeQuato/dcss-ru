@@ -1315,3 +1315,138 @@ messages	You feel more experienced.
 messages	You have finished training {0}.
 messages	You are now training {0}.
 messages	You are no longer training {0}.
+# ru7: описание монстра (все местоимения), здоровье/убийство нежити, отдых и тайл-подписи
+ui	Trivial
+ui	Easy
+ui	Tough
+ui	Nasty
+ui	High
+ui	Dangerous
+ui	Lethal
+ui	Extremely dangerous
+ui	AC: none
+ui	Speed: {0}% (normally travels faster than you)
+ui	Speed: {0}% (normally travels slower than you)
+ui	Speed: {0}% (normally travels at the same speed as you)
+ui	Speed: {0}% (cannot move)
+ui	Speed: {0}% (swim: {1}%)
+ui	Speed: {0}%
+ui	It has about {0}% to hit you.
+ui	He has about {0}% to hit you.
+ui	She has about {0}% to hit you.
+ui	They have about {0}% to hit you.
+ui	You have about {0}% to hit with your {1}.
+ui	You have about {0}% to hit with your {1} and {2}% to hit with your {3}.
+ui	Attack
+ui	Max Damage
+ui	Bite
+ui	Hit
+ui	Claw
+ui	Kick
+ui	Sting
+ui	Gaze
+ui	Spore
+ui	Engulf
+ui	Trample
+ui	Headbutt
+ui	Tail Slap
+ui	Constriction
+ui	Spit
+ui	Shoot
+ui	It can see invisible.
+ui	He can see invisible.
+ui	She can see invisible.
+ui	They can see invisible.
+ui	It is insubstantial and immune to ensnarement.
+ui	He is insubstantial and immune to ensnarement.
+ui	She is insubstantial and immune to ensnarement.
+ui	They are insubstantial and immune to ensnarement.
+ui	It is amorphous and immune to ensnarement.
+ui	It can fly.
+ui	He can fly.
+ui	She can fly.
+ui	They can fly.
+ui	It can travel through water.
+ui	He can travel through water.
+ui	She can travel through water.
+ui	They can travel through water.
+ui	It can travel through deep water.
+ui	He can travel through deep water.
+ui	She can travel through deep water.
+ui	It cannot move.
+ui	It can open doors.
+ui	He can open doors.
+ui	She can open doors.
+ui	They can open doors.
+ui	It is cold-blooded and may be slowed by cold attacks.
+ui	He is cold-blooded and may be slowed by cold attacks.
+ui	She is cold-blooded and may be slowed by cold attacks.
+ui	They are cold-blooded and may be slowed by cold attacks.
+ui	It can burrow through diggable terrain.
+ui	It can use ranged and thrown weapons in melee range.
+ui	He can use ranged and thrown weapons in melee range.
+ui	She can use ranged and thrown weapons in melee range.
+ui	It is vulnerable to silver and hated by Zin.
+ui	He is vulnerable to silver and hated by Zin.
+ui	She is vulnerable to silver and hated by Zin.
+ui	It inflicts 1d5 acid damage when struck in melee.
+ui	He is immune to {0}.
+ui	She is immune to {0}.
+ui	They are immune to {0}.
+ui	It is resistant to {0}.
+ui	He is resistant to {0}.
+ui	She is resistant to {0}.
+ui	They are resistant to {0}.
+ui	It is susceptible to {0}.
+ui	He is susceptible to {0}.
+ui	She is susceptible to {0}.
+ui	They are susceptible to {0}.
+ui	It possesses the following natural abilities:
+ui	He possesses the following natural abilities:
+ui	She possesses the following natural abilities:
+ui	They possess the following natural abilities:
+ui	It possesses the following magical abilities:
+ui	He possesses the following magical abilities:
+ui	She possesses the following magical abilities:
+ui	It possesses the following magical abilities, which are affected by antimagic (but not silence):
+ui	He possesses the following magical abilities, which are affected by antimagic (but not silence):
+ui	She possesses the following magical abilities, which are affected by antimagic (but not silence):
+ui	They possess the following magical abilities, which are affected by antimagic (but not silence):
+ui	It possesses the following priestly abilities, which are affected by silence (but not antimagic):
+ui	He possesses the following priestly abilities, which are affected by silence (but not antimagic):
+ui	She possesses the following priestly abilities, which are affected by silence (but not antimagic):
+ui	It has mastered the following spells, which are affected by both silence and antimagic:
+ui	He has mastered the following spells, which are affected by both silence and antimagic:
+ui	She has mastered the following spells, which are affected by both silence and antimagic:
+ui	It possesses the following wand spells:
+ui	He possesses the following wand spells:
+ui	She possesses the following wand spells:
+ui	It has mastered the following spells:
+ui	He has mastered the following spells:
+ui	She has mastered the following spells:
+ui	To read a description, press the key listed above. (AdB) indicates damage (the sum of A B-sided dice), (x%) indicates the chance to defeat your Will, and (y) indicates the spell range; shown in red if you are in range.
+ui	To read a description, press the key listed above. (AdB) indicates damage (the sum of A B-sided dice), (x%) indicates the chance to defeat your Will, and (y) indicates the spell range.
+ui	[!]: Description|Quote
+messages	You destroy {0}!
+messages	{0} is destroyed!
+messages	{0} is lightly damaged.
+messages	{0} is moderately damaged.
+messages	{0} is heavily damaged.
+messages	{0} is severely damaged.
+messages	{0} is almost destroyed.
+messages	{0} is completely undamaged.
+messages	{0} is slightly wounded.
+messages	{0} is badly wounded.
+messages	{0} is uninjured.
+messages	Your spells return to their normal power.
+messages	Your spells are dimmed.
+messages	Your spells are diminished.
+messages	You start resting.
+messages	You start waiting.
+messages	Done waiting.
+messages	HP restored.
+messages	Magic restored.
+messages	Ancestor HP restored.
+messages	Done exploring.
+messages	Partly explored, can't reach some stairs.
+messages	Partly explored, can't reach some items.

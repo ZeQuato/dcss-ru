@@ -6580,7 +6580,7 @@ msgstr "Лава"
 
 msgctxt "ui/menu"
 msgid "Dim"
-msgstr "Тускл."
+msgstr "Осл.чар"
 
 msgctxt "ui/menu"
 msgid "Touch"
@@ -10065,3 +10065,415 @@ msgstr "разогревающие удары"
 msgctxt "ui/menu"
 msgid "off-hand wielding"
 msgstr "оружие во второй руке"
+
+msgctxt "ui/menu"
+msgid "High"
+msgstr "Высокая"
+
+msgctxt "ui/menu"
+msgid "Lethal"
+msgstr "Смертельная"
+
+msgctxt "ui/menu"
+msgid "Extremely dangerous"
+msgstr "Смертельная"
+
+msgctxt "ui/menu"
+msgid "AC: none"
+msgstr "AC: нет"
+
+msgctxt "ui/menu"
+msgid "Speed: {0}% (normally travels faster than you)"
+msgstr "Скорость: {0:raw}% (обычно быстрее тебя)"
+
+msgctxt "ui/menu"
+msgid "Speed: {0}% (normally travels slower than you)"
+msgstr "Скорость: {0:raw}% (обычно медленнее тебя)"
+
+msgctxt "ui/menu"
+msgid "Speed: {0}% (normally travels at the same speed as you)"
+msgstr "Скорость: {0:raw}% (обычно как у тебя)"
+
+msgctxt "ui/menu"
+msgid "Speed: {0}% (cannot move)"
+msgstr "Скорость: {0:raw}% (неподвижен)"
+
+msgctxt "ui/menu"
+msgid "Speed: {0}% (swim: {1}%)"
+msgstr "Скорость: {0:raw}% (в воде: {1:raw}%)"
+
+msgctxt "ui/menu"
+msgid "Speed: {0}%"
+msgstr "Скорость: {0:raw}%"
+
+msgctxt "ui/menu"
+msgid "It has about {0}% to hit you."
+msgstr "Шанс попасть по тебе: около {0:raw}%."
+
+msgctxt "ui/menu"
+msgid "He has about {0}% to hit you."
+msgstr "Шанс попасть по тебе: около {0:raw}%."
+
+msgctxt "ui/menu"
+msgid "She has about {0}% to hit you."
+msgstr "Шанс попасть по тебе: около {0:raw}%."
+
+msgctxt "ui/menu"
+msgid "They have about {0}% to hit you."
+msgstr "Шанс попасть по тебе: около {0:raw}%."
+
+msgctxt "ui/menu"
+msgid "You have about {0}% to hit with your {1}."
+msgstr "Твой шанс попасть ({1:ins}): около {0:raw}%."
+
+msgctxt "ui/menu"
+msgid "You have about {0}% to hit with your {1} and {2}% to hit with your {3}."
+msgstr "Твой шанс попасть: около {0:raw}% ({1:ins}) и {2:raw}% ({3:ins})."
+
+msgctxt "ui/menu"
+msgid "Attack"
+msgstr "Атака"
+
+msgctxt "ui/menu"
+msgid "Max Damage"
+msgstr "Макс. урон"
+
+msgctxt "ui/menu"
+msgid "Bite"
+msgstr "Укус"
+
+msgctxt "ui/menu"
+msgid "Hit"
+msgstr "Удар"
+
+msgctxt "ui/menu"
+msgid "Claw"
+msgstr "Когти"
+
+msgctxt "ui/menu"
+msgid "Kick"
+msgstr "Пинок"
+
+msgctxt "ui/menu"
+msgid "Gaze"
+msgstr "Взгляд"
+
+msgctxt "ui/menu"
+msgid "Engulf"
+msgstr "Поглощение"
+
+msgctxt "ui/menu"
+msgid "Trample"
+msgstr "Топот"
+
+msgctxt "ui/menu"
+msgid "Headbutt"
+msgstr "Удар рогами"
+
+msgctxt "ui/menu"
+msgid "Tail Slap"
+msgstr "Удар хвостом"
+
+msgctxt "ui/menu"
+msgid "Constriction"
+msgstr "Удушение"
+
+msgctxt "ui/menu"
+msgid "Spit"
+msgstr "Плевок"
+
+msgctxt "ui/menu"
+msgid "Shoot"
+msgstr "Выстрел"
+
+msgctxt "ui/menu"
+msgid "It can see invisible."
+msgstr "Видит невидимое."
+
+msgctxt "ui/menu"
+msgid "He can see invisible."
+msgstr "Видит невидимое."
+
+msgctxt "ui/menu"
+msgid "She can see invisible."
+msgstr "Видит невидимое."
+
+msgctxt "ui/menu"
+msgid "They can see invisible."
+msgstr "Видят невидимое."
+
+msgctxt "ui/menu"
+msgid "It is insubstantial and immune to ensnarement."
+msgstr "Бестелесное и не может быть обездвижено."
+
+msgctxt "ui/menu"
+msgid "He is insubstantial and immune to ensnarement."
+msgstr "Бестелесный и не может быть обездвижен."
+
+msgctxt "ui/menu"
+msgid "She is insubstantial and immune to ensnarement."
+msgstr "Бестелесная и не может быть обездвижена."
+
+msgctxt "ui/menu"
+msgid "They are insubstantial and immune to ensnarement."
+msgstr "Бестелесные и не могут быть обездвижены."
+
+msgctxt "ui/menu"
+msgid "It is amorphous and immune to ensnarement."
+msgstr "Бесформенное и не может быть обездвижено."
+
+msgctxt "ui/menu"
+msgid "It can fly."
+msgstr "Умеет летать."
+
+msgctxt "ui/menu"
+msgid "He can fly."
+msgstr "Умеет летать."
+
+msgctxt "ui/menu"
+msgid "She can fly."
+msgstr "Умеет летать."
+
+msgctxt "ui/menu"
+msgid "They can fly."
+msgstr "Умеют летать."
+
+msgctxt "ui/menu"
+msgid "It can travel through water."
+msgstr "Умеет плавать."
+
+msgctxt "ui/menu"
+msgid "He can travel through water."
+msgstr "Умеет плавать."
+
+msgctxt "ui/menu"
+msgid "She can travel through water."
+msgstr "Умеет плавать."
+
+msgctxt "ui/menu"
+msgid "They can travel through water."
+msgstr "Умеют плавать."
+
+msgctxt "ui/menu"
+msgid "It can travel through deep water."
+msgstr "Умеет плавать в глубокой воде."
+
+msgctxt "ui/menu"
+msgid "He can travel through deep water."
+msgstr "Умеет плавать в глубокой воде."
+
+msgctxt "ui/menu"
+msgid "She can travel through deep water."
+msgstr "Умеет плавать в глубокой воде."
+
+msgctxt "ui/menu"
+msgid "It cannot move."
+msgstr "Не может двигаться."
+
+msgctxt "ui/menu"
+msgid "It can open doors."
+msgstr "Умеет открывать двери."
+
+msgctxt "ui/menu"
+msgid "He can open doors."
+msgstr "Умеет открывать двери."
+
+msgctxt "ui/menu"
+msgid "She can open doors."
+msgstr "Умеет открывать двери."
+
+msgctxt "ui/menu"
+msgid "They can open doors."
+msgstr "Умеют открывать двери."
+
+msgctxt "ui/menu"
+msgid "It is cold-blooded and may be slowed by cold attacks."
+msgstr "Хладнокровное: атаки холодом могут его замедлить."
+
+msgctxt "ui/menu"
+msgid "He is cold-blooded and may be slowed by cold attacks."
+msgstr "Хладнокровный: атаки холодом могут его замедлить."
+
+msgctxt "ui/menu"
+msgid "She is cold-blooded and may be slowed by cold attacks."
+msgstr "Хладнокровная: атаки холодом могут её замедлить."
+
+msgctxt "ui/menu"
+msgid "They are cold-blooded and may be slowed by cold attacks."
+msgstr "Хладнокровные: атаки холодом могут их замедлить."
+
+msgctxt "ui/menu"
+msgid "It can burrow through diggable terrain."
+msgstr "Умеет прорывать ходы в копаемой породе."
+
+msgctxt "ui/menu"
+msgid "It can use ranged and thrown weapons in melee range."
+msgstr "Может применять дальнобойное и метательное оружие в ближнем бою."
+
+msgctxt "ui/menu"
+msgid "He can use ranged and thrown weapons in melee range."
+msgstr "Может применять дальнобойное и метательное оружие в ближнем бою."
+
+msgctxt "ui/menu"
+msgid "She can use ranged and thrown weapons in melee range."
+msgstr "Может применять дальнобойное и метательное оружие в ближнем бою."
+
+msgctxt "ui/menu"
+msgid "It is vulnerable to silver and hated by Zin."
+msgstr "Уязвимо к серебру и ненавистно Зину."
+
+msgctxt "ui/menu"
+msgid "He is vulnerable to silver and hated by Zin."
+msgstr "Уязвим к серебру и ненавистен Зину."
+
+msgctxt "ui/menu"
+msgid "She is vulnerable to silver and hated by Zin."
+msgstr "Уязвима к серебру и ненавистна Зину."
+
+msgctxt "ui/menu"
+msgid "It inflicts 1d5 acid damage when struck in melee."
+msgstr "Наносит 1d5 урона кислотой при ударе в ближнем бою."
+
+msgctxt "ui/menu"
+msgid "He is immune to {0}."
+msgstr "Иммунитет к: {0:raw}."
+
+msgctxt "ui/menu"
+msgid "She is immune to {0}."
+msgstr "Иммунитет к: {0:raw}."
+
+msgctxt "ui/menu"
+msgid "They are immune to {0}."
+msgstr "Иммунитет к: {0:raw}."
+
+msgctxt "ui/menu"
+msgid "He is resistant to {0}."
+msgstr "Сопротивление к: {0:raw}."
+
+msgctxt "ui/menu"
+msgid "She is resistant to {0}."
+msgstr "Сопротивление к: {0:raw}."
+
+msgctxt "ui/menu"
+msgid "They are resistant to {0}."
+msgstr "Сопротивление к: {0:raw}."
+
+msgctxt "ui/menu"
+msgid "It is susceptible to {0}."
+msgstr "Уязвимость к: {0:raw}."
+
+msgctxt "ui/menu"
+msgid "He is susceptible to {0}."
+msgstr "Уязвимость к: {0:raw}."
+
+msgctxt "ui/menu"
+msgid "She is susceptible to {0}."
+msgstr "Уязвимость к: {0:raw}."
+
+msgctxt "ui/menu"
+msgid "They are susceptible to {0}."
+msgstr "Уязвимость к: {0:raw}."
+
+msgctxt "ui/menu"
+msgid "It possesses the following natural abilities:"
+msgstr "Обладает следующими природными способностями:"
+
+msgctxt "ui/menu"
+msgid "He possesses the following natural abilities:"
+msgstr "Обладает следующими природными способностями:"
+
+msgctxt "ui/menu"
+msgid "She possesses the following natural abilities:"
+msgstr "Обладает следующими природными способностями:"
+
+msgctxt "ui/menu"
+msgid "They possess the following natural abilities:"
+msgstr "Обладают следующими природными способностями:"
+
+msgctxt "ui/menu"
+msgid "It possesses the following magical abilities:"
+msgstr "Обладает следующими магическими способностями:"
+
+msgctxt "ui/menu"
+msgid "He possesses the following magical abilities:"
+msgstr "Обладает следующими магическими способностями:"
+
+msgctxt "ui/menu"
+msgid "She possesses the following magical abilities:"
+msgstr "Обладает следующими магическими способностями:"
+
+msgctxt "ui/menu"
+msgid "It possesses the following magical abilities, which are affected by antimagic (but not silence):"
+msgstr "Обладает следующими магическими способностями (подвержены антимагии, но не тишине):"
+
+msgctxt "ui/menu"
+msgid "He possesses the following magical abilities, which are affected by antimagic (but not silence):"
+msgstr "Обладает следующими магическими способностями (подвержены антимагии, но не тишине):"
+
+msgctxt "ui/menu"
+msgid "She possesses the following magical abilities, which are affected by antimagic (but not silence):"
+msgstr "Обладает следующими магическими способностями (подвержены антимагии, но не тишине):"
+
+msgctxt "ui/menu"
+msgid "They possess the following magical abilities, which are affected by antimagic (but not silence):"
+msgstr "Обладают следующими магическими способностями (подвержены антимагии, но не тишине):"
+
+msgctxt "ui/menu"
+msgid "It possesses the following priestly abilities, which are affected by silence (but not antimagic):"
+msgstr "Обладает следующими жреческими способностями (подвержены тишине, но не антимагии):"
+
+msgctxt "ui/menu"
+msgid "He possesses the following priestly abilities, which are affected by silence (but not antimagic):"
+msgstr "Обладает следующими жреческими способностями (подвержены тишине, но не антимагии):"
+
+msgctxt "ui/menu"
+msgid "She possesses the following priestly abilities, which are affected by silence (but not antimagic):"
+msgstr "Обладает следующими жреческими способностями (подвержены тишине, но не антимагии):"
+
+msgctxt "ui/menu"
+msgid "It has mastered the following spells, which are affected by both silence and antimagic:"
+msgstr "Владеет следующими заклинаниями (подвержены и тишине, и антимагии):"
+
+msgctxt "ui/menu"
+msgid "He has mastered the following spells, which are affected by both silence and antimagic:"
+msgstr "Владеет следующими заклинаниями (подвержены и тишине, и антимагии):"
+
+msgctxt "ui/menu"
+msgid "She has mastered the following spells, which are affected by both silence and antimagic:"
+msgstr "Владеет следующими заклинаниями (подвержены и тишине, и антимагии):"
+
+msgctxt "ui/menu"
+msgid "It possesses the following wand spells:"
+msgstr "Владеет следующими заклинаниями жезлов:"
+
+msgctxt "ui/menu"
+msgid "He possesses the following wand spells:"
+msgstr "Владеет следующими заклинаниями жезлов:"
+
+msgctxt "ui/menu"
+msgid "She possesses the following wand spells:"
+msgstr "Владеет следующими заклинаниями жезлов:"
+
+msgctxt "ui/menu"
+msgid "It has mastered the following spells:"
+msgstr "Владеет следующими заклинаниями:"
+
+msgctxt "ui/menu"
+msgid "He has mastered the following spells:"
+msgstr "Владеет следующими заклинаниями:"
+
+msgctxt "ui/menu"
+msgid "She has mastered the following spells:"
+msgstr "Владеет следующими заклинаниями:"
+
+msgctxt "ui/menu"
+msgid "To read a description, press the key listed above. (AdB) indicates damage (the sum of A B-sided dice), (x%) indicates the chance to defeat your Will, and (y) indicates the spell range; shown in red if you are in range."
+msgstr "Нажми букву выше, чтобы открыть описание. (AdB) - урон, (x%) - шанс пробить твою Волю, (y) - дальность (красным, если ты в зоне поражения)."
+
+msgctxt "ui/menu"
+msgid "To read a description, press the key listed above. (AdB) indicates damage (the sum of A B-sided dice), (x%) indicates the chance to defeat your Will, and (y) indicates the spell range."
+msgstr "Нажми букву выше, чтобы открыть описание. (AdB) - урон, (x%) - шанс пробить твою Волю, (y) - дальность."
+
+msgctxt "ui/menu"
+msgid "[!]: Description|Quote"
+msgstr "[!]: Описание|Цитата"

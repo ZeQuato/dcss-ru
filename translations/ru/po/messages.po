@@ -3163,3 +3163,71 @@ msgstr "Теперь ты тренируешь навык «{0:tr}»."
 msgctxt "messages/core"
 msgid "You are no longer training {0}."
 msgstr "Ты больше не тренируешь навык «{0:tr}»."
+
+msgctxt "messages/core"
+msgid "You destroy {0}!"
+msgstr "Ты уничтожаешь {0:acc}!"
+
+msgctxt "messages/core"
+msgid "{0} is lightly damaged."
+msgstr "{0:nom} слегка повреждён."
+
+msgctxt "messages/core"
+msgid "{0} is moderately damaged."
+msgstr "{0:nom} заметно повреждён."
+
+msgctxt "messages/core"
+msgid "{0} is heavily damaged."
+msgstr "{0:nom} сильно повреждён."
+
+msgctxt "messages/core"
+msgid "{0} is severely damaged."
+msgstr "{0:nom} тяжело повреждён."
+
+msgctxt "messages/core"
+msgid "{0} is almost destroyed."
+msgstr "{0:nom} почти уничтожен."
+
+msgctxt "messages/core"
+msgid "{0} is completely undamaged."
+msgstr "{0:nom} совершенно невредим."
+
+msgctxt "messages/core"
+msgid "{0} is slightly wounded."
+msgstr "{0:nom} слегка ранен."
+
+msgctxt "messages/core"
+msgid "{0} is badly wounded."
+msgstr "{0:nom} тяжело ранен."
+
+msgctxt "messages/core"
+msgid "{0} is uninjured."
+msgstr "{0:nom} невредим."
+
+msgctxt "messages/core"
+msgid "Your spells return to their normal power."
+msgstr "Твои заклинания возвращают прежнюю мощь."
+
+msgctxt "messages/core"
+msgid "Your spells are dimmed."
+msgstr "Твои заклинания ослаблены."
+
+msgctxt "messages/core"
+msgid "Your spells are diminished."
+msgstr "Твои заклинания ослаблены."
+
+msgctxt "messages/core"
+msgid "You start resting."
+msgstr "Ты начинаешь отдыхать."
+
+msgctxt "messages/core"
+msgid "Ancestor HP restored."
+msgstr "Здоровье предка восстановлено."
+
+msgctxt "messages/core"
+msgid "Partly explored, can't reach some stairs."
+msgstr "Этаж исследован частично: к части лестниц нет пути."
+
+msgctxt "messages/core"
+msgid "Partly explored, can't reach some items."
+msgstr "Этаж исследован частично: к части предметов нет пути."

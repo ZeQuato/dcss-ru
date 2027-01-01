@@ -1,0 +1,22 @@
+dcss-ru: перевод тайловых подписей над спрайтами (DungeonRegion::add_text_tag)
+
+diff -ruN a/crawl-ref/source/tilereg-dgn.cc b/crawl-ref/source/tilereg-dgn.cc
+--- a/crawl-ref/source/tilereg-dgn.cc	2027-01-01 11:11:48.667804662 +0300
++++ b/crawl-ref/source/tilereg-dgn.cc	2027-01-01 11:11:48.687804400 +0300
+@@ -3,6 +3,7 @@
+ #ifdef USE_TILE_LOCAL
+ 
+ #include "tilereg-dgn.h"
++#include "ru_hooks.h"
+ 
+ #include <algorithm> // any_of
+ 
+@@ -1099,7 +1100,7 @@
+                                  const coord_def &gc)
+ {
+     TextTag t;
+-    t.tag = tag;
++    t.tag = ru::hook_text(tag);
+     t.gc  = gc;
+ 
+     m_tags[type].push_back(t);
