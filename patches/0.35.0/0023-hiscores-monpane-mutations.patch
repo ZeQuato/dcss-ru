@@ -17,7 +17,7 @@ diff -ruN a/crawl-ref/source/hiscores.cc b/crawl-ref/source/hiscores.cc
  {
 -    return se.hiscore_line(verbose ? scorefile_entry::DDV_VERBOSE
 -                                   : scorefile_entry::DDV_NORMAL);
-+    return ru::hook_ui(se.hiscore_line(verbose ? scorefile_entry::DDV_VERBOSE
++    return ru::hook_text(se.hiscore_line(verbose ? scorefile_entry::DDV_VERBOSE
 +                                               : scorefile_entry::DDV_NORMAL));
  }
  
