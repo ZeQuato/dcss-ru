@@ -1129,3 +1129,82 @@ arcane splint mail	-	m	inan	тайный:a пластинчатый:a доспе
 bone dragon armour	-	m	inan	доспех:m костяного дракона	артефакт	
 Forgewarden's cuirass	-	f	inan	кираса:f Хранителя Кузни	артефакт	
 boreal bulwark	-	m	inan	северный:a бастион:m	артефакт	
+book of minor magic		f	inan	книга:f Малой магии	предмет	книга заклинаний
+book of conjurations		f	inan	книга:f Сотворения	предмет	книга заклинаний
+book of flames		f	inan	книга:f Пламени	предмет	книга заклинаний
+book of frost		f	inan	книга:f Стужи	предмет	книга заклинаний
+book of the wilderness		f	inan	книга:f Дикой природы	предмет	книга заклинаний
+book of fire		f	inan	книга:f Огня	предмет	книга заклинаний
+book of ice		f	inan	книга:f Льда	предмет	книга заклинаний
+book of spatial translocations		f	inan	книга:f Пространственных перемещений	предмет	книга заклинаний
+book of hexes		f	inan	книга:f Порчи	предмет	книга заклинаний
+book of lightning		f	inan	книга:f Молний	предмет	книга заклинаний
+book of death		f	inan	книга:f Смерти	предмет	книга заклинаний
+book of misfortune		f	inan	книга:f Несчастий	предмет	книга заклинаний
+book of spontaneous combustion		f	inan	книга:f Самовозгорания	предмет	книга заклинаний
+book of transfigurations		f	inan	книга:f Превращений	предмет	книга заклинаний
+book of battle		f	inan	книга:f Битвы	предмет	книга заклинаний
+book of necromancy		f	inan	книга:f Некромантии	предмет	книга заклинаний
+book of callings		f	inan	книга:f Призывов	предмет	книга заклинаний
+book of maledictions		f	inan	книга:f Проклятий	предмет	книга заклинаний
+book of air		f	inan	книга:f Воздуха	предмет	книга заклинаний
+book of the sky		f	inan	книга:f Небес	предмет	книга заклинаний
+book of the warp		f	inan	книга:f Искажения	предмет	книга заклинаний
+book of envenomations		f	inan	книга:f Отравлений	предмет	книга заклинаний
+book of annihilations		f	inan	книга:f Уничтожения	предмет	книга заклинаний
+book of unlife		f	inan	книга:f Нежизни	предмет	книга заклинаний
+book of control		f	inan	книга:f Контроля	предмет	книга заклинаний
+book of geomancy		f	inan	книга:f Геомантии	предмет	книга заклинаний
+book of the earth		f	inan	книга:f Земли	предмет	книга заклинаний
+book of wizardry		f	inan	книга:f Волшебства	предмет	книга заклинаний
+book of power		f	inan	книга:f Могущества	предмет	книга заклинаний
+book of cantrips		f	inan	книга:f Фокусов	предмет	книга заклинаний
+book of party tricks		f	inan	книга:f Трюков	предмет	книга заклинаний
+book of debilitation		f	inan	книга:f Ослабления	предмет	книга заклинаний
+book of the dragon		f	inan	книга:f Дракона	предмет	книга заклинаний
+book of burglary		f	inan	книга:f Взлома	предмет	книга заклинаний
+book of dreams		f	inan	книга:f Снов	предмет	книга заклинаний
+book of transmutation		f	inan	книга:f Трансмутации	предмет	книга заклинаний
+book of beasts		f	inan	книга:f Зверей	предмет	книга заклинаний
+book of spectacle		f	inan	книга:f Зрелищ	предмет	книга заклинаний
+book of winter		f	inan	книга:f Зимы	предмет	книга заклинаний
+book of the spheres		f	inan	книга:f Сфер	предмет	книга заклинаний
+book of armaments		f	inan	книга:f Вооружения	предмет	книга заклинаний
+book of pain		f	inan	книга:f Боли	предмет	книга заклинаний
+book of decay		f	inan	книга:f Тлена	предмет	книга заклинаний
+book of displacement		f	inan	книга:f Смещения	предмет	книга заклинаний
+book of rime		f	inan	книга:f Инея	предмет	книга заклинаний
+book of stone		f	inan	книга:f Камня	предмет	книга заклинаний
+book of the senses		f	inan	книга:f Чувств	предмет	книга заклинаний
+book of blasting		f	inan	книга:f Взрывов	предмет	книга заклинаний
+book of iron		f	inan	книга:f Железа	предмет	книга заклинаний
+book of the tundra		f	inan	книга:f Тундры	предмет	книга заклинаний
+book of the moon		f	inan	книга:f Луны	предмет	книга заклинаний
+book of storms		f	inan	книга:f Бурь	предмет	книга заклинаний
+book of weapons		f	inan	книга:f Оружия	предмет	книга заклинаний
+book of sloth		f	inan	книга:f Лени	предмет	книга заклинаний
+book of blood		f	inan	книга:f Крови	предмет	книга заклинаний
+book of dangerous friends		f	inan	книга:f Опасных друзей	предмет	книга заклинаний
+book of touch		f	inan	книга:f Прикосновения	предмет	книга заклинаний
+book of chaos		f	inan	книга:f Хаоса	предмет	книга заклинаний
+book of the hunter		f	inan	книга:f Охотника	предмет	книга заклинаний
+book of scorching		f	inan	книга:f Испепеления	предмет	книга заклинаний
+book of movement		f	inan	книга:f Движения	предмет	книга заклинаний
+book of wicked creation		f	inan	книга:f Злого творения	предмет	книга заклинаний
+book of maladies		f	inan	книга:f Недугов	предмет	книга заклинаний
+book of the fortress		f	inan	книга:f Крепости	предмет	книга заклинаний
+book of cryoformation		f	inan	книга:f Криоформовки	предмет	книга заклинаний
+book of the grave		f	inan	книга:f Могилы	предмет	книга заклинаний
+book of metalworking		f	inan	книга:f Кузнечного дела	предмет	книга заклинаний
+book of duality		f	inan	книга:f Двойственности	предмет	книга заклинаний
+book of contraptions		f	inan	книга:f Механизмов	предмет	книга заклинаний
+book of fixed theme		f	inan	книга:f Заданной темы	предмет	книга заклинаний
+book of bugginess		f	inan	книга:f Ошибок	предмет	книга заклинаний
+tome of obsoleteness		m	inan	том:m устаревания	предмет	книга заклинаний
+ozocubu's autobiography		f	inan	автобиография:f Озокубу	предмет	книга заклинаний
+inescapable atlas		m	inan	=Неотвратимый атлас|Неотвратимого атласа|Неотвратимому атласу|Неотвратимый атлас|Неотвратимым атласом|Неотвратимом атласе|Неотвратимые атласы|Неотвратимых атласов|Неотвратимым атласам|Неотвратимые атласы|Неотвратимыми атласами|Неотвратимых атласах	предмет	книга заклинаний
+unrestrained analects		m	inan	=Неудержимые аналекты|Неудержимых аналектов|Неудержимым аналектам|Неудержимые аналекты|Неудержимыми аналектами|Неудержимых аналектах|Неудержимые аналекты|Неудержимых аналектов|Неудержимым аналектам|Неудержимые аналекты|Неудержимыми аналектами|Неудержимых аналектах	предмет	книга заклинаний
+compendium of siegecraft		m	inan	свод:m осадного дела	предмет	книга заклинаний
+codex of conductivity		m	inan	кодекс:m проводимости	предмет	книга заклинаний
+handbook of applied construction		m	inan	справочник:m прикладного зодчества	предмет	книга заклинаний
+akashic record		f	inan	хроника:f Акаши	предмет	книга заклинаний

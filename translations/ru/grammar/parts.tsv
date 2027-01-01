@@ -380,3 +380,29 @@ suffix	pyromania	пиромании	armour
 suffix	stardust	звёздной пыли	armour
 suffix	mesmerism	гипноза	armour
 suffix	attunement	сонастройки	armour
+suffix	fighting	по Бою	руководство навыка
+suffix	short blades	по Коротким клинкам	руководство навыка
+suffix	long blades	по Длинным клинкам	руководство навыка
+suffix	axes	по Топорам	руководство навыка
+suffix	maces & flails	по Булавам и цепам	руководство навыка
+suffix	polearms	по Древковому оружию	руководство навыка
+suffix	staves	по Посохам	руководство навыка
+suffix	ranged weapons	по Стрельбе	руководство навыка
+suffix	throwing	по Метанию	руководство навыка
+suffix	armour	по Броне	руководство навыка
+suffix	dodging	по Уклонению	руководство навыка
+suffix	shields	по Щитам	руководство навыка
+suffix	unarmed combat	по Рукопашному бою	руководство навыка
+suffix	spellcasting	по Заклинаниям	руководство навыка
+suffix	conjurations	по Сотворению	руководство навыка
+suffix	hexes	по Порче	руководство навыка
+suffix	summonings	по Призыву	руководство навыка
+suffix	forgecraft	по Кузнице чар	руководство навыка
+suffix	translocations	по Перемещению	руководство навыка
+suffix	fire magic	по Магии огня	руководство навыка
+suffix	ice magic	по Магии льда	руководство навыка
+suffix	air magic	по Магии воздуха	руководство навыка
+suffix	earth magic	по Магии земли	руководство навыка
+suffix	invocations	по Воззваниям	руководство навыка
+suffix	evocations	по Использованию артефактов	руководство навыка
+suffix	shapeshifting	по Обороту	руководство навыка

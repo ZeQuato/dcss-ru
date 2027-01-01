@@ -312,3 +312,43 @@ You feel your strength returning.
 
 Сила возвращается к тебе.
 %%%%
+You are lightly contaminated with residual magic.
+
+На тебе лёгкое магическое загрязнение.
+%%%%
+You are dangerously contaminated with residual magic.
+
+На тебе опасное магическое загрязнение!
+%%%%
+You are extremely contaminated with residual magic.
+
+На тебе сильнейшее магическое загрязнение!
+%%%%
+You are completely saturated with residual magic!
+
+Тебя насквозь пропитывает остаточная магия!
+%%%%
+Your magical contamination has faded to a safe level.
+
+Твоё магическое загрязнение спало до безопасного уровня.
+%%%%
+You fade completely from view now that you are no longer glowing from magical contamination.
+
+Ты полностью исчезаешь из виду теперь, когда магическое свечение спало.
+%%%%
+Your magical contamination has completely faded away.
+
+Твоё магическое загрязнение полностью рассеялось.
+%%%%
+You feel slightly less contaminated with magical energies.
+
+Магическое загрязнение ощущается чуть слабее.
+%%%%
+Your body shudders with the violent release of wild energies!
+
+Твоё тело содрогается от бурного выброса дикой магии!
+%%%%
+Casting this now could dangerously contaminate you. Continue?
+
+Это заклинание сейчас грозит опасным магическим загрязнением. Продолжить?
+%%%%

@@ -80,3 +80,27 @@ Cont
 
 Зар.
 %%%%
+lightly contaminated
+
+лёгкое загрязнение
+%%%%
+dangerously contaminated
+
+опасное загрязнение
+%%%%
+extremely contaminated
+
+сильнейшее загрязнение
+%%%%
+completely saturated
+
+полное загрязнение
+%%%%
+Contam
+
+Загр.
+%%%%
+{0} (up to {1} damage)
+
+{0} (до {1} урона)
+%%%%

@@ -280,3 +280,23 @@ You start unwielding your {0}.
 
 Ты начинаешь убирать {0:acc}.
 %%%%
+{0} burns to shimmering ash in your grasp.
+
+{0:nom} сгорает в твоих руках, обращаясь в мерцающий пепел.
+%%%%
+Unfortunately, you learned nothing new or useful.
+
+К сожалению, ничего нового и полезного узнать не удалось.
+%%%%
+You pick up another {0} and continue studying.
+
+Ты подбираешь ещё {0:acc} и продолжаешь обучение.
+%%%%
+You cannot currently memorise any of the available spells because you cannot use those schools of magic.
+
+Сейчас ты не можешь запомнить ни одно из доступных заклинаний, потому что не владеешь этими школами магии.
+%%%%
+You cannot memorise any of the available spells.
+
+Ты не можешь запомнить ни одно из доступных заклинаний.
+%%%%

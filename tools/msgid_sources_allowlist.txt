@@ -1755,3 +1755,5 @@ ui	Trickster
 ui	Evoker
 ui	Artificer
 ui	Wunderkind
+messages	{0} burns to shimmering ash in your grasp.
+ui	{0} (up to {1} damage)

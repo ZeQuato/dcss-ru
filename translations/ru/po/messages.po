@@ -1997,8 +1997,7 @@ msgid "You trigger {0}!"
 msgstr "Срабатывает {0:nom}!"
 
 msgctxt "messages/system"
-msgid "You enter a teleport trap!"
-msgstr "Ты наступаешь на ловушку телепортации!"
+msgid "You enter a teleport trap!"msgstr "Ты наступаешь на ловушку телепортации!"
 
 msgctxt "messages/system"
 msgid "You enter the Zot trap."
@@ -3615,3 +3614,63 @@ msgstr "Твой {0:nom} уклоняется от твоей атаки."
 msgctxt "messages/core"
 msgid "{0} avoids your attack."
 msgstr "{0:nom} уклоняется от твоей атаки."
+
+msgctxt "messages/items"
+msgid "{0} burns to shimmering ash in your grasp."
+msgstr "{0:nom} сгорает в твоих руках, обращаясь в мерцающий пепел."
+
+msgctxt "messages/items"
+msgid "Unfortunately, you learned nothing new or useful."
+msgstr "К сожалению, ничего нового и полезного узнать не удалось."
+
+msgctxt "messages/items"
+msgid "You pick up another {0} and continue studying."
+msgstr "Ты подбираешь ещё {0:acc} и продолжаешь обучение."
+
+msgctxt "messages/items"
+msgid "You cannot currently memorise any of the available spells because you cannot use those schools of magic."
+msgstr "Сейчас ты не можешь запомнить ни одно из доступных заклинаний, потому что не владеешь этими школами магии."
+
+msgctxt "messages/items"
+msgid "You cannot memorise any of the available spells."
+msgstr "Ты не можешь запомнить ни одно из доступных заклинаний."
+
+msgctxt "messages/status"
+msgid "You are lightly contaminated with residual magic."
+msgstr "На тебе лёгкое магическое загрязнение."
+
+msgctxt "messages/status"
+msgid "You are dangerously contaminated with residual magic."
+msgstr "На тебе опасное магическое загрязнение!"
+
+msgctxt "messages/status"
+msgid "You are extremely contaminated with residual magic."
+msgstr "На тебе сильнейшее магическое загрязнение!"
+
+msgctxt "messages/status"
+msgid "You are completely saturated with residual magic!"
+msgstr "Тебя насквозь пропитывает остаточная магия!"
+
+msgctxt "messages/status"
+msgid "Your magical contamination has faded to a safe level."
+msgstr "Твоё магическое загрязнение спало до безопасного уровня."
+
+msgctxt "messages/status"
+msgid "You fade completely from view now that you are no longer glowing from magical contamination."
+msgstr "Ты полностью исчезаешь из виду теперь, когда магическое свечение спало."
+
+msgctxt "messages/status"
+msgid "Your magical contamination has completely faded away."
+msgstr "Твоё магическое загрязнение полностью рассеялось."
+
+msgctxt "messages/status"
+msgid "You feel slightly less contaminated with magical energies."
+msgstr "Магическое загрязнение ощущается чуть слабее."
+
+msgctxt "messages/status"
+msgid "Your body shudders with the violent release of wild energies!"
+msgstr "Твоё тело содрогается от бурного выброса дикой магии!"
+
+msgctxt "messages/status"
+msgid "Casting this now could dangerously contaminate you. Continue?"
+msgstr "Это заклинание сейчас грозит опасным магическим загрязнением. Продолжить?"

@@ -592,3 +592,107 @@ attunement
 
 сонастройки
 %%%%
+fighting
+
+по Бою
+%%%%
+short blades
+
+по Коротким клинкам
+%%%%
+long blades
+
+по Длинным клинкам
+%%%%
+axes
+
+по Топорам
+%%%%
+maces & flails
+
+по Булавам и цепам
+%%%%
+polearms
+
+по Древковому оружию
+%%%%
+staves
+
+по Посохам
+%%%%
+ranged weapons
+
+по Стрельбе
+%%%%
+throwing
+
+по Метанию
+%%%%
+armour
+
+по Броне
+%%%%
+dodging
+
+по Уклонению
+%%%%
+shields
+
+по Щитам
+%%%%
+unarmed combat
+
+по Рукопашному бою
+%%%%
+spellcasting
+
+по Заклинаниям
+%%%%
+conjurations
+
+по Сотворению
+%%%%
+hexes
+
+по Порче
+%%%%
+summonings
+
+по Призыву
+%%%%
+forgecraft
+
+по Кузнице чар
+%%%%
+translocations
+
+по Перемещению
+%%%%
+fire magic
+
+по Магии огня
+%%%%
+ice magic
+
+по Магии льда
+%%%%
+air magic
+
+по Магии воздуха
+%%%%
+earth magic
+
+по Магии земли
+%%%%
+invocations
+
+по Воззваниям
+%%%%
+evocations
+
+по Использованию артефактов
+%%%%
+shapeshifting
+
+по Обороту
+%%%%
