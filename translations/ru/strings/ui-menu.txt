@@ -6272,3 +6272,31 @@ Teeth and claws
 
 Зубы и когти
 %%%%
+Missiles       (go to first with ()
+
+Снаряды        (к первому: ()
+%%%%
+Talismans      (go to first with %)
+
+Талисманы      (к первому: %)
+%%%%
+Potions        (go to first with !)
+
+Зелья          (к первому: !)
+%%%%
+Scrolls        (go to first with ?)
+
+Свитки         (к первому: ?)
+%%%%
+Potions:     (Left/Right/Tab to switch category)
+
+Зелья:       (Влево/Вправо/Tab - вкладки)
+%%%%
+Scrolls:     (Left/Right/Tab to switch category)
+
+Свитки:      (Влево/Вправо/Tab - вкладки)
+%%%%
+Evocable Items:     (Left/Right/Tab to switch category)
+
+Активируемые: (Влево/Вправо/Tab - вкладки)
+%%%%

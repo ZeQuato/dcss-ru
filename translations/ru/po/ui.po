@@ -11508,3 +11508,39 @@ msgstr "Игрушка Ксома."
 msgctxt "ui/hiscores"
 msgid "Killed from afar by {0} ({1} damage)"
 msgstr "Убит издалека: {0:nom} ({1:raw} урона)"
+
+msgctxt "ui/menu"
+msgid "Missiles       (go to first with ()"
+msgstr "Снаряды        (к первому: ()"
+
+msgctxt "ui/menu"
+msgid "Talismans      (go to first with %)"
+msgstr "Талисманы      (к первому: %)"
+
+msgctxt "ui/menu"
+msgid "Potions        (go to first with !)"
+msgstr "Зелья          (к первому: !)"
+
+msgctxt "ui/menu"
+msgid "Scrolls        (go to first with ?)"
+msgstr "Свитки         (к первому: ?)"
+
+msgctxt "ui/menu"
+msgid "Potions:     (Left/Right/Tab to switch category)"
+msgstr "Зелья:       (Влево/Вправо/Tab - вкладки)"
+
+msgctxt "ui/menu"
+msgid "Scrolls:     (Left/Right/Tab to switch category)"
+msgstr "Свитки:      (Влево/Вправо/Tab - вкладки)"
+
+msgctxt "ui/menu"
+msgid "Evocable Items:     (Left/Right/Tab to switch category)"
+msgstr "Активируемые: (Влево/Вправо/Tab - вкладки)"
+
+msgctxt "ui/describe"
+msgid "It is good for stabbing helpless or unaware enemies."
+msgstr "Хорошо подходит для ударов в спину беспомощным или застигнутым врасплох врагам."
+
+msgctxt "ui/describe"
+msgid "It is extremely good for stabbing helpless or unaware enemies."
+msgstr "Идеально подходит для ударов в спину беспомощным или застигнутым врасплох врагам."

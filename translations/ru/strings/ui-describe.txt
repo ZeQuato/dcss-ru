@@ -572,3 +572,11 @@ It is always destroyed on impact.
 
 Всегда разрушается при попадании.
 %%%%
+It is good for stabbing helpless or unaware enemies.
+
+Хорошо подходит для ударов в спину беспомощным или застигнутым врасплох врагам.
+%%%%
+It is extremely good for stabbing helpless or unaware enemies.
+
+Идеально подходит для ударов в спину беспомощным или застигнутым врасплох врагам.
+%%%%
