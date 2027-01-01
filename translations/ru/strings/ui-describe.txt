@@ -154,15 +154,15 @@ It hits all enemies adjacent to the wielder, dealing less damage to those not ta
 %%%%
 You found it on level {0} of {1}.
 
-Найдено на {0:raw} этаже ({1:raw}).
+Найдено на {0:raw} этаже {1:gen}.
 %%%%
 You found it in {0}.
 
-Найдено в локации: {0:raw}.
+Найдено в {0:loc}.
 %%%%
 You bought it in a shop on level {0} of {1}.
 
-Куплено в лавке на {0:raw} этаже ({1:raw}).
+Куплено в лавке на {0:raw} этаже {1:gen}.
 %%%%
 Original Equipment
 
@@ -174,7 +174,7 @@ Original Equipment
 %%%%
 You acquired it on level {0} of {1}.
 
-Получено на {0:raw} этаже ({1:raw}).
+Получено на {0:raw} этаже {1:gen}.
 %%%%
 It affects your AC ({0}).
 
@@ -531,4 +531,28 @@ Your AC would remain unchanged.
 Your SH would remain unchanged.
 
 Твой SH не изменится.
+%%%%
+Your spell failure would improve by up to {0}% (press '!' for details).
+
+Риск срыва заклинаний снизился бы до {0:raw}% (нажми «!», чтобы увидеть подробности).
+%%%%
+Your spell failure would worsen by up to {0}% (press '!' for details).
+
+Риск срыва заклинаний вырос бы до {0:raw}% (нажми «!», чтобы увидеть подробности).
+%%%%
+Your spell failure would improve trivially.
+
+Риск срыва заклинаний снизился бы незначительно.
+%%%%
+Your spell failure would worsen trivially.
+
+Риск срыва заклинаний вырос бы незначительно.
+%%%%
+{0}, your spell failure would improve:
+
+{0:raw}, риск срыва заклинаний снизился бы:
+%%%%
+{0}, your spell failure would worsen:
+
+{0:raw}, риск срыва заклинаний вырос бы:
 %%%%

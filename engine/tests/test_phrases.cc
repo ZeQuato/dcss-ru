@@ -44,6 +44,12 @@ int main(int argc, char** argv)
          "Зин не одобряет, когда ты атакуешь союзников или ты атакуешь нейтральных существ."},
         {"Trog likes it when you unknown action.",
          "Trog likes it when you unknown action."},
+        {"You found it on level 1 of the Dungeon.",
+         "Найдено на 1 этаже Подземелья."},
+        {"You found it in the Ecumenical Temple.",
+         "Найдено в Вселенском Храме."},
+        {"Your spell failure would improve by up to 24% (press '!' for details).",
+         "Риск срыва заклинаний снизился бы до 24% (нажми «!», чтобы увидеть подробности)."},
     };
     for (const auto& c : god_cases)
         CHECK_CASE(t.ui(c[0]), std::string(c[1]), std::string("описание бога: ") + c[0]);

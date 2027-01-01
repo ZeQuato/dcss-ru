@@ -16,10 +16,10 @@
       "pct": 70.7
     },
     "cpp_messages": {
-      "hit": 220,
+      "hit": 228,
       "total": 2998,
       "intentional": 0,
-      "pct": 7.3
+      "pct": 7.6
     },
     "cpp_ui": {
       "hit": 54,

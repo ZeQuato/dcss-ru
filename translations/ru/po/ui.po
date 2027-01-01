@@ -7689,15 +7689,15 @@ msgstr "Бьёт всех врагов вокруг владельца, нано
 
 msgctxt "ui/describe"
 msgid "You found it on level {0} of {1}."
-msgstr "Найдено на {0:raw} этаже ({1:raw})."
+msgstr "Найдено на {0:raw} этаже {1:gen}."
 
 msgctxt "ui/describe"
 msgid "You found it in {0}."
-msgstr "Найдено в локации: {0:raw}."
+msgstr "Найдено в {0:loc}."
 
 msgctxt "ui/describe"
 msgid "You bought it in a shop on level {0} of {1}."
-msgstr "Куплено в лавке на {0:raw} этаже ({1:raw})."
+msgstr "Куплено в лавке на {0:raw} этаже {1:gen}."
 
 msgctxt "ui/describe"
 msgid "Original Equipment"
@@ -7709,7 +7709,7 @@ msgstr "{0:raw} дарует тебе это {1:raw}."
 
 msgctxt "ui/describe"
 msgid "You acquired it on level {0} of {1}."
-msgstr "Получено на {0:raw} этаже ({1:raw})."
+msgstr "Получено на {0:raw} этаже {1:gen}."
 
 msgctxt "ui/describe"
 msgid "It affects your AC ({0})."
@@ -10768,3 +10768,27 @@ msgstr "Загр."
 msgctxt "ui/status"
 msgid "{0} (up to {1} damage)"
 msgstr "{0} (до {1} урона)"
+
+msgctxt "ui/describe"
+msgid "Your spell failure would improve by up to {0}% (press '!' for details)."
+msgstr "Риск срыва заклинаний снизился бы до {0:raw}% (нажми «!», чтобы увидеть подробности)."
+
+msgctxt "ui/describe"
+msgid "Your spell failure would worsen by up to {0}% (press '!' for details)."
+msgstr "Риск срыва заклинаний вырос бы до {0:raw}% (нажми «!», чтобы увидеть подробности)."
+
+msgctxt "ui/describe"
+msgid "Your spell failure would improve trivially."
+msgstr "Риск срыва заклинаний снизился бы незначительно."
+
+msgctxt "ui/describe"
+msgid "Your spell failure would worsen trivially."
+msgstr "Риск срыва заклинаний вырос бы незначительно."
+
+msgctxt "ui/describe"
+msgid "{0}, your spell failure would improve:"
+msgstr "{0:raw}, риск срыва заклинаний снизился бы:"
+
+msgctxt "ui/describe"
+msgid "{0}, your spell failure would worsen:"
+msgstr "{0:raw}, риск срыва заклинаний вырос бы:"

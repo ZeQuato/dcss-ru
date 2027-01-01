@@ -1997,7 +1997,8 @@ msgid "You trigger {0}!"
 msgstr "Срабатывает {0:nom}!"
 
 msgctxt "messages/system"
-msgid "You enter a teleport trap!"msgstr "Ты наступаешь на ловушку телепортации!"
+msgid "You enter a teleport trap!"
+msgstr "Ты наступаешь на ловушку телепортации!"
 
 msgctxt "messages/system"
 msgid "You enter the Zot trap."

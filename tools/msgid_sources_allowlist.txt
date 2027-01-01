@@ -1757,3 +1757,9 @@ ui	Artificer
 ui	Wunderkind
 messages	{0} burns to shimmering ash in your grasp.
 ui	{0} (up to {1} damage)
+ui	Your spell failure would improve by up to {0}% (press '!' for details).
+ui	Your spell failure would worsen by up to {0}% (press '!' for details).
+ui	Your spell failure would improve trivially.
+ui	Your spell failure would worsen trivially.
+ui	{0}, your spell failure would improve:
+ui	{0}, your spell failure would worsen:

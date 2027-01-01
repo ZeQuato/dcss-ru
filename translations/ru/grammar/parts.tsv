@@ -406,3 +406,501 @@ suffix	earth magic	по Магии земли	руководство навык�
 suffix	invocations	по Воззваниям	руководство навыка
 suffix	evocations	по Использованию артефактов	руководство навыка
 suffix	shapeshifting	по Обороту	руководство навыка
+suffix	conjuration	«Колдовство»	пергамент заклинания
+suffix	translocation	«Пространство»	пергамент заклинания
+suffix	random	«Случайная»	пергамент заклинания
+suffix	conj	«Колд»	пергамент заклинания
+suffix	hex	«Наг»	пергамент заклинания
+suffix	necr	«Некр»	пергамент заклинания
+suffix	summ	«Приз»	пергамент заклинания
+suffix	frge	«Соз»	пергамент заклинания
+suffix	tloc	«Прос»	пергамент заклинания
+suffix	alch	«Алх»	пергамент заклинания
+suffix	erth	«Земл»	пергамент заклинания
+suffix	rndm	«Случ»	пергамент заклинания
+suffix	your spells (cast)	«Заклинания (каст)»	пергамент заклинания
+suffix	your spells (describe)	«Заклинания (описание)»	пергамент заклинания
+suffix	your spells (memorise)	«Заклинания (память)»	пергамент заклинания
+suffix	your spells (forget)	«Заклинания (забыть)»	пергамент заклинания
+suffix	your spells (quiver)	«Заклинания (колчан)»	пергамент заклинания
+suffix	your spells (imbue)	«Заклинания (вложить)»	пергамент заклинания
+suffix	type	«Школа»	пергамент заклинания
+suffix	failure	«Срыв»	пергамент заклинания
+suffix	fail	«Срыв»	пергамент заклинания
+suffix	power	«Мощь»	пергамент заклинания
+suffix	damage	«Урон»	пергамент заклинания
+suffix	range	«Дальн.»	пергамент заклинания
+suffix	accuracy	«Точность»	пергамент заклинания
+suffix	defences	«Защита»	пергамент заклинания
+suffix	resists	«Сопротивл.»	пергамент заклинания
+suffix	school	«Школа»	пергамент заклинания
+suffix	schools	«Школы»	пергамент заклинания
+suffix	spells	«Заклинания»	пергамент заклинания
+suffix	known	«В памяти»	пергамент заклинания
+suffix	yes	«да»	пергамент заклинания
+suffix	no	«нет»	пергамент заклинания
+suffix	n/a	«н/д»	пергамент заклинания
+suffix	max power	«макс. мощь»	пергамент заклинания
+suffix	max	«макс.»	пергамент заклинания
+suffix	(immune)	«(иммунитет)»	пергамент заклинания
+suffix	select a spell to cast	«Выбери заклинание для каста»	пергамент заклинания
+suffix	select a spell to describe	«Выбери заклинание для описания»	пергамент заклинания
+suffix	select a spell to memorise	«Выбери заклинание для запоминания»	пергамент заклинания
+suffix	select a spell to forget	«Выбери заклинание, чтобы забыть»	пергамент заклинания
+suffix	select a spell to quiver	«Выбери заклинание в колчан»	пергамент заклинания
+suffix	select a spell to imbue	«Выбери заклинание для слуги»	пергамент заклинания
+suffix	help	«справка»	пергамент заклинания
+suffix	toggle spell headers	«переключить колонки»	пергамент заклинания
+suffix	spells (cast)	«Заклинания (Каст)»	пергамент заклинания
+suffix	spells (memorise)	«Заклинания (Память)»	пергамент заклинания
+suffix	spells (describe)	«Заклинания (Описание)»	пергамент заклинания
+suffix	spells (hide)	«Заклинания (Скрыть)»	пергамент заклинания
+suffix	spells (imbue)	«Заклинания (Вложить)»	пергамент заклинания
+suffix	spells (show)	«Заклинания (Показать)»	пергамент заклинания
+suffix	cast	«Каст»	пергамент заклинания
+suffix	memorise	«Запомнить»	пергамент заклинания
+suffix	describe	«Описание»	пергамент заклинания
+suffix	hide	«Скрыть»	пергамент заклинания
+suffix	show	«Показать»	пергамент заклинания
+suffix	imbue	«Вложить»	пергамент заклинания
+suffix	search	«поиск»	пергамент заклинания
+suffix	clear	«сброс»	пергамент заклинания
+suffix	capacitive coupling	«Конденсаторная связь»	пергамент заклинания
+suffix	silent	«Бесшумно»	пергамент заклинания
+suffix	almost silent	«Почти тихо»	пергамент заклинания
+suffix	quiet	«Тихо»	пергамент заклинания
+suffix	a bit loud	«Умеренно»	пергамент заклинания
+suffix	loud	«Громко»	пергамент заклинания
+suffix	very loud	«Очень громко»	пергамент заклинания
+suffix	extremely loud	«Крайне громко»	пергамент заклинания
+suffix	deafening	«Оглушительно»	пергамент заклинания
+suffix	ac	«AC»	пергамент заклинания
+suffix	ev	«EV»	пергамент заклинания
+suffix	sh	«SH»	пергамент заклинания
+suffix	wl	«Воля»	пергамент заклинания
+suffix	rf	«rF»	пергамент заклинания
+suffix	rc	«rC»	пергамент заклинания
+suffix	relec	«Электр»	пергамент заклинания
+suffix	rpois	«Яд»	пергамент заклинания
+suffix	rn	«rN»	пергамент заклинания
+suffix	rcorr	«Корроз»	пергамент заклинания
+suffix	chance	«Шанс»	пергамент заклинания
+suffix	duration	«Длит.»	пергамент заклинания
+suffix	radius	«Радиус»	пергамент заклинания
+suffix	crystal spear	«Кристальное копьё»	пергамент заклинания
+suffix	cause fear	«Внушение страха»	пергамент заклинания
+suffix	magic dart	«Магическая стрела»	пергамент заклинания
+suffix	fireball	«Огненный шар»	пергамент заклинания
+suffix	apportation	«Притягивание»	пергамент заклинания
+suffix	volatile blastmotes	«Летучие искры»	пергамент заклинания
+suffix	dig	«Копание»	пергамент заклинания
+suffix	arcjolt	«Дуговой разряд»	пергамент заклинания
+suffix	plasma beam	«Плазменный луч»	пергамент заклинания
+suffix	permafrost eruption	«Извержение мерзлоты»	пергамент заклинания
+suffix	vhi's electric charge	«Электрорывок Вхи»	пергамент заклинания
+suffix	slow	«Замедление»	пергамент заклинания
+suffix	petrify	«Окаменение»	пергамент заклинания
+suffix	throw flame	«Бросок пламени»	пергамент заклинания
+suffix	disjunction	«Разрыв пространства»	пергамент заклинания
+suffix	freezing cloud	«Морозное облако»	пергамент заклинания
+suffix	mephitic cloud	«Зловонное облако»	пергамент заклинания
+suffix	olgreb's toxic radiance	«Ядовитое сияние Олгреба»	пергамент заклинания
+suffix	teleport other	«Телепорт цели»	пергамент заклинания
+suffix	death's door	«Врата смерти»	пергамент заклинания
+suffix	smiting	«Кара»	пергамент заклинания
+suffix	summon small mammal	«Призыв мелкого зверя»	пергамент заклинания
+suffix	lehudib's crystal spear	«Кристальное копьё Лехудиба»	пергамент заклинания
+suffix	polar vortex	«Полярный вихрь»	пергамент заклинания
+suffix	fire storm	«Огненная буря»	пергамент заклинания
+suffix	blink	«Скачок»	пергамент заклинания
+suffix	iskenderun's mystic blast	«Мистический взрыв Искендеруна»	пергамент заклинания
+suffix	summon horrible things	«Призыв жутких тварей»	пергамент заклинания
+suffix	malign gateway	«Зловещие врата»	пергамент заклинания
+suffix	charm	«Очарование»	пергамент заклинания
+suffix	animate dead	«Поднятие мёртвых»	пергамент заклинания
+suffix	soul splinter	«Осколок души»	пергамент заклинания
+suffix	vampiric draining	«Вампирское иссушение»	пергамент заклинания
+suffix	haunt	«Преследование духов»	пергамент заклинания
+suffix	martyr's knell	«Звон мученика»	пергамент заклинания
+suffix	borgnjor's revivification	«Оживление Боргньора»	пергамент заклинания
+suffix	freeze	«Обморожение»	пергамент заклинания
+suffix	ozocubu's refrigeration	«Стужа Озокубу»	пергамент заклинания
+suffix	sticky flame	«Липкое пламя»	пергамент заклинания
+suffix	summon ice beast	«Призыв ледяного зверя»	пергамент заклинания
+suffix	ozocubu's armour	«Доспех Озокубу»	пергамент заклинания
+suffix	call imp	«Вызов беса»	пергамент заклинания
+suffix	dispel undead	«Изгнание нежити»	пергамент заклинания
+suffix	sublimation of blood	«Сублимация крови»	пергамент заклинания
+suffix	tukima's dance	«Танец Тукимы»	пергамент заклинания
+suffix	cigotuvi's putrefaction	«Разложение Сиготуви»	пергамент заклинания
+suffix	bombard	«Обстрел»	пергамент заклинания
+suffix	stone arrow	«Каменная стрела»	пергамент заклинания
+suffix	shock	«Электрошок»	пергамент заклинания
+suffix	swiftness	«Стремительность»	пергамент заклинания
+suffix	debugging ray	«Луч отладки»	пергамент заклинания
+suffix	curse of agony	«Проклятие агонии»	пергамент заклинания
+suffix	death channel	«Проводник смерти»	пергамент заклинания
+suffix	airstrike	«Воздушный удар»	пергамент заклинания
+suffix	momentum strike	«Удар инерции»	пергамент заклинания
+suffix	confusing touch	«Касание замешательства»	пергамент заклинания
+suffix	passwall	«Проход сквозь стену»	пергамент заклинания
+suffix	ignite poison	«Поджог яда»	пергамент заклинания
+suffix	call canine familiar	«Вызов пса-фамильяра»	пергамент заклинания
+suffix	ensorcelled hibernation	«Чары спячки»	пергамент заклинания
+suffix	metabolic englaciation	«Оледенение обмена»	пергамент заклинания
+suffix	shatter	«Сокрушение»	пергамент заклинания
+suffix	dispersal	«Рассеивание»	пергамент заклинания
+suffix	static discharge	«Статический разряд»	пергамент заклинания
+suffix	alistair's intoxication	«Опьянение Алистера»	пергамент заклинания
+suffix	lee's rapid deconstruction	«Быстрое разрушение Ли»	пергамент заклинания
+suffix	sandblast	«Песчаный залп»	пергамент заклинания
+suffix	sculpt simulacrum	«Лепка симулякра»	пергамент заклинания
+suffix	conjure ball lightning	«Шаровая молния»	пергамент заклинания
+suffix	chain lightning	«Цепная молния»	пергамент заклинания
+suffix	passage of golubria	«Проход Голубрии»	пергамент заклинания
+suffix	fulminant prism	«Гремучая призма»	пергамент заклинания
+suffix	paralyse	«Паралич»	пергамент заклинания
+suffix	hurl damnation	«Бросок погибели»	пергамент заклинания
+suffix	quicksilver bolt	«Ртутный болт»	пергамент заклинания
+suffix	caustic breath	«Едкое дыхание»	пергамент заклинания
+suffix	glacial breath	«Ледниковое дыхание»	пергамент заклинания
+suffix	orb of destruction	«Сфера разрушения»	пергамент заклинания
+suffix	leda's liquefaction	«Разжижение Леды»	пергамент заклинания
+suffix	summon hydra	«Призыв гидры»	пергамент заклинания
+suffix	thunderbolt	«Громовой удар»	пергамент заклинания
+suffix	iskenderun's battlesphere	«Боевая сфера Искендеруна»	пергамент заклинания
+suffix	gloom	«Мрак»	пергамент заклинания
+suffix	fugue of the fallen	«Фуга павших»	пергамент заклинания
+suffix	searing ray	«Обжигающий луч»	пергамент заклинания
+suffix	discord	«Раздор»	пергамент заклинания
+suffix	summon forest	«Призыв леса»	пергамент заклинания
+suffix	forge lightning spire	«Шпиль молний»	пергамент заклинания
+suffix	forge blazeheart golem	«Голем с пылающим сердцем»	пергамент заклинания
+suffix	glaciate	«Оледенение»	пергамент заклинания
+suffix	dragon's call	«Зов драконов»	пергамент заклинания
+suffix	spellspark servitor	«Искровой слуга»	пергамент заклинания
+suffix	summon mana viper	«Призыв мана-гадюки»	пергамент заклинания
+suffix	phantom mirror	«Фантомное зеркало»	пергамент заклинания
+suffix	corrosive bolt	«Разъедающий болт»	пергамент заклинания
+suffix	bolt of light	«Болт света»	пергамент заклинания
+suffix	irradiate	«Облучение»	пергамент заклинания
+suffix	gell's gravitas	«Гравитация Гелла»	пергамент заклинания
+suffix	yara's violent unravelling	«Яростное расплетение Яры»	пергамент заклинания
+suffix	infestation	«Заражение»	пергамент заклинания
+suffix	lesser beckoning	«Малый зов»	пергамент заклинания
+suffix	mercury arrow	«Ртутная стрела»	пергамент заклинания
+suffix	poisonous vapours	«Ядовитые пары»	пергамент заклинания
+suffix	ignition	«Воспламенение»	пергамент заклинания
+suffix	borgnjor's vile clutch	«Мерзкая хватка Боргньора»	пергамент заклинания
+suffix	fastroot	«Хваткие корни»	пергамент заклинания
+suffix	warp space	«Искривление пространства»	пергамент заклинания
+suffix	starburst	«Звёздная вспышка»	пергамент заклинания
+suffix	foxfire	«Лисьи огни»	пергамент заклинания
+suffix	hailstorm	«Градобой»	пергамент заклинания
+suffix	eringya's noxious bog	«Ядовитое болото Эрингии»	пергамент заклинания
+suffix	frozen ramparts	«Ледяные валы»	пергамент заклинания
+suffix	maxwell's capacitive coupling	«Конденсаторная связь Максвелла»	пергамент заклинания
+suffix	awaken armour	«Пробуждение доспеха»	пергамент заклинания
+suffix	manifold assault	«Многомерный натиск»	пергамент заклинания
+suffix	summon cactus giant	«Призыв кактуса-великана»	пергамент заклинания
+suffix	scorch	«Ожог»	пергамент заклинания
+suffix	flame wave	«Волна пламени»	пергамент заклинания
+suffix	enfeeble	«Ослабление»	пергамент заклинания
+suffix	anguish	«Мука»	пергамент заклинания
+suffix	kiss of death	«Поцелуй смерти»	пергамент заклинания
+suffix	jinxbite	«Укус сглаза»	пергамент заклинания
+suffix	sigil of binding	«Печать уз»	пергамент заклинания
+suffix	dimensional bullseye	«Пространственный прицел»	пергамент заклинания
+suffix	brom's barrelling boulder	«Катящийся валун Брома»	пергамент заклинания
+suffix	tremorstone	«Камень дрожи»	пергамент заклинания
+suffix	noxious breath	«Ядовитое дыхание»	пергамент заклинания
+suffix	unleash destruction	«Выплеск разрушения»	пергамент заклинания
+suffix	hurl torchlight	«Бросок факельного огня»	пергамент заклинания
+suffix	combustion breath	«Взрывное дыхание»	пергамент заклинания
+suffix	nullifying breath	«Обнуляющее дыхание»	пергамент заклинания
+suffix	steam breath	«Паровое дыхание»	пергамент заклинания
+suffix	mud breath	«Грязевое дыхание»	пергамент заклинания
+suffix	galvanic breath	«Гальваническое дыхание»	пергамент заклинания
+suffix	maxwell's portable piledriver	«Карманный копёр Максвелла»	пергамент заклинания
+suffix	gell's gavotte	«Гавот Гелла»	пергамент заклинания
+suffix	magnavolt	«Магнавольт»	пергамент заклинания
+suffix	fulsome fusillade	«Едкий шквал»	пергамент заклинания
+suffix	rimeblight	«Инеевая порча»	пергамент заклинания
+suffix	hoarfrost cannonade	«Инеевая канонада»	пергамент заклинания
+suffix	hellfire mortar	«Мортира адского огня»	пергамент заклинания
+suffix	grave claw	«Могильный коготь»	пергамент заклинания
+suffix	launch clockwork bee	«Запуск заводной пчелы»	пергамент заклинания
+suffix	construct spike launcher	«Сборка шипомёта»	пергамент заклинания
+suffix	kinetic grapnel	«Кинетический гарпун»	пергамент заклинания
+suffix	diamond sawblades	«Алмазные пилы»	пергамент заклинания
+suffix	eringya's surprising crocodile	«Внезапный крокодил Эрингии»	пергамент заклинания
+suffix	platinum paragon	«Платиновый эталон»	пергамент заклинания
+suffix	alistair's walking alembic	«Шагающий перегонник Алистера»	пергамент заклинания
+suffix	forge monarch bomb	«Сборка бомбы-монарха»	пергамент заклинания
+suffix	splinterfrost shell	«Осколочно-ледяной панцирь»	пергамент заклинания
+suffix	nazja's percussive tempering	«Ударная закалка Назжи»	пергамент заклинания
+suffix	fortress blast	«Залп крепости»	пергамент заклинания
+suffix	summon seismosaurus egg	«Призыв яйца сейсмозавра»	пергамент заклинания
+suffix	forge phalanx beetle	«Сборка жука-фаланги»	пергамент заклинания
+suffix	rending blade	«Терзающий клинок»	пергамент заклинания
+suffix	detonation catalyst	«Катализатор детонации»	пергамент заклинания
+suffix	rust breath	«Ржавое дыхание»	пергамент заклинания
+suffix	golden breath	«Золотое дыхание»	пергамент заклинания
+suffix	sphinx sisters	«Сёстры-сфинксы»	пергамент заклинания
+suffix	nonexistent spell	«несуществующее заклинание»	пергамент заклинания
+suffix	dragon veins	«Драконьи жилы»	пергамент заклинания
+suffix	dragon vein (fire)	«Драконья жила (Огонь)»	пергамент заклинания
+suffix	dragon vein (ice)	«Драконья жила (Лёд)»	пергамент заклинания
+suffix	dragon vein (air)	«Драконья жила (Воздух)»	пергамент заклинания
+suffix	dragon vein (earth)	«Драконья жила (Земля)»	пергамент заклинания
+suffix	ice thorns	«Ледяные шипы»	пергамент заклинания
+suffix	sirocco	«Сирокко»	пергамент заклинания
+suffix	bolt of fire	«Болт огня»	пергамент заклинания
+suffix	bolt of cold	«Болт холода»	пергамент заклинания
+suffix	lightning bolt	«Молния»	пергамент заклинания
+suffix	blinkbolt	«Молниеносный скачок»	пергамент заклинания
+suffix	vhi's electrolunge	«Электровыпад Вхи»	пергамент заклинания
+suffix	bolt of magma	«Болт магмы»	пергамент заклинания
+suffix	confuse	«Замешательство»	пергамент заклинания
+suffix	throw frost	«Бросок мороза»	пергамент заклинания
+suffix	freezing gust	«Морозный порыв»	пергамент заклинания
+suffix	venom bolt	«Ядовитый болт»	пергамент заклинания
+suffix	mass confusion	«Массовое замешательство»	пергамент заклинания
+suffix	abjuration	«Изгнание призванных»	пергамент заклинания
+suffix	bolt of draining	«Болт иссушения»	пергамент заклинания
+suffix	poisonous cloud	«Ядовитое облако»	пергамент заклинания
+suffix	call down damnation	«Вызов погибели»	пергамент заклинания
+suffix	call down lightning	«Вызов молнии»	пергамент заклинания
+suffix	blink range	«Дальний скачок»	пергамент заклинания
+suffix	blink away	«Отскок»	пергамент заклинания
+suffix	blink close	«Ближний скачок»	пергамент заклинания
+suffix	deflect missiles	«Отражение снарядов»	пергамент заклинания
+suffix	berserker rage	«Ярость берсерка»	пергамент заклинания
+suffix	poison arrow	«Ядовитая стрела»	пергамент заклинания
+suffix	banishment	«Изгнание в Бездну»	пергамент заклинания
+suffix	sting	«Укол яда»	пергамент заклинания
+suffix	summon demon	«Призыв демона»	пергамент заклинания
+suffix	summon greater demon	«Призыв высшего демона»	пергамент заклинания
+suffix	iron shot	«Железный снаряд»	пергамент заклинания
+suffix	agonising touch	«Мучительное касание»	пергамент заклинания
+suffix	symbol of torment	«Символ мучений»	пергамент заклинания
+suffix	siphon essence	«Вытягивание сущности»	пергамент заклинания
+suffix	throw icicle	«Бросок сосульки»	пергамент заклинания
+suffix	shadow creatures	«Теневые твари»	пергамент заклинания
+suffix	summon dragon	«Призыв дракона»	пергамент заклинания
+suffix	corona	«Корона света»	пергамент заклинания
+suffix	portal projectile	«Портальный выстрел»	пергамент заклинания
+suffix	monstrous menagerie	«Зверинец чудовищ»	пергамент заклинания
+suffix	minor healing	«Малое исцеление»	пергамент заклинания
+suffix	major healing	«Великое исцеление»	пергамент заклинания
+suffix	woodweal	«Древесное исцеление»	пергамент заклинания
+suffix	brain bite	«Укус разума»	пергамент заклинания
+suffix	noxious cloud	«Отравляющее облако»	пергамент заклинания
+suffix	steam ball	«Шар пара»	пергамент заклинания
+suffix	ufetubi swarm	«Рой уфетуби»	пергамент заклинания
+suffix	summon sin beast	«Призыв зверя греха»	пергамент заклинания
+suffix	bolt of devastation	«Болт опустошения»	пергамент заклинания
+suffix	spit poison	«Плевок ядом»	пергамент заклинания
+suffix	summon undead	«Призыв нежити»	пергамент заклинания
+suffix	cantrip	«Фокус»	пергамент заклинания
+suffix	metal splinters	«Металлические осколки»	пергамент заклинания
+suffix	splinterspray	«Веер осколков»	пергамент заклинания
+suffix	miasma breath	«Дыхание миазмов»	пергамент заклинания
+suffix	summon drakes	«Призыв дрейков»	пергамент заклинания
+suffix	blink other	«Скачок цели»	пергамент заклинания
+suffix	blink other close	«Притянуть скачком»	пергамент заклинания
+suffix	summon mushrooms	«Призыв грибов»	пергамент заклинания
+suffix	spit acid	«Плевок кислотой»	пергамент заклинания
+suffix	pyre arrow	«Стрела костра»	пергамент заклинания
+suffix	fire breath	«Огненное дыхание»	пергамент заклинания
+suffix	searing breath	«Обжигающее дыхание»	пергамент заклинания
+suffix	chaos breath	«Дыхание хаоса»	пергамент заклинания
+suffix	cold breath	«Ледяное дыхание»	пергамент заклинания
+suffix	summon water elementals	«Призыв элементалей воды»	пергамент заклинания
+suffix	porkalator	«Свиноморф»	пергамент заклинания
+suffix	spawn tentacles	«Порождение щупалец»	пергамент заклинания
+suffix	summon eyeballs	«Призыв глаз»	пергамент заклинания
+suffix	haste other	«Ускорение союзника»	пергамент заклинания
+suffix	touch of paradox	«Касание парадокса»	пергамент заклинания
+suffix	summon earth elementals	«Призыв элементалей земли»	пергамент заклинания
+suffix	summon air elementals	«Призыв элементалей воздуха»	пергамент заклинания
+suffix	summon fire elementals	«Призыв элементалей огня»	пергамент заклинания
+suffix	sleep	«Сон»	пергамент заклинания
+suffix	mara summon	«Призыв Мары»	пергамент заклинания
+suffix	summon illusion	«Призыв иллюзии»	пергамент заклинания
+suffix	primal wave	«Первозданная волна»	пергамент заклинания
+suffix	call tide	«Вызов прилива»	пергамент заклинания
+suffix	ink cloud	«Чернильное облако»	пергамент заклинания
+suffix	might other	«Могущество союзнику»	пергамент заклинания
+suffix	awaken forest	«Пробуждение леса»	пергамент заклинания
+suffix	druid's call	«Зов друида»	пергамент заклинания
+suffix	brothers in arms	«Братья по оружию»	пергамент заклинания
+suffix	trog's hand	«Длань Трога»	пергамент заклинания
+suffix	summon mortal champion	«Призыв смертного чемпиона»	пергамент заклинания
+suffix	vanquished vanguard	«Поверженный авангард»	пергамент заклинания
+suffix	summon holies	«Призыв небесных»	пергамент заклинания
+suffix	heal other	«Исцеление союзника»	пергамент заклинания
+suffix	holy flames	«Священное пламя»	пергамент заклинания
+suffix	holy breath	«Священное дыхание»	пергамент заклинания
+suffix	injury mirror	«Зеркало ран»	пергамент заклинания
+suffix	drain life	«Вытягивание жизни»	пергамент заклинания
+suffix	mesmerise	«Гипноз»	пергамент заклинания
+suffix	hellfire court	«Двор адского огня»	пергамент заклинания
+suffix	petrifying cloud	«Окаменяющее облако»	пергамент заклинания
+suffix	ensnare	«Опутывание»	пергамент заклинания
+suffix	greater ensnare	«Великое опутывание»	пергамент заклинания
+suffix	summon minor demon	«Призыв малого демона»	пергамент заклинания
+suffix	sticks to snakes	«Прутья в змей»	пергамент заклинания
+suffix	malmutate	«Злая мутация»	пергамент заклинания
+suffix	beckoning gale	«Зовущий шквал»	пергамент заклинания
+suffix	force lance	«Силовое копьё»	пергамент заклинания
+suffix	sentinel's mark	«Метка стража»	пергамент заклинания
+suffix	word of recall	«Слово призыва»	пергамент заклинания
+suffix	injury bond	«Узы боли»	пергамент заклинания
+suffix	spectral cloud	«Призрачное облако»	пергамент заклинания
+suffix	ghostly fireball	«Призрачный огненный шар»	пергамент заклинания
+suffix	call lost souls	«Зов потерянных душ»	пергамент заклинания
+suffix	dimension anchor	«Пространственный якорь»	пергамент заклинания
+suffix	blink allies encircling	«Окружающий скачок союзников»	пергамент заклинания
+suffix	awaken vines	«Пробуждение лоз»	пергамент заклинания
+suffix	volley of thorns	«Залп шипов»	пергамент заклинания
+suffix	cage of brambles	«Клетка из ежевики»	пергамент заклинания
+suffix	waterstrike	«Водяной удар»	пергамент заклинания
+suffix	wind blast	«Порыв ветра»	пергамент заклинания
+suffix	strip willpower	«Срыв воли»	пергамент заклинания
+suffix	summon vermin	«Призыв паразитов»	пергамент заклинания
+suffix	malign offering	«Зловещая жертва»	пергамент заклинания
+suffix	invisibility other	«Невидимость союзнику»	пергамент заклинания
+suffix	virulence	«Заразность»	пергамент заклинания
+suffix	orb of electricity	«Сфера электричества»	пергамент заклинания
+suffix	flash freeze	«Мгновенная заморозка»	пергамент заклинания
+suffix	creeping frost	«Ползучий мороз»	пергамент заклинания
+suffix	legendary destruction	«Легендарное разрушение»	пергамент заклинания
+suffix	forceful invitation	«Принудительное приглашение»	пергамент заклинания
+suffix	plane rend	«Разрыв плана»	пергамент заклинания
+suffix	chain of chaos	«Цепь хаоса»	пергамент заклинания
+suffix	call of chaos	«Зов хаоса»	пергамент заклинания
+suffix	sign of ruin	«Знак гибели»	пергамент заклинания
+suffix	sap magic	«Истощение магии»	пергамент заклинания
+suffix	major destruction	«Великое разрушение»	пергамент заклинания
+suffix	blink allies away	«Отскок союзников»	пергамент заклинания
+suffix	rebounding blaze	«Рикошет пламени»	пергамент заклинания
+suffix	rebounding chill	«Рикошет стужи»	пергамент заклинания
+suffix	diminish spells	«Ослабление чар»	пергамент заклинания
+suffix	bolt of antimagic	«Болт антимагии»	пергамент заклинания
+suffix	bolt of flesh	«Болт плоти»	пергамент заклинания
+suffix	awaken flesh	«Пробуждение плоти»	пергамент заклинания
+suffix	gehenna serpent of hell breath	«дыхание змея Геенны»	пергамент заклинания
+suffix	cocytus serpent of hell breath	«дыхание змея Коцита»	пергамент заклинания
+suffix	dis serpent of hell breath	«дыхание змея Диса»	пергамент заклинания
+suffix	tartarus serpent of hell breath	«дыхание змея Тартара»	пергамент заклинания
+suffix	summon emperor scorpions	«Призыв императорских скорпионов»	пергамент заклинания
+suffix	spit lava	«Плевок лавой»	пергамент заклинания
+suffix	electrical bolt	«Электрический болт»	пергамент заклинания
+suffix	flaming cloud	«Пылающее облако»	пергамент заклинания
+suffix	throw barbs	«Бросок шипов»	пергамент заклинания
+suffix	battlecry	«Боевой клич»	пергамент заклинания
+suffix	warning cry	«Крик тревоги»	пергамент заклинания
+suffix	hunting call	«Охотничий зов»	пергамент заклинания
+suffix	funeral dirge	«Похоронная песнь»	пергамент заклинания
+suffix	seal doors	«Запечатывание дверей»	пергамент заклинания
+suffix	flay	«Сдирание кожи»	пергамент заклинания
+suffix	berserk other	«Берсерк союзнику»	пергамент заклинания
+suffix	corrupting pulse	«Импульс порчи»	пергамент заклинания
+suffix	siren song	«Песнь сирены»	пергамент заклинания
+suffix	avatar song	«Песнь аватары»	пергамент заклинания
+suffix	murky legion	«Мрачный легион»	пергамент заклинания
+suffix	paralysis gaze	«Парализующий взгляд»	пергамент заклинания
+suffix	confusion gaze	«Смущающий взгляд»	пергамент заклинания
+suffix	antimagic gaze	«Взгляд антимагии»	пергамент заклинания
+suffix	draining gaze	«Иссушающий взгляд»	пергамент заклинания
+suffix	weakening gaze	«Ослабляющий взгляд»	пергамент заклинания
+suffix	mourning wail	«Скорбный вопль»	пергамент заклинания
+suffix	death rattle	«Предсмертный хрип»	пергамент заклинания
+suffix	march of sorrows	«Марш скорби»	пергамент заклинания
+suffix	summon scarabs	«Призыв скарабеев»	пергамент заклинания
+suffix	throw ally	«Бросок союзника»	пергамент заклинания
+suffix	cleansing flame	«Очищающее пламя»	пергамент заклинания
+suffix	entropic weave	«Энтропийное плетение»	пергамент заклинания
+suffix	summon executioners	«Призыв палачей»	пергамент заклинания
+suffix	oblivion howl	«Вой забвения»	пергамент заклинания
+suffix	prayer of brilliance	«Молитва озарения»	пергамент заклинания
+suffix	slug dart	«Слизневая стрела»	пергамент заклинания
+suffix	fleetfoot	«Быстроногость»	пергамент заклинания
+suffix	infernal servant	«Инфернальный слуга»	пергамент заклинания
+suffix	bind souls	«Связывание душ»	пергамент заклинания
+suffix	still winds	«Затихание ветров»	пергамент заклинания
+suffix	resonance strike	«Резонансный удар»	пергамент заклинания
+suffix	ghostly sacrifice	«Призрачная жертва»	пергамент заклинания
+suffix	dream dust	«Сонная пыльца»	пергамент заклинания
+suffix	upheaval	«Сотрясение»	пергамент заклинания
+suffix	sojourning bolt	«Болт странствия»	пергамент заклинания
+suffix	harpoon shot	«Выстрел гарпуном»	пергамент заклинания
+suffix	grasping roots	«Хватающие корни»	пергамент заклинания
+suffix	throw bolas	«Бросок боласа»	пергамент заклинания
+suffix	throw klown pie	«Бросок клоунского пирога»	пергамент заклинания
+suffix	sporulate	«Выброс спор»	пергамент заклинания
+suffix	launch sporangium	«Запуск спорангия»	пергамент заклинания
+suffix	marshlight	«Болотный огонёк»	пергамент заклинания
+suffix	agony	«Агония»	пергамент заклинания
+suffix	dispel undead range	«Дальнее изгнание нежити»	пергамент заклинания
+suffix	roll	«Перекат»	пергамент заклинания
+suffix	hurl sludge	«Бросок жижи»	пергамент заклинания
+suffix	summon tzitzimitl	«Призыв цицимитля»	пергамент заклинания
+suffix	summon hell sentinel	«Призыв адского стража»	пергамент заклинания
+suffix	concentrate venom	«Сгущение яда»	пергамент заклинания
+suffix	eruption	«Извержение»	пергамент заклинания
+suffix	pyroclastic surge	«Пирокластическая волна»	пергамент заклинания
+suffix	stunning burst	«Оглушающий всплеск»	пергамент заклинания
+suffix	corrupt	«Осквернение»	пергамент заклинания
+suffix	conjure living spells	«Живые заклинания»	пергамент заклинания
+suffix	stoke flames	«Раздувание пламени»	пергамент заклинания
+suffix	seracfall	«Обвал сераков»	пергамент заклинания
+suffix	summon spiders	«Призыв пауков»	пергамент заклинания
+suffix	summon scorpions	«Призыв скорпионов»	пергамент заклинания
+suffix	sheza's dance	«Танец Шезы»	пергамент заклинания
+suffix	divine armament	«Божественное оружие»	пергамент заклинания
+suffix	vitrify	«Остекленение»	пергамент заклинания
+suffix	vitrifying gaze	«Остекленяющий взгляд»	пергамент заклинания
+suffix	crystallising shot	«Кристаллизующий выстрел»	пергамент заклинания
+suffix	regenerate other	«Регенерация союзнику»	пергамент заклинания
+suffix	mass regeneration	«Массовая регенерация»	пергамент заклинания
+suffix	seismic stomp	«Сейсмический топот»	пергамент заклинания
+suffix	hoarfrost bullet	«Инеевая пуля»	пергамент заклинания
+suffix	flashing balestra	«Вспышка балестры»	пергамент заклинания
+suffix	phantom blitz	«Фантомный натиск»	пергамент заклинания
+suffix	bestow arms	«Дарование оружия»	пергамент заклинания
+suffix	shadow shard	«Осколок тени»	пергамент заклинания
+suffix	shadow beam	«Луч тени»	пергамент заклинания
+suffix	shadowball	«Теневой шар»	пергамент заклинания
+suffix	creeping shadow	«Ползучая тень»	пергамент заклинания
+suffix	shadow tempest	«Теневая буря»	пергамент заклинания
+suffix	shadow prism	«Теневая призма»	пергамент заклинания
+suffix	shadow puppet	«Теневая марионетка»	пергамент заклинания
+suffix	shadow turret	«Теневая турель»	пергамент заклинания
+suffix	shadow shot	«Теневой выстрел»	пергамент заклинания
+suffix	shadow bind	«Теневые узы»	пергамент заклинания
+suffix	shadow torpor	«Теневое оцепенение»	пергамент заклинания
+suffix	shadow draining	«Теневое иссушение»	пергамент заклинания
+suffix	shred	«Растерзание»	пергамент заклинания
+suffix	launch bomblet	«Запуск мини-бомбы»	пергамент заклинания
+suffix	nazja's all-purpose tempering	«Универсальная закалка Назжи»	пергамент заклинания
+suffix	magma barrage	«Магмовый обстрел»	пергамент заклинания
+suffix	vex	«Терзание»	пергамент заклинания
+suffix	ravenous swarm	«Прожорливый рой»	пергамент заклинания
+suffix	dominate undead	«Подчинение нежити»	пергамент заклинания
+suffix	ill omen	«Дурное знамение»	пергамент заклинания
+suffix	doom bolt	«Болт рока»	пергамент заклинания
+suffix	warp body	«Искажение тела»	пергамент заклинания
+suffix	ostracise	«Остракизм»	пергамент заклинания
+suffix	mutagenic gaze	«Мутагенный взгляд»	пергамент заклинания
+suffix	acid ball	«Кислотный шар»	пергамент заклинания
+suffix	pyrrhic recollection	«Пиррово воспоминание»	пергамент заклинания
+suffix	planar overlay	«Наложение планов»	пергамент заклинания
+suffix	doomsaying	«Пророчество рока»	пергамент заклинания
+suffix	sleetstrike	«Удар мокрого снега»	пергамент заклинания
+suffix	landbreaker	«Землелом»	пергамент заклинания
+suffix	stampede	«Давка»	пергамент заклинания
+suffix	bolster	«Укрепление»	пергамент заклинания
+suffix	phase shift	«Фазовый сдвиг»	пергамент заклинания
+suffix	the phoenix	Феникса	пергамент/книга
