@@ -1,0 +1,308 @@
+dcss-ru: ru9 хуки для MutationMenu (mutation.cc), карточек предметов (describe.cc), инвентаря (invent.cc), колчана (quiver.cc) и безоружной атаки (player-act.cc)
+
+diff -ruN a/crawl-ref/source/describe.cc b/crawl-ref/source/describe.cc
+--- a/crawl-ref/source/describe.cc	2027-01-01 14:07:37.019676021 +0300
++++ b/crawl-ref/source/describe.cc	2027-01-01 14:07:37.691666680 +0300
+@@ -1288,10 +1288,15 @@
+     if (show_target_button &&
+             you.get_training_target(skill) < min_scaled_target)
+     {
+-        target_button_desc = make_stringf(
+-            "; use <white>(s)</white> to set %d.%d as a target for %s.",
+-                                min_scaled_target / 10, min_scaled_target % 10,
+-                                skill_name(skill));
++        target_button_desc = ru::hook_active()
++            ? make_stringf(
++                "; нажми <white>(s)</white> - цель %d.%d для «%s».",
++                min_scaled_target / 10, min_scaled_target % 10,
++                ru::hook_text(skill_name(skill)).c_str())
++            : make_stringf(
++                "; use <white>(s)</white> to set %d.%d as a target for %s.",
++                min_scaled_target / 10, min_scaled_target % 10,
++                skill_name(skill));
+     }
+     int you_skill_temp = you.skill(skill, 10);
+     int you_skill = you.skill(skill, 10, false, false);
+@@ -1495,9 +1500,13 @@
+         plusses_desc = make_stringf(" %s %d (%s)",
+                                     plusses < 0 ? "-" : "+",
+                                     abs(plusses),
+-                                    slaying && ench ? "Ench + Slay" :
+-                                               ench ? "Ench"
+-                                                    : "Slay");
++                                    ru::hook_active()
++                                        ? (slaying && ench ? "Зач. + Бойн." :
++                                                      ench ? "Зач."
++                                                           : "Бойн.")
++                                        : (slaying && ench ? "Ench + Slay" :
++                                                      ench ? "Ench"
++                                                           : "Slay"));
+     }
+ 
+     const string dmg_brand_desc = thrown ? _describe_missile_dmg_brand(*item) : "";
+@@ -1507,13 +1516,15 @@
+                                                : "";
+ 
+     return make_stringf(
+-        "%d (Base %s x %d%% (%s) x %d%% (%s)%s)%s%s.",
++        ru::hook_active()
++            ? "%d (База %s x %d%% (%s) x %d%% (%s)%s)%s%s."
++            : "%d (Base %s x %d%% (%s) x %d%% (%s)%s)%s%s.",
+         rating,
+         base_dam_desc.c_str(),
+         stat_mult,
+-        use_str ? "Str" : "Dex",
++        ru::hook_active() ? (use_str ? "Сил" : "Лов") : (use_str ? "Str" : "Dex"),
+         skill_mult,
+-        use_weapon_skill ? "Skill" : "Fight",
++        ru::hook_active() ? (use_weapon_skill ? "Навык" : "Бой") : (use_weapon_skill ? "Skill" : "Fight"),
+         plusses_desc.c_str(),
+         dmg_brand_desc.c_str(),
+         archery_bonus_string.c_str());
+@@ -1777,7 +1788,7 @@
+     if (want_player_stats)
+     {
+         description += _desc_attack_delay(item);
+-        description += "\nDamage rating: " + damage_rating(&item);
++        description += (ru::hook_active() ? "\nРейтинг урона: " : "\nDamage rating: ") + damage_rating(&item);
+         if (item.base_type == OBJ_STAVES
+             && item.is_identified()
+             && staff_skill(static_cast<stave_type>(item.sub_type)) != SK_NONE)
+@@ -1877,9 +1888,13 @@
+ 
+     const skill_type skill = item_attack_skill(item);
+ 
+-    description +=
+-        make_stringf(" '%s' category. ",
+-                     skill == SK_FIGHTING ? "buggy" : skill_name(skill));
++    if (ru::hook_active())
++        description = make_stringf("Оружие относится к категории «%s». ",
++                                   skill == SK_FIGHTING ? "buggy" : ru::hook_text(skill_name(skill)).c_str());
++    else
++        description +=
++            make_stringf(" '%s' category. ",
++                         skill == SK_FIGHTING ? "buggy" : skill_name(skill));
+ 
+     switch (item_attack_skill(item))
+     {
+@@ -1898,7 +1913,11 @@
+         break;
+     case SK_SHORT_BLADES:
+         {
+-            description += make_stringf(
++            description += ru::hook_active()
++            ? ((item.sub_type == WPN_DAGGER)
++                ? "Идеально подходит для ударов в спину беспомощным или застигнутым врасплох врагам. "
++                : "Хорошо подходит для ударов в спину беспомощным или застигнутым врасплох врагам. ")
++            : make_stringf(
+                 "It is%s good for stabbing helpless or unaware enemies. ",
+                 (item.sub_type == WPN_DAGGER) ? " extremely" : "");
+ 
+@@ -2431,7 +2450,7 @@
+             description += _desc_attack_delay(item);
+ 
+             if (property(item, PWPN_DAMAGE))
+-                description += "\nDamage rating: " + damage_rating(&item);
++                description += (ru::hook_active() ? "\nРейтинг урона: " : "\nDamage rating: ") + damage_rating(&item);
+         }
+     }
+ 
+diff -ruN a/crawl-ref/source/invent.cc b/crawl-ref/source/invent.cc
+--- a/crawl-ref/source/invent.cc	2027-01-01 14:07:36.831678642 +0300
++++ b/crawl-ref/source/invent.cc	2027-01-01 14:07:37.691666680 +0300
+@@ -6,6 +6,7 @@
+ #include "AppHdr.h"
+ 
+ #include "invent.h"
++#include "ru_hooks.h"
+ 
+ #include <algorithm> // any_of
+ #include <cctype>
+@@ -336,12 +337,14 @@
+         string str;
+         switch (cur_osel)
+         {
+-            case 0: str = "Gear: " + slot_description(); break;
+-            case 1: str = "Potions: "; break;
+-            case 2: str = "Scrolls: "; break;
+-            case 3: str = "Evocable Items: "; break;
++            case 0: str = (ru::hook_active() ? "Снаряжение: " : "Gear: ") + slot_description(); break;
++            case 1: str = ru::hook_active() ? "Зелья: " : "Potions: "; break;
++            case 2: str = ru::hook_active() ? "Свитки: " : "Scrolls: "; break;
++            case 3: str = ru::hook_active() ? "Активируемые: " : "Evocable Items: "; break;
+         }
+-        str += "    (Left/Right/Tab to switch category)";
++        str += ru::hook_active()
++            ? "    (←/→/Tab - смена категории)"
++            : "    (Left/Right/Tab to switch category)";
+         set_title(new InvTitle(this, str, title_annotate));
+         return;
+     }
+@@ -1010,11 +1013,11 @@
+     {
+         // Mention the class selection shortcuts.
+         if (is_set(MF_SECONDARY_SCROLL))
+-            select_all = "go to first";
++            select_all = ru::hook_active() ? "перейти к первому" : "go to first";
+         else if (is_set(MF_MULTISELECT))
+-            select_all = "select all";
++            select_all = ru::hook_active() ? "выбрать все" : "select all";
+         else
+-            select_all = "select first";
++            select_all = ru::hook_active() ? "выбрать первый" : "select first";
+     }
+ 
+     for (int obj = 0; obj < NUM_OBJECT_CLASSES; ++obj)
+@@ -1024,7 +1027,7 @@
+         if (!inv_class[i])
+             continue;
+ 
+-        string subtitle = item_class_name(i);
++        string subtitle = ru::hook_text(item_class_name(i));
+ 
+         if (subkeys)
+         {
+diff -ruN a/crawl-ref/source/mutation.cc b/crawl-ref/source/mutation.cc
+--- a/crawl-ref/source/mutation.cc	2027-01-01 14:07:36.999676299 +0300
++++ b/crawl-ref/source/mutation.cc	2027-01-01 14:07:37.691666680 +0300
+@@ -60,6 +60,31 @@
+ 
+ using namespace ui;
+ 
++static string _ru_hook_mut(const string &s)
++{
++    if (!ru::hook_active() || s.empty())
++        return s;
++    string lead, tail, core = s;
++    if (core.size() > 2 && core.front() == '<')
++    {
++        const size_t gt = core.find('>');
++        const size_t lt = core.rfind("</");
++        if (gt != string::npos && lt != string::npos && lt > gt && core.back() == '>')
++        {
++            lead = core.substr(0, gt + 1);
++            tail = core.substr(lt);
++            core = core.substr(gt + 1, lt - gt - 1);
++        }
++    }
++    if (core.size() > 2 && core.front() == '(' && core.back() == ')')
++    {
++        lead += "(";
++        tail = ")" + tail;
++        core = core.substr(1, core.size() - 2);
++    }
++    return lead + ru::hook_text(core) + tail;
++}
++
+ static string _future_mutation_description(mutation_type mut, int levels);
+ 
+ struct body_facet_def
+@@ -1084,20 +1109,20 @@
+                 && ((you.form == you.default_form && you.active_talisman())
+                     || you.form == transformation::flux))
+             {
+-                me = new MenuEntry(fakemut.second, MEL_ITEM, MUT_ENTRY_TALISMAN, hotkey);
++                me = new MenuEntry(_ru_hook_mut(fakemut.second), MEL_ITEM, MUT_ENTRY_TALISMAN, hotkey);
+                 ++hotkey;
+             }
+             // Add a full clickable entry if there's a long description for this
+             // fakemut, and a non-clickable one otherwise.
+             else if (_fakemut_has_description(fakemut.first))
+             {
+-                me = new MenuEntry(fakemut.second, MEL_ITEM, MUT_ENTRY_FAKEMUT, hotkey);
++                me = new MenuEntry(_ru_hook_mut(fakemut.second), MEL_ITEM, MUT_ENTRY_FAKEMUT, hotkey);
+                 me->data = &fakemut.first;
+                 ++hotkey;
+             }
+             else
+             {
+-                me = new MenuEntry(fakemut.second, MEL_ITEM, MUT_ENTRY_FAKEMUT, 0);
++                me = new MenuEntry(_ru_hook_mut(fakemut.second), MEL_ITEM, MUT_ENTRY_FAKEMUT, 0);
+                 me->indent_no_hotkeys = !muts.empty();
+             }
+ 
+@@ -1106,8 +1131,8 @@
+ 
+         for (mutation_type &mut : muts)
+         {
+-            const string desc = mutation_desc(mut, -1, true,
+-                                              you.sacrifices[mut] != 0);
++            const string desc = _ru_hook_mut(mutation_desc(mut, -1, true,
++                                              you.sacrifices[mut] != 0));
+             MenuEntry* me = new MenuEntry(desc, MEL_ITEM, MUT_ENTRY_MUTATION, hotkey);
+             ++hotkey;
+             me->data = &mut;
+@@ -1138,7 +1163,7 @@
+                         if (gained_mut.first == mut.mut)
+                             mut_lv += gained_mut.second;
+ 
+-                    string mut_desc = _future_mutation_description(mut.mut, mut_lv);
++                    string mut_desc = _ru_hook_mut(_future_mutation_description(mut.mut, mut_lv));
+ #ifndef USE_TILE
+                     chop_string(mut_desc, crawl_view.termsz.x - 15, false);
+ #endif
+@@ -1170,7 +1195,7 @@
+ 
+         if (items.empty())
+         {
+-            add_entry(new MenuEntry("You are rather mundane.",
++            add_entry(new MenuEntry(ru::hook_text("You are rather mundane."),
+                                     MEL_ITEM, 1, 0));
+         }
+     }
+@@ -1180,11 +1205,11 @@
+         string extra = "";
+         // TODO: also handle suppressed fakemuts
+         if (_has_suppressed_muts())
+-            extra += "<darkgrey>()</darkgrey>: Suppressed.\n";
++            extra += "<darkgrey>()</darkgrey>: " + ru::hook_text("Suppressed.") + "\n";
+         if (_has_transient_muts())
+-            extra += "<magenta>[]</magenta>: Transient mutations.\n";
++            extra += "<magenta>[]</magenta>: " + ru::hook_text("Transient mutations.") + "\n";
+         if (has_future_muts)
+-            extra += "<darkgrey>[]</darkgrey>: Gained at a future XL.\n";
++            extra += "<darkgrey>[]</darkgrey>: " + ru::hook_text("Gained at a future XL.") + "\n";
+         set_more(extra);
+     }
+ 
+diff -ruN a/crawl-ref/source/player-act.cc b/crawl-ref/source/player-act.cc
+--- a/crawl-ref/source/player-act.cc	2027-01-01 14:07:36.155688068 +0300
++++ b/crawl-ref/source/player-act.cc	2027-01-01 14:07:37.691666680 +0300
+@@ -4,6 +4,7 @@
+ **/
+ 
+ #include "AppHdr.h"
++#include "ru_hooks.h"
+ 
+ #include "player.h"
+ 
+@@ -587,7 +588,7 @@
+     if (has_usable_claws(true))
+     {
+         if (you.has_mutation(MUT_FANGS))
+-            default_name = "Teeth and claws";
++            default_name = ru::hook_text("Teeth and claws");
+         else
+             default_name = "Claws";
+     }
+diff -ruN a/crawl-ref/source/quiver.cc b/crawl-ref/source/quiver.cc
+--- a/crawl-ref/source/quiver.cc	2027-01-01 14:07:36.895677749 +0300
++++ b/crawl-ref/source/quiver.cc	2027-01-01 14:07:37.691666680 +0300
+@@ -1481,7 +1481,7 @@
+             formatted_string qdesc;
+ 
+             qdesc.textcolour(Options.status_caption_colour);
+-            qdesc.cprintf("Abil: ");
++            qdesc.cprintf("%s", ru::hook_active() ? "Спос.: " : "Abil: ");
+ 
+             qdesc.textcolour(quiver_color());
+             string abil_name = ability_name(ability);
+@@ -1495,7 +1495,7 @@
+             }
+             else
+ #endif
+-                qdesc.cprintf("%s", ability_name(ability).c_str());
++                qdesc.cprintf("%s", ru::hook_text(ability_name(ability)).c_str());
+ 
+             if (is_card_ability(ability))
+                 qdesc.cprintf(" %s", nemelex_card_text(ability).c_str());
