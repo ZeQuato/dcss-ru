@@ -920,11 +920,11 @@ msgstr "Бой"
 
 msgctxt "ui/menu"
 msgid "Short Blades"
-msgstr "Коротк. клинки"
+msgstr "Короткие клинки"
 
 msgctxt "ui/menu"
 msgid "Long Blades"
-msgstr "Длинн. клинки"
+msgstr "Длинные клинки"
 
 msgctxt "ui/menu"
 msgid "Axes"

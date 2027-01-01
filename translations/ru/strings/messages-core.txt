@@ -172,3 +172,91 @@ Ouch! That really hurt!
 
 Ай! Это было действительно больно!
 %%%%
+A malevolent force fills {0}...
+
+Злая сила наполняет {0:acc}...
+%%%%
+An electric hum fills the air.
+
+Воздух наполняется электрическим гулом.
+%%%%
+An aura of fear fills the air!
+
+Воздух наполняется аурой страха!
+%%%%
+The wailing of tortured souls fills the air!
+
+Воздух наполняется воем истерзанных душ!
+%%%%
+You fall through a shaft!
+
+Ты проваливаешься в шахту!
+%%%%
+You fall through a shaft for {0} floors!
+
+Ты проваливаешься в шахту на {0:raw} этажа!
+%%%%
+You feel a strange sense of dread.
+
+Тебя охватывает странное предчувствие беды.
+%%%%
+You feel a sudden chill.
+
+По спине пробегает внезапный холод.
+%%%%
+You hear a distant alarm!
+
+Вдали звучит тревога!
+%%%%
+A siren wails!
+
+Взвывает сирена!
+%%%%
+You feel yourself being pulled through space!
+
+Ты чувствуешь, как тебя тянет сквозь пространство!
+%%%%
+Space warps around you!
+
+Пространство искажается вокруг тебя!
+%%%%
+You feel strangely stable.
+
+Ты чувствуешь странную устойчивость.
+%%%%
+You sense a ghostly presence.
+
+Ты ощущаешь призрачное присутствие.
+%%%%
+You feel an oppressive presence.
+
+Ты ощущаешь гнетущее присутствие.
+%%%%
+You have entered {0}.
+
+Ты входишь в {0:acc}.
+%%%%
+Your {0} skill decreases to level {1}!
+
+Навык «{0:tr}» снизился до уровня {1}!
+%%%%
+You have reached experience level {0}.
+
+Ты достигаешь {0:raw}-го уровня опыта.
+%%%%
+You feel more experienced.
+
+Ты чувствуешь, что стал опытнее.
+%%%%
+You have finished training {0}.
+
+Обучение навыку «{0:tr}» завершено.
+%%%%
+You are now training {0}.
+
+Теперь ты тренируешь навык «{0:tr}».
+%%%%
+You are no longer training {0}.
+
+Ты больше не тренируешь навык «{0:tr}».
+%%%%

@@ -546,7 +546,7 @@ msgstr "Достигнут уровень {0}!"
 
 msgctxt "messages/status"
 msgid "Your {0} skill increases to level {1}!"
-msgstr "Навык {0:tr} повышен до уровня {1}!"
+msgstr "Навык «{0:tr}» повышен до уровня {1}!"
 
 msgctxt "messages/system"
 msgid "Welcome, {0}."
@@ -3075,3 +3075,91 @@ msgstr "Ты отскакиваешь от {0:gen}."
 msgctxt "messages/core"
 msgid "Ouch! That really hurt!"
 msgstr "Ай! Это было действительно больно!"
+
+msgctxt "messages/core"
+msgid "A malevolent force fills {0}..."
+msgstr "Злая сила наполняет {0:acc}..."
+
+msgctxt "messages/core"
+msgid "An electric hum fills the air."
+msgstr "Воздух наполняется электрическим гулом."
+
+msgctxt "messages/core"
+msgid "An aura of fear fills the air!"
+msgstr "Воздух наполняется аурой страха!"
+
+msgctxt "messages/core"
+msgid "The wailing of tortured souls fills the air!"
+msgstr "Воздух наполняется воем истерзанных душ!"
+
+msgctxt "messages/core"
+msgid "You fall through a shaft!"
+msgstr "Ты проваливаешься в шахту!"
+
+msgctxt "messages/core"
+msgid "You fall through a shaft for {0} floors!"
+msgstr "Ты проваливаешься в шахту на {0:raw} этажа!"
+
+msgctxt "messages/core"
+msgid "You feel a strange sense of dread."
+msgstr "Тебя охватывает странное предчувствие беды."
+
+msgctxt "messages/core"
+msgid "You feel a sudden chill."
+msgstr "По спине пробегает внезапный холод."
+
+msgctxt "messages/core"
+msgid "You hear a distant alarm!"
+msgstr "Вдали звучит тревога!"
+
+msgctxt "messages/core"
+msgid "A siren wails!"
+msgstr "Взвывает сирена!"
+
+msgctxt "messages/core"
+msgid "You feel yourself being pulled through space!"
+msgstr "Ты чувствуешь, как тебя тянет сквозь пространство!"
+
+msgctxt "messages/core"
+msgid "Space warps around you!"
+msgstr "Пространство искажается вокруг тебя!"
+
+msgctxt "messages/core"
+msgid "You feel strangely stable."
+msgstr "Ты чувствуешь странную устойчивость."
+
+msgctxt "messages/core"
+msgid "You sense a ghostly presence."
+msgstr "Ты ощущаешь призрачное присутствие."
+
+msgctxt "messages/core"
+msgid "You feel an oppressive presence."
+msgstr "Ты ощущаешь гнетущее присутствие."
+
+msgctxt "messages/core"
+msgid "You have entered {0}."
+msgstr "Ты входишь в {0:acc}."
+
+msgctxt "messages/core"
+msgid "Your {0} skill decreases to level {1}!"
+msgstr "Навык «{0:tr}» снизился до уровня {1}!"
+
+msgctxt "messages/core"
+msgid "You have reached experience level {0}."
+msgstr "Ты достигаешь {0:raw}-го уровня опыта."
+
+msgctxt "messages/core"
+msgid "You feel more experienced."
+msgstr "Ты чувствуешь, что стал опытнее."
+
+msgctxt "messages/core"
+msgid "You have finished training {0}."
+msgstr "Обучение навыку «{0:tr}» завершено."
+
+msgctxt "messages/core"
+msgid "You are now training {0}."
+msgstr "Теперь ты тренируешь навык «{0:tr}»."
+
+msgctxt "messages/core"
+msgid "You are no longer training {0}."
+msgstr "Ты больше не тренируешь навык «{0:tr}»."

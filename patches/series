@@ -19,3 +19,6 @@
 0018-status-lights-hook.patch
 0019-help-commands-and-charsheet.patch
 0020-charsheet-help-monster-hooks.patch
+0021-tiles-panels-and-alt-text.patch
+0022-describe-ego-and-actions.patch
+0023-hiscores-monpane-mutations.patch

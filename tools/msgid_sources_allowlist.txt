@@ -1289,3 +1289,29 @@ messages	You slam into {0}.
 messages	You stumble into {0}.
 messages	You bounce off {0}.
 messages	Ouch! That really hurt!
+# ru7: level feelings, ловушки, входы в ветки и навыки
+messages	A malevolent force fills {0}...
+messages	An electric hum fills the air.
+messages	An aura of fear fills the air!
+messages	The wailing of tortured souls fills the air!
+messages	You fall through a shaft!
+messages	You fall through a shaft for {0} floors!
+messages	You feel a sense of dread.
+messages	You feel a strange sense of dread.
+messages	You feel a sudden chill.
+messages	You hear a distant alarm!
+messages	A siren wails!
+messages	You feel yourself being pulled through space!
+messages	Space warps around you!
+messages	You feel strangely unstable.
+messages	You feel strangely stable.
+messages	You sense a ghostly presence.
+messages	You feel an oppressive presence.
+messages	You have entered {0}.
+messages	Welcome back to {0}!
+messages	Your {0} skill decreases to level {1}!
+messages	You have reached experience level {0}.
+messages	You feel more experienced.
+messages	You have finished training {0}.
+messages	You are now training {0}.
+messages	You are no longer training {0}.
