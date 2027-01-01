@@ -9257,3 +9257,811 @@ msgstr "это слишком ({0:raw}), чтобы надеть!"
 msgctxt "ui/menu"
 msgid "It is too large for you to wield."
 msgstr "Это слишком велико, чтобы держать в руках."
+
+msgctxt "ui/menu"
+msgid "Began as a {0} {1} on {2}."
+msgstr "Начал как {0:nom} ({1:nom}) {2:raw}."
+
+msgctxt "ui/menu"
+msgid "Began as an {0} {1} on {2}."
+msgstr "Начал как {0:nom} ({1:nom}) {2:raw}."
+
+msgctxt "ui/menu"
+msgid "The game lasted {0} ({1} turns)."
+msgstr "Игра длилась {0:raw} ({1:raw} ходов)."
+
+msgctxt "ui/menu"
+msgid "Slain by {0}"
+msgstr "Убит: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "... on level {0} of {1}."
+msgstr "... на {0:raw} этаже {1:gen}."
+
+msgctxt "ui/menu"
+msgid "... on level {0} of {1}"
+msgstr "... на {0:raw} этаже {1:gen}"
+
+msgctxt "ui/menu"
+msgid "... in {0}."
+msgstr "... в {0:loc}."
+
+msgctxt "ui/menu"
+msgid "... in {0}"
+msgstr "... в {0:loc}"
+
+msgctxt "ui/menu"
+msgid "... wielding {0}"
+msgstr "... с оружием: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "({0} damage)"
+msgstr "({0:raw} урона)"
+
+msgctxt "ui/menu"
+msgid "Was a {0} of {1}."
+msgstr "Поклонялся богу {1:dat} ({0:raw})."
+
+msgctxt "ui/menu"
+msgid "Was the {0} of {1}."
+msgstr "Поклонялся богу {1:dat} ({0:raw})."
+
+msgctxt "ui/menu"
+msgid "Escaped with the Orb"
+msgstr "Сбежал со Сферой"
+
+msgctxt "ui/menu"
+msgid "... and {0} runes!"
+msgstr "... и с {0:raw} рунами!"
+
+msgctxt "ui/menu"
+msgid "... and 1 rune!"
+msgstr "... и с 1 руной!"
+
+msgctxt "ui/menu"
+msgid "Confused throw: {0}"
+msgstr "Бросок в замеш.: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "Confused fire: {0}"
+msgstr "Выстрел в замеш.: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "Confused hit: {0}"
+msgstr "Удар в замеш.: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "Confused cleave: {0}"
+msgstr "Размах в замеш.: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "Confused reach: {0}"
+msgstr "Выпад в замеш.: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "Confused attack: {0}"
+msgstr "Атака в замеш.: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "Confused evoke: {0}"
+msgstr "Применение в замеш.: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "polearm"
+msgstr "древковое"
+
+msgctxt "ui/menu"
+msgid "polearms"
+msgstr "древковое"
+
+msgctxt "ui/menu"
+msgid "wand"
+msgstr "жезл"
+
+msgctxt "ui/menu"
+msgid "wands"
+msgstr "жезлы"
+
+msgctxt "ui/menu"
+msgid "launcher"
+msgstr "стрелковое"
+
+msgctxt "ui/menu"
+msgid "launchers"
+msgstr "стрелковое"
+
+msgctxt "ui/menu"
+msgid "missile"
+msgstr "метательное"
+
+msgctxt "ui/menu"
+msgid "missiles"
+msgstr "метательное"
+
+msgctxt "ui/menu"
+msgid "reaching"
+msgstr "дальнобойное"
+
+msgctxt "ui/menu"
+msgid "constriction"
+msgstr "удушение"
+
+msgctxt "ui/menu"
+msgid "trample"
+msgstr "таран"
+
+msgctxt "ui/menu"
+msgid "drag"
+msgstr "волочение"
+
+msgctxt "ui/menu"
+msgid "asleep"
+msgstr "спит"
+
+msgctxt "ui/menu"
+msgid "wandering"
+msgstr "бродит"
+
+msgctxt "ui/menu"
+msgid "confused"
+msgstr "в замеш."
+
+msgctxt "ui/menu"
+msgid "fleeing"
+msgstr "бежит"
+
+msgctxt "ui/menu"
+msgid "berserk"
+msgstr "берсерк"
+
+msgctxt "ui/menu"
+msgid "fast"
+msgstr "быстрый"
+
+msgctxt "ui/menu"
+msgid "slow"
+msgstr "медленный"
+
+msgctxt "ui/menu"
+msgid "invisible"
+msgstr "невидим"
+
+msgctxt "ui/menu"
+msgid "blind"
+msgstr "ослеплён"
+
+msgctxt "ui/menu"
+msgid "paralysed"
+msgstr "парализован"
+
+msgctxt "ui/menu"
+msgid "petrified"
+msgstr "окаменел"
+
+msgctxt "ui/menu"
+msgid "petrifying"
+msgstr "каменеет"
+
+msgctxt "ui/menu"
+msgid "poisoned"
+msgstr "отравлен"
+
+msgctxt "ui/menu"
+msgid "very poisoned"
+msgstr "сильно отравлен"
+
+msgctxt "ui/menu"
+msgid "extremely poisoned"
+msgstr "смертельно отравлен"
+
+msgctxt "ui/menu"
+msgid "burning"
+msgstr "горит"
+
+msgctxt "ui/menu"
+msgid "ablaze"
+msgstr "в огне"
+
+msgctxt "ui/menu"
+msgid "charmed"
+msgstr "очарован"
+
+msgctxt "ui/menu"
+msgid "summoned"
+msgstr "призван"
+
+msgctxt "ui/menu"
+msgid "minion"
+msgstr "слуга"
+
+msgctxt "ui/menu"
+msgid "webbed"
+msgstr "в паутине"
+
+msgctxt "ui/menu"
+msgid "entangled in a net"
+msgstr "в сети"
+
+msgctxt "ui/menu"
+msgid "entangled in a web"
+msgstr "в паутине"
+
+msgctxt "ui/menu"
+msgid "corroded"
+msgstr "разъеден"
+
+msgctxt "ui/menu"
+msgid "drained"
+msgstr "истощён"
+
+msgctxt "ui/menu"
+msgid "lightly drained"
+msgstr "слегка истощён"
+
+msgctxt "ui/menu"
+msgid "heavily drained"
+msgstr "сильно истощён"
+
+msgctxt "ui/menu"
+msgid "very drained"
+msgstr "крайне истощён"
+
+msgctxt "ui/menu"
+msgid "weak"
+msgstr "ослаблен"
+
+msgctxt "ui/menu"
+msgid "swift"
+msgstr "стремительный"
+
+msgctxt "ui/menu"
+msgid "agile"
+msgstr "ловкий"
+
+msgctxt "ui/menu"
+msgid "strong"
+msgstr "сильный"
+
+msgctxt "ui/menu"
+msgid "strong-willed"
+msgstr "стойкий"
+
+msgctxt "ui/menu"
+msgid "weak-willed"
+msgstr "слабовольный"
+
+msgctxt "ui/menu"
+msgid "regenerating"
+msgstr "регенерирует"
+
+msgctxt "ui/menu"
+msgid "silencing"
+msgstr "тишина"
+
+msgctxt "ui/menu"
+msgid "mute"
+msgstr "немой"
+
+msgctxt "ui/menu"
+msgid "hexed"
+msgstr "сглажен"
+
+msgctxt "ui/menu"
+msgid "vexed"
+msgstr "разъярён"
+
+msgctxt "ui/menu"
+msgid "dazed"
+msgstr "ошеломлён"
+
+msgctxt "ui/menu"
+msgid "rooted"
+msgstr "обездвижен"
+
+msgctxt "ui/menu"
+msgid "pinned"
+msgstr "пригвождён"
+
+msgctxt "ui/menu"
+msgid "caught"
+msgstr "пойман"
+
+msgctxt "ui/menu"
+msgid "unaware"
+msgstr "не замечает"
+
+msgctxt "ui/menu"
+msgid "retreating"
+msgstr "отступает"
+
+msgctxt "ui/menu"
+msgid "pursuing"
+msgstr "преследует"
+
+msgctxt "ui/menu"
+msgid "guardian"
+msgstr "страж"
+
+msgctxt "ui/menu"
+msgid "figment"
+msgstr "призрак"
+
+msgctxt "ui/menu"
+msgid "mad"
+msgstr "безумен"
+
+msgctxt "ui/menu"
+msgid "frenzied"
+msgstr "в бешенстве"
+
+msgctxt "ui/menu"
+msgid "frozen"
+msgstr "заморожен"
+
+msgctxt "ui/menu"
+msgid "sick"
+msgstr "болен"
+
+msgctxt "ui/menu"
+msgid "dim"
+msgstr "тусклый"
+
+msgctxt "ui/menu"
+msgid "charged"
+msgstr "заряжен"
+
+msgctxt "ui/menu"
+msgid "charging"
+msgstr "заряжается"
+
+msgctxt "ui/menu"
+msgid "dormant"
+msgstr "спит"
+
+msgctxt "ui/menu"
+msgid "warded"
+msgstr "защищён"
+
+msgctxt "ui/menu"
+msgid "empowered"
+msgstr "усилен"
+
+msgctxt "ui/menu"
+msgid "reflecting"
+msgstr "отражает"
+
+msgctxt "ui/menu"
+msgid "teleporting"
+msgstr "телепорт."
+
+msgctxt "ui/menu"
+msgid "unrewarding"
+msgstr "без опыта"
+
+msgctxt "ui/menu"
+msgid "deflecting missiles"
+msgstr "отбивает снаряды"
+
+msgctxt "ui/menu"
+msgid "deflect missiles"
+msgstr "отбивает снаряды"
+
+msgctxt "ui/menu"
+msgid "vulnerable to fire"
+msgstr "уязвим к огню"
+
+msgctxt "ui/menu"
+msgid "inner flame"
+msgstr "внутреннее пламя"
+
+msgctxt "ui/menu"
+msgid "constricted by roots"
+msgstr "схвачен корнями"
+
+msgctxt "ui/menu"
+msgid "covered in liquid flames"
+msgstr "в жидком огне"
+
+msgctxt "ui/menu"
+msgid "encased in ice"
+msgstr "в оковах льда"
+
+msgctxt "ui/menu"
+msgid "no striking features"
+msgstr "нет особых черт"
+
+msgctxt "ui/menu"
+msgid "explore regen"
+msgstr "реген. при разведке"
+
+msgctxt "ui/menu"
+msgid "accursed"
+msgstr "проклятый"
+
+msgctxt "ui/menu"
+msgid "acidic bite"
+msgstr "кислотный укус"
+
+msgctxt "ui/menu"
+msgid "acid resistance"
+msgstr "стойкость к кислоте"
+
+msgctxt "ui/menu"
+msgid "acrobatic"
+msgstr "акробатика"
+
+msgctxt "ui/menu"
+msgid "see invisible"
+msgstr "видение невидимого"
+
+msgctxt "ui/menu"
+msgid "antennae"
+msgstr "усики"
+
+msgctxt "ui/menu"
+msgid "antimagic bite"
+msgstr "антимагический укус"
+
+msgctxt "ui/menu"
+msgid "armoured tail"
+msgstr "бронированный хвост"
+
+msgctxt "ui/menu"
+msgid "artefact enchanting"
+msgstr "зачарование артефактов"
+
+msgctxt "ui/menu"
+msgid "beak"
+msgstr "клюв"
+
+msgctxt "ui/menu"
+msgid "big wings"
+msgstr "большие крылья"
+
+msgctxt "ui/menu"
+msgid "camouflage"
+msgstr "маскировка"
+
+msgctxt "ui/menu"
+msgid "claws"
+msgstr "когти"
+
+msgctxt "ui/menu"
+msgid "cold-blooded"
+msgstr "хладнокровие"
+
+msgctxt "ui/menu"
+msgid "cold resistance"
+msgstr "морозостойкость"
+
+msgctxt "ui/menu"
+msgid "cold vulnerability"
+msgstr "уязвимость к холоду"
+
+msgctxt "ui/menu"
+msgid "naga tail"
+msgstr "хвост наги"
+
+msgctxt "ui/menu"
+msgid "+LOS"
+msgstr "+обзор"
+
+msgctxt "ui/menu"
+msgid "deformed body"
+msgstr "деформированное тело"
+
+msgctxt "ui/menu"
+msgid "devour on kill"
+msgstr "пожирание при убийстве"
+
+msgctxt "ui/menu"
+msgid "distributed training"
+msgstr "распределённое обучение"
+
+msgctxt "ui/menu"
+msgid "divine attributes"
+msgstr "божественные качества"
+
+msgctxt "ui/menu"
+msgid "double potion healing"
+msgstr "двойное лечение зельями"
+
+msgctxt "ui/menu"
+msgid "drunken brawling"
+msgstr "пьяная драка"
+
+msgctxt "ui/menu"
+msgid "faith"
+msgstr "вера"
+
+msgctxt "ui/menu"
+msgid "fangs"
+msgstr "клыки"
+
+msgctxt "ui/menu"
+msgid "speed"
+msgstr "скорость"
+
+msgctxt "ui/menu"
+msgid "extra vitality"
+msgstr "доп. живучесть"
+
+msgctxt "ui/menu"
+msgid "float"
+msgstr "парение"
+
+msgctxt "ui/menu"
+msgid "forlorn"
+msgstr "отверженный"
+
+msgctxt "ui/menu"
+msgid "formless"
+msgstr "бесформенный"
+
+msgctxt "ui/menu"
+msgid "frog-like legs"
+msgstr "лягушачьи лапы"
+
+msgctxt "ui/menu"
+msgid "gelatinous body"
+msgstr "студенистое тело"
+
+msgctxt "ui/menu"
+msgid "fire resistance"
+msgstr "огнестойкость"
+
+msgctxt "ui/menu"
+msgid "heat vulnerability"
+msgstr "уязвимость к огню"
+
+msgctxt "ui/menu"
+msgid "high MP"
+msgstr "высокий MP"
+
+msgctxt "ui/menu"
+msgid "hooves"
+msgstr "копыта"
+
+msgctxt "ui/menu"
+msgid "horns"
+msgstr "рога"
+
+msgctxt "ui/menu"
+msgid "horns 1"
+msgstr "рога 1"
+
+msgctxt "ui/menu"
+msgid "horns 2"
+msgstr "рога 2"
+
+msgctxt "ui/menu"
+msgid "horns 3"
+msgstr "рога 3"
+
+msgctxt "ui/menu"
+msgid "hooves 1"
+msgstr "копыта 1"
+
+msgctxt "ui/menu"
+msgid "hooves 2"
+msgstr "копыта 2"
+
+msgctxt "ui/menu"
+msgid "hooves 3"
+msgstr "копыта 3"
+
+msgctxt "ui/menu"
+msgid "claws 1"
+msgstr "когти 1"
+
+msgctxt "ui/menu"
+msgid "claws 2"
+msgstr "когти 2"
+
+msgctxt "ui/menu"
+msgid "claws 3"
+msgstr "когти 3"
+
+msgctxt "ui/menu"
+msgid "antennae 1"
+msgstr "усики 1"
+
+msgctxt "ui/menu"
+msgid "antennae 2"
+msgstr "усики 2"
+
+msgctxt "ui/menu"
+msgid "antennae 3"
+msgstr "усики 3"
+
+msgctxt "ui/menu"
+msgid "HP casting"
+msgstr "магия за HP"
+
+msgctxt "ui/menu"
+msgid "inhibited regeneration"
+msgstr "замедленная регенерация"
+
+msgctxt "ui/menu"
+msgid "innate caster"
+msgstr "прирождённый маг"
+
+msgctxt "ui/menu"
+msgid "inviolate magic"
+msgstr "нерушимая магия"
+
+msgctxt "ui/menu"
+msgid "iron-fused scales"
+msgstr "железная чешуя"
+
+msgctxt "ui/menu"
+msgid "low MP"
+msgstr "низкий MP"
+
+msgctxt "ui/menu"
+msgid "magic regeneration"
+msgstr "регенерация магии"
+
+msgctxt "ui/menu"
+msgid "magic shield"
+msgstr "магический щит"
+
+msgctxt "ui/menu"
+msgid "mertail"
+msgstr "рыбий хвост"
+
+msgctxt "ui/menu"
+msgid "mnemnophage"
+msgstr "мнемофаг"
+
+msgctxt "ui/menu"
+msgid "multi-lived"
+msgstr "много жизней"
+
+msgctxt "ui/menu"
+msgid "mutation resistance"
+msgstr "стойкость к мутациям"
+
+msgctxt "ui/menu"
+msgid "in touch with death"
+msgstr "связь со смертью"
+
+msgctxt "ui/menu"
+msgid "negative energy resistance"
+msgstr "стойкость к негат. энергии"
+
+msgctxt "ui/menu"
+msgid "nightstalker"
+msgstr "ночной охотник"
+
+msgctxt "ui/menu"
+msgid "nimble swimmer"
+msgstr "ловкий пловец"
+
+msgctxt "ui/menu"
+msgid "no armour"
+msgstr "без брони"
+
+msgctxt "ui/menu"
+msgid "no potions"
+msgstr "без зелий"
+
+msgctxt "ui/menu"
+msgid "no weapons or thrown items"
+msgstr "без оружия и метания"
+
+msgctxt "ui/menu"
+msgid "no jewellery"
+msgstr "без украшений"
+
+msgctxt "ui/menu"
+msgid "no potion heal"
+msgstr "зелья не лечат"
+
+msgctxt "ui/menu"
+msgid "no regeneration"
+msgstr "нет регенерации"
+
+msgctxt "ui/menu"
+msgid "sense surroundings"
+msgstr "чутьё окружения"
+
+msgctxt "ui/menu"
+msgid "stealthy paws"
+msgstr "тихие лапы"
+
+msgctxt "ui/menu"
+msgid "poison resistance"
+msgstr "защита от яда"
+
+msgctxt "ui/menu"
+msgid "four strong arms"
+msgstr "четыре сильные руки"
+
+msgctxt "ui/menu"
+msgid "retaliatory headbutt"
+msgstr "ответный удар рогами"
+
+msgctxt "ui/menu"
+msgid "regeneration"
+msgstr "регенерация"
+
+msgctxt "ui/menu"
+msgid "runic magic"
+msgstr "руническая магия"
+
+msgctxt "ui/menu"
+msgid "shaggy fur"
+msgstr "густой мех"
+
+msgctxt "ui/menu"
+msgid "electricity resistance"
+msgstr "защита от электричества"
+
+msgctxt "ui/menu"
+msgid "otherworldly"
+msgstr "потусторонний"
+
+msgctxt "ui/menu"
+msgid "slow wielding"
+msgstr "медленная смена оружия"
+
+msgctxt "ui/menu"
+msgid "spellclaws"
+msgstr "чарокогти"
+
+msgctxt "ui/menu"
+msgid "spit poison"
+msgstr "плевок ядом"
+
+msgctxt "ui/menu"
+msgid "stampede"
+msgstr "натиск"
+
+msgctxt "ui/menu"
+msgid "steam resistance"
+msgstr "защита от пара"
+
+msgctxt "ui/menu"
+msgid "stinger"
+msgstr "жало"
+
+msgctxt "ui/menu"
+msgid "stone body"
+msgstr "каменное тело"
+
+msgctxt "ui/menu"
+msgid "talons"
+msgstr "когтистые лапы"
+
+msgctxt "ui/menu"
+msgid "evasive flight"
+msgstr "увёртливый полёт"
+
+msgctxt "ui/menu"
+msgid "tentacles"
+msgstr "щупальца"
+
+msgctxt "ui/menu"
+msgid "torment resistance"
+msgstr "защита от мук"
+
+msgctxt "ui/menu"
+msgid "tough skin"
+msgstr "прочная кожа"
+
+msgctxt "ui/menu"
+msgid "treasure sense"
+msgstr "чутьё сокровищ"
+
+msgctxt "ui/menu"
+msgid "trickster"
+msgstr "ловкач"
+
+msgctxt "ui/menu"
+msgid "warmup strikes"
+msgstr "разогревающие удары"
+
+msgctxt "ui/menu"
+msgid "off-hand wielding"
+msgstr "оружие во второй руке"

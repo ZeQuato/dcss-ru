@@ -4776,3 +4776,811 @@ It is too large for you to wield.
 
 Это слишком велико, чтобы держать в руках.
 %%%%
+Began as a {0} {1} on {2}.
+
+Начал как {0:nom} ({1:nom}) {2:raw}.
+%%%%
+Began as an {0} {1} on {2}.
+
+Начал как {0:nom} ({1:nom}) {2:raw}.
+%%%%
+The game lasted {0} ({1} turns).
+
+Игра длилась {0:raw} ({1:raw} ходов).
+%%%%
+Slain by {0}
+
+Убит: {0:nom}
+%%%%
+... on level {0} of {1}.
+
+... на {0:raw} этаже {1:gen}.
+%%%%
+... on level {0} of {1}
+
+... на {0:raw} этаже {1:gen}
+%%%%
+... in {0}.
+
+... в {0:loc}.
+%%%%
+... in {0}
+
+... в {0:loc}
+%%%%
+... wielding {0}
+
+... с оружием: {0:nom}
+%%%%
+({0} damage)
+
+({0:raw} урона)
+%%%%
+Was a {0} of {1}.
+
+Поклонялся богу {1:dat} ({0:raw}).
+%%%%
+Was the {0} of {1}.
+
+Поклонялся богу {1:dat} ({0:raw}).
+%%%%
+Escaped with the Orb
+
+Сбежал со Сферой
+%%%%
+... and {0} runes!
+
+... и с {0:raw} рунами!
+%%%%
+... and 1 rune!
+
+... и с 1 руной!
+%%%%
+Confused throw: {0}
+
+Бросок в замеш.: {0:nom}
+%%%%
+Confused fire: {0}
+
+Выстрел в замеш.: {0:nom}
+%%%%
+Confused hit: {0}
+
+Удар в замеш.: {0:nom}
+%%%%
+Confused cleave: {0}
+
+Размах в замеш.: {0:nom}
+%%%%
+Confused reach: {0}
+
+Выпад в замеш.: {0:nom}
+%%%%
+Confused attack: {0}
+
+Атака в замеш.: {0:nom}
+%%%%
+Confused evoke: {0}
+
+Применение в замеш.: {0:nom}
+%%%%
+polearm
+
+древковое
+%%%%
+polearms
+
+древковое
+%%%%
+wand
+
+жезл
+%%%%
+wands
+
+жезлы
+%%%%
+launcher
+
+стрелковое
+%%%%
+launchers
+
+стрелковое
+%%%%
+missile
+
+метательное
+%%%%
+missiles
+
+метательное
+%%%%
+reaching
+
+дальнобойное
+%%%%
+constriction
+
+удушение
+%%%%
+trample
+
+таран
+%%%%
+drag
+
+волочение
+%%%%
+asleep
+
+спит
+%%%%
+wandering
+
+бродит
+%%%%
+confused
+
+в замеш.
+%%%%
+fleeing
+
+бежит
+%%%%
+berserk
+
+берсерк
+%%%%
+fast
+
+быстрый
+%%%%
+slow
+
+медленный
+%%%%
+invisible
+
+невидим
+%%%%
+blind
+
+ослеплён
+%%%%
+paralysed
+
+парализован
+%%%%
+petrified
+
+окаменел
+%%%%
+petrifying
+
+каменеет
+%%%%
+poisoned
+
+отравлен
+%%%%
+very poisoned
+
+сильно отравлен
+%%%%
+extremely poisoned
+
+смертельно отравлен
+%%%%
+burning
+
+горит
+%%%%
+ablaze
+
+в огне
+%%%%
+charmed
+
+очарован
+%%%%
+summoned
+
+призван
+%%%%
+minion
+
+слуга
+%%%%
+webbed
+
+в паутине
+%%%%
+entangled in a net
+
+в сети
+%%%%
+entangled in a web
+
+в паутине
+%%%%
+corroded
+
+разъеден
+%%%%
+drained
+
+истощён
+%%%%
+lightly drained
+
+слегка истощён
+%%%%
+heavily drained
+
+сильно истощён
+%%%%
+very drained
+
+крайне истощён
+%%%%
+weak
+
+ослаблен
+%%%%
+swift
+
+стремительный
+%%%%
+agile
+
+ловкий
+%%%%
+strong
+
+сильный
+%%%%
+strong-willed
+
+стойкий
+%%%%
+weak-willed
+
+слабовольный
+%%%%
+regenerating
+
+регенерирует
+%%%%
+silencing
+
+тишина
+%%%%
+mute
+
+немой
+%%%%
+hexed
+
+сглажен
+%%%%
+vexed
+
+разъярён
+%%%%
+dazed
+
+ошеломлён
+%%%%
+rooted
+
+обездвижен
+%%%%
+pinned
+
+пригвождён
+%%%%
+caught
+
+пойман
+%%%%
+unaware
+
+не замечает
+%%%%
+retreating
+
+отступает
+%%%%
+pursuing
+
+преследует
+%%%%
+guardian
+
+страж
+%%%%
+figment
+
+призрак
+%%%%
+mad
+
+безумен
+%%%%
+frenzied
+
+в бешенстве
+%%%%
+frozen
+
+заморожен
+%%%%
+sick
+
+болен
+%%%%
+dim
+
+тусклый
+%%%%
+charged
+
+заряжен
+%%%%
+charging
+
+заряжается
+%%%%
+dormant
+
+спит
+%%%%
+warded
+
+защищён
+%%%%
+empowered
+
+усилен
+%%%%
+reflecting
+
+отражает
+%%%%
+teleporting
+
+телепорт.
+%%%%
+unrewarding
+
+без опыта
+%%%%
+deflecting missiles
+
+отбивает снаряды
+%%%%
+deflect missiles
+
+отбивает снаряды
+%%%%
+vulnerable to fire
+
+уязвим к огню
+%%%%
+inner flame
+
+внутреннее пламя
+%%%%
+constricted by roots
+
+схвачен корнями
+%%%%
+covered in liquid flames
+
+в жидком огне
+%%%%
+encased in ice
+
+в оковах льда
+%%%%
+no striking features
+
+нет особых черт
+%%%%
+explore regen
+
+реген. при разведке
+%%%%
+accursed
+
+проклятый
+%%%%
+acidic bite
+
+кислотный укус
+%%%%
+acid resistance
+
+стойкость к кислоте
+%%%%
+acrobatic
+
+акробатика
+%%%%
+see invisible
+
+видение невидимого
+%%%%
+antennae
+
+усики
+%%%%
+antimagic bite
+
+антимагический укус
+%%%%
+armoured tail
+
+бронированный хвост
+%%%%
+artefact enchanting
+
+зачарование артефактов
+%%%%
+beak
+
+клюв
+%%%%
+big wings
+
+большие крылья
+%%%%
+camouflage
+
+маскировка
+%%%%
+claws
+
+когти
+%%%%
+cold-blooded
+
+хладнокровие
+%%%%
+cold resistance
+
+морозостойкость
+%%%%
+cold vulnerability
+
+уязвимость к холоду
+%%%%
+naga tail
+
+хвост наги
+%%%%
++LOS
+
++обзор
+%%%%
+deformed body
+
+деформированное тело
+%%%%
+devour on kill
+
+пожирание при убийстве
+%%%%
+distributed training
+
+распределённое обучение
+%%%%
+divine attributes
+
+божественные качества
+%%%%
+double potion healing
+
+двойное лечение зельями
+%%%%
+drunken brawling
+
+пьяная драка
+%%%%
+faith
+
+вера
+%%%%
+fangs
+
+клыки
+%%%%
+speed
+
+скорость
+%%%%
+extra vitality
+
+доп. живучесть
+%%%%
+float
+
+парение
+%%%%
+forlorn
+
+отверженный
+%%%%
+formless
+
+бесформенный
+%%%%
+frog-like legs
+
+лягушачьи лапы
+%%%%
+gelatinous body
+
+студенистое тело
+%%%%
+fire resistance
+
+огнестойкость
+%%%%
+heat vulnerability
+
+уязвимость к огню
+%%%%
+high MP
+
+высокий MP
+%%%%
+hooves
+
+копыта
+%%%%
+horns
+
+рога
+%%%%
+horns 1
+
+рога 1
+%%%%
+horns 2
+
+рога 2
+%%%%
+horns 3
+
+рога 3
+%%%%
+hooves 1
+
+копыта 1
+%%%%
+hooves 2
+
+копыта 2
+%%%%
+hooves 3
+
+копыта 3
+%%%%
+claws 1
+
+когти 1
+%%%%
+claws 2
+
+когти 2
+%%%%
+claws 3
+
+когти 3
+%%%%
+antennae 1
+
+усики 1
+%%%%
+antennae 2
+
+усики 2
+%%%%
+antennae 3
+
+усики 3
+%%%%
+HP casting
+
+магия за HP
+%%%%
+inhibited regeneration
+
+замедленная регенерация
+%%%%
+innate caster
+
+прирождённый маг
+%%%%
+inviolate magic
+
+нерушимая магия
+%%%%
+iron-fused scales
+
+железная чешуя
+%%%%
+low MP
+
+низкий MP
+%%%%
+magic regeneration
+
+регенерация магии
+%%%%
+magic shield
+
+магический щит
+%%%%
+mertail
+
+рыбий хвост
+%%%%
+mnemnophage
+
+мнемофаг
+%%%%
+multi-lived
+
+много жизней
+%%%%
+mutation resistance
+
+стойкость к мутациям
+%%%%
+in touch with death
+
+связь со смертью
+%%%%
+negative energy resistance
+
+стойкость к негат. энергии
+%%%%
+nightstalker
+
+ночной охотник
+%%%%
+nimble swimmer
+
+ловкий пловец
+%%%%
+no armour
+
+без брони
+%%%%
+no potions
+
+без зелий
+%%%%
+no weapons or thrown items
+
+без оружия и метания
+%%%%
+no jewellery
+
+без украшений
+%%%%
+no potion heal
+
+зелья не лечат
+%%%%
+no regeneration
+
+нет регенерации
+%%%%
+sense surroundings
+
+чутьё окружения
+%%%%
+stealthy paws
+
+тихие лапы
+%%%%
+poison resistance
+
+защита от яда
+%%%%
+four strong arms
+
+четыре сильные руки
+%%%%
+retaliatory headbutt
+
+ответный удар рогами
+%%%%
+regeneration
+
+регенерация
+%%%%
+runic magic
+
+руническая магия
+%%%%
+shaggy fur
+
+густой мех
+%%%%
+electricity resistance
+
+защита от электричества
+%%%%
+otherworldly
+
+потусторонний
+%%%%
+slow wielding
+
+медленная смена оружия
+%%%%
+spellclaws
+
+чарокогти
+%%%%
+spit poison
+
+плевок ядом
+%%%%
+stampede
+
+натиск
+%%%%
+steam resistance
+
+защита от пара
+%%%%
+stinger
+
+жало
+%%%%
+stone body
+
+каменное тело
+%%%%
+talons
+
+когтистые лапы
+%%%%
+evasive flight
+
+увёртливый полёт
+%%%%
+tentacles
+
+щупальца
+%%%%
+torment resistance
+
+защита от мук
+%%%%
+tough skin
+
+прочная кожа
+%%%%
+treasure sense
+
+чутьё сокровищ
+%%%%
+trickster
+
+ловкач
+%%%%
+warmup strikes
+
+разогревающие удары
+%%%%
+off-hand wielding
+
+оружие во второй руке
+%%%%

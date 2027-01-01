@@ -1,5 +1,6 @@
 format 1
 messages messages-combat.txt
+messages messages-core.txt
 messages messages-gods.txt
 messages messages-items.txt
 messages messages-magic.txt

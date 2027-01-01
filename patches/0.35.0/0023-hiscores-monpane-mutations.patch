@@ -1,0 +1,99 @@
+dcss-ru: хуки для экрана смерти (hiscores.cc), панели монстров (mon-info.cc) и списка мутаций (mutation.cc)
+
+diff --git a/crawl-ref/source/hiscores.cc b/crawl-ref/source/hiscores.cc
+--- a/crawl-ref/source/hiscores.cc
++++ b/crawl-ref/source/hiscores.cc
+@@ -11,6 +11,7 @@
+ #include "AppHdr.h"
+ 
+ #include "hiscores.h"
++#include "ru_hooks.h"
+ 
+ #include <algorithm>
+ #include <cctype>
+@@ -587,8 +588,8 @@ string hiscores_format_single(const scorefile_entry &se)
+ 
+ string hiscores_format_single_long(const scorefile_entry &se, bool verbose)
+ {
+-    return se.hiscore_line(verbose ? scorefile_entry::DDV_VERBOSE
+-                                   : scorefile_entry::DDV_NORMAL);
++    return ru::hook_ui(se.hiscore_line(verbose ? scorefile_entry::DDV_VERBOSE
++                                               : scorefile_entry::DDV_NORMAL));
+ }
+ 
+ // --------------------------------------------------------------------------
+diff --git a/crawl-ref/source/mon-info.cc b/crawl-ref/source/mon-info.cc
+--- a/crawl-ref/source/mon-info.cc
++++ b/crawl-ref/source/mon-info.cc
+@@ -8,6 +8,7 @@
+ #include "AppHdr.h"
+ 
+ #include "mon-info.h"
++#include "ru_hooks.h"
+ 
+ #include <algorithm>
+ #include <sstream>
+@@ -2076,6 +2077,7 @@ void mons_to_string_pane(string& desc, int& desc_colour, bool fullname,
+                          int count)
+ {
+     mi[start].to_string(count, desc, desc_colour, fullname, nullptr, false);
++    desc = ru::hook_text(desc);
+     mons_conditions_string(desc, mi, start, count, true);
+ }
+ 
+@@ -2266,6 +2268,9 @@ void mons_conditions_string(string& desc, const vector<monster_info>& mi,
+     if (conditions.empty())
+         return;
+ 
++    for (auto &cond : conditions)
++        cond = ru::hook_text(cond);
++
+     desc += " ("
+          + join_strings(conditions.begin(), conditions.end(), ", ") + ")";
+ }
+diff --git a/crawl-ref/source/mutation.cc b/crawl-ref/source/mutation.cc
+--- a/crawl-ref/source/mutation.cc
++++ b/crawl-ref/source/mutation.cc
+@@ -6,6 +6,7 @@
+ #include "AppHdr.h"
+ 
+ #include "mutation.h"
++#include "ru_hooks.h"
+ 
+ #include <algorithm>
+ #include <cmath>
+@@ -965,13 +966,15 @@ static vector<string> _get_mutation_and_bane_descs(bool terse)
+ 
+ string terse_mutation_list()
+ {
+-    const vector<string> mutations = _get_mutation_and_bane_descs(true);
++    vector<string> mutations = _get_mutation_and_bane_descs(true);
+ 
+     if (mutations.empty())
+-        return "no striking features";
++        return ru::hook_text("no striking features");
+     else
+     {
++        for (auto &m : mutations)
++            m = ru::hook_text(m);
+         return comma_separated_line(mutations.begin(), mutations.end(),
+                                      ", ", ", ");
+     }
+@@ -990,15 +993,15 @@ string describe_muts_for_chardump(bool drop_title)
+     if (!drop_title)
+     {
+         result += "<white>";
+-        result += "Innate Abilities, Weirdness & Mutations";
++        result += ru::hook_text("Innate Abilities, Weirdness & Mutations");
+         result += "</white>\n\n";
+     }
+ 
+     const vector<string> mutations = _get_mutation_and_bane_descs(false);
+ 
+     if (mutations.empty())
+-        result += "You are rather mundane.\n";
++        result += ru::hook_text("You are rather mundane.") + "\n";
+     else
+         result += join_strings(mutations.begin(), mutations.end(), "\n");
+ 
+     return result;

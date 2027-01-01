@@ -2903,3 +2903,175 @@ msgstr "В руках: {0:nom}."
 msgctxt "messages/combat"
 msgid "They are wielding {0}."
 msgstr "В руках: {0:nom}."
+
+msgctxt "messages/core"
+msgid "You're too confused to move!"
+msgstr "Ты слишком в замешательстве, чтобы двигаться!"
+
+msgctxt "messages/core"
+msgid "You're too confused to aim your attacks!"
+msgstr "Ты слишком в замешательстве, чтобы прицелиться!"
+
+msgctxt "messages/core"
+msgid "You're too confused to attack without stumbling around!"
+msgstr "Ты слишком в замешательстве, чтобы атаковать, не спотыкаясь!"
+
+msgctxt "messages/core"
+msgid "you're too confused to cast spells."
+msgstr "ты слишком в замешательстве, чтобы творить заклинания."
+
+msgctxt "messages/core"
+msgid "You are too confused!"
+msgstr "Ты слишком в замешательстве!"
+
+msgctxt "messages/core"
+msgid "You are too berserk!"
+msgstr "Ты в слишком сильной ярости берсерка!"
+
+msgctxt "messages/core"
+msgid "You are too afraid to attack {0}!"
+msgstr "Тебе слишком страшно атаковать {0:acc}!"
+
+msgctxt "messages/core"
+msgid "You feel confused."
+msgstr "У тебя путаются мысли."
+
+msgctxt "messages/core"
+msgid "You feel more confused."
+msgstr "Мысли путаются ещё сильнее."
+
+msgctxt "messages/core"
+msgid "You feel slightly less confused."
+msgstr "Замешательство слегка ослабевает."
+
+msgctxt "messages/core"
+msgid "You feel less confused now."
+msgstr "Замешательство проходит."
+
+msgctxt "messages/core"
+msgid "You are paralysed!"
+msgstr "Тебя сковал паралич!"
+
+msgctxt "messages/core"
+msgid "You cannot move!"
+msgstr "Ты не можешь двигаться!"
+
+msgctxt "messages/core"
+msgid "You are no longer paralysed."
+msgstr "Паралич отпускает тебя."
+
+msgctxt "messages/core"
+msgid "You are petrified!"
+msgstr "Тебя сковало окаменение!"
+
+msgctxt "messages/core"
+msgid "You are slowly turning to stone."
+msgstr "Ты медленно превращаешься в камень."
+
+msgctxt "messages/core"
+msgid "You are no longer petrified."
+msgstr "Окаменение спадает с тебя."
+
+msgctxt "messages/core"
+msgid "You are held in {0}."
+msgstr "Тебя удерживает {0:nom}."
+
+msgctxt "messages/core"
+msgid "You break free!"
+msgstr "Ты вырываешься на свободу!"
+
+msgctxt "messages/core"
+msgid "You struggle to escape {0}."
+msgstr "Ты пытаешься выбраться из {0:gen}."
+
+msgctxt "messages/core"
+msgid "{0} flickers and vanishes!"
+msgstr "{0:nom} мерцает и исчезает!"
+
+msgctxt "messages/core"
+msgid "{0} blinks!"
+msgstr "{0:nom} совершает скачок!"
+
+msgctxt "messages/core"
+msgid "{0} blinks away!"
+msgstr "{0:nom} ускользает скачком!"
+
+msgctxt "messages/core"
+msgid "{0} blinks closer!"
+msgstr "{0:nom} приближается скачком!"
+
+msgctxt "messages/core"
+msgid "{0} teleports away!"
+msgstr "{0:nom} телепортируется прочь!"
+
+msgctxt "messages/core"
+msgid "{0} appears out of thin air!"
+msgstr "{0:nom} возникает из воздуха!"
+
+msgctxt "messages/core"
+msgid "{0} turns invisible!"
+msgstr "{0:nom} становится невидимым!"
+
+msgctxt "messages/core"
+msgid "{0} becomes visible!"
+msgstr "{0:nom} становится видимым!"
+
+msgctxt "messages/core"
+msgid "{0} fades into view!"
+msgstr "{0:nom} проявляется из невидимости!"
+
+msgctxt "messages/core"
+msgid "Something tries to affect you, but you resist."
+msgstr "Что-то пытается подействовать на тебя, но ты сопротивляешься."
+
+msgctxt "messages/core"
+msgid "Something tries to affect you, but you resist with significant effort."
+msgstr "Что-то пытается подействовать на тебя, но ты с трудом сопротивляешься."
+
+msgctxt "messages/core"
+msgid "Something tries to affect you, but you barely resist."
+msgstr "Что-то пытается подействовать на тебя, но ты еле-еле сопротивляешься."
+
+msgctxt "messages/core"
+msgid "{0} tries to affect you, but you resist."
+msgstr "{0:nom} пытается подействовать на тебя, но ты сопротивляешься."
+
+msgctxt "messages/core"
+msgid "You resist with significant effort."
+msgstr "Ты с трудом сопротивляешься."
+
+msgctxt "messages/core"
+msgid "You barely resist."
+msgstr "Ты еле-еле сопротивляешься."
+
+msgctxt "messages/core"
+msgid "{0} resists with significant effort."
+msgstr "{0:nom} с трудом сопротивляется."
+
+msgctxt "messages/core"
+msgid "{0} barely resists."
+msgstr "{0:nom} еле-еле сопротивляется."
+
+msgctxt "messages/core"
+msgid "{0} seems unaffected."
+msgstr "Похоже, на {0:acc} это не действует."
+
+msgctxt "messages/core"
+msgid "You bump into {0}."
+msgstr "Ты натыкаешься на {0:acc}."
+
+msgctxt "messages/core"
+msgid "You slam into {0}."
+msgstr "Ты врезаешься в {0:acc}!"
+
+msgctxt "messages/core"
+msgid "You stumble into {0}."
+msgstr "Ты спотыкаешься о {0:acc}."
+
+msgctxt "messages/core"
+msgid "You bounce off {0}."
+msgstr "Ты отскакиваешь от {0:gen}."
+
+msgctxt "messages/core"
+msgid "Ouch! That really hurt!"
+msgstr "Ай! Это было действительно больно!"

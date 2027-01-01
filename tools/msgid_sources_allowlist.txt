@@ -1038,3 +1038,254 @@ ui	those are too small for your {0}.
 ui	those can't fit on your {0}.
 ui	those can't fit over your huge {0}.
 ui	that is too {0} for you to equip!
+# ru7: экран смерти, панель монстров, мутации, квивер и статусы/телепорт/сопротивление
+ui	Began as a {0} {1} on {2}.
+ui	Began as an {0} {1} on {2}.
+ui	The game lasted {0} ({1} turns).
+ui	Slain by {0}
+ui	... on level {0} of {1}.
+ui	... on level {0} of {1}
+ui	... in {0}.
+ui	... in {0}
+ui	... wielding {0}
+ui	({0} damage)
+ui	Was a {0} of {1}.
+ui	Was the {0} of {1}.
+ui	Escaped with the Orb
+ui	... and {0} runes!
+ui	... and 1 rune!
+ui	Confused throw: {0}
+ui	Confused fire: {0}
+ui	Confused hit: {0}
+ui	Confused cleave: {0}
+ui	Confused reach: {0}
+ui	Confused attack: {0}
+ui	Confused evoke: {0}
+ui	polearm
+ui	polearms
+ui	wand
+ui	wands
+ui	launcher
+ui	launchers
+ui	missile
+ui	missiles
+ui	reaching
+ui	constriction
+ui	trample
+ui	drag
+ui	asleep
+ui	wandering
+ui	confused
+ui	fleeing
+ui	berserk
+ui	fast
+ui	slow
+ui	invisible
+ui	blind
+ui	paralysed
+ui	petrified
+ui	petrifying
+ui	poisoned
+ui	very poisoned
+ui	extremely poisoned
+ui	burning
+ui	ablaze
+ui	charmed
+ui	summoned
+ui	minion
+ui	webbed
+ui	entangled in a net
+ui	entangled in a web
+ui	corroded
+ui	drained
+ui	lightly drained
+ui	heavily drained
+ui	very drained
+ui	weak
+ui	swift
+ui	agile
+ui	strong
+ui	strong-willed
+ui	weak-willed
+ui	regenerating
+ui	silencing
+ui	mute
+ui	hexed
+ui	vexed
+ui	dazed
+ui	rooted
+ui	pinned
+ui	caught
+ui	unaware
+ui	retreating
+ui	pursuing
+ui	guardian
+ui	figment
+ui	mad
+ui	frenzied
+ui	frozen
+ui	sick
+ui	dim
+ui	charged
+ui	charging
+ui	dormant
+ui	warded
+ui	empowered
+ui	reflecting
+ui	teleporting
+ui	unrewarding
+ui	deflecting missiles
+ui	deflect missiles
+ui	vulnerable to fire
+ui	inner flame
+ui	constricted by roots
+ui	covered in liquid flames
+ui	encased in ice
+ui	no striking features
+ui	Innate Abilities, Weirdness & Mutations
+ui	You are rather mundane.
+ui	explore regen
+ui	accursed
+ui	acidic bite
+ui	acid resistance
+ui	acrobatic
+ui	see invisible
+ui	antennae
+ui	antimagic bite
+ui	armoured tail
+ui	artefact enchanting
+ui	beak
+ui	big wings
+ui	camouflage
+ui	claws
+ui	cold-blooded
+ui	cold resistance
+ui	cold vulnerability
+ui	naga tail
+ui	+LOS
+ui	deformed body
+ui	devour on kill
+ui	distributed training
+ui	divine attributes
+ui	double potion healing
+ui	drunken brawling
+ui	faith
+ui	fangs
+ui	speed
+ui	extra vitality
+ui	float
+ui	forlorn
+ui	formless
+ui	frog-like legs
+ui	gelatinous body
+ui	fire resistance
+ui	heat vulnerability
+ui	high MP
+ui	hooves
+ui	horns
+ui	horns 1
+ui	horns 2
+ui	horns 3
+ui	hooves 1
+ui	hooves 2
+ui	hooves 3
+ui	claws 1
+ui	claws 2
+ui	claws 3
+ui	antennae 1
+ui	antennae 2
+ui	antennae 3
+ui	HP casting
+ui	inhibited regeneration
+ui	innate caster
+ui	inviolate magic
+ui	iron-fused scales
+ui	low MP
+ui	magic regeneration
+ui	magic shield
+ui	mertail
+ui	mnemnophage
+ui	multi-lived
+ui	mutation resistance
+ui	in touch with death
+ui	negative energy resistance
+ui	nightstalker
+ui	nimble swimmer
+ui	no armour
+ui	no potions
+ui	no weapons or thrown items
+ui	no jewellery
+ui	no potion heal
+ui	no regeneration
+ui	sense surroundings
+ui	stealthy paws
+ui	poison resistance
+ui	four strong arms
+ui	retaliatory headbutt
+ui	regeneration
+ui	runic magic
+ui	shaggy fur
+ui	electricity resistance
+ui	otherworldly
+ui	slow wielding
+ui	spellclaws
+ui	spit poison
+ui	stampede
+ui	steam resistance
+ui	stinger
+ui	stone body
+ui	talons
+ui	evasive flight
+ui	tentacles
+ui	torment resistance
+ui	tough skin
+ui	treasure sense
+ui	trickster
+ui	warmup strikes
+ui	off-hand wielding
+messages	You're too confused to move!
+messages	You're too confused to aim your attacks!
+messages	You're too confused to attack without stumbling around!
+messages	you're too confused to cast spells.
+messages	You are too confused!
+messages	You are too berserk!
+messages	You are too afraid to attack {0}!
+messages	You feel confused.
+messages	You feel more confused.
+messages	You feel slightly less confused.
+messages	You feel less confused now.
+messages	You are paralysed!
+messages	You cannot move!
+messages	You are no longer paralysed.
+messages	You are petrified!
+messages	You are slowly turning to stone.
+messages	You are no longer petrified.
+messages	You are held in {0}.
+messages	You break free!
+messages	You struggle to escape {0}.
+messages	{0} flickers and vanishes!
+messages	{0} blinks!
+messages	{0} blinks away!
+messages	{0} blinks closer!
+messages	{0} teleports away!
+messages	{0} appears out of thin air!
+messages	{0} turns invisible!
+messages	{0} becomes visible!
+messages	{0} fades into view!
+messages	Something tries to affect you, but you resist.
+messages	Something tries to affect you, but you resist with significant effort.
+messages	Something tries to affect you, but you barely resist.
+messages	{0} tries to affect you, but you resist.
+messages	You resist.
+messages	You resist with significant effort.
+messages	You barely resist.
+messages	{0} resists.
+messages	{0} resists with significant effort.
+messages	{0} barely resists.
+messages	{0} is unaffected.
+messages	{0} seems unaffected.
+messages	You bump into {0}.
+messages	You slam into {0}.
+messages	You stumble into {0}.
+messages	You bounce off {0}.
+messages	Ouch! That really hurt!

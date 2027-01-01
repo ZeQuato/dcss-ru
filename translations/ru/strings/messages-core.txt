@@ -1,0 +1,174 @@
+# Создано tools/build_catalogs.py, не править: источник в translations/ru/po
+%%%%
+You're too confused to move!
+
+Ты слишком в замешательстве, чтобы двигаться!
+%%%%
+You're too confused to aim your attacks!
+
+Ты слишком в замешательстве, чтобы прицелиться!
+%%%%
+You're too confused to attack without stumbling around!
+
+Ты слишком в замешательстве, чтобы атаковать, не спотыкаясь!
+%%%%
+you're too confused to cast spells.
+
+ты слишком в замешательстве, чтобы творить заклинания.
+%%%%
+You are too confused!
+
+Ты слишком в замешательстве!
+%%%%
+You are too berserk!
+
+Ты в слишком сильной ярости берсерка!
+%%%%
+You are too afraid to attack {0}!
+
+Тебе слишком страшно атаковать {0:acc}!
+%%%%
+You feel confused.
+
+У тебя путаются мысли.
+%%%%
+You feel more confused.
+
+Мысли путаются ещё сильнее.
+%%%%
+You feel slightly less confused.
+
+Замешательство слегка ослабевает.
+%%%%
+You feel less confused now.
+
+Замешательство проходит.
+%%%%
+You are paralysed!
+
+Тебя сковал паралич!
+%%%%
+You cannot move!
+
+Ты не можешь двигаться!
+%%%%
+You are no longer paralysed.
+
+Паралич отпускает тебя.
+%%%%
+You are petrified!
+
+Тебя сковало окаменение!
+%%%%
+You are slowly turning to stone.
+
+Ты медленно превращаешься в камень.
+%%%%
+You are no longer petrified.
+
+Окаменение спадает с тебя.
+%%%%
+You are held in {0}.
+
+Тебя удерживает {0:nom}.
+%%%%
+You break free!
+
+Ты вырываешься на свободу!
+%%%%
+You struggle to escape {0}.
+
+Ты пытаешься выбраться из {0:gen}.
+%%%%
+{0} flickers and vanishes!
+
+{0:nom} мерцает и исчезает!
+%%%%
+{0} blinks!
+
+{0:nom} совершает скачок!
+%%%%
+{0} blinks away!
+
+{0:nom} ускользает скачком!
+%%%%
+{0} blinks closer!
+
+{0:nom} приближается скачком!
+%%%%
+{0} teleports away!
+
+{0:nom} телепортируется прочь!
+%%%%
+{0} appears out of thin air!
+
+{0:nom} возникает из воздуха!
+%%%%
+{0} turns invisible!
+
+{0:nom} становится невидимым!
+%%%%
+{0} becomes visible!
+
+{0:nom} становится видимым!
+%%%%
+{0} fades into view!
+
+{0:nom} проявляется из невидимости!
+%%%%
+Something tries to affect you, but you resist.
+
+Что-то пытается подействовать на тебя, но ты сопротивляешься.
+%%%%
+Something tries to affect you, but you resist with significant effort.
+
+Что-то пытается подействовать на тебя, но ты с трудом сопротивляешься.
+%%%%
+Something tries to affect you, but you barely resist.
+
+Что-то пытается подействовать на тебя, но ты еле-еле сопротивляешься.
+%%%%
+{0} tries to affect you, but you resist.
+
+{0:nom} пытается подействовать на тебя, но ты сопротивляешься.
+%%%%
+You resist with significant effort.
+
+Ты с трудом сопротивляешься.
+%%%%
+You barely resist.
+
+Ты еле-еле сопротивляешься.
+%%%%
+{0} resists with significant effort.
+
+{0:nom} с трудом сопротивляется.
+%%%%
+{0} barely resists.
+
+{0:nom} еле-еле сопротивляется.
+%%%%
+{0} seems unaffected.
+
+Похоже, на {0:acc} это не действует.
+%%%%
+You bump into {0}.
+
+Ты натыкаешься на {0:acc}.
+%%%%
+You slam into {0}.
+
+Ты врезаешься в {0:acc}!
+%%%%
+You stumble into {0}.
+
+Ты спотыкаешься о {0:acc}.
+%%%%
+You bounce off {0}.
+
+Ты отскакиваешь от {0:gen}.
+%%%%
+Ouch! That really hurt!
+
+Ай! Это было действительно больно!
+%%%%
