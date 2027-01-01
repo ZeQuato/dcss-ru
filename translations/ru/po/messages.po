@@ -3587,3 +3587,31 @@ msgstr "Твой {0:nom} едва промахивается по {1:dat}."
 msgctxt "messages/core"
 msgid "Your {0} completely misses {1}."
 msgstr "Твой {0:nom} совсем промахивается по {1:dat}."
+
+msgctxt "messages/core"
+msgid "You resist with some effort."
+msgstr "Ты с некоторым усилием сопротивляешься."
+
+msgctxt "messages/core"
+msgid "You resist easily."
+msgstr "Ты легко сопротивляешься."
+
+msgctxt "messages/core"
+msgid "{0} is smitten."
+msgstr "{0:nom} поражается божественной карой."
+
+msgctxt "messages/core"
+msgid "{0} smites you!"
+msgstr "{0:nom} обрушивает на тебя кару!"
+
+msgctxt "messages/core"
+msgid "You are smitten."
+msgstr "Тебя поражает божественная кара."
+
+msgctxt "messages/core"
+msgid "Your {0} avoids your attack."
+msgstr "Твой {0:nom} уклоняется от твоей атаки."
+
+msgctxt "messages/core"
+msgid "{0} avoids your attack."
+msgstr "{0:nom} уклоняется от твоей атаки."

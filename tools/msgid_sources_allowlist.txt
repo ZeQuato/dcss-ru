@@ -1610,3 +1610,13 @@ messages	Your {0} closely misses {1}.
 messages	Your {0} completely misses {1}.
 ui	Killing this monster yields no experience or items.
 ui	Killing this monster yields no experience.
+# ru7: allowlist fix (publish validate.py) + smite/resist/avoids
+messages	You encounter {0}. It is wielding {1}.
+messages	{0} freezes {1}.
+messages	You resist with some effort.
+messages	You resist easily.
+messages	{0} is smitten.
+messages	{0} smites you!
+messages	You are smitten.
+messages	Your {0} avoids your attack.
+messages	{0} avoids your attack.
