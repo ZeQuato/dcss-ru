@@ -926,3 +926,22 @@ messages	They are wielding {0}.
 messages	You hear the creaking of {0}.
 messages	You hear the hiss of {0}.
 messages	You hear the crackle of {0}.
+# ru7: собранные строки describe_ability, панели тайлов и Here:
+ui	This ability costs: nothing.
+ui	MP     : {0}
+ui	HP     : {0}
+ui	Piety  : {0}
+ui	Gold   : {0}
+ui	Gold   : variable
+ui	Damage: {0}
+ui	Range: {0}
+ui	Noise: {0}
+ui	This ability will temporarily drain your maximum health when used.
+ui	This ability will temporarily drain your maximum health when used, even unsuccessfully.
+ui	{0}    ({1})
+ui	Here: {0}
+ui	[L-Click] Display abilities
+ui	[L-Click] Manage skills
+ui	[L-Click] Use ({0})
+ui	[L-Click] {0}
+ui	Here:</cyan> {0}

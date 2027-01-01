@@ -8521,3 +8521,251 @@ msgstr "перчатки заняты"
 msgctxt "ui/menu"
 msgid "boots occupied"
 msgstr "сапоги заняты"
+
+msgctxt "ui/menu"
+msgid "Brand Self #1"
+msgstr "Клеймить себя #1"
+
+msgctxt "ui/menu"
+msgid "Brand Self #2"
+msgstr "Клеймить себя #2"
+
+msgctxt "ui/menu"
+msgid "Brand Self #3"
+msgstr "Клеймить себя #3"
+
+msgctxt "ui/menu"
+msgid "Build terrain"
+msgstr "Создать местность"
+
+msgctxt "ui/menu"
+msgid "Clear terrain to floor"
+msgstr "Очистить клетку до пола"
+
+msgctxt "ui/menu"
+msgid "Dismiss Apostle #1"
+msgstr "Отпустить апостола #1"
+
+msgctxt "ui/menu"
+msgid "Dismiss Apostle #2"
+msgstr "Отпустить апостола #2"
+
+msgctxt "ui/menu"
+msgid "Dismiss Apostle #3"
+msgstr "Отпустить апостола #3"
+
+msgctxt "ui/menu"
+msgid "Evoke the Staff of Olgreb"
+msgstr "Призвать Посох Олгреба"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Arcana"
+msgstr "Жертва: тайная магия"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Artifice"
+msgstr "Жертва: артефакты"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Courage"
+msgstr "Жертва: отвага"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Drink"
+msgstr "Жертва: зелья"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Durability"
+msgstr "Жертва: выносливость"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Essence"
+msgstr "Жертва: сущность"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Experience"
+msgstr "Жертва: опыт"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Forms"
+msgstr "Жертва: обличья"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Health"
+msgstr "Жертва: здоровье"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Love"
+msgstr "Жертва: любовь"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Nimbleness"
+msgstr "Жертва: проворство"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Purity"
+msgstr "Жертва: чистота"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Resistance"
+msgstr "Жертва: сопротивления"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Skill"
+msgstr "Жертва: навыки"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Stealth"
+msgstr "Жертва: скрытность"
+
+msgctxt "ui/menu"
+msgid "Sacrifice Words"
+msgstr "Жертва: слова"
+
+msgctxt "ui/menu"
+msgid "Sacrifice a Hand"
+msgstr "Жертва: рука"
+
+msgctxt "ui/menu"
+msgid "Sacrifice an Eye"
+msgstr "Жертва: глаз"
+
+msgctxt "ui/menu"
+msgid "Set terrain to build"
+msgstr "Выбрать тип местности"
+
+msgctxt "ui/menu"
+msgid "This ability costs:"
+msgstr "Стоимость способности:"
+
+msgctxt "ui/menu"
+msgid "This ability costs: nothing."
+msgstr "Стоимость способности: бесплатно."
+
+msgctxt "ui/menu"
+msgid "MP     : {0}"
+msgstr "ОМ     : {0:raw}"
+
+msgctxt "ui/menu"
+msgid "HP     : {0}"
+msgstr "ОЗ     : {0:raw}"
+
+msgctxt "ui/menu"
+msgid "Piety  : {0}"
+msgstr "Вера   : {0:raw}"
+
+msgctxt "ui/menu"
+msgid "Gold   : {0}"
+msgstr "Золото : {0:raw}"
+
+msgctxt "ui/menu"
+msgid "Gold   : variable"
+msgstr "Золото : переменная"
+
+msgctxt "ui/menu"
+msgid "One bound item"
+msgstr "Один привязанный предмет"
+
+msgctxt "ui/menu"
+msgid "Magic contamination"
+msgstr "Магическое загрязнение"
+
+msgctxt "ui/menu"
+msgid "Damage: {0}"
+msgstr "Урон: {0:raw}"
+
+msgctxt "ui/menu"
+msgid "Range: {0}"
+msgstr "Дальность: {0:raw}"
+
+msgctxt "ui/menu"
+msgid "Noise: {0}"
+msgstr "Шум: {0:raw}"
+
+msgctxt "ui/menu"
+msgid "You must catch your breath between uses of this ability."
+msgstr "Между применениями этой способности нужно перевести дух."
+
+msgctxt "ui/menu"
+msgid "This ability takes some time before being effective."
+msgstr "Эта способность срабатывает не сразу."
+
+msgctxt "ui/menu"
+msgid "Using this ability will hurt you for a large fraction of your current HP."
+msgstr "Применение этой способности отнимет значительную часть твоего текущего здоровья."
+
+msgctxt "ui/menu"
+msgid "Using this ability invokes torment."
+msgstr "Применение этой способности навлекает мучение."
+
+msgctxt "ui/menu"
+msgid "This ability causes exhaustion, and cannot be used when exhausted."
+msgstr "Эта способность вызывает истощение и недоступна при истощении."
+
+msgctxt "ui/menu"
+msgid "This ability is instantaneous."
+msgstr "Эта способность действует мгновенно."
+
+msgctxt "ui/menu"
+msgid "You can use this ability even if confused."
+msgstr "Эту способность можно применять даже в смятении."
+
+msgctxt "ui/menu"
+msgid "This ability will temporarily drain your maximum health when used."
+msgstr "Эта способность временно снижает максимальный запас здоровья."
+
+msgctxt "ui/menu"
+msgid "This ability will temporarily drain your maximum health when used, even unsuccessfully."
+msgstr "Эта способность временно снижает максимальный запас здоровья, даже при неудаче."
+
+msgctxt "ui/menu"
+msgid "Gaining experience will replenish charges of this ability."
+msgstr "Получение опыта восполняет заряды этой способности."
+
+msgctxt "ui/menu"
+msgid "Using this now could inflict up to {0}% magic contamination."
+msgstr "Применение сейчас может вызвать до {0:raw}% магического загрязнения."
+
+msgctxt "ui/menu"
+msgid "{0}    ({1})"
+msgstr "{0:tr}    ({1:raw})"
+
+msgctxt "ui/menu"
+msgid "Here: {0}"
+msgstr "Здесь: {0:nom}"
+
+msgctxt "ui/menu"
+msgid "(Right-click to examine)"
+msgstr "(ПКМ: осмотреть)"
+
+msgctxt "ui/menu"
+msgid "Display abilities"
+msgstr "Показать способности"
+
+msgctxt "ui/menu"
+msgid "Use abilities"
+msgstr "Применить способности"
+
+msgctxt "ui/menu"
+msgid "[L-Click] Display abilities"
+msgstr "[ЛКМ] Показать способности"
+
+msgctxt "ui/menu"
+msgid "Manage skills"
+msgstr "Управление навыками"
+
+msgctxt "ui/menu"
+msgid "[L-Click] Manage skills"
+msgstr "[ЛКМ] Управление навыками"
+
+msgctxt "ui/menu"
+msgid "You cannot use this ability right now."
+msgstr "Сейчас эту способность применить нельзя."
+
+msgctxt "ui/menu"
+msgid "[L-Click] {0}"
+msgstr "[ЛКМ] {0:tr}"
+
+msgctxt "ui/menu"
+msgid "Here:</cyan> {0}"
+msgstr "Здесь:</cyan> {0:nom}"

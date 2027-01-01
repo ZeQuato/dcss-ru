@@ -282,3 +282,101 @@ note	(useless)	(бесполезно)
 note	(current)	(текущее)	
 note	(active)	(активно)	
 note	(inert)	(неактивно)	
+note	(flame)	(огонь)	brand terse
+note	(freeze)	(холод)	brand terse
+note	(holy)	(святость)	brand terse
+note	(elec)	(электр.)	brand terse
+note	(venom)	(яд)	brand terse
+note	(protect)	(защита)	brand terse
+note	(drain)	(иссушение)	brand terse
+note	(speed)	(скорость)	brand terse
+note	(heavy)	(тяжёлое)	brand terse
+note	(vamp)	(вампиризм)	brand terse
+note	(pain)	(боль)	brand terse
+note	(antimagic)	(антимагия)	brand terse
+note	(distort)	(искажение)	brand terse
+note	(chaos)	(хаос)	brand terse
+note	(confuse)	(смятение)	brand terse
+note	(penet)	(пробивание)	brand terse
+note	(reap)	(жатва)	brand terse
+note	(spect)	(призрачное)	brand terse
+note	(rebuke)	(отпор)	brand terse
+note	(valour)	(доблесть)	brand terse
+note	(entangle)	(опутывание)	brand terse
+note	(sunder)	(раскол)	brand terse
+note	(concuss)	(оглушение)	brand terse
+note	(devious)	(коварное)	brand terse
+note	(acid)	(кислота)	brand terse
+note	(weak)	(слабость)	brand terse
+note	(vuln)	(уязвимость)	brand terse
+note	(foul flame)	(скверное пламя)	brand terse
+note	(rF+)	(Огонь+)	armour terse
+note	(rC+)	(Холод+)	armour terse
+note	(rPois)	(Яд)	armour terse
+note	(SInv)	(ВидНев)	armour terse
+note	(+Inv)	(+Невид)	armour terse
+note	(Str+3)	(Сил+3)	armour terse
+note	(Dex+3)	(Лов+3)	armour terse
+note	(Int+3)	(Инт+3)	armour terse
+note	(Ponderous)	(Тяжеловес.)	armour terse
+note	(Fly)	(Полёт)	armour terse
+note	(Will+)	(Воля+)	armour terse
+note	(AC+3)	(AC+3)	armour terse
+note	(Stlth+)	(Скрыт+)	armour terse
+note	(rC+ rF+)	(Холод+ Огонь+)	armour terse
+note	(rN+)	(Негат+)	armour terse
+note	(Archmagi)	(Архимаг)	armour terse
+note	(rCorr)	(Корроз)	armour terse
+note	(Reflect)	(Отражение)	armour terse
+note	(Spirit)	(Щит духа)	armour terse
+note	(Hurl)	(Метание)	armour terse
+note	(Repulsion)	(Отталкивание)	armour terse
+note	(Harm)	(Вред)	armour terse
+note	(Shadows)	(Тени)	armour terse
+note	(Rampage)	(Натиск)	armour terse
+note	(Infuse)	(Напитка)	armour terse
+note	(Light)	(Свет)	armour terse
+note	(*Rage)	(*Ярость)	armour terse
+note	(Mayhem)	(Смятение)	armour terse
+note	(Guile)	(Коварство)	armour terse
+note	(Energy)	(Энергия)	armour terse
+note	(Snipe)	(Снайпер)	armour terse
+note	(Ice)	(Лёд)	armour terse
+note	(Fire)	(Огонь)	armour terse
+note	(Air)	(Воздух)	armour terse
+note	(Earth)	(Земля)	armour terse
+note	(Archery)	(Стрельба)	armour terse
+note	(Command)	(Власть)	armour terse
+note	(Death)	(Смерть)	armour terse
+note	(Resonance)	(Резонанс)	armour terse
+note	(Parrying)	(Парирование)	armour terse
+note	(Glass)	(Стекло)	armour terse
+suffix	confusion	смятения	brand
+suffix	reaping	жатвы	brand
+suffix	spectralising	призрачности	brand
+suffix	rebuke	отпора	brand
+suffix	valour	доблести	brand
+suffix	entangling	опутывания	brand
+suffix	sundering	раскола	brand
+suffix	concussion	оглушения	brand
+suffix	weakness	слабости	brand
+suffix	ponderousness	тяжеловесности	armour
+suffix	flying	полёта	armour
+suffix	the Archmagi	архимага	armour
+suffix	corrosion resistance	стойкости к коррозии	armour
+suffix	spirit shield	щита духа	armour
+suffix	hurling	метания	armour
+suffix	repulsion	отталкивания	armour
+suffix	harm	вреда	armour
+suffix	infusion	напитки	armour
+suffix	mayhem	смятения	armour
+suffix	guile	коварства	armour
+suffix	energy	энергии	armour
+suffix	sniping	снайпера	armour
+suffix	command	власти	armour
+suffix	resonance	резонанса	armour
+suffix	parrying	парирования	armour
+suffix	pyromania	пиромании	armour
+suffix	stardust	звёздной пыли	armour
+suffix	mesmerism	гипноза	armour
+suffix	attunement	сонастройки	armour

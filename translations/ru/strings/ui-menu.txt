@@ -4040,3 +4040,251 @@ boots occupied
 
 сапоги заняты
 %%%%
+Brand Self #1
+
+Клеймить себя #1
+%%%%
+Brand Self #2
+
+Клеймить себя #2
+%%%%
+Brand Self #3
+
+Клеймить себя #3
+%%%%
+Build terrain
+
+Создать местность
+%%%%
+Clear terrain to floor
+
+Очистить клетку до пола
+%%%%
+Dismiss Apostle #1
+
+Отпустить апостола #1
+%%%%
+Dismiss Apostle #2
+
+Отпустить апостола #2
+%%%%
+Dismiss Apostle #3
+
+Отпустить апостола #3
+%%%%
+Evoke the Staff of Olgreb
+
+Призвать Посох Олгреба
+%%%%
+Sacrifice Arcana
+
+Жертва: тайная магия
+%%%%
+Sacrifice Artifice
+
+Жертва: артефакты
+%%%%
+Sacrifice Courage
+
+Жертва: отвага
+%%%%
+Sacrifice Drink
+
+Жертва: зелья
+%%%%
+Sacrifice Durability
+
+Жертва: выносливость
+%%%%
+Sacrifice Essence
+
+Жертва: сущность
+%%%%
+Sacrifice Experience
+
+Жертва: опыт
+%%%%
+Sacrifice Forms
+
+Жертва: обличья
+%%%%
+Sacrifice Health
+
+Жертва: здоровье
+%%%%
+Sacrifice Love
+
+Жертва: любовь
+%%%%
+Sacrifice Nimbleness
+
+Жертва: проворство
+%%%%
+Sacrifice Purity
+
+Жертва: чистота
+%%%%
+Sacrifice Resistance
+
+Жертва: сопротивления
+%%%%
+Sacrifice Skill
+
+Жертва: навыки
+%%%%
+Sacrifice Stealth
+
+Жертва: скрытность
+%%%%
+Sacrifice Words
+
+Жертва: слова
+%%%%
+Sacrifice a Hand
+
+Жертва: рука
+%%%%
+Sacrifice an Eye
+
+Жертва: глаз
+%%%%
+Set terrain to build
+
+Выбрать тип местности
+%%%%
+This ability costs:
+
+Стоимость способности:
+%%%%
+This ability costs: nothing.
+
+Стоимость способности: бесплатно.
+%%%%
+MP     : {0}
+
+ОМ     : {0:raw}
+%%%%
+HP     : {0}
+
+ОЗ     : {0:raw}
+%%%%
+Piety  : {0}
+
+Вера   : {0:raw}
+%%%%
+Gold   : {0}
+
+Золото : {0:raw}
+%%%%
+Gold   : variable
+
+Золото : переменная
+%%%%
+One bound item
+
+Один привязанный предмет
+%%%%
+Magic contamination
+
+Магическое загрязнение
+%%%%
+Damage: {0}
+
+Урон: {0:raw}
+%%%%
+Range: {0}
+
+Дальность: {0:raw}
+%%%%
+Noise: {0}
+
+Шум: {0:raw}
+%%%%
+You must catch your breath between uses of this ability.
+
+Между применениями этой способности нужно перевести дух.
+%%%%
+This ability takes some time before being effective.
+
+Эта способность срабатывает не сразу.
+%%%%
+Using this ability will hurt you for a large fraction of your current HP.
+
+Применение этой способности отнимет значительную часть твоего текущего здоровья.
+%%%%
+Using this ability invokes torment.
+
+Применение этой способности навлекает мучение.
+%%%%
+This ability causes exhaustion, and cannot be used when exhausted.
+
+Эта способность вызывает истощение и недоступна при истощении.
+%%%%
+This ability is instantaneous.
+
+Эта способность действует мгновенно.
+%%%%
+You can use this ability even if confused.
+
+Эту способность можно применять даже в смятении.
+%%%%
+This ability will temporarily drain your maximum health when used.
+
+Эта способность временно снижает максимальный запас здоровья.
+%%%%
+This ability will temporarily drain your maximum health when used, even unsuccessfully.
+
+Эта способность временно снижает максимальный запас здоровья, даже при неудаче.
+%%%%
+Gaining experience will replenish charges of this ability.
+
+Получение опыта восполняет заряды этой способности.
+%%%%
+Using this now could inflict up to {0}% magic contamination.
+
+Применение сейчас может вызвать до {0:raw}% магического загрязнения.
+%%%%
+{0}    ({1})
+
+{0:tr}    ({1:raw})
+%%%%
+Here: {0}
+
+Здесь: {0:nom}
+%%%%
+(Right-click to examine)
+
+(ПКМ: осмотреть)
+%%%%
+Display abilities
+
+Показать способности
+%%%%
+Use abilities
+
+Применить способности
+%%%%
+[L-Click] Display abilities
+
+[ЛКМ] Показать способности
+%%%%
+Manage skills
+
+Управление навыками
+%%%%
+[L-Click] Manage skills
+
+[ЛКМ] Управление навыками
+%%%%
+You cannot use this ability right now.
+
+Сейчас эту способность применить нельзя.
+%%%%
+[L-Click] {0}
+
+[ЛКМ] {0:tr}
+%%%%
+Here:</cyan> {0}
+
+Здесь:</cyan> {0:nom}
+%%%%
