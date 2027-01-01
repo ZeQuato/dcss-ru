@@ -580,3 +580,31 @@ It is extremely good for stabbing helpless or unaware enemies.
 
 Идеально подходит для ударов в спину беспомощным или застигнутым врасплох врагам.
 %%%%
+Damage rating: {0} (Base {1} x {2}% (Dex) x {3}% (Skill)).
+
+Рейтинг урона: {0:raw} (база {1:raw} x {2:raw}% (Лов) x {3:raw}% (Навык)).
+%%%%
+Damage rating: {0} (Base {1} x {2}% (Dex) x {3}% (Skill) + {4} (Ench)).
+
+Рейтинг урона: {0:raw} (база {1:raw} x {2:raw}% (Лов) x {3:raw}% (Навык) + {4:raw} (Зач.)).
+%%%%
+Damage rating: {0} (Base {1} x {2}% (Dex) x {3}% (Skill) - {4} (Ench)).
+
+Рейтинг урона: {0:raw} (база {1:raw} x {2:raw}% (Лов) x {3:raw}% (Навык) - {4:raw} (Зач.)).
+%%%%
+Damage rating: {0} (Base {1} x {2}% (Str) x {3}% (Skill) + {4} (Ench)).
+
+Рейтинг урона: {0:raw} (база {1:raw} x {2:raw}% (Сил) x {3:raw}% (Навык) + {4:raw} (Зач.)).
+%%%%
+Damage rating: {0} (Base {1} x {2}% (Str) x {3}% (Skill) - {4} (Ench)).
+
+Рейтинг урона: {0:raw} (база {1:raw} x {2:raw}% (Сил) x {3:raw}% (Навык) - {4:raw} (Зач.)).
+%%%%
+Wearing heavy armour or a shield would reduce your attack speed with this weapon.
+
+Тяжёлая броня или щит замедлят твои атаки этим оружием.
+%%%%
+It is cumbersome to wear, and slightly impedes the evasion, spellcasting ability, and attack speed of the wearer. These penalties are reduced by the wearer's Shields skill and Strength; mastering Shields eliminates penalties.
+
+Он громоздок и слегка снижает уклонение, колдовство и скорость атаки владельца. Штрафы уменьшаются навыком Щитов и Силой; мастерство Щитов полностью их снимает.
+%%%%

@@ -1,9 +1,9 @@
 {
   "summary": {
     "descript_all": {
-      "hit": 3384,
+      "hit": 3408,
       "total": 4013,
-      "pct": 84.3
+      "pct": 84.9
     },
     "database_core": {
       "hit": 1510,
@@ -43,9 +43,9 @@
       "pct": 99.9
     },
     "tables/mutations_ui": {
-      "hit": 7,
+      "hit": 72,
       "total": 575,
-      "pct": 1.2
+      "pct": 12.5
     },
     "tables/brands_egos": {
       "hit": 88,
@@ -115,7 +115,7 @@
       "total": 20
     },
     "descript/quotes.txt": {
-      "hit": 36,
+      "hit": 60,
       "total": 469
     },
     "descript/skills.txt": {

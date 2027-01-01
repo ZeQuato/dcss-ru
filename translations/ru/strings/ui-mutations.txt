@@ -640,3 +640,43 @@ wild magic {0}
 
 дикая магия {0:raw}
 %%%%
+fleshless physiology
+
+бестелесная физиология
+%%%%
+plant physiology
+
+растительная физиология
+%%%%
+permanent stasis
+
+постоянный стазис
+%%%%
+dig shafts and tunnels
+
+копание туннелей
+%%%%
+no large weapons
+
+без крупного оружия
+%%%%
+nightstalker {0}
+
+ночной охотник {0:raw}
+%%%%
+fire resistance {0}
+
+защита от огня {0:raw}
+%%%%
+regeneration {0}
+
+регенерация {0:raw}
+%%%%
+stampede {0}
+
+натиск {0:raw}
+%%%%
+speed {0}
+
+скорость {0:raw}
+%%%%

@@ -11544,3 +11544,71 @@ msgstr "Хорошо подходит для ударов в спину бесп
 msgctxt "ui/describe"
 msgid "It is extremely good for stabbing helpless or unaware enemies."
 msgstr "Идеально подходит для ударов в спину беспомощным или застигнутым врасплох врагам."
+
+msgctxt "ui/describe"
+msgid "Damage rating: {0} (Base {1} x {2}% (Dex) x {3}% (Skill))."
+msgstr "Рейтинг урона: {0:raw} (база {1:raw} x {2:raw}% (Лов) x {3:raw}% (Навык))."
+
+msgctxt "ui/describe"
+msgid "Damage rating: {0} (Base {1} x {2}% (Dex) x {3}% (Skill) + {4} (Ench))."
+msgstr "Рейтинг урона: {0:raw} (база {1:raw} x {2:raw}% (Лов) x {3:raw}% (Навык) + {4:raw} (Зач.))."
+
+msgctxt "ui/describe"
+msgid "Damage rating: {0} (Base {1} x {2}% (Dex) x {3}% (Skill) - {4} (Ench))."
+msgstr "Рейтинг урона: {0:raw} (база {1:raw} x {2:raw}% (Лов) x {3:raw}% (Навык) - {4:raw} (Зач.))."
+
+msgctxt "ui/describe"
+msgid "Damage rating: {0} (Base {1} x {2}% (Str) x {3}% (Skill) + {4} (Ench))."
+msgstr "Рейтинг урона: {0:raw} (база {1:raw} x {2:raw}% (Сил) x {3:raw}% (Навык) + {4:raw} (Зач.))."
+
+msgctxt "ui/describe"
+msgid "Damage rating: {0} (Base {1} x {2}% (Str) x {3}% (Skill) - {4} (Ench))."
+msgstr "Рейтинг урона: {0:raw} (база {1:raw} x {2:raw}% (Сил) x {3:raw}% (Навык) - {4:raw} (Зач.))."
+
+msgctxt "ui/describe"
+msgid "Wearing heavy armour or a shield would reduce your attack speed with this weapon."
+msgstr "Тяжёлая броня или щит замедлят твои атаки этим оружием."
+
+msgctxt "ui/describe"
+msgid "It is cumbersome to wear, and slightly impedes the evasion, spellcasting ability, and attack speed of the wearer. These penalties are reduced by the wearer's Shields skill and Strength; mastering Shields eliminates penalties."
+msgstr "Он громоздок и слегка снижает уклонение, колдовство и скорость атаки владельца. Штрафы уменьшаются навыком Щитов и Силой; мастерство Щитов полностью их снимает."
+
+msgctxt "ui/mutations"
+msgid "fleshless physiology"
+msgstr "бестелесная физиология"
+
+msgctxt "ui/mutations"
+msgid "plant physiology"
+msgstr "растительная физиология"
+
+msgctxt "ui/mutations"
+msgid "permanent stasis"
+msgstr "постоянный стазис"
+
+msgctxt "ui/mutations"
+msgid "dig shafts and tunnels"
+msgstr "копание туннелей"
+
+msgctxt "ui/mutations"
+msgid "no large weapons"
+msgstr "без крупного оружия"
+
+msgctxt "ui/mutations"
+msgid "nightstalker {0}"
+msgstr "ночной охотник {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "fire resistance {0}"
+msgstr "защита от огня {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "regeneration {0}"
+msgstr "регенерация {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "stampede {0}"
+msgstr "натиск {0:raw}"
+
+msgctxt "ui/mutations"
+msgid "speed {0}"
+msgstr "скорость {0:raw}"

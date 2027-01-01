@@ -1960,3 +1960,20 @@ ui	Scrolls:     (Left/Right/Tab to switch category)
 ui	Evocable Items:     (Left/Right/Tab to switch category)
 ui	It is good for stabbing helpless or unaware enemies.
 ui	It is extremely good for stabbing helpless or unaware enemies.
+ui	Damage rating: {0} (Base {1} x {2}% (Dex) x {3}% (Skill)).
+ui	Damage rating: {0} (Base {1} x {2}% (Dex) x {3}% (Skill) + {4} (Ench)).
+ui	Damage rating: {0} (Base {1} x {2}% (Dex) x {3}% (Skill) - {4} (Ench)).
+ui	Damage rating: {0} (Base {1} x {2}% (Str) x {3}% (Skill) + {4} (Ench)).
+ui	Damage rating: {0} (Base {1} x {2}% (Str) x {3}% (Skill) - {4} (Ench)).
+ui	Wearing heavy armour or a shield would reduce your attack speed with this weapon.
+ui	It is cumbersome to wear, and slightly impedes the evasion, spellcasting ability, and attack speed of the wearer. These penalties are reduced by the wearer's Shields skill and Strength; mastering Shields eliminates penalties.
+ui	fleshless physiology
+ui	plant physiology
+ui	permanent stasis
+ui	dig shafts and tunnels
+ui	no large weapons
+ui	nightstalker {0}
+ui	fire resistance {0}
+ui	regeneration {0}
+ui	stampede {0}
+ui	speed {0}
