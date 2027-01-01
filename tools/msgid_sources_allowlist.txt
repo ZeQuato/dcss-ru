@@ -945,3 +945,96 @@ ui	[L-Click] Manage skills
 ui	[L-Click] Use ({0})
 ui	[L-Click] {0}
 ui	Here:</cyan> {0}
+# ru7: собранные строки describe.cc (эго, броня, несовместимость, действия)
+ui	Base armour rating: {0}
+ui	Base armour rating: {0}       Encumbrance rating: {1}
+ui	Base armour rating: {0}       Evasion: {1}
+ui	qui(v)er
+ui	e(v)oke
+ui	'Of fire resistance':
+ui	'Of cold resistance':
+ui	'Of poison resistance':
+ui	'Of see invisible':
+ui	'Of invisibility':
+ui	'Of strength':
+ui	'Of dexterity':
+ui	'Of intelligence':
+ui	'Of ponderousness':
+ui	'Of flying':
+ui	'Of willpower':
+ui	'Of protection':
+ui	'Of stealth':
+ui	'Of resistance':
+ui	'Of positive energy':
+ui	'Of the Archmagi':
+ui	'Of corrosion resistance':
+ui	'Of reflection':
+ui	'Of spirit shield':
+ui	'Of hurling':
+ui	'Of repulsion':
+ui	'Of harm':
+ui	'Of shadows':
+ui	'Of rampaging':
+ui	'Of infusion':
+ui	'Of light':
+ui	'Of wrath':
+ui	'Of mayhem':
+ui	'Of guile':
+ui	'Of energy':
+ui	'Of sniping':
+ui	'Of ice':
+ui	'Of fire':
+ui	'Of air':
+ui	'Of earth':
+ui	'Of archery':
+ui	'Of command':
+ui	'Of death':
+ui	'Of resonance':
+ui	'Of parrying':
+ui	'Of glass':
+ui	'Of pyromania':
+ui	'Of stardust':
+ui	This {0} is completely useless to you.
+ui	This {0} is completely useless to you: {1}
+ui	This {0} is useless to you right now.
+ui	This {0} is useless to you right now: {1}
+ui	Reading this right now will have no effect.
+ui	Reading this right now isn't possible: {0}
+ui	Drinking this right now will have no effect.
+ui	Drinking this right now isn't possible: {0}
+ui	You can't evoke this right now.
+ui	You can't evoke this right now: {0}
+ui	you can't fit that over your horns.
+ui	you can't fit that over your antennae.
+ui	you can't fit that over your beak.
+ui	this helmet is too small for your head.
+ui	this helmet is too large for your head.
+ui	you can't wear that with your reptilian head.
+ui	you can't wear any headgear with your large horns!
+ui	you can't wear any headgear with your large antennae!
+ui	that is much too large for your head.
+ui	you don't have a head.
+ui	you don't have hands.
+ui	you don't have any feet!
+ui	you have no feet!
+ui	you don't have any shoulders.
+ui	you can't wear boots.
+ui	your hooves can't fit into boots.
+ui	your talons can't fit into boots.
+ui	you can't fit into that!
+ui	you can't wear armour!
+ui	you can't wear that.
+ui	you can't wear that with your sharp stinger!
+ui	you can't wear any rings.
+ui	you can't wear amulets.
+ui	you can't wield any weapon.
+ui	you can't hold anything in your paws.
+ui	you need the rest of your tentacles for walking.
+ui	your demonic touch would destroy those.
+ui	you lack an exoframe to install that in.
+ui	that's too large for you to wield.
+ui	those are too big for your {0}.
+ui	those are too small for your {0}.
+ui	those can't fit on your {0}.
+ui	those can't fit over your huge {0}.
+ui	that is too {0} for you to equip!

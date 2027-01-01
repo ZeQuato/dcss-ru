@@ -4288,3 +4288,491 @@ Here:</cyan> {0}
 
 Здесь:</cyan> {0:nom}
 %%%%
+Base armour rating: {0}
+
+Базовая защита брони: {0:raw}
+%%%%
+Base armour rating: {0}       Encumbrance rating: {1}
+
+Базовая защита брони: {0:raw}       Обременение: {1:raw}
+%%%%
+Base armour rating: {0}       Evasion: {1}
+
+Базовая защита брони: {0:raw}       Уклонение: {1:raw}
+%%%%
+(w)ield
+
+(w) взять в руки
+%%%%
+(u)nwield
+
+(u) убрать из рук
+%%%%
+(q)uiver
+
+(q) наготове
+%%%%
+qui(v)er
+
+(v) наготове
+%%%%
+(w)ear
+
+(w) надеть
+%%%%
+(t)ake off
+
+(t) снять
+%%%%
+e(v)oke
+
+(v) применить
+%%%%
+(r)ead
+
+(r) прочитать
+%%%%
+(p)ut on
+
+(p) надеть
+%%%%
+(r)emove
+
+(r) снять
+%%%%
+(q)uaff
+
+(q) выпить
+%%%%
+(g)et
+
+(g) подобрать
+%%%%
+(d)rop
+
+(d) бросить
+%%%%
+(i)nscribe
+
+(i) надписать
+%%%%
+(=)adjust
+
+(=) сменить букву
+%%%%
+(s)kill target
+
+(s) цель навыка
+%%%%
+(g)o to location
+
+(g) идти сюда
+%%%%
+'Of fire resistance':
+
+«Огнестойкости»:
+%%%%
+'Of cold resistance':
+
+«Морозостойкости»:
+%%%%
+'Of poison resistance':
+
+«Защиты от яда»:
+%%%%
+'Of see invisible':
+
+«Видения невидимого»:
+%%%%
+'Of invisibility':
+
+«Невидимости»:
+%%%%
+'Of strength':
+
+«Силы»:
+%%%%
+'Of dexterity':
+
+«Ловкости»:
+%%%%
+'Of intelligence':
+
+«Интеллекта»:
+%%%%
+'Of ponderousness':
+
+«Тяжеловесности»:
+%%%%
+'Of flying':
+
+«Полёта»:
+%%%%
+'Of willpower':
+
+«Воли»:
+%%%%
+'Of protection':
+
+«Защиты»:
+%%%%
+'Of stealth':
+
+«Скрытности»:
+%%%%
+'Of resistance':
+
+«Сопротивления»:
+%%%%
+'Of positive energy':
+
+«Позитивной энергии»:
+%%%%
+'Of the Archmagi':
+
+«Архимага»:
+%%%%
+'Of corrosion resistance':
+
+«Стойкости к коррозии»:
+%%%%
+'Of reflection':
+
+«Отражения»:
+%%%%
+'Of spirit shield':
+
+«Щита духа»:
+%%%%
+'Of hurling':
+
+«Метания»:
+%%%%
+'Of repulsion':
+
+«Отталкивания»:
+%%%%
+'Of harm':
+
+«Вреда»:
+%%%%
+'Of shadows':
+
+«Теней»:
+%%%%
+'Of rampaging':
+
+«Натиска»:
+%%%%
+'Of infusion':
+
+«Напитки»:
+%%%%
+'Of light':
+
+«Света»:
+%%%%
+'Of wrath':
+
+«Гнева»:
+%%%%
+'Of mayhem':
+
+«Смятения»:
+%%%%
+'Of guile':
+
+«Коварства»:
+%%%%
+'Of energy':
+
+«Энергии»:
+%%%%
+'Of sniping':
+
+«Снайпера»:
+%%%%
+'Of ice':
+
+«Льда»:
+%%%%
+'Of fire':
+
+«Огня»:
+%%%%
+'Of air':
+
+«Воздуха»:
+%%%%
+'Of earth':
+
+«Земли»:
+%%%%
+'Of archery':
+
+«Стрельбы»:
+%%%%
+'Of command':
+
+«Власти»:
+%%%%
+'Of death':
+
+«Смерти»:
+%%%%
+'Of resonance':
+
+«Резонанса»:
+%%%%
+'Of parrying':
+
+«Парирования»:
+%%%%
+'Of glass':
+
+«Стекла»:
+%%%%
+'Of pyromania':
+
+«Пиромании»:
+%%%%
+'Of stardust':
+
+«Звёздной пыли»:
+%%%%
+This {0} is completely useless to you.
+
+Этот предмет ({0:nom}) совершенно бесполезен для тебя.
+%%%%
+This {0} is completely useless to you: {1}
+
+Этот предмет ({0:nom}) совершенно бесполезен для тебя: {1:tr}
+%%%%
+This {0} is useless to you right now.
+
+Этот предмет ({0:nom}) сейчас бесполезен для тебя.
+%%%%
+This {0} is useless to you right now: {1}
+
+Этот предмет ({0:nom}) сейчас бесполезен для тебя: {1:tr}
+%%%%
+Reading this right now will have no effect.
+
+Чтение этого сейчас не даст эффекта.
+%%%%
+Reading this right now isn't possible: {0}
+
+Сейчас это невозможно прочитать: {0:tr}
+%%%%
+Drinking this right now will have no effect.
+
+Пить это сейчас бесполезно.
+%%%%
+Drinking this right now isn't possible: {0}
+
+Сейчас это невозможно выпить: {0:tr}
+%%%%
+You can't evoke this right now.
+
+Сейчас это нельзя применить.
+%%%%
+You can't evoke this right now: {0}
+
+Сейчас это нельзя применить: {0:tr}
+%%%%
+you can't fit that over your horns.
+
+это не налезает на твои рога.
+%%%%
+You can't fit that over your horns.
+
+Это не налезает на твои рога.
+%%%%
+you can't fit that over your antennae.
+
+это не налезает на твои усики.
+%%%%
+You can't fit that over your antennae.
+
+Это не налезает на твои усики.
+%%%%
+you can't fit that over your beak.
+
+это не налезает на твой клюв.
+%%%%
+You can't fit that over your beak.
+
+Это не налезает на твой клюв.
+%%%%
+this helmet is too small for your head.
+
+этот шлем слишком мал для твоей головы.
+%%%%
+This helmet is too small for your head.
+
+Этот шлем слишком мал для твоей головы.
+%%%%
+this helmet is too large for your head.
+
+этот шлем слишком велик для твоей головы.
+%%%%
+This helmet is too large for your head.
+
+Этот шлем слишком велик для твоей головы.
+%%%%
+you can't wear that with your reptilian head.
+
+с твоей рептильной головой это не надеть.
+%%%%
+You can't wear that with your reptilian head.
+
+С твоей рептильной головой это не надеть.
+%%%%
+you can't wear any headgear with your large horns!
+
+с твоими большими рогами никакой шлем не надеть!
+%%%%
+You can't wear any headgear with your large horns!
+
+С твоими большими рогами никакой шлем не надеть!
+%%%%
+you can't wear any headgear with your large antennae!
+
+с твоими большими усиками никакой шлем не надеть!
+%%%%
+You can't wear any headgear with your large antennae!
+
+С твоими большими усиками никакой шлем не надеть!
+%%%%
+that is much too large for your head.
+
+это слишком велико для твоей головы.
+%%%%
+That is much too large for your head.
+
+Это слишком велико для твоей головы.
+%%%%
+you don't have a head.
+
+у тебя нет головы.
+%%%%
+you don't have hands.
+
+у тебя нет рук.
+%%%%
+you don't have any feet!
+
+у тебя нет ног!
+%%%%
+you have no feet!
+
+у тебя нет ног!
+%%%%
+you don't have any shoulders.
+
+у тебя нет плеч.
+%%%%
+you can't wear boots.
+
+ты не можешь носить сапоги.
+%%%%
+your hooves can't fit into boots.
+
+твои копыта не влезут в сапоги.
+%%%%
+Your hooves can't fit into boots.
+
+Твои копыта не влезут в сапоги.
+%%%%
+your talons can't fit into boots.
+
+твои когти не влезут в сапоги.
+%%%%
+Your talons can't fit into boots.
+
+Твои когти не влезут в сапоги.
+%%%%
+you can't fit into that!
+
+ты в это не влезешь!
+%%%%
+You can't fit into that!
+
+Ты в это не влезешь!
+%%%%
+you can't wear armour!
+
+ты не можешь носить броню!
+%%%%
+You can't wear armour!
+
+Ты не можешь носить броню!
+%%%%
+you can't wear that.
+
+ты не можешь это надеть.
+%%%%
+you can't wear that with your sharp stinger!
+
+твое острое жало не позволяет это надеть!
+%%%%
+you can't wear any rings.
+
+ты не можешь носить кольца.
+%%%%
+you can't wear amulets.
+
+ты не можешь носить амулеты.
+%%%%
+you can't wield any weapon.
+
+ты не можешь держать оружие.
+%%%%
+you can't hold anything in your paws.
+
+твои лапы не могут держать предметы.
+%%%%
+you need the rest of your tentacles for walking.
+
+остальные щупальца нужны тебе для ходьбы.
+%%%%
+your demonic touch would destroy those.
+
+твоё демоническое прикосновение уничтожит это.
+%%%%
+you lack an exoframe to install that in.
+
+у тебя нет экзокаркаса для установки этого.
+%%%%
+that's too large for you to wield.
+
+это слишком велико, чтобы держать в руках.
+%%%%
+That's too large for you to wield.
+
+Это слишком велико, чтобы держать в руках.
+%%%%
+those are too big for your {0}.
+
+это слишком велико для твоих рук/ног ({0:raw}).
+%%%%
+those are too small for your {0}.
+
+это слишком мало для твоих рук/ног ({0:raw}).
+%%%%
+those can't fit on your {0}.
+
+это не налезает на твои {0:raw}.
+%%%%
+those can't fit over your huge {0}.
+
+это не налезает на твои огромные {0:raw}.
+%%%%
+that is too {0} for you to equip!
+
+это слишком ({0:raw}), чтобы надеть!
+%%%%
+It is too large for you to wield.
+
+Это слишком велико, чтобы держать в руках.
+%%%%

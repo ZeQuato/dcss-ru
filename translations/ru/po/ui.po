@@ -8769,3 +8769,491 @@ msgstr "[ЛКМ] {0:tr}"
 msgctxt "ui/menu"
 msgid "Here:</cyan> {0}"
 msgstr "Здесь:</cyan> {0:nom}"
+
+msgctxt "ui/menu"
+msgid "Base armour rating: {0}"
+msgstr "Базовая защита брони: {0:raw}"
+
+msgctxt "ui/menu"
+msgid "Base armour rating: {0}       Encumbrance rating: {1}"
+msgstr "Базовая защита брони: {0:raw}       Обременение: {1:raw}"
+
+msgctxt "ui/menu"
+msgid "Base armour rating: {0}       Evasion: {1}"
+msgstr "Базовая защита брони: {0:raw}       Уклонение: {1:raw}"
+
+msgctxt "ui/menu"
+msgid "(w)ield"
+msgstr "(w) взять в руки"
+
+msgctxt "ui/menu"
+msgid "(u)nwield"
+msgstr "(u) убрать из рук"
+
+msgctxt "ui/menu"
+msgid "(q)uiver"
+msgstr "(q) наготове"
+
+msgctxt "ui/menu"
+msgid "qui(v)er"
+msgstr "(v) наготове"
+
+msgctxt "ui/menu"
+msgid "(w)ear"
+msgstr "(w) надеть"
+
+msgctxt "ui/menu"
+msgid "(t)ake off"
+msgstr "(t) снять"
+
+msgctxt "ui/menu"
+msgid "e(v)oke"
+msgstr "(v) применить"
+
+msgctxt "ui/menu"
+msgid "(r)ead"
+msgstr "(r) прочитать"
+
+msgctxt "ui/menu"
+msgid "(p)ut on"
+msgstr "(p) надеть"
+
+msgctxt "ui/menu"
+msgid "(r)emove"
+msgstr "(r) снять"
+
+msgctxt "ui/menu"
+msgid "(q)uaff"
+msgstr "(q) выпить"
+
+msgctxt "ui/menu"
+msgid "(g)et"
+msgstr "(g) подобрать"
+
+msgctxt "ui/menu"
+msgid "(d)rop"
+msgstr "(d) бросить"
+
+msgctxt "ui/menu"
+msgid "(i)nscribe"
+msgstr "(i) надписать"
+
+msgctxt "ui/menu"
+msgid "(=)adjust"
+msgstr "(=) сменить букву"
+
+msgctxt "ui/menu"
+msgid "(s)kill target"
+msgstr "(s) цель навыка"
+
+msgctxt "ui/menu"
+msgid "(g)o to location"
+msgstr "(g) идти сюда"
+
+msgctxt "ui/menu"
+msgid "'Of fire resistance':"
+msgstr "«Огнестойкости»:"
+
+msgctxt "ui/menu"
+msgid "'Of cold resistance':"
+msgstr "«Морозостойкости»:"
+
+msgctxt "ui/menu"
+msgid "'Of poison resistance':"
+msgstr "«Защиты от яда»:"
+
+msgctxt "ui/menu"
+msgid "'Of see invisible':"
+msgstr "«Видения невидимого»:"
+
+msgctxt "ui/menu"
+msgid "'Of invisibility':"
+msgstr "«Невидимости»:"
+
+msgctxt "ui/menu"
+msgid "'Of strength':"
+msgstr "«Силы»:"
+
+msgctxt "ui/menu"
+msgid "'Of dexterity':"
+msgstr "«Ловкости»:"
+
+msgctxt "ui/menu"
+msgid "'Of intelligence':"
+msgstr "«Интеллекта»:"
+
+msgctxt "ui/menu"
+msgid "'Of ponderousness':"
+msgstr "«Тяжеловесности»:"
+
+msgctxt "ui/menu"
+msgid "'Of flying':"
+msgstr "«Полёта»:"
+
+msgctxt "ui/menu"
+msgid "'Of willpower':"
+msgstr "«Воли»:"
+
+msgctxt "ui/menu"
+msgid "'Of protection':"
+msgstr "«Защиты»:"
+
+msgctxt "ui/menu"
+msgid "'Of stealth':"
+msgstr "«Скрытности»:"
+
+msgctxt "ui/menu"
+msgid "'Of resistance':"
+msgstr "«Сопротивления»:"
+
+msgctxt "ui/menu"
+msgid "'Of positive energy':"
+msgstr "«Позитивной энергии»:"
+
+msgctxt "ui/menu"
+msgid "'Of the Archmagi':"
+msgstr "«Архимага»:"
+
+msgctxt "ui/menu"
+msgid "'Of corrosion resistance':"
+msgstr "«Стойкости к коррозии»:"
+
+msgctxt "ui/menu"
+msgid "'Of reflection':"
+msgstr "«Отражения»:"
+
+msgctxt "ui/menu"
+msgid "'Of spirit shield':"
+msgstr "«Щита духа»:"
+
+msgctxt "ui/menu"
+msgid "'Of hurling':"
+msgstr "«Метания»:"
+
+msgctxt "ui/menu"
+msgid "'Of repulsion':"
+msgstr "«Отталкивания»:"
+
+msgctxt "ui/menu"
+msgid "'Of harm':"
+msgstr "«Вреда»:"
+
+msgctxt "ui/menu"
+msgid "'Of shadows':"
+msgstr "«Теней»:"
+
+msgctxt "ui/menu"
+msgid "'Of rampaging':"
+msgstr "«Натиска»:"
+
+msgctxt "ui/menu"
+msgid "'Of infusion':"
+msgstr "«Напитки»:"
+
+msgctxt "ui/menu"
+msgid "'Of light':"
+msgstr "«Света»:"
+
+msgctxt "ui/menu"
+msgid "'Of wrath':"
+msgstr "«Гнева»:"
+
+msgctxt "ui/menu"
+msgid "'Of mayhem':"
+msgstr "«Смятения»:"
+
+msgctxt "ui/menu"
+msgid "'Of guile':"
+msgstr "«Коварства»:"
+
+msgctxt "ui/menu"
+msgid "'Of energy':"
+msgstr "«Энергии»:"
+
+msgctxt "ui/menu"
+msgid "'Of sniping':"
+msgstr "«Снайпера»:"
+
+msgctxt "ui/menu"
+msgid "'Of ice':"
+msgstr "«Льда»:"
+
+msgctxt "ui/menu"
+msgid "'Of fire':"
+msgstr "«Огня»:"
+
+msgctxt "ui/menu"
+msgid "'Of air':"
+msgstr "«Воздуха»:"
+
+msgctxt "ui/menu"
+msgid "'Of earth':"
+msgstr "«Земли»:"
+
+msgctxt "ui/menu"
+msgid "'Of archery':"
+msgstr "«Стрельбы»:"
+
+msgctxt "ui/menu"
+msgid "'Of command':"
+msgstr "«Власти»:"
+
+msgctxt "ui/menu"
+msgid "'Of death':"
+msgstr "«Смерти»:"
+
+msgctxt "ui/menu"
+msgid "'Of resonance':"
+msgstr "«Резонанса»:"
+
+msgctxt "ui/menu"
+msgid "'Of parrying':"
+msgstr "«Парирования»:"
+
+msgctxt "ui/menu"
+msgid "'Of glass':"
+msgstr "«Стекла»:"
+
+msgctxt "ui/menu"
+msgid "'Of pyromania':"
+msgstr "«Пиромании»:"
+
+msgctxt "ui/menu"
+msgid "'Of stardust':"
+msgstr "«Звёздной пыли»:"
+
+msgctxt "ui/menu"
+msgid "This {0} is completely useless to you."
+msgstr "Этот предмет ({0:nom}) совершенно бесполезен для тебя."
+
+msgctxt "ui/menu"
+msgid "This {0} is completely useless to you: {1}"
+msgstr "Этот предмет ({0:nom}) совершенно бесполезен для тебя: {1:tr}"
+
+msgctxt "ui/menu"
+msgid "This {0} is useless to you right now."
+msgstr "Этот предмет ({0:nom}) сейчас бесполезен для тебя."
+
+msgctxt "ui/menu"
+msgid "This {0} is useless to you right now: {1}"
+msgstr "Этот предмет ({0:nom}) сейчас бесполезен для тебя: {1:tr}"
+
+msgctxt "ui/menu"
+msgid "Reading this right now will have no effect."
+msgstr "Чтение этого сейчас не даст эффекта."
+
+msgctxt "ui/menu"
+msgid "Reading this right now isn't possible: {0}"
+msgstr "Сейчас это невозможно прочитать: {0:tr}"
+
+msgctxt "ui/menu"
+msgid "Drinking this right now will have no effect."
+msgstr "Пить это сейчас бесполезно."
+
+msgctxt "ui/menu"
+msgid "Drinking this right now isn't possible: {0}"
+msgstr "Сейчас это невозможно выпить: {0:tr}"
+
+msgctxt "ui/menu"
+msgid "You can't evoke this right now."
+msgstr "Сейчас это нельзя применить."
+
+msgctxt "ui/menu"
+msgid "You can't evoke this right now: {0}"
+msgstr "Сейчас это нельзя применить: {0:tr}"
+
+msgctxt "ui/menu"
+msgid "you can't fit that over your horns."
+msgstr "это не налезает на твои рога."
+
+msgctxt "ui/menu"
+msgid "You can't fit that over your horns."
+msgstr "Это не налезает на твои рога."
+
+msgctxt "ui/menu"
+msgid "you can't fit that over your antennae."
+msgstr "это не налезает на твои усики."
+
+msgctxt "ui/menu"
+msgid "You can't fit that over your antennae."
+msgstr "Это не налезает на твои усики."
+
+msgctxt "ui/menu"
+msgid "you can't fit that over your beak."
+msgstr "это не налезает на твой клюв."
+
+msgctxt "ui/menu"
+msgid "You can't fit that over your beak."
+msgstr "Это не налезает на твой клюв."
+
+msgctxt "ui/menu"
+msgid "this helmet is too small for your head."
+msgstr "этот шлем слишком мал для твоей головы."
+
+msgctxt "ui/menu"
+msgid "This helmet is too small for your head."
+msgstr "Этот шлем слишком мал для твоей головы."
+
+msgctxt "ui/menu"
+msgid "this helmet is too large for your head."
+msgstr "этот шлем слишком велик для твоей головы."
+
+msgctxt "ui/menu"
+msgid "This helmet is too large for your head."
+msgstr "Этот шлем слишком велик для твоей головы."
+
+msgctxt "ui/menu"
+msgid "you can't wear that with your reptilian head."
+msgstr "с твоей рептильной головой это не надеть."
+
+msgctxt "ui/menu"
+msgid "You can't wear that with your reptilian head."
+msgstr "С твоей рептильной головой это не надеть."
+
+msgctxt "ui/menu"
+msgid "you can't wear any headgear with your large horns!"
+msgstr "с твоими большими рогами никакой шлем не надеть!"
+
+msgctxt "ui/menu"
+msgid "You can't wear any headgear with your large horns!"
+msgstr "С твоими большими рогами никакой шлем не надеть!"
+
+msgctxt "ui/menu"
+msgid "you can't wear any headgear with your large antennae!"
+msgstr "с твоими большими усиками никакой шлем не надеть!"
+
+msgctxt "ui/menu"
+msgid "You can't wear any headgear with your large antennae!"
+msgstr "С твоими большими усиками никакой шлем не надеть!"
+
+msgctxt "ui/menu"
+msgid "that is much too large for your head."
+msgstr "это слишком велико для твоей головы."
+
+msgctxt "ui/menu"
+msgid "That is much too large for your head."
+msgstr "Это слишком велико для твоей головы."
+
+msgctxt "ui/menu"
+msgid "you don't have a head."
+msgstr "у тебя нет головы."
+
+msgctxt "ui/menu"
+msgid "you don't have hands."
+msgstr "у тебя нет рук."
+
+msgctxt "ui/menu"
+msgid "you don't have any feet!"
+msgstr "у тебя нет ног!"
+
+msgctxt "ui/menu"
+msgid "you have no feet!"
+msgstr "у тебя нет ног!"
+
+msgctxt "ui/menu"
+msgid "you don't have any shoulders."
+msgstr "у тебя нет плеч."
+
+msgctxt "ui/menu"
+msgid "you can't wear boots."
+msgstr "ты не можешь носить сапоги."
+
+msgctxt "ui/menu"
+msgid "your hooves can't fit into boots."
+msgstr "твои копыта не влезут в сапоги."
+
+msgctxt "ui/menu"
+msgid "Your hooves can't fit into boots."
+msgstr "Твои копыта не влезут в сапоги."
+
+msgctxt "ui/menu"
+msgid "your talons can't fit into boots."
+msgstr "твои когти не влезут в сапоги."
+
+msgctxt "ui/menu"
+msgid "Your talons can't fit into boots."
+msgstr "Твои когти не влезут в сапоги."
+
+msgctxt "ui/menu"
+msgid "you can't fit into that!"
+msgstr "ты в это не влезешь!"
+
+msgctxt "ui/menu"
+msgid "You can't fit into that!"
+msgstr "Ты в это не влезешь!"
+
+msgctxt "ui/menu"
+msgid "you can't wear armour!"
+msgstr "ты не можешь носить броню!"
+
+msgctxt "ui/menu"
+msgid "You can't wear armour!"
+msgstr "Ты не можешь носить броню!"
+
+msgctxt "ui/menu"
+msgid "you can't wear that."
+msgstr "ты не можешь это надеть."
+
+msgctxt "ui/menu"
+msgid "you can't wear that with your sharp stinger!"
+msgstr "твое острое жало не позволяет это надеть!"
+
+msgctxt "ui/menu"
+msgid "you can't wear any rings."
+msgstr "ты не можешь носить кольца."
+
+msgctxt "ui/menu"
+msgid "you can't wear amulets."
+msgstr "ты не можешь носить амулеты."
+
+msgctxt "ui/menu"
+msgid "you can't wield any weapon."
+msgstr "ты не можешь держать оружие."
+
+msgctxt "ui/menu"
+msgid "you can't hold anything in your paws."
+msgstr "твои лапы не могут держать предметы."
+
+msgctxt "ui/menu"
+msgid "you need the rest of your tentacles for walking."
+msgstr "остальные щупальца нужны тебе для ходьбы."
+
+msgctxt "ui/menu"
+msgid "your demonic touch would destroy those."
+msgstr "твоё демоническое прикосновение уничтожит это."
+
+msgctxt "ui/menu"
+msgid "you lack an exoframe to install that in."
+msgstr "у тебя нет экзокаркаса для установки этого."
+
+msgctxt "ui/menu"
+msgid "that's too large for you to wield."
+msgstr "это слишком велико, чтобы держать в руках."
+
+msgctxt "ui/menu"
+msgid "That's too large for you to wield."
+msgstr "Это слишком велико, чтобы держать в руках."
+
+msgctxt "ui/menu"
+msgid "those are too big for your {0}."
+msgstr "это слишком велико для твоих рук/ног ({0:raw})."
+
+msgctxt "ui/menu"
+msgid "those are too small for your {0}."
+msgstr "это слишком мало для твоих рук/ног ({0:raw})."
+
+msgctxt "ui/menu"
+msgid "those can't fit on your {0}."
+msgstr "это не налезает на твои {0:raw}."
+
+msgctxt "ui/menu"
+msgid "those can't fit over your huge {0}."
+msgstr "это не налезает на твои огромные {0:raw}."
+
+msgctxt "ui/menu"
+msgid "that is too {0} for you to equip!"
+msgstr "это слишком ({0:raw}), чтобы надеть!"
+
+msgctxt "ui/menu"
+msgid "It is too large for you to wield."
+msgstr "Это слишком велико, чтобы держать в руках."
