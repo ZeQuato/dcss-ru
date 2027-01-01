@@ -1,9 +1,9 @@
 dcss-ru: хуки для экрана смерти (hiscores.cc), панели монстров (mon-info.cc) и списка мутаций (mutation.cc)
 
-diff --git a/crawl-ref/source/hiscores.cc b/crawl-ref/source/hiscores.cc
---- a/crawl-ref/source/hiscores.cc
-+++ b/crawl-ref/source/hiscores.cc
-@@ -11,6 +11,7 @@
+diff -ruN a/crawl-ref/source/hiscores.cc b/crawl-ref/source/hiscores.cc
+--- a/crawl-ref/source/hiscores.cc	2027-01-01 11:01:04.877171499 +0300
++++ b/crawl-ref/source/hiscores.cc	2027-01-01 11:01:04.909170934 +0300
+@@ -13,6 +13,7 @@
  #include "AppHdr.h"
  
  #include "hiscores.h"
@@ -11,7 +11,7 @@ diff --git a/crawl-ref/source/hiscores.cc b/crawl-ref/source/hiscores.cc
  
  #include <algorithm>
  #include <cctype>
-@@ -587,8 +588,8 @@ string hiscores_format_single(const scorefile_entry &se)
+@@ -588,8 +589,8 @@
  
  string hiscores_format_single_long(const scorefile_entry &se, bool verbose)
  {
@@ -22,9 +22,9 @@ diff --git a/crawl-ref/source/hiscores.cc b/crawl-ref/source/hiscores.cc
  }
  
  // --------------------------------------------------------------------------
-diff --git a/crawl-ref/source/mon-info.cc b/crawl-ref/source/mon-info.cc
---- a/crawl-ref/source/mon-info.cc
-+++ b/crawl-ref/source/mon-info.cc
+diff -ruN a/crawl-ref/source/mon-info.cc b/crawl-ref/source/mon-info.cc
+--- a/crawl-ref/source/mon-info.cc	2027-01-01 11:01:04.881171428 +0300
++++ b/crawl-ref/source/mon-info.cc	2027-01-01 11:01:04.909170934 +0300
 @@ -8,6 +8,7 @@
  #include "AppHdr.h"
  
@@ -33,7 +33,7 @@ diff --git a/crawl-ref/source/mon-info.cc b/crawl-ref/source/mon-info.cc
  
  #include <algorithm>
  #include <sstream>
-@@ -2076,6 +2077,7 @@ void mons_to_string_pane(string& desc, int& desc_colour, bool fullname,
+@@ -2076,6 +2077,7 @@
                           int count)
  {
      mi[start].to_string(count, desc, desc_colour, fullname, nullptr, false);
@@ -41,7 +41,7 @@ diff --git a/crawl-ref/source/mon-info.cc b/crawl-ref/source/mon-info.cc
      mons_conditions_string(desc, mi, start, count, true);
  }
  
-@@ -2266,6 +2268,9 @@ void mons_conditions_string(string& desc, const vector<monster_info>& mi,
+@@ -2265,6 +2267,9 @@
      if (conditions.empty())
          return;
  
@@ -51,9 +51,9 @@ diff --git a/crawl-ref/source/mon-info.cc b/crawl-ref/source/mon-info.cc
      desc += " ("
           + join_strings(conditions.begin(), conditions.end(), ", ") + ")";
  }
-diff --git a/crawl-ref/source/mutation.cc b/crawl-ref/source/mutation.cc
---- a/crawl-ref/source/mutation.cc
-+++ b/crawl-ref/source/mutation.cc
+diff -ruN a/crawl-ref/source/mutation.cc b/crawl-ref/source/mutation.cc
+--- a/crawl-ref/source/mutation.cc	2027-01-01 11:01:04.885171358 +0300
++++ b/crawl-ref/source/mutation.cc	2027-01-01 11:01:04.909170934 +0300
 @@ -6,6 +6,7 @@
  #include "AppHdr.h"
  
@@ -62,7 +62,7 @@ diff --git a/crawl-ref/source/mutation.cc b/crawl-ref/source/mutation.cc
  
  #include <algorithm>
  #include <cmath>
-@@ -965,13 +966,15 @@ static vector<string> _get_mutation_and_bane_descs(bool terse)
+@@ -965,12 +966,14 @@
  
  string terse_mutation_list()
  {
@@ -79,7 +79,7 @@ diff --git a/crawl-ref/source/mutation.cc b/crawl-ref/source/mutation.cc
          return comma_separated_line(mutations.begin(), mutations.end(),
                                       ", ", ", ");
      }
-@@ -990,15 +993,15 @@ string describe_muts_for_chardump(bool drop_title)
+@@ -990,14 +993,14 @@
      if (!drop_title)
      {
          result += "<white>";
@@ -96,4 +96,3 @@ diff --git a/crawl-ref/source/mutation.cc b/crawl-ref/source/mutation.cc
      else
          result += join_strings(mutations.begin(), mutations.end(), "\n");
  
-     return result;
