@@ -1,0 +1,1464 @@
+# This file contains the messages used to "announce" a spell, like
+# "The wizard mumbles some strange words."  The messages are looked
+# up in the following order by the following keys:
+#
+# 1) The name of the spell being cast:
+#   a) First try with the type, then the species, the the genus.
+#   b) If a wizard, "wizard"; similarly for priest, magical, and natural.
+#   c) If being cast by a wizard or priest monster with arms, first try
+#      with the suffix "real".
+#   d) If being cast by a monster of normal or higher intelligence with arms,
+#      try with the suffix "gestures".
+#   e) Next, try without any suffix.
+# 2) The name of the monster's type, then species, then genus.
+# 3) "priest" if the spell is an invocation, "wizard" if it's a wizard spell,
+#    or "magical" if it's magical.
+# 4) If the spell uses a targeted, visible beam:
+#   a) "<beam_short_name> beam".
+#   b) "beam catchall".
+#
+# For 2 and 3, if the spell has a target it will first add the suffix
+# "targeted" to the lookup key before trying without the suffix.
+#
+# For any of them, if a wizard has no arms, it will use "non-humanoid wizard"
+# instead of "wizard."
+#
+# For example, a nagaraja casting Teleport Self:
+# * Teleport Self nagaraja cast
+# * Teleport Self naga cast
+# * Teleport Self naga cast
+# * Teleport Self wizard cast
+# * Teleport Self cast real
+# * Teleport Self cast gestures
+# * Teleport Self cast
+# * nagaraja cast
+# * naga cast
+# * naga cast
+# * wizard cast
+#
+# And one "casting" Spit Poison:
+# * Spit Poison nagaraja cast
+# * Spit Poison naga cast
+# * Spit Poison naga cast
+# * Spit Poison naga cast
+# * Spit Poison natural cast
+# * Spit Poison cast gestures
+# * Spit Poison cast
+# * nagaraja cast targeted
+# * nagaraja cast
+# * naga cast targeted
+# * naga cast
+# * naga cast targeted
+# * naga cast
+# * poison beam cast
+# * catchall beam cast
+#
+# For all lookups, if the monster is unseen by the player it will add the
+# prefix "unseen" to the key, or if the player or monster is silenced
+# it will prefix "silent" to the key (if the monster is both unseen and
+# unheard no message is ever given). If using the prefix "silent" gives
+# no results it will try again without the prefix, assuming that the
+# spell has no sound component.
+#
+# To give no message use the string "__NONE".
+
+#####################################################
+# Individual spells.
+#####################################################
+%%%%
+Airstrike cast
+
+@The_monster@ описывает руками широкие круги.
+%%%%
+unseen Airstrike cast
+
+Ты слышишь завывание ветра.
+%%%%
+Blinkbolt cast
+
+@The_monster@ вспыхивает живой молнией!
+%%%%
+unseen Blinkbolt cast
+
+В поле зрения вспыхивает живая молния!
+%%%%
+branch summon cast prefix
+
+@The_monster@ призывает существ из
+%%%%
+Call Lost Souls cast
+
+@The_monster@ манит к себе неупокоенные души!
+%%%%
+Call of Chaos cast
+
+@The_monster@ взывает к силам хаоса!
+%%%%
+unseen Call of Chaos cast
+
+@The_something@ взывает к силам хаоса!
+%%%%
+Call Down Lightning cast
+
+От аппарата @the_monster@ с треском летят искры электричества.
+%%%%
+Cantrip cast
+
+@The_monster@ творит фокус, но ничего не происходит.
+
+@The_monster@ начинает творить фокус, но забывает слова!
+
+@The_monster@ срывает фокус.
+
+@The_monster@ на мгновение выглядит смелее.
+
+@The_monster@ на мгновение выглядит воодушевлённо.
+
+@The_monster@ на мгновение выглядит довольно.
+%%%%
+Conjure Living Spells cast
+
+@The_monster@ разражается вихрем живых заклинаний!
+%%%%
+Creeping Frost cast
+
+@The_monster@ вытягивает леденящий холод из стен.
+%%%%
+Cleansing Flame cast
+
+@The_monster@ направляет волну очищающего пламени!
+%%%%
+Divine Armament cast
+
+@The_monster@ молит @My_God@ даровать оружие.
+%%%%
+Druid's Call cast
+
+@The_monster@ взывает к диким зверям!
+%%%%
+Eruption cast
+
+@The_monster@ разверзает землю под @target@!
+%%%%
+Grasping Roots cast
+
+@The_monster@ взывает к корням в земле.
+%%%%
+Grasping Roots natural cast
+
+@The_monster@ пускает свои корни под @target@!
+%%%%
+Harpoon Shot cast
+
+@The_monster@ стреляет гарпуном в @target@.
+%%%%
+Hellfire Court cast
+
+@The_monster@ призывает своих слуг.
+%%%%
+Hellfire Mortar cast
+
+@The_monster@ выпускает поток магмы в @target@.
+%%%%
+Hoarfrost Bullet cast
+
+@The_monster@ выпускает залп ледяных осколков.
+%%%%
+Hoarfrost Bullet cast finale
+
+@The_monster@ с пронзительным грохотом запускает остатки себя в @target@.
+%%%%
+Holy Flames cast
+
+@The_monster@ призывает благословенное пламя!
+%%%%
+unseen Holy Flames cast
+
+Вспыхивает благословенное пламя!
+%%%%
+Launch Bomblet cast
+
+@The_monster@ запускает бомбочку.
+%%%%
+Legendary Destruction cast
+
+@Major Destruction cast@
+%%%%
+Major Destruction cast
+
+@The_monster@ призывает разрушительную силу во имя @possessive_God@!
+%%%%
+Orb of Destruction orb spider cast
+
+@The_monster@ плетёт светящуюся сферу энергии.
+%%%%
+Orb of Destruction cast
+
+@The_monster@ создаёт светящуюся сферу.
+
+@The_monster@ создаёт сферу чистой магии.
+
+@The_monster@ запускает шар разрушительной магии.
+%%%%
+unseen Orb of Destruction cast
+
+@The_something@ создаёт светящуюся сферу.
+%%%%
+Phantom Blitz cast
+
+@The_monster@ плетёт призрачный образ и запускает его в @target@.
+%%%%
+unseen Phantom Blitz cast
+
+@The_something@ плетёт призрачный образ и выпускает его!
+%%%%
+Phantom Mirror cast
+
+@The_monster@ плетёт иллюзию.
+%%%%
+Pyroclastic Surge cast
+
+@The_monster@ поднимает языки пламени из лавы!
+%%%%
+Shadow Shot cast
+
+@The_monster@ стреляет в @target@.
+%%%%
+Siphon Essence cast
+
+@The_monster@ втягивает в себя окрестные души!
+%%%%
+Symbol of Torment cast
+
+@The_monster@ взывает к силам тьмы!
+%%%%
+unseen Symbol of Torment cast
+
+@The_something@ взывает к силам тьмы!
+%%%%
+Sheza's Dance cast
+
+@The_monster@ отправляет оружие в бой по воздуху!
+
+@The_monster@ делает жест, и оружие взмывает в воздух!
+%%%%
+Sojourning Bolt cast
+
+@The_monster@ выдыхает разрыв пространства-времени в @target@.
+%%%%
+Sticks to Snakes cast
+
+@The_monster@ роняет две ветви, и обе оживают!
+%%%%
+Sticky Flame cast
+
+@The_monster@ обдаёт @target@ жидким огнём.
+%%%%
+Stunning Burst cast
+
+@The_monster@ выпускает разряд электричества в @target@.
+%%%%
+Summon Illusion cast
+
+@The_monster@ плетёт иллюзию.
+
+@The_monster@ мерцает.
+%%%%
+unseen Summon Illusion cast
+
+Что-то плетёт иллюзию!
+%%%%
+Throw Bolas cast
+
+@The_monster@ метает болас в @target@.
+%%%%
+Throw Klown Pie cast
+
+@The_monster@ злобно швыряет пирогом в @target@!
+%%%%
+Vhi's Electrolunge cast
+
+@The_monster@ бросается вперёд с треском электричества.
+%%%%
+Wind Blast cast
+
+@The_monster@ вызывает яростный порыв ветра!
+%%%%
+Word of Recall cast
+
+@The_monster@ начинает произносить слово призыва!
+#################################################
+# These have special hard-coded messaging.
+#################################################
+%%%%
+Siren Song cast
+
+__NONE
+%%%%
+Avatar Song cast
+
+__NONE
+%%%%
+Seal Doors cast
+
+__NONE
+#####################################################
+# Individual natural spells (breathing and spitting).
+#####################################################
+%%%%
+_unseen_breath_cast_
+
+Ты слышишь рёв.
+%%%%
+_unseen_spit_cast_
+
+Ты слышишь плевок.
+%%%%
+Spit Acid cast
+
+@The_monster@ плюётся кислотой в @target@.
+%%%%
+unseen Spit Acid cast
+
+@_unseen_spit_cast_@
+%%%%
+Acid Splash cast
+
+@The_monster@ плюётся кислотой в @target@.
+%%%%
+unseen Acid Splash cast
+
+@_unseen_spit_cast_@
+%%%%
+Battlecry cast
+
+@The_monster@ издаёт боевой клич!
+%%%%
+# Shadow dragon ghost breath
+Bolt of Draining natural cast
+
+@The_monster@ дышит (@beam@) в @target@.
+%%%%
+Cold Breath cast
+
+@The_monster@ дышит (@beam@) в @target@.
+%%%%
+unseen Cold Breath cast
+
+@_unseen_breath_cast_@
+%%%%
+Chilling Breath cast
+
+@The_monster@ дышит (@beam@) в @target@.
+%%%%
+unseen Chilling Breath cast
+
+@_unseen_breath_cast_@
+%%%%
+Electrical Bolt cast
+
+@The_monster@ выпускает заряд (@beam@) в @target@!
+%%%%
+Ensnare natural cast
+
+@The_monster@ выстреливает нитью липкой паутины.
+%%%%
+unseen Ensnare natural cast
+
+Из ниоткуда вылетает нить липкой паутины.
+%%%%
+Fire Breath cast
+
+@The_monster@ дышит (@beam@) в @target@.
+%%%%
+unseen Fire Breath cast
+
+@_unseen_breath_cast_@
+%%%%
+Freeze cast
+
+@The_monster@ замораживает @target@.
+%%%%
+Lightning Bolt natural cast
+
+@The_monster@ дышит (@beam@) в @target@.
+%%%%
+Petrifying Cloud cast
+
+@The_monster@ выдыхает облако окаменяющей пыли в @target@.
+%%%%
+Poisonous Cloud natural cast
+
+@The_monster@ дышит (@beam@) в @target@.
+%%%%
+Quicksilver Bolt natural cast
+
+@The_monster@ дышит (@beam@) в @target@.
+%%%%
+Searing Breath cast
+
+@The_monster@ дышит (@beam@) в @target@.
+%%%%
+unseen Searing Breath cast
+
+@_unseen_breath_cast_@
+%%%%
+Slug Dart cast
+
+@The_monster@ запускает дротик в @target@.
+%%%%
+Spit Lava cast
+
+@The_monster@ плюётся лавой в @target@.
+%%%%
+Spit Poison cast
+
+@The_monster@ плюётся ядом в @target@.
+%%%%
+unseen Spit Poison cast
+
+@_unseen_spit_cast_@
+%%%%
+Splinterspray cast
+
+@The_monster@ обрушивает брызги (@beam@) на @target@.
+%%%%
+Steam Ball natural cast
+
+@The_monster@ дышит (@beam@) в @target@.
+%%%%
+Paralysis Gaze cast
+
+@The_monster@ пронзает @target@ взглядом!
+%%%%
+Volley of Thorns cast
+
+@The_monster@ выпускает залп шипов в @target@.
+%%%%
+Warning Cry cast
+
+@The_monster@ издаёт протяжный вой тревоги!
+%%%%
+unseen Warning Cry cast
+
+Ты слышишь громкий крик тревоги!
+%%%%
+Weakening Gaze cast
+
+@The_monster@ яростно пронзает @target@ взглядом!
+%%%%
+Woodweal cast
+
+@The_monster@ касается дерева и черпает его жизненную силу.
+%%%%
+Seismic Stomp cast
+
+@The_monster@ тяжело топает ногами.
+%%%%
+Hurl Torchlight cast
+
+@The_monster@ поднимает чёрный факел.
+%%%%
+Landbreaker natural cast
+
+@The_monster@ раскалывает землю своими шагами.
+########################################################################
+# Unique monsters
+########################################################################
+%%%%
+Ensnare Arachne cast
+
+@The_monster@ направляет посох на @target@ и выпускает поток паутины.
+
+Из посоха @the_monster@ вырывается поток паутины.
+%%%%
+unseen Ensnare Arachne cast
+
+Из ниоткуда вырывается поток паутины.
+%%%%
+March of Sorrows Boris cast
+
+@The_monster@ [выплёскивает|обрушивает] скорбь своих жертв.
+
+w:5
+@The_monster@ изливает [стенания|страдания] своих жертв.
+%%%%
+Doomsaying Cassandra cast
+
+@The_monster@ говорит: «Я видел твоё будущее, @player_name@! Поверни назад, пока не пришлось увидеть его самому!»
+%%%%
+Cantrip Dissolution cast
+
+@The_monster@ булькает, взывая к отсутствующему богу.
+
+@The_monster@ скорбно колышется.
+
+@The_monster@ бесцельно покачивается.
+
+@The_monster@ говорит: «Слейся с моей скорбью!»
+
+w:1
+@The_monster@ спрашивает: «Почему ты оставил меня, @My_God@?»
+%%%%
+Summon Eyeballs Dissolution cast
+
+@The_monster@ глухо булькает, созывая других слизней.
+
+@The_monster@ говорит: «@My_God@ видит всё!»
+%%%%
+Dissolution cast
+
+@The_monster@ глухо булькает.
+%%%%
+Frances cast
+
+@The_monster@ бормочет на жутком языке.
+
+@The_monster@ шепчет неразборчивые слова.
+
+@The_monster@ распевает дьявольские заклятия.
+
+@The_monster@ выкрикивает слово силы!
+%%%%
+Cantrip Gastronok cast
+
+@The_monster@ весело пузырится.
+
+VISUAL:@The_monster@ вспыхивает ярким вишнёвым светом.
+
+VISUAL:@The_monster@ безумно колышется.
+
+VISUAL:Глазные стебельки @the_monster@ вытягиваются, а затем возвращаются к обычному размеру.
+
+Ты колышешься.
+
+Ты приобретаешь лёгкий зеленоватый оттенок.
+
+На мгновение ты чувствуешь вялость.
+
+Ты чувствуешь внезапное мимолётное отвращение к соли.
+
+w:5
+Тебе внезапно хочется повращать несуществующими глазными стебельками.
+%%%%
+Gastronok cast targeted
+
+@The_monster@ смотрит на @target@, напевая заклятие.
+
+@The_monster@ смотрит на @target@ и бормочет странные слова.
+
+@The_monster@ творит заклинание на @target@.
+%%%%
+Gastronok cast
+
+Глазные стебельки @the_monster@ дрожат, пока бормочутся странные слова.
+
+@The_monster@ напевает заклинание, непрерывно колыхаясь.
+
+@The_monster@ бормочет странные слова.
+
+@The_monster@ творит заклинание.
+%%%%
+Geryon cast
+
+@The_monster@ трубит в большой серебряный рог.
+%%%%
+unseen Geryon cast
+
+Ты слышишь странный и скорбный звук.
+%%%%
+Antimagic Gaze Goji cast
+
+{{
+if you.see_invisible() then
+    return "Скакун @the_monster@ пристально смотрит на тебя."
+else
+    return "@The_monster@ пришпоривает своего скакуна."
+end
+}}
+%%%%
+Smiting Jeremiah cast
+
+@The_monster@ издаёт искажённый крик.
+
+@The_monster@ невнятно бормочет воззвание.
+
+VISUAL:@The_monster@ умоляюще вскидывает руки.
+
+@The_monster@ кричит: «Грозный владыка, защити меня!»
+
+@The_monster@ кричит: «О ужасный, сокруши моего врага!»
+%%%%
+Mennas cast
+
+VISUAL:@The_monster@ лихорадочно жестикулирует.
+%%%%
+Vanquished Vanguard Nergalle cast
+
+@The_monster@ зовёт: «@orc name@, @orc name@, @orc name@ - ко мне!»
+
+@The_monster@ взывает: «Призраки! Сражайтесь за дом, который вы помогли построить!»
+%%%%
+Primal Wave Norris cast
+
+@The_monster@ призывает помощь потустороннего против @target@.
+
+@The_monster@ спокойно обрушивает гнев того, что за гранью смерти, на @target@.
+
+@The_monster@ молится вселенной, чтобы покой снизошёл на @target@.
+%%%%
+Antimagic Gaze Norris cast
+
+Нечто потустороннее под волнами @the_monster@ внезапно устремляет взгляд на @target@.
+
+Глаза @the_monster@ мерцают, захлёстывая @target@ видениями из-за грани.
+%%%%
+# Roxanne can't gesture or point either.
+Roxanne cast
+
+@sphinx cast@
+%%%%
+silent Berserker Rage Rupert cast
+
+@The_monster@ впадает в ярость!
+%%%%
+Berserker Rage Rupert cast
+
+@The_monster@ безумно ревёт и впадает в ярость!
+%%%%
+Rupert cast targeted
+
+@The_monster@ дико ревёт на @target@.
+
+@The_monster@ громко орёт на @target@.
+%%%%
+Vv cast
+
+VISUAL:@The_monster@ делает резкий жест.
+
+VISUAL:@The_monster@ топает ногой.
+
+VISUAL:@The_monster@ с силой хлопает в ладоши.
+
+w:3
+VISUAL:@The_monster@ описывает сложную дугу в воздухе.
+%%%%
+unseen Vv cast
+
+Ты слышишь стук камня о камень.
+%%%%
+Hellfire Mortar Wiglaf cast
+
+VISUAL:@The_monster@ с силой бьёт оружием о землю.
+
+@The_monster@ кричит на @foe@: «Отведай крови горы!»
+
+@The_monster@ ревёт на @foe@: «Сейчас покажу, как выглядит НАСТОЯЩАЯ пушка!»
+%%%%
+Paralyse Xtahua cast
+
+@The_monster@ оглушительно ревёт на @target@!
+
+@The_monster@ яростно гремит на @target@!
+%%%%
+########################################################################
+# Individual monsters
+########################################################################
+%%%%
+Touch of Paradox abyssal acolyte cast
+
+@The_monster@ призывает благословение @possessive_God@.
+
+@The_monster@ призывает благодатное разверзтие во имя @possessive_God@.
+%%%%
+unseen Touch of Paradox abyssal acolyte cast
+
+Ты слышишь странные молитвы к @possessive_God@.
+%%%%
+Phase Shift abyssal acolyte cast
+
+@The_monster@ яростно мерцает, распевая неразборчивые гимны.
+
+@The_monster@ бормочет пару молитв и глубже ускользает между измерениями.
+%%%%
+basilisk cast targeted
+
+@floating eye cast targeted@
+%%%%
+basilisk cast
+
+@floating eye cast@
+%%%%
+bes kemwar cast
+
+@The_monster@ извивается, и что-то начинает извиваться внутри @target@.
+%%%%
+Airstrike blizzard demon cast
+
+@The_monster@ обрушивает ледяной натиск.
+
+@The_monster@ делает жест застывшей молнией.
+
+@The_monster@ водит руками, вычерчивая извивающиеся круги.
+%%%%
+silent blizzard demon cast
+
+@The_monster@ обрушивает ледяной натиск.
+
+@The_monster@ делает жест застывшей молнией.
+%%%%
+blizzard demon cast
+
+@The_monster@ потрескивает с тоскливой злобой.
+
+@The_monster@ ревёт со скорбной злобой.
+%%%%
+bombardier beetle cast
+
+@The_monster@ распыляет зажигательную жидкость в @target@.
+%%%%
+March of Sorrows bone dragon cast
+
+@The_monster@ выдыхает [общее отчаяние|бесконечную скорбь] в @target@.
+%%%%
+brain worm cast
+
+Вздутая голова @the_monster@ пульсирует.
+
+Пульсирующая голова @the_monster@ содрогается.
+%%%%
+burial acolyte cast
+
+@The_monster@ [гудит|читает] погребальный напев.
+%%%%
+Battlecry cherub cast
+
+@The_monster@ запевает могучий гимн!
+%%%%
+Beckoning Gale chonchon cast
+
+@The_monster@ распевает, хлопая крыльями в сторону @target@.
+
+w:5
+@The_monster@ визжит на @target@, кружась и вертясь.
+%%%%
+cognitogaunt cast
+
+@The_monster@ яростно вспыхивает.
+%%%%
+clockroach cast
+
+@The_monster@ рассыпает песок из своих песочных часов в @target@.
+%%%%
+crystal echidna cast targeted
+
+@The_monster@ мечет свои иглы в @target@.
+%%%%
+Crystallising Shot crystal guardian cast
+
+@The_monster@ выстреливает осколком себя в @target@.
+%%%%
+culicivora cast targeted
+
+@The_monster@ стрекочет на @target@.
+%%%%
+curse skull cast
+
+@The_monster@ клацает челюстью.
+%%%%
+silent curse skull cast
+
+@The_monster@ беззвучно клацает челюстью.
+%%%%
+unseen curse skull cast
+
+Ты слышишь стук зубов.
+%%%%
+Minor Healing dryad cast
+
+@The_monster@ черпает жизненную силу природы.
+%%%%
+dryad cast
+
+@The_monster@ взывает к лесу.
+%%%%
+eidolon cast targeted
+
+@The_monster@ пронзительно смотрит на @target@.
+%%%%
+Lightning Bolt electric golem cast
+
+@The_monster@ швыряет (@beam@) в @target@.
+%%%%
+Primal Wave elemental wellspring cast
+
+Поток воды вздымается сквозь @the_monster@!
+%%%%
+Summon Water Elementals elemental wellspring cast
+
+Духи воды хлынули из @the_monster@!
+%%%%
+eye of draining cast
+
+@The_monster@ ухмыляется и пристально смотрит на @target@.
+%%%%
+flayed ghost cast
+
+@The_monster@ смотрит на @foe@ с измученной злобой.
+
+@The_monster@ кричит: «Страдай, как страдал я!»
+
+@The_monster@ кричит: «Почувствуй то, что чувствовал я!»
+%%%%
+silent flayed ghost cast
+
+@The_monster@ стонет в безмолвной муке.
+
+@The_monster@ смотрит на @foe@ с измученной злобой.
+%%%%
+formless jellyfish cast
+
+@The_monster@ жутко мерцает.
+%%%%
+Summon Mortal Champion fravashi cast
+
+@The_monster@ призывает своего поборника.
+%%%%
+Stone Arrow gargoyle cast
+
+@The_monster@ швыряет (@beam@) в @target@.
+%%%%
+ghost moth cast
+
+@The_monster@ оглядывается по сторонам.
+%%%%
+ghost moth cast targeted
+
+@The_monster@ пристально смотрит на @target@.
+%%%%
+unseen ghost moth cast targeted
+
+Ты чувствуешь, что за тобой что-то наблюдает. @player_only@
+%%%%
+glowing orange brain cast
+
+@The_monster@ пульсирует.
+%%%%
+golden eye cast targeted
+
+@The_monster@ моргает, глядя на @target@.
+%%%%
+guardian serpent cast targeted
+
+@The_monster@ сворачивается кольцами и покачивает верхней частью тела перед @target@.
+
+@The_monster@ делает жест хвостом в сторону @target@.
+
+w:3
+@The_monster@ выводит причудливые узоры кончиком языка.
+%%%%
+guardian serpent cast
+
+@The_monster@ творит заклинание.
+%%%%
+Fireball hell hog cast
+
+@The_monster@ дышит (@beam@) в @target@.
+%%%%
+Warp Space herald of the abyss cast
+
+@The_monster@ торжественно обрушивает гнев @possessive_God@ на @target@!
+
+@The_monster@ булькает жуткие молитвы к @possessive_God@ против @target@!
+%%%%
+Malign Gateway herald of the abyss cast
+
+@The_monster@ призывает потусторонний ужас во имя @possessive_God@.
+
+@The_monster@ бесстрастно переплетает далёкие измерения.
+%%%%
+Beckoning Gale hippogriff cast
+
+@The_monster@ хлопает крыльями в сторону @target@.
+%%%%
+Warning Cry hippogriff cast
+
+@The_monster@ издаёт пронзительный крик тревоги!
+%%%%
+unseen Warning Cry howler monkey cast
+
+Ты слышишь оглушительное уханье и вой!
+%%%%
+Warning Cry howler monkey cast
+
+@The_monster@ ухает и воет с невероятным жаром!
+%%%%
+Blink Range ironbound thunderhulk cast
+
+От аппарата @the_monster@ потрескивают странные энергии.
+%%%%
+kobold blastminer cast targeted
+
+@The_monster@ палит из пушки в @target@.
+%%%%
+Awaken Flesh kobold fleshcrafter cast
+
+@The_monster@ хохочет и жестикулирует.
+
+@The_monster@ распевает и извивается.
+%%%%
+Bolt of Flesh kobold fleshcrafter cast
+
+@The_monster@ направляет волну плоти в @target@.
+%%%%
+laughing skull cast
+
+@The_monster@ злобно хохочет.
+
+@The_monster@ презрительно лопочет.
+
+@The_monster@ разражается злобным хохотом.
+%%%%
+silent laughing skull cast
+
+@The_monster@ насмешливо и беззвучно хохочет.
+
+@The_monster@ бурно гремит от злорадства.
+%%%%
+unseen laughing skull cast
+
+Ты слышишь злобный хохот.
+
+Ты слышишь презрительное лопотание.
+%%%%
+manticore cast
+
+@The_monster@ взмахивает хвостом.
+%%%%
+Bolt of Magma molten gargoyle cast
+
+@The_monster@ выпускает струю магмы в @target@!
+%%%%
+Harpoon Shot mongrel wurm cast
+
+@The_monster@ откашливает гарпун прямо в @foe@.
+
+@The_monster@ чуть не валится с ног, выкашливая гарпун в @foe@.
+%%%%
+Scorch mongrel wurm cast
+
+@The_monster@ едва не задыхается, выплёвывая пламя.
+
+@The_monster@ выдыхает хриплое пламя.
+%%%%
+orange crystal statue cast
+
+@The_monster@ сверкает.
+%%%%
+orange crystal statue cast targeted
+
+@The_monster@ впивается пронзительным взглядом в @target@.
+%%%%
+orb of fire cast
+
+@The_monster@ светится жёлтым.
+
+@The_monster@ светится ярко-пурпурным.
+
+@The_monster@ светится густым фиолетовым.
+
+@The_monster@ светится красным.
+
+@The_monster@ испускает зловещий красный свет.
+%%%%
+orb of entropy cast
+
+w:20
+@The_monster@ [пульсирует|вибрирует].
+
+@The_monster@ грызёт сам мир.
+
+@The_monster@ разъедает реальность.
+
+Вокруг @the_monster@ распадается само бытие.
+%%%%
+orb of winter cast
+
+@The_monster@ искрится инеем.
+
+@The_monster@ кружится, как метель.
+
+w:30
+@The_monster@ светится [ледяным голубым|бледным светом|сапфировым сиянием].
+%%%%
+obsidian statue cast
+
+Глаза @the_monster@ на миг вспыхивают.
+%%%%
+Bolt of Fire ophan cast
+
+@The_monster@ обуздывает очищающую силу огня!
+%%%%
+unseen Bolt of Fire ophan cast
+
+Что-то обуздывает очищающую силу огня!
+%%%%
+Force Lance polterguardian cast
+
+@The_monster@ сосредоточивает свою волю на @target@.
+%%%%
+Ghostly Fireball revenant cast
+
+@The_monster@ обрушивает призрачное пламя.
+%%%%
+Spectral Cloud revenant cast
+
+@The_monster@ сгущает призрачный туман вокруг @target@.
+%%%%
+Dispel Undead revenant cast
+
+@The_monster@ яростно жестикулирует в сторону @target@.
+%%%%
+Blink Away revenant cast
+
+__NONE
+%%%%
+Hurl Sludge roaming sludgefish cast
+
+@The_monster@ кашляет и выплёвывает лишнюю жижу в @target@.
+
+@The_monster@ сосредоточивается и мечет ядовитую грязь в @target@.
+%%%%
+Bolt of Antimagic roaming sludgefish cast
+
+@The_monster@ извивается от злорадства, сосредоточивая волю на @target@.
+
+@The_monster@ голодно булькает, обрушивая чистую антимагию на @target@.
+%%%%
+silent Bolt of Antimagic roaming sludgefish cast
+
+@The_monster@ извивается от голода, сосредоточивая волю на @target@.
+%%%%
+rusted inspector cast
+
+@The_monster@ яростно щёлкает и жужжит, уставившись на @target@.
+
+@The_monster@ разглядывает @target@ со злобным мерцающим любопытством.
+
+@The_monster@ [рокочет|содрогается] от незрелой магии, сверля взглядом @target@.
+%%%%
+silent rusted inspector cast
+
+@The_monster@ яростно извивается, уставившись на @target@.
+
+@The_monster@ разглядывает @target@ со злобным мерцающим любопытством.
+
+@The_monster@ содрогается от незрелой магии, сверля взглядом @target@.
+%%%%
+Battlecry satyr cast
+
+@The_monster@ играет бодрую мелодию на свирели!
+%%%%
+Cause Fear satyr cast
+
+@The_monster@ играет жуткую мелодию на свирели!
+%%%%
+Sleep satyr cast
+
+@The_monster@ играет усыпляющую мелодию на свирели!
+%%%%
+Murky Legion scrapshell chimera cast
+
+@The_monster@ бьётся в конвульсиях, выпуская скверные призраки!
+
+Части @the_monster@ содрогаются, когда являются нечестивые духи!
+
+@The_monster@ троекратно визжит, призывая души своих жертв!
+%%%%
+silent Murky Legion scrapshell chimera cast
+
+@The_monster@ беззвучно бьётся, выпуская скверные призраки!
+
+Части @the_monster@ содрогаются, когда являются нечестивые духи!
+%%%%
+Injury Mirror screaming refraction cast
+
+@The_monster@ сияет скорбной мукой.
+
+@The_monster@ гремит позвонками в сияющей агонии.
+%%%%
+Lee's Rapid Deconstruction screaming refraction cast
+
+Эхо @the_monster@ мерцает и безнадёжно воет на @target@.
+%%%%
+scrub nettle cast targeted
+
+@The_monster@ выпускает ядовитые иглы в @target@.
+%%%%
+Warning Cry seraph cast
+
+@The_monster@ кричит предупреждение своим союзникам!
+%%%%
+unseen Warning Cry seraph cast
+
+Ты слышишь громкий предупреждающий крик!
+%%%%
+Invisibility shadowghast cast
+
+@The_monster@ ускользает во тьму.
+%%%%
+Throw Icicle shard shrike cast
+
+@The_monster@ плюётся осколком льда в @target@.
+%%%%
+# Sphinxes can't gesture or point.
+Confuse sphinx marauder cast
+
+@The_monster@ ревёт [тёмную|запутанную] загадку на странном языке.
+%%%%
+Vex sphinx marauder cast
+
+@The_monster@ визжит [невозможную|бессмысленную|избитую] загадку на тайном языке.
+%%%%
+Smiting guardian sphinx cast
+
+@The_monster@ бормочет древнее проклятие в адрес @target@.
+%%%%
+Paralysis guardian sphinx cast
+
+@The_monster@ шепчет [ошеломляющую|поразительную] тайную загадку.
+%%%%
+sphinx cast
+
+@The_monster@ бормочет странные слова.
+
+@The_monster@ творит заклинание.
+%%%%
+Electrical Bolt shock serpent cast
+
+@The_monster@ выпускает усик электричества.
+%%%%
+Shadow Creatures strange machine cast
+
+VISUAL:Тени скользят по поверхности @the_monster@ и словно оживают.
+%%%%
+Summon Illusion strange machine cast
+
+VISUAL:Тени, пляшущие на @the_monster@, сгущаются в жестоко знакомый облик.
+%%%%
+sun moth cast
+
+Крылья @the_monster@ яростно бьют воздух.
+%%%%
+Brain Bite telencephalon cast
+
+@The_monster@ пульсирует нестабильными узорами.
+
+@The_monster@ кружится и мерцает в головокружительных петлях.
+%%%%
+Call Down Lightning telencephalon cast
+
+По узлам @the_monster@ пляшет электричество.
+
+@The_monster@ купается в капризных мистических энергиях.
+%%%%
+Rebounding Blaze thermic dynamo cast
+
+Дикий вихрь огня вырывается из @the_monster@ в @target@.
+
+@The_monster@ перегружается и сбрасывает избыток жара в @target@.
+%%%%
+Rebounding Chill thermic dynamo cast
+
+Дикий вихрь льда вырывается из @the_monster@ в @target@.
+
+@The_monster@ переполняется льдом и сбрасывает избыток холода в @target@.
+%%%%
+unseen thermic dynamo cast
+
+Ты слышишь яростный вихрь.
+%%%%
+thorn hunter cast
+
+@The_monster@ тянется своими корнями.
+%%%%
+thrashing horror cast
+
+@The_monster@ яростно бурлит!
+%%%%
+undertaker cast targeted
+
+@The_monster@ тянется к @target@.
+%%%%
+Flashing Balestra undying armoury cast
+
+Из @the_monster@ выскакивает оружие и бросается на @target@!
+%%%%
+Death Rattle ushabti cast
+
+@The_monster@ трясётся и гремит.
+%%%%
+Warning Cry ushabti cast
+
+@The_monster@ оглушительно трясётся и гремит!
+%%%%
+unseen Warning Cry ushabti cast
+
+Ты слышишь оглушительный грохот!
+%%%%
+ushabti cast targeted
+
+@The_monster@ скованно жестикулирует в сторону @target@.
+%%%%
+unseen Warning Cry vault sentinel cast
+
+Ты слышишь громкий звук рога!
+%%%%
+Warning Cry vault sentinel cast
+
+@The_monster@ громко трубит в сигнальный рог!
+%%%%
+Metal Splinters war gargoyle cast
+
+@The_monster@ запускает (@beam@) в @target@.
+%%%%
+weeping skull cast
+
+@The_monster@ [разражается|испускает] безудержные рыдания.
+
+Тоска @the_monster@ [переливается через край|выплёскивается].
+%%%%
+silent weeping skull cast
+
+Тоска @the_monster@ [переливается через край|выплёскивается].
+%%%%
+unseen weeping skull cast
+
+Ты слышишь безудержные рыдания.
+%%%%
+Airstrike wind drake cast
+
+@The_monster@ хлопает крыльями в сторону @target@.
+%%%%
+Wind Blast wind drake cast
+
+@The_monster@ выдыхает яростный порыв ветра!
+%%%%
+Corrupting Pulse wretched star cast
+
+@The_monster@ пульсирует жутким светом!
+%%%%
+wretched star cast
+
+@The_monster@ беспокойно светится.
+%%%%
+Grave Claw vampire bloodprince cast
+
+@The_monster@ протягивает руку.
+
+@The_monster@ щёлкает пальцами.
+%%%%
+Ravenous Swarm vampire bloodprince cast
+
+@The_monster@ расправляет крылья.
+
+@The_monster@ широко раскидывает руки.
+%%%%
+Dominate Undead vampire bloodprince cast
+
+@The_monster@ обрушивает всю тяжесть своей власти.
+
+@The_monster@ заставляет мёртвых повиноваться.
+
+@The_monster@ шепчет: «На колени.»
+%%%%
+Manifold Assault natural cast
+
+@The_monster@ словно находится во многих местах сразу.
+%%%%
+Acid Ball nascent plasmodium cast
+
+@The_monster@ брызжет кислотой в @target@.
+%%%%
+########################################################################
+# Monster species and genus messages.
+########################################################################
+angel cast targeted
+
+@The_monster@ призывает гнев @possessive_God@ на @target@.
+%%%%
+crab cast targeted
+
+@The_monster@ дышит (@beam@) в @target@.
+%%%%
+dragon cast targeted
+
+@The_monster@ дышит (@beam@) в @target@.
+%%%%
+dragon cast
+
+@The_monster@ ревёт!
+%%%%
+unseen dragon cast
+
+Ты слышишь рёв.
+%%%%
+drake cast targeted
+
+@dragon cast targeted@
+%%%%
+floating eye cast targeted
+
+@The_monster@ пристально смотрит на @target@.
+%%%%
+floating eye cast
+
+@The_monster@ оглядывается по сторонам.
+%%%%
+unseen floating eye cast targeted
+
+Ты чувствуешь, что на тебя что-то пристально смотрит. @player_only@
+%%%%
+living spell cast
+
+@The_monster@ бросает себя в @target@.
+%%%%
+raven cast
+
+@The_monster@ заглядывает в душу @foe@.
+%%%%
+malmutate zykzyl cast
+
+@The_monster@ кипит завистью к облику @foe@.
+%%%%
+enfeeble zykzyl cast
+
+@The_monster@ переполняется обидой.
+%%%%
+bolt of flesh zykzyl cast
+
+@The_monster@ швыряет кусок себя в @target@.
+%%%%
+ostracise cast
+
+@The_monster@ замораживает твою душу.
+%%%%
+###########################################################################
+# Generic messages for priests and wizards which have been polymorphed into
+# something without hands.
+###########################################################################
+%%%%
+polymorphed wizard cast targeted
+
+@The_monster@ творит заклинание на @target@.
+%%%%
+polymorphed wizard cast
+
+@The_monster@ творит заклинание.
+%%%%
+polymorphed unseen wizard cast
+
+Ты слышишь странное невнятное бормотание.
+######################################################
+# Generic priest, wizard and magical casting messages.
+######################################################
+%%%%
+Haste Other priest cast
+
+@The_monster@ просит @possessive_God@ ускорить @target@.
+%%%%
+Heal Other priest cast
+
+@The_monster@ просит @possessive_God@ исцелить @target@.
+%%%%
+Might Other priest cast
+
+@The_monster@ просит @possessive_God@ усилить @target@.
+%%%%
+Malign Offering priest cast
+
+@The_monster@ произносит тёмную молитву и указывает на @target@.
+%%%%
+Blink magical cast
+
+__NONE
+%%%%
+priest cast targeted
+
+@The_monster@ призывает гнев @possessive_God@ на @target@.
+
+@The_monster@ бормочет странные молитвы к @possessive_God@ против @target@.
+
+@The_monster@ призывает помощь @possessive_God@ против @target@.
+%%%%
+priest cast
+
+@The_monster@ молится @possessive_God@.
+
+@The_monster@ бормочет странные молитвы к @possessive_God@.
+
+@The_monster@ произносит воззвание к @possessive_God@.
+%%%%
+unseen priest cast targeted
+
+Ты слышишь, как @something@ призывает гнев @a_God@ на @target@.
+
+Ты слышишь, как @something@ бормочет странные молитвы к @a_God@ против @target@.
+
+Ты слышишь, как @something@ призывает помощь @a_God@ против @target@.
+%%%%
+unseen priest cast
+
+Ты слышишь странные, невнятные молитвы к @a_God@.
+%%%%
+non-humanoid wizard cast targeted
+
+@The_monster@ смотрит на @target@ и бормочет странные слова.
+
+@The_monster@ творит заклинание на @target@.
+%%%%
+non-humanoid wizard cast
+
+@The_monster@ бормочет странные слова.
+
+@The_monster@ творит заклинание.
+%%%%
+unseen non-humanoid wizard cast
+
+Ты слышишь странное невнятное бормотание.
+%%%%
+wizard cast targeted
+
+@The_monster@ жестикулирует в сторону @target@, напевая заклятие.
+
+@The_monster@ указывает на @target@ и бормочет странные слова.
+
+@The_monster@ творит заклинание на @target@.
+%%%%
+wizard cast
+
+@The_monster@ бурно жестикулирует, напевая заклятие.
+
+@The_monster@ бормочет странные слова.
+
+@The_monster@ творит заклинание.
+%%%%
+unseen wizard cast
+
+Ты слышишь странное невнятное бормотание.
+%%%%
+magical cast targeted
+
+@The_monster@ делает жест в сторону @target@.
+%%%%
+magical cast
+
+@The_monster@ делает жест.
+%%%%
+######################################################
+# Generic beam messages.
+######################################################
+beam catchall cast
+
+@The_monster@ бросает (@beam@) в @target@.
+%%%%
