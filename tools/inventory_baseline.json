@@ -1,9 +1,9 @@
 {
   "summary": {
     "descript_all": {
-      "hit": 3037,
+      "hit": 3384,
       "total": 4013,
-      "pct": 75.7
+      "pct": 84.3
     },
     "database_core": {
       "hit": 1510,
@@ -16,10 +16,10 @@
       "pct": 70.7
     },
     "cpp_messages": {
-      "hit": 216,
+      "hit": 220,
       "total": 2998,
       "intentional": 0,
-      "pct": 7.2
+      "pct": 7.3
     },
     "cpp_ui": {
       "hit": 54,
@@ -103,7 +103,7 @@
       "total": 145
     },
     "descript/monsters.txt": {
-      "hit": 396,
+      "hit": 743,
       "total": 743
     },
     "descript/mutations.txt": {

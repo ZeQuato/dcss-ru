@@ -478,6 +478,7 @@ def run_scenario(exe, sc):
         text = re.sub(r"Игра длилась \d\d:\d\d:\d\d", "Игра длилась HH:MM:SS", text)
         text = re.sub(r"/tmp/tmp[^/\s]+/", "/tmp/TMP/", text)
         text = re.sub(r"Began as (.+) on [A-Z][a-z]{2} \d{1,2}, \d{4}\.", r"Began as \1 on DATE.", text)
+        text = re.sub(r"Начало пути: (.+) \(\d{1,2} [а-яё]{3,4}\.? \d{4}\)\.", r"Начало пути: \1 (DATE).", text)
         return text
 
 
