@@ -6192,3 +6192,31 @@ This monster has been temporarily summoned to this location.
 
 Это существо временно призвано сюда.
 %%%%
+-Tail
+
+Без хвоста
+%%%%
+Attacks
+
+Атаки
+%%%%
+After Damaging Hits
+
+После урона
+%%%%
+Cause weakness
+
+Ослабление
+%%%%
+Poison (max {0})
+
+Яд (макс. {0:raw})
+%%%%
+Killing this monster yields no experience or items.
+
+Убийство этого существа не даёт ни опыта, ни предметов.
+%%%%
+Killing this monster yields no experience.
+
+Убийство этого существа не даёт опыта.
+%%%%

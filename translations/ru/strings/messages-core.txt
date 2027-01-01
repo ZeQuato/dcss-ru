@@ -604,3 +604,83 @@ Found {0}, {1}, and {2}.
 
 Найдено: {0:nom}, {1:nom} и {2:nom}.
 %%%%
+{0} is wielding {1}.
+
+В руках у {0:gen}: {1:nom}.
+%%%%
+{0} is wearing {1}.
+
+На {0:loc} надето: {1:nom}.
+%%%%
+{0} is quivering {1}.
+
+В колчане у {0:gen}: {1:nom}.
+%%%%
+Your {0} hits {1}.
+
+Твой {0:nom} бьёт {1:acc}.
+%%%%
+Your {0} hits {1}!
+
+Твой {0:nom} бьёт {1:acc}!
+%%%%
+Your {0} barely hits {1}.
+
+Твой {0:nom} едва задевает {1:acc}.
+%%%%
+Your {0} bites {1}.
+
+Твой {0:nom} кусает {1:acc}.
+%%%%
+Your {0} bites {1}!
+
+Твой {0:nom} кусает {1:acc}!
+%%%%
+Your {0} barely bites {1}.
+
+Твой {0:nom} едва кусает {1:acc}.
+%%%%
+Your {0} stings {1}.
+
+Твой {0:nom} жалит {1:acc}.
+%%%%
+Your {0} stings {1}!
+
+Твой {0:nom} жалит {1:acc}!
+%%%%
+Your {0} stings {1} from afar!
+
+Твой {0:nom} жалит {1:acc} издали!
+%%%%
+Your {0} barely stings {1}.
+
+Твой {0:nom} едва жалит {1:acc}.
+%%%%
+Your {0} claws {1}.
+
+Твой {0:nom} рвёт когтями {1:acc}.
+%%%%
+Your {0} claws {1}!
+
+Твой {0:nom} рвёт когтями {1:acc}!
+%%%%
+Your {0} kicks {1}.
+
+Твой {0:nom} пинает {1:acc}.
+%%%%
+Your {0} strikes {1}.
+
+Твой {0:nom} поражает {1:acc}.
+%%%%
+Your {0} misses {1}.
+
+Твой {0:nom} промахивается по {1:dat}.
+%%%%
+Your {0} closely misses {1}.
+
+Твой {0:nom} едва промахивается по {1:dat}.
+%%%%
+Your {0} completely misses {1}.
+
+Твой {0:nom} совсем промахивается по {1:dat}.
+%%%%

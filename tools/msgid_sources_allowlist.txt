@@ -1581,3 +1581,32 @@ messages	A malevolent force fills {0}... and a Zot trap spontaneously manifests!
 messages	You are hurled through space towards some monsters!
 messages	You are hurled through space!
 messages	Found {0}, {1}, and {2}.
+# ru7: снаряжение монстров, атаки союзников, -Tail
+ui	-Tail
+ui	Attacks
+ui	Range
+ui	After Damaging Hits
+ui	Cause weakness
+ui	Poison (max {0})
+messages	{0} is wielding {1}.
+messages	{0} is wearing {1}.
+messages	{0} is quivering {1}.
+messages	Your {0} hits {1}.
+messages	Your {0} hits {1}!
+messages	Your {0} barely hits {1}.
+messages	Your {0} bites {1}.
+messages	Your {0} bites {1}!
+messages	Your {0} barely bites {1}.
+messages	Your {0} stings {1}.
+messages	Your {0} stings {1}!
+messages	Your {0} stings {1} from afar!
+messages	Your {0} barely stings {1}.
+messages	Your {0} claws {1}.
+messages	Your {0} claws {1}!
+messages	Your {0} kicks {1}.
+messages	Your {0} strikes {1}.
+messages	Your {0} misses {1}.
+messages	Your {0} closely misses {1}.
+messages	Your {0} completely misses {1}.
+ui	Killing this monster yields no experience or items.
+ui	Killing this monster yields no experience.

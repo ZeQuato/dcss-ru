@@ -10673,3 +10673,31 @@ msgstr "Это существо временно призвано сюда. Ес
 msgctxt "ui/menu"
 msgid "This monster has been temporarily summoned to this location."
 msgstr "Это существо временно призвано сюда."
+
+msgctxt "ui/menu"
+msgid "-Tail"
+msgstr "Без хвоста"
+
+msgctxt "ui/menu"
+msgid "Attacks"
+msgstr "Атаки"
+
+msgctxt "ui/menu"
+msgid "After Damaging Hits"
+msgstr "После урона"
+
+msgctxt "ui/menu"
+msgid "Cause weakness"
+msgstr "Ослабление"
+
+msgctxt "ui/menu"
+msgid "Poison (max {0})"
+msgstr "Яд (макс. {0:raw})"
+
+msgctxt "ui/menu"
+msgid "Killing this monster yields no experience or items."
+msgstr "Убийство этого существа не даёт ни опыта, ни предметов."
+
+msgctxt "ui/menu"
+msgid "Killing this monster yields no experience."
+msgstr "Убийство этого существа не даёт опыта."
